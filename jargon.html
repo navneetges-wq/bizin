@@ -4,39 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Jargon — BizIn</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <style>
-  .today { border: 1px solid var(--accent); background: var(--accent-soft); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 24px; }
-  .today .label { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
-  .today h2 { margin: 4px 0 4px; font-size: 22px; }
-  .today p { margin: 0; }
-
-  .pick { font-weight: 700; margin: 0 0 10px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-  .tags .chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: 15px; }
-  .tags .chip .n { font-size: 12px; color: var(--muted); }
-  .tags .chip[aria-pressed="true"] .n { color: #dfe7f1; }
-  .searchrow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
-  .searchrow input { flex: 1 1 240px; min-width: 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
-  .count { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
-
-  .term { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; }
-  .term h3 { margin: 0; font-size: 17px; }
+  .today { padding: 4px 0 24px; border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+  .today .label { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+  .today h2 { margin: 6px 0 4px; font-size: 24px; letter-spacing: -0.015em; }
+  .today p { margin: 0; color: #3a3a3a; }
+  .pick { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 18px; }
+  .tags .chip .n { font-size: 12px; color: var(--muted); margin-left: 3px; font-weight: 400; }
+  .searchrow { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
+  .searchrow input { flex: 1 1 260px; }
+  .count { color: var(--muted); font-size: 14px; margin: 4px 0 8px; }
+  .term { padding: 20px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
+  .term h3 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.01em; }
   .term .full { color: var(--muted); font-size: 14px; font-weight: 400; }
-  .term p { margin: 0; font-size: 15px; }
-  .term .eg { color: var(--muted); font-size: 14px; }
+  .term p { margin: 0; font-size: 16px; color: #3a3a3a; line-height: 1.6; }
+  .term .eg { color: var(--muted); font-size: 15px; }
   .term .meta .tag { cursor: pointer; }
-  .term .actions { margin-top: auto; padding-top: 6px; }
-
+  .term .meta .tag:hover { color: var(--text); text-decoration: underline; }
+  .term .actions { padding-top: 4px; }
   .quiz { max-width: 640px; }
-  .quiz .q { font-size: 18px; margin: 0 0 16px; }
-  .opt { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--bg); color: var(--text);
-    padding: 12px 16px; border-radius: var(--radius); font: inherit; margin-bottom: 10px; cursor: pointer; }
-  .opt:hover:not(:disabled) { border-color: var(--accent); }
-  .opt.right { border-color: var(--good); background: var(--good-soft); }
-  .opt.wrongpick { border-color: var(--bad); background: var(--bad-soft); }
-  .opt:disabled { cursor: default; }
-  .quizbar { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+  .quiz .q { font-size: 20px; line-height: 1.5; margin: 0 0 20px; }
+  .quizbar { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin-bottom: 14px; }
 </style>
 </head>
 <body>
@@ -50,11 +40,11 @@
 </div></div>
 
 <div class="pagehead"><div class="wrap">
-  <h1>Business Jargon, in plain English</h1>
-  <p class="sub">The words founders, investors, bankers and accountants use, explained simply with Indian examples.</p>
+  <h1>Jargon</h1>
+  <p class="sub">Business words in plain English, with Indian examples.</p>
   <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="list" aria-selected="true">Learn by topic</button>
-    <button role="tab" data-tab="quiz" aria-selected="false">Test yourself</button>
+    <button role="tab" data-tab="list" aria-selected="true">Words</button>
+    <button role="tab" data-tab="quiz" aria-selected="false">Quiz</button>
     <button role="tab" data-tab="mine" aria-selected="false">Saved</button>
   </nav>
 </div></div>
@@ -62,18 +52,18 @@
 <main class="wrap">
   <section id="list">
     <div class="today" id="today"></div>
-    <p class="pick">What do you want to learn about?</p>
+    <p class="pick">Topics</p>
     <div class="tags" id="tags"></div>
     <div class="searchrow">
-      <input type="search" id="search" placeholder="Or search a word, e.g. margin, GST, runway" aria-label="Search terms">
-      <button class="btn ghost" id="clear" hidden>Clear topics</button>
+      <input type="search" id="search" placeholder="Search a word, e.g. margin, GST, runway" aria-label="Search terms">
+      <button class="btn ghost" id="clear" hidden>Clear</button>
     </div>
     <p class="count" id="count"></p>
     <div class="grid" id="terms"></div>
   </section>
 
   <section id="quiz" hidden>
-    <p class="pick">Quiz yourself on:</p>
+    <p class="pick">Quiz me on</p>
     <div class="tags" id="quizTags"></div>
     <div class="quiz" id="quizBody" style="margin-top:12px"></div>
   </section>
@@ -291,7 +281,7 @@ const card = ({ t, i }) => `<div class="term">
     <p>${esc(t[3])}</p>
     <p class="eg"><strong>e.g.</strong> ${esc(t[4])}</p>
     ${AUTO_SRC[t[0]] ? `<p class="eg" style="font-size:12px">Added automatically by AI · <a href="${esc(AUTO_SRC[t[0]])}" target="_blank" rel="noopener">source</a></p>` : ""}
-    <div class="actions"><button class="btn ghost" data-save="${i}">${saved.has(i) ? "Saved ✓" : "Save"}</button></div>
+    <div class="actions"><button class="btn ghost" data-save="${i}" style="color:var(--muted);font-weight:500">${saved.has(i) ? "Saved ✓" : "Save"}</button></div>
   </div>`;
 
 function render() {
