@@ -137,7 +137,7 @@ def norm_nums(s):
     return {n.replace(",", "") for n in NUM.findall(s)}
 
 
-def check(a, docs, kind):
+def check(a, docs, kind, company=""):
     problems = []
     need = ["title", "industry", "topics", "summary", "keyNumbers", "sections", "lessons", "tryThis", "decision", "sources"]
     problems += [f"missing {k}" for k in need if not a.get(k)]
@@ -154,6 +154,9 @@ def check(a, docs, kind):
     src = [i for i in a["sources"] if isinstance(i, int) and 1 <= i <= len(docs)]
     if len(set(src)) < 4:
         problems.append("fewer than 4 valid sources")
+    mentions = sum(1 for d in docs if company.lower().split()[0] in d["text"].lower())
+    if mentions < 4:
+        problems.append(f"company named in only {mentions} sources")
     d = a["decision"]
     if len(d.get("choices", [])) != 3 or d.get("actual") not in (0, 1, 2):
         problems.append("bad decision")
@@ -173,25 +176,69 @@ def check(a, docs, kind):
     return problems, words
 
 
+def gemini_json(prompt):
+    key = os.environ["GEMINI_API_KEY"]
+    for m in dict.fromkeys([os.environ.get("GEMINI_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite"]):
+        try:
+            res = post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                       {"contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}},
+                       {"x-goog-api-key": key})
+            return json.loads(res["candidates"][0]["content"]["parts"][0]["text"])
+        except Exception as e:
+            log(f"Gemini {m} failed while finding a company: {e}")
+    return None
+
+
+def discover(done_ids):
+    """When the fixed list runs out, pick a new Indian company from this week's headlines."""
+    news = (ROOT / "news.js").read_text()
+    heads = json.loads(news[news.index("["):news.rindex("]") + 1])
+    lines = [h["title"] for h in heads if set(h["topics"]) & {"Shut-downs", "Funding", "Growth", "Debt", "Pricing", "Competition"}][:50]
+    tried = set()
+    if LOG.exists():
+        tried = {m.lower() for m in re.findall(r"UTC: ([^:]+?): (?:NOT published|only)", LOG.read_text())}
+    have_names = {json.loads(p.read_text()).get("company", "").lower() for p in HERE.glob("*.json")}
+    out = gemini_json(f"""From these Indian business headlines, choose ONE well-known Indian company (or a company with a big India
+business) that deserves a long case study: its story must be well covered in the news over several years, not just this week.
+Avoid companies already covered: {sorted(have_names | tried)}. Say whether it is a "case" (a success or strategy story) or
+a "failure" (shut down, insolvent, or in deep crisis; then set status to "Shut down", "In insolvency" or "Crisis").
+Return JSON: {{"company": str, "kind": "case"|"failure", "status": str|null, "industry": str}}, or {{"company": ""}} if none fits.
+
+HEADLINES
+""" + "\n".join(lines))
+    if not out or not out.get("company"):
+        return None
+    cid = re.sub(r"[^a-z0-9]", "", out["company"].lower())
+    if not cid or cid in done_ids or out["company"].lower() in have_names | tried:
+        return None
+    kind = "failure" if out.get("kind") == "failure" else "case"
+    return (cid, out["company"], kind, (out.get("status") or "Crisis") if kind == "failure" else None, out.get("industry") or "Business")
+
+
 def main():
     have = {p.stem for p in HERE.glob("*.json")}
-    todo = [q for q in QUEUE if q[0] not in have]
-    if not todo:
-        log("Queue empty: add more companies to QUEUE in drafts/auto_story.py")
-        return
     if not os.environ.get("TAVILY_API_KEY") or not os.environ.get("GEMINI_API_KEY"):
         log("Skipped: TAVILY_API_KEY / GEMINI_API_KEY secrets are not set")
         return
+    todo = [q for q in QUEUE if q[0] not in have]
+    if not todo:
+        found = discover(have)
+        if not found:
+            log("No new company found in this week's headlines")
+            return
+        todo = [found]
+        log(f"Chose a new company from the news: {found[1]}")
     aid, company, kind, status, industry = todo[0]
     docs = research(company, kind)
     if len(docs) < 5:
         log(f"{company}: only {len(docs)} usable sources found, not published")
         return
     a, model = write(company, kind, status, docs)
-    problems, words = check(a, docs, kind)
+    problems, words = check(a, docs, kind, company)
     if any(p.startswith("too short") for p in problems):
         a, model = write(company, kind, status, docs, longer=True)
-        problems, words = check(a, docs, kind)
+        problems, words = check(a, docs, kind, company)
     if problems:
         log(f"{company}: NOT published ({'; '.join(problems)})")
         return

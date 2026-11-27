@@ -71,6 +71,11 @@
   .reveal h4 { margin: 0 0 4px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
   .reveal h4:not(:first-child) { margin-top: 14px; }
   .reveal p { margin: 0; }
+  .eps { display: grid; gap: 4px; margin: 4px 0 2px; }
+  .eps .epsh { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
+  .eps a { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; line-height: 1.4; color: var(--text); text-decoration: none; padding: 6px 8px; background: var(--surface); border-radius: 6px; }
+  .eps a:hover { background: var(--accent-soft); }
+  .eps a i { font-style: normal; color: var(--muted); font-size: 12px; white-space: nowrap; }
   a.card.news { text-decoration: none; color: var(--text); }
   a.card.news:hover { border-color: var(--accent); }
   a.card.news .readon { margin-top: auto; font-size: 14px; color: var(--accent); font-weight: 600; }
@@ -89,13 +94,13 @@
 
 <div class="pagehead"><div class="wrap">
   <h1>Learn</h1>
-  <p class="sub">In-depth Indian business stories (10+ minute reads), failures, real decisions, pricing psychology and podcasts. Every fact has a source.</p>
+  <p class="sub">In-depth Indian business stories (10+ minute reads), failures, real decisions, business psychology and podcasts. Every fact has a source.</p>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="reading" aria-selected="true">Reading Room</button>
     <button role="tab" data-tab="failures" aria-selected="false">Failure Wall</button>
     <button role="tab" data-tab="game" aria-selected="false">What would you do?</button>
     <button role="tab" data-tab="latest" aria-selected="false">Latest news</button>
-    <button role="tab" data-tab="psychology" aria-selected="false">Pricing Psychology</button>
+    <button role="tab" data-tab="psychology" aria-selected="false">Business Psychology</button>
     <button role="tab" data-tab="podcasts" aria-selected="false">Podcasts</button>
     <button role="tab" data-tab="saved" aria-selected="false">Saved</button>
   </nav>
@@ -126,13 +131,13 @@
   <section id="psychology" hidden>
     <div class="filters" id="psychFilters"></div>
     <div class="grid" id="psychGrid"></div>
-    <p class="note">These are general patterns from consumer research. How strongly each works depends on your customers, so test before changing all your prices.</p>
+    <p class="note">These are general patterns from psychology and behavioural research. How strongly each works depends on your customers and team, so test small before changing everything.</p>
   </section>
 
   <section id="podcasts" hidden>
     <div class="filters" id="podFilters"></div>
     <div id="podList"></div>
-    <p class="note">Links open a YouTube search for the show, so you always land on its latest episodes.</p>
+    <p class="note">Latest episodes update daily from each show's public YouTube feed. Shows without a list open a YouTube search instead.</p>
   </section>
 
   <section id="saved" hidden><div class="grid" id="savedGrid"></div></section>
@@ -143,6 +148,7 @@
 <script src="articles.js"></script>
 <script src="shutdowns.js"></script>
 <script src="news.js"></script>
+<script src="podcasts.js"></script>
 <script>
 /* Articles come from articles.js (window.ARTICLES): long-form, researched, with sources. */
 const ARTICLES = window.ARTICLES || [];
@@ -155,36 +161,64 @@ const words = a => [a.summary, ...a.sections.flatMap(s => [s.heading, ...s.parag
 const mins = a => Math.max(1, Math.round(words(a) / 220));
 
 const EFFECTS = [
-  ["Charm pricing", "Perception", "₹499 feels like 'four hundred something' because we read left to right.", "Use for everyday, low-cost items. Avoid it for premium services."],
-  ["Round prices signal quality", "Perception", "₹2,000 feels confident and premium compared with ₹1,999.", "Use for bridal, spa, consulting and other emotional purchases."],
-  ["Anchoring", "Perception", "The first price people see sets what feels normal.", "Show your most expensive package first on the menu."],
-  ["Decoy effect", "Perception", "A slightly worse option makes the one you want look like the obvious choice.", "Price the middle combo close to the top combo."],
-  ["Centre-stage effect", "Perception", "Given three options, most people pick the middle one.", "Put your best-margin package in the middle."],
-  ["Pain of paying", "Paying", "Paying hurts less when it's less visible, like UPI or a single bundled bill.", "Show one package price instead of item-by-item charges."],
-  ["Loss aversion", "Paying", "Losing ₹200 hurts more than gaining ₹200 feels good.", "Say 'Don't lose your ₹200 credit' rather than 'Get ₹200 off'."],
-  ["Small units", "Paying", "'₹30 a day' feels smaller than '₹900 a month'.", "Use for gyms, tuition and subscriptions."],
-  ["Bundling", "Paying", "Bundles hide individual prices and make comparing harder.", "Create festival and occasion combos."],
-  ["Price signals quality", "Trust", "Very low prices make people suspect poor quality.", "Don't price far below your area, especially for health, beauty and education."],
-  ["Fairness", "Trust", "Price rises are accepted when there's a visible reason.", "Explain any increase: new products, trained staff, rising costs."],
-  ["Mental accounting", "Trust", "People spend from different 'buckets'. Festival and wedding buckets are bigger.", "Offer higher-value packages in Diwali and wedding season."],
-  ["Reference price", "Trust", "Customers compare your price with what they paid at the last shop.", "Know the price range within 2–3 km of you."],
-  ["Discount fatigue", "Trust", "Constant offers teach customers to wait for the next one.", "Keep offers rare and time-limited."],
-  ["Price per unit", "Comparing", "'₹1,200 for 4 sessions' gets more commitment than '₹300 a session'.", "Sell packs of sessions."],
-  ["Odd vs even endings", "Comparing", "Odd endings (₹349) suggest a deal; even ones (₹400) suggest quality.", "Match the ending to your positioning."],
-  ["Fewer digits feel cheaper", "Comparing", "'₹1200' reads as smaller than '₹1,200.00'.", "Drop paise and extra symbols on menus."],
-  ["Small font, lower price", "Comparing", "Prices printed smaller are judged as cheaper.", "Don't print prices bigger than the service name."],
-  ["Hiding the ₹ symbol", "Comparing", "Showing '450' instead of '₹450' can reduce the feeling of spending.", "Common on café menus. Test it on yours."],
-  ["Contrast effect", "Comparing", "After seeing something expensive, the next item feels cheap.", "Show premium options before mid-range ones."],
-  ["Too many options", "Deciding", "With too many choices, people freeze and leave.", "Keep 3–5 packages."],
-  ["Default effect", "Deciding", "Whatever is pre-selected usually wins.", "Pre-tick a popular add-on (and let people untick it)."],
-  ["The pull of 'free'", "Deciding", "'Free hair wash' pulls more than '₹100 off' of the same value.", "Offer a free add-on instead of a discount."],
-  ["Scarcity", "Deciding", "Limited availability creates urgency.", "'Only 3 bridal slots left in December' — only when true."],
-  ["Deadlines", "Deciding", "Offers with an end date get acted on.", "'Offer ends Sunday' beats an open-ended offer."],
-  ["Social proof", "Deciding", "'Most popular' makes an option feel safe.", "Label your best package 'Most chosen'."],
-  ["Endowment effect", "After the sale", "People value things more once they 'own' them.", "Give loyalty cards with 2 stamps already filled."],
-  ["Sunk cost", "After the sale", "Prepaid customers come back so they don't 'waste' money.", "Sell prepaid packs of 5 or 10 sessions."],
-  ["Peak-end rule", "After the sale", "People remember the best moment and the last moment.", "Add a small free extra at billing time."],
-  ["Reciprocity", "After the sale", "A small free gift makes people want to give back.", "Offer a free skin check or consultation first."]
+  ["Charm pricing", "Pricing", "₹499 feels like 'four hundred something' because we read left to right.", "Use for everyday, low-cost items. Avoid it for premium services."],
+  ["Round prices signal quality", "Pricing", "₹2,000 feels confident and premium compared with ₹1,999.", "Use for bridal, spa, consulting and other emotional purchases."],
+  ["Anchoring", "Pricing", "The first price people see sets what feels normal.", "Show your most expensive package first on the menu."],
+  ["Decoy effect", "Pricing", "A slightly worse option makes the one you want look like the obvious choice.", "Price the middle combo close to the top combo."],
+  ["Centre-stage effect", "Pricing", "Given three options, most people pick the middle one.", "Put your best-margin package in the middle."],
+  ["Pain of paying", "Pricing", "Paying hurts less when it's less visible, like UPI or a single bundled bill.", "Show one package price instead of item-by-item charges."],
+  ["Loss aversion", "Pricing", "Losing ₹200 hurts more than gaining ₹200 feels good.", "Say 'Don't lose your ₹200 credit' rather than 'Get ₹200 off'."],
+  ["Small units", "Pricing", "'₹30 a day' feels smaller than '₹900 a month'.", "Use for gyms, tuition and subscriptions."],
+  ["Bundling", "Pricing", "Bundles hide individual prices and make comparing harder.", "Create festival and occasion combos."],
+  ["Price signals quality", "Pricing", "Very low prices make people suspect poor quality.", "Don't price far below your area, especially for health, beauty and education."],
+  ["Fairness", "Pricing", "Price rises are accepted when there's a visible reason.", "Explain any increase: new products, trained staff, rising costs."],
+  ["Mental accounting", "Pricing", "People spend from different 'buckets'. Festival and wedding buckets are bigger.", "Offer higher-value packages in Diwali and wedding season."],
+  ["Reference price", "Pricing", "Customers compare your price with what they paid at the last shop.", "Know the price range within 2–3 km of you."],
+  ["Discount fatigue", "Pricing", "Constant offers teach customers to wait for the next one.", "Keep offers rare and time-limited."],
+  ["Price per unit", "Pricing", "'₹1,200 for 4 sessions' gets more commitment than '₹300 a session'.", "Sell packs of sessions."],
+  ["Odd vs even endings", "Pricing", "Odd endings (₹349) suggest a deal; even ones (₹400) suggest quality.", "Match the ending to your positioning."],
+  ["Fewer digits feel cheaper", "Pricing", "'₹1200' reads as smaller than '₹1,200.00'.", "Drop paise and extra symbols on menus."],
+  ["Small font, lower price", "Pricing", "Prices printed smaller are judged as cheaper.", "Don't print prices bigger than the service name."],
+  ["Hiding the ₹ symbol", "Pricing", "Showing '450' instead of '₹450' can reduce the feeling of spending.", "Common on café menus. Test it on yours."],
+  ["Contrast effect", "Pricing", "After seeing something expensive, the next item feels cheap.", "Show premium options before mid-range ones."],
+  ["Too many options", "Selling", "With too many choices, people freeze and leave.", "Keep 3–5 packages."],
+  ["Default effect", "Selling", "Whatever is pre-selected usually wins.", "Pre-tick a popular add-on (and let people untick it)."],
+  ["The pull of 'free'", "Selling", "'Free hair wash' pulls more than '₹100 off' of the same value.", "Offer a free add-on instead of a discount."],
+  ["Scarcity", "Selling", "Limited availability creates urgency.", "'Only 3 bridal slots left in December' — only when true."],
+  ["Deadlines", "Selling", "Offers with an end date get acted on.", "'Offer ends Sunday' beats an open-ended offer."],
+  ["Social proof", "Selling", "'Most popular' makes an option feel safe.", "Label your best package 'Most chosen'."],
+  ["Endowment effect", "Customers", "People value things more once they 'own' them.", "Give loyalty cards with 2 stamps already filled."],
+  ["Sunk cost", "Customers", "Prepaid customers come back so they don't 'waste' money.", "Sell prepaid packs of 5 or 10 sessions."],
+  ["Peak-end rule", "Customers", "People remember the best moment and the last moment.", "Add a small free extra at billing time."],
+  ["Reciprocity", "Customers", "A small free gift makes people want to give back.", "Offer a free skin check or consultation first."],
+  ["Foot-in-the-door", "Selling", "People who say yes to a small request are more likely to say yes to a bigger one later.", "Offer a ₹99 trial or a free sample before the full package."],
+  ["Commitment and consistency", "Selling", "Once people commit to something, even in writing, they try to stay consistent with it.", "Ask customers to book their next visit before they leave."],
+  ["Authority", "Selling", "People trust advice from experts and recognised names.", "Show certificates, years of experience or a trained-by badge."],
+  ["Framing", "Selling", "The same fact feels different depending on how it's put.", "Say '9 out of 10 customers return' rather than '10% don't'."],
+  ["Liking", "Selling", "People buy more from people they like and feel similar to.", "Train staff to remember names and small details about regulars."],
+  ["Mere exposure", "Selling", "The more often people see something, the more they tend to like it.", "Post regularly in the same local WhatsApp and Instagram spaces."],
+  ["Anchoring in negotiation", "Selling", "The first number said in a negotiation pulls the final deal towards it.", "In B2B deals, open with your full-value price, then discuss."],
+  ["IKEA effect", "Customers", "People value things more when they helped make or customise them.", "Let customers choose toppings, colours or a custom combo."],
+  ["Zeigarnik effect", "Customers", "Unfinished tasks stick in the mind more than finished ones.", "Show '2 of 5 sessions done' so customers want to complete the pack."],
+  ["Goal-gradient effect", "Customers", "People try harder as they get closer to a reward.", "Loyalty cards that start with 2 stamps filled get completed faster."],
+  ["Status quo bias", "Customers", "People prefer to keep things as they are, even when a switch would help them.", "To win switchers, make moving to you effortless: free setup, data transfer."],
+  ["Halo effect", "Customers", "One good impression spreads to how people judge everything else.", "A clean entrance and a friendly greeting lift how the whole service is rated."],
+  ["Negativity bias", "Customers", "Bad experiences weigh more than good ones of the same size.", "Reply quickly and kindly to every bad review; it matters more than a good one."],
+  ["Habit", "Customers", "Repeated actions in the same situation become automatic.", "Tie your product to a routine: morning chai, Sunday haircut, month-end order."],
+  ["Confirmation bias", "Decisions", "We notice evidence that supports what we already believe and ignore the rest.", "Before a big decision, ask someone to argue the opposite."],
+  ["Survivorship bias", "Decisions", "We study the winners and forget the many who tried the same thing and failed.", "Read failure stories too — the Failure Wall exists for this."],
+  ["Planning fallacy", "Decisions", "Projects almost always take longer and cost more than planned.", "Add a buffer of time and money to every launch plan."],
+  ["Overconfidence", "Decisions", "People tend to rate their own knowledge and chances too highly.", "Check your sales forecast against what similar businesses actually did."],
+  ["Escalation of commitment", "Decisions", "We keep putting money into a failing plan because we've already spent so much.", "Decide in advance what result would make you stop."],
+  ["Availability heuristic", "Decisions", "Things that are easy to recall feel more common or likely than they are.", "Don't judge demand from one viral post; look at real numbers."],
+  ["Hindsight bias", "Decisions", "After something happens, it feels like we 'knew it all along'.", "Write down your reasons before a decision so you can learn honestly later."],
+  ["Optimism bias", "Decisions", "People expect good things to happen to them more than to others.", "Plan for what happens if sales are half of what you expect."],
+  ["Pygmalion effect", "Teams", "People often perform better when their leaders expect more of them.", "Tell staff what good looks like and that you believe they can do it."],
+  ["Social loafing", "Teams", "People tend to put in less effort in a group than alone.", "Give each person a clear task and owner, not just 'the team'."],
+  ["Groupthink", "Teams", "Groups that want harmony avoid disagreement and make worse decisions.", "Ask the quietest person for their view first."],
+  ["Parkinson's law", "Teams", "Work expands to fill the time available for it.", "Set short, clear deadlines for tasks."],
+  ["Curse of knowledge", "Teams", "Once you know something, it's hard to imagine not knowing it.", "Have a new staff member test your instructions and menu wording."],
+  ["Fundamental attribution error", "Teams", "We blame people's character for mistakes and overlook the situation.", "When staff slip, check the process and workload before blaming them."]
 ];
 
 /* [region, show, host, language, topic, description, YouTube search] */
@@ -356,11 +390,17 @@ chips($("#psychFilters"), uniq(EFFECTS.map(e => e[1])), psychState, renderPsych)
 
 /* ---------- Podcasts ---------- */
 const podState = { value: "All" };
+const epDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+const episodesHtml = show => {
+  const eps = (window.EPISODES || {})[show];
+  return eps && eps.length ? `<div class="eps"><span class="epsh">Latest episodes</span>${eps.map(e => `<a href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><span>${esc(e.title)}</span><i>${epDate(e.date)}</i></a>`).join("")}</div>` : "";
+};
 const podCard = (p, i) => `<article class="card">
     <div class="meta"><span class="tag">${esc(p[4])}</span><span class="tag">${esc(p[3])}</span></div>
     <h3>${esc(p[1])}</h3>
     <p><strong style="color:var(--text)">${esc(p[2])}</strong> · ${esc(p[5])}</p>
-    <div class="actions"><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(p[6])}" target="_blank" rel="noopener">Watch on YouTube</a>${saveBtn("pod:" + i)}</div>
+    ${episodesHtml(p[1])}
+    <div class="actions"><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(p[6])}" target="_blank" rel="noopener">${(window.EPISODES || {})[p[1]] ? "All episodes" : "Watch on YouTube"}</a>${saveBtn("pod:" + i)}</div>
   </article>`;
 function renderPods() {
   const list = PODCASTS.map((p, i) => [p, i]).filter(([p]) => podState.value === "All" || p[4] === podState.value || p[0] === podState.value);

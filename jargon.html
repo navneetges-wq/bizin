@@ -83,9 +83,10 @@
   </section>
 </main>
 
+<script src="terms_auto.js"></script>
 <script>
 /* [term, full form, [tags], plain meaning, example] */
-const TERMS = [
+const BASE_TERMS = [
   // ---- Profit & margins
   ["Revenue", "", ["Profit & Margins", "Basics"], "All the money that comes in from sales, before any costs are taken out.", "A café sells 200 coffees at ₹150. Revenue = ₹30,000."],
   ["Turnover", "", ["Profit & Margins", "Basics"], "In India, usually another word for total sales (revenue) in a year.", "'Our turnover is ₹2 crore' means ₹2 crore of sales, not profit."],
@@ -252,6 +253,9 @@ const TERMS = [
   ["Vertical integration", "", ["Strategy", "Operations"], "Owning more steps of your supply chain yourself.", "A café roasting its own coffee beans."],
   ["Lakh / Crore", "", ["Basics"], "Indian number units. 1 lakh = 1,00,000. 1 crore = 100 lakh (10 million).", "₹2.5 crore = ₹25 million."]
 ];
+/* terms added automatically each week (see drafts/auto_jargon.py), each with a source */
+const TERMS = BASE_TERMS.concat((window.AUTO_TERMS || []).map(t => t.slice(0, 5)));
+const AUTO_SRC = Object.fromEntries((window.AUTO_TERMS || []).map(t => [t[0], t[5]]));
 const TAG_ORDER = ["Basics", "Profit & Margins", "Cash", "Pricing", "Customers", "Marketing", "Sales", "Online Selling", "Startups", "Funding", "Ownership", "Banking & Loans", "Accounting", "Tax & GST", "Legal", "Hiring & Team", "Operations", "Strategy"];
 
 /* ---------- State ---------- */
@@ -286,6 +290,7 @@ const card = ({ t, i }) => `<div class="term">
     <h3>${esc(t[0])}${t[1] ? `<div class="full">${esc(t[1])}</div>` : ""}</h3>
     <p>${esc(t[3])}</p>
     <p class="eg"><strong>e.g.</strong> ${esc(t[4])}</p>
+    ${AUTO_SRC[t[0]] ? `<p class="eg" style="font-size:12px">Added automatically by AI · <a href="${esc(AUTO_SRC[t[0]])}" target="_blank" rel="noopener">source</a></p>` : ""}
     <div class="actions"><button class="btn ghost" data-save="${i}">${saved.has(i) ? "Saved ✓" : "Save"}</button></div>
   </div>`;
 

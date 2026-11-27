@@ -11,8 +11,8 @@ Learn business from real Indian stories. A free, static learning site:
 
 ## Automatic updates (GitHub Actions)
 
-- `daily.yml` (06:00 IST): headlines from 6 news feeds + premortem shut-downs
-- `weekly-story.yml` (Mondays): AI researches the next company in `drafts/auto_story.py`, writes a long story from fetched sources only, and publishes it only if automatic checks pass. Needs repo secrets `TAVILY_API_KEY` and `GEMINI_API_KEY`. Results are logged in `drafts/auto_log.md`.
+- `daily.yml` (06:00 IST): headlines from 6 news feeds, newest podcast episodes (YouTube feeds), premortem shut-downs
+- `weekly-story.yml` (Mondays): AI researches the next company in `drafts/auto_story.py`, writes a long story from fetched sources only, and publishes it only if automatic checks pass. Needs repo secrets `TAVILY_API_KEY` and `GEMINI_API_KEY`. When the list in `auto_story.py` runs out, it picks a new company from the week's headlines. The same weekly job adds up to 3 sourced jargon terms (`drafts/auto_jargon.py`). Results are logged in `drafts/auto_log.md`.
 
 Plain HTML, CSS and JavaScript. No build step, no accounts; saved items stay in the visitor's browser.
 
