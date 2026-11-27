@@ -1,4 +1,4 @@
-"""Build shutdowns.js for Proven from premortem's public data export.
+"""Build shutdowns.js for BizIn from premortem's public data export.
 
 Usage: python3 drafts/build_shutdowns.py <premortem repo path> shutdowns.js
 
@@ -12,7 +12,7 @@ REPO = pathlib.Path(sys.argv[1]).expanduser()
 OUT = pathlib.Path(sys.argv[2])
 PREMORTEM_APP = "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html"
 
-# Proven article id -> (premortem business types, plain label for the reader)
+# BizIn article id -> (premortem business types, plain label for the reader)
 MAP = {
     "dunzo": (["quick commerce", "online grocery"], "quick commerce and online grocery"),
     "byjus": (["school tutoring", "test prep"], "tutoring and test prep"),

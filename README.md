@@ -1,4 +1,4 @@
-# Proven
+# BizIn
 
 Learn business from real Indian stories. A free, static learning site:
 
