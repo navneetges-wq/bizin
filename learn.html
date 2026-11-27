@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -91,6 +91,7 @@
     <a href="index.html">Home</a>
     <a href="learn.html" aria-current="page">Learn</a>
     <a href="jargon.html">Jargon</a>
+    <a href="notes.html">Notes</a>
   </nav>
 </div></div>
 
@@ -337,6 +338,7 @@ function openReader(id) {
     <ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
     ${a.auto ? `<p class="hint"><strong>AI-researched:</strong> this story was written by AI on ${esc(a.researched || "")} using only the sources above, and passed automatic checks (every key number appears in a source). It has not been checked by a person, so verify anything important.</p>` : ""}
     <p class="hint">Figures are as reported by these sources, which sometimes differ slightly. This article is an original summary, not a copy of any source.</p>`;
+  $("#readerBody").dataset.article = a.id; $("#readerBody").dataset.kind = a.kind;
   const d = $("#reader"); d.showModal();
   const r = $("#readerBody"); r.scrollTop = 0;
   r.onscroll = () => { const p = r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight); $("#readProg").style.width = (100 * p) + "%"; };
@@ -453,6 +455,7 @@ function showTab(tab) {
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
 renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
+const openId = new URLSearchParams(location.search).get("read"); if (openId) openReader(openId);
 </script>
 <script>
 /* Install support: lets the site work as an app and offline. Only runs on https or localhost. */
@@ -460,5 +463,6 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
+<script src="highlights.js" defer></script>
 </body>
 </html>

@@ -16,6 +16,7 @@
   --radius: 8px;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
@@ -64,13 +65,13 @@ input[type=search] {
 }
 input[type=search]:focus { outline: none; border-color: var(--text); }
 
-/* Lists: rows separated by a hairline, no boxes */
-.grid { display: block; }
-.card { padding: 26px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
-.grid > .card:first-child { border-top: 0; }
+/* Lists: each item in its own light box (thin outline, no shadow) */
+.grid { display: grid; gap: 14px; }
+.card { padding: 22px 24px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); display: flex; flex-direction: column; gap: 6px; transition: border-color .15s ease; }
+.card:hover { border-color: #d2d2d2; }
 .card h3 { margin: 0; font-size: 19px; line-height: 1.35; font-weight: 650; letter-spacing: -0.01em; }
 .card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
-.card .actions { display: flex; gap: 20px; padding-top: 6px; align-items: center; }
+.card .actions { display: flex; gap: 20px; padding-top: 8px; align-items: center; }
 .section-head { margin: 44px 0 4px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .section-head:first-child { margin-top: 8px; }
 
@@ -113,8 +114,20 @@ dialog { border: 0; border-radius: 14px; padding: 0; width: min(720px, calc(100v
 dialog::backdrop { background: rgba(0,0,0,.4); }
 .reader { padding: 40px; overflow-y: auto; max-height: calc(100vh - 40px); }
 
+/* Highlights */
+mark.hl { background: #fdf0a6; color: inherit; border-radius: 3px; padding: 1px 0; cursor: pointer; }
+#hl-bar { position: fixed; z-index: 1000; display: flex; gap: 2px; align-items: center; background: #1b1b1b; color: #fff; border-radius: 10px; padding: 4px; box-shadow: 0 6px 24px rgba(0,0,0,.28); font-size: 14px; line-height: 1; }
+#hl-bar[hidden], #hl-bar [hidden] { display: none; }
+#hl-bar button, #hl-bar a { background: none; border: 0; color: #fff; font: inherit; font-weight: 600; padding: 10px 13px; border-radius: 7px; cursor: pointer; text-decoration: none; }
+#hl-bar button:hover, #hl-bar a:hover { background: rgba(255,255,255,.14); }
+#hl-bar a { color: #c9d3de; font-weight: 500; }
+#hl-toast { position: fixed; z-index: 1001; left: 50%; bottom: 28px; transform: translateX(-50%); background: #1b1b1b; color: #fff; padding: 11px 18px; border-radius: 999px; font-size: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.28); white-space: nowrap; }
+#hl-toast a { color: #9fc3e8; margin-left: 10px; text-decoration: none; font-weight: 600; }
+#hl-toast[hidden] { display: none; }
+
 @media (max-width: 560px) {
   body { font-size: 16.5px; }
+  .card { padding: 18px 18px; border-radius: 12px; }
   h1 { font-size: 28px; }
   .topbar .wrap { height: 56px; }
   .mainnav { gap: 16px; }

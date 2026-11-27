@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Jargon — BizIn</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -24,7 +24,9 @@
   .searchrow { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
   .searchrow input { flex: 1 1 260px; }
   .count { color: var(--muted); font-size: 14px; margin: 4px 0 8px; }
-  .term { padding: 20px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
+  .term { padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; display: flex; flex-direction: column; gap: 4px; transition: border-color .15s ease; }
+  .term:hover { border-color: #d2d2d2; }
+  @media (max-width: 560px) { .term { padding: 16px 18px; border-radius: 12px; } }
   .term h3 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.01em; }
   .term .full { color: var(--muted); font-size: 14px; font-weight: 400; }
   .term p { margin: 0; font-size: 16px; color: #3a3a3a; line-height: 1.6; }
@@ -44,6 +46,7 @@
     <a href="index.html">Home</a>
     <a href="learn.html">Learn</a>
     <a href="jargon.html" aria-current="page">Jargon</a>
+    <a href="notes.html">Notes</a>
   </nav>
 </div></div>
 
@@ -363,6 +366,7 @@ function showTab(tab) {
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
 renderTags(); newQ(); render(); renderQuizTags(); renderQuiz(); showTab(location.hash.slice(1) || "list");
+const qParam = new URLSearchParams(location.search).get("q"); if (qParam) { $("#search").value = qParam; render(); }
 </script>
 <script>
 /* Install support: lets the site work as an app and offline. Only runs on https or localhost. */
@@ -370,5 +374,6 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
+<script src="highlights.js" defer></script>
 </body>
 </html>

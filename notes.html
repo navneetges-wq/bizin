@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes — BizIn</title>
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BizIn">
+<style>
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin: 4px 0 18px; }
+  .tools .spacer { flex: 1; }
+  .tools .btn.ghost { font-size: 14px; }
+  .note-box { padding: 22px 24px; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 12px; }
+  .note-box .src { font-size: 13.5px; color: var(--muted); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 0; }
+  .note-box .src a { color: var(--text); font-weight: 600; text-decoration: none; }
+  .note-box .src a:hover { text-decoration: underline; }
+  .note-box .quote { margin: 0; font-size: 18px; line-height: 1.6; letter-spacing: -0.005em; }
+  .note-box .quote span { background: #fdf0a6; border-radius: 3px; padding: 1px 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .note-box textarea { width: 100%; min-height: 44px; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 12px 0 0; font: inherit; font-size: 15.5px; line-height: 1.55; color: var(--text); background: transparent; resize: none; overflow: hidden; }
+  .note-box textarea:focus { outline: none; }
+  .note-box textarea::placeholder { color: #a6a6a6; }
+  .note-box .foot { display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; color: var(--muted); }
+  .note-box .foot button { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
+  .note-box .foot button:hover { color: var(--bad); }
+  .howto { border: 1px dashed #d8d8d8; border-radius: 14px; padding: 28px 26px; color: var(--muted); }
+  .howto h2 { margin: 0 0 6px; font-size: 20px; color: var(--text); letter-spacing: -0.01em; }
+  .howto p { margin: 0 0 8px; }
+  .count { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  @media (max-width: 560px) { .note-box { padding: 18px; border-radius: 12px; } .note-box .quote { font-size: 17px; } }
+</style>
+</head>
+<body data-nohl>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="index.html">Biz<span>In</span></a>
+  <nav class="mainnav">
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="jargon.html">Jargon</a>
+    <a href="notes.html" aria-current="page">Notes</a>
+  </nav>
+</div></div>
+
+<div class="pagehead"><div class="wrap">
+  <h1>Notes</h1>
+  <p class="sub">Everything you've highlighted, in one place. Add your own thoughts under any highlight.</p>
+</div></div>
+
+<main class="wrap" style="padding-top:20px">
+  <div id="controls" hidden>
+    <input type="search" id="q" placeholder="Search your notes" aria-label="Search your notes">
+    <div class="filters" id="groups"></div>
+    <div class="tools">
+      <span class="count" id="count" style="margin:0"></span>
+      <span class="spacer"></span>
+      <button class="btn ghost" id="copy">Copy all</button>
+      <button class="btn ghost" id="dl">Download</button>
+      <button class="btn ghost" id="clear" style="color:var(--muted)">Clear all</button>
+    </div>
+  </div>
+  <div id="list"></div>
+</main>
+
+<script>
+const KEY = "bizin.notes.v1";
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
+const save = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch {} };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const when = t => new Date(t).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+let group = "All";
+
+function openUrl(h) {
+  if (h.page === "learn.html") return `learn.html${h.read ? "?read=" + encodeURIComponent(h.read) : ""}#${h.tab || "reading"}`;
+  if (h.page === "jargon.html") return `jargon.html${h.q ? "?q=" + encodeURIComponent(h.q) : ""}#list`;
+  return h.page || "index.html";
+}
+function visible() {
+  const q = $("#q").value.trim().toLowerCase();
+  return load().filter(h => (group === "All" || h.group === group) && (!q || (h.text + " " + h.label + " " + (h.note || "")).toLowerCase().includes(q)))
+    .sort((a, b) => b.t - a.t);
+}
+function render() {
+  const all = load();
+  $("#controls").hidden = !all.length;
+  if (!all.length) {
+    $("#list").innerHTML = `<div class="howto"><h2>No highlights yet</h2>
+      <p>Open any story, word or card, then <strong style="color:var(--text)">select some text</strong>. A small bar appears: tap <strong style="color:var(--text)">Highlight</strong>.</p>
+      <p>Your highlights show up here, grouped with where they came from. You can add your own note under each one.</p>
+      <p style="margin-top:16px"><a class="btn" href="learn.html">Start reading</a></p></div>`;
+    return;
+  }
+  const groups = [...new Set(all.map(h => h.group || "Other"))];
+  if (group !== "All" && !groups.includes(group)) group = "All";
+  $("#groups").innerHTML = ["All", ...groups].map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="${g === group}">${esc(g)}${g === "All" ? "" : " " + all.filter(h => h.group === g).length}</button>`).join("");
+  const list = visible();
+  $("#count").textContent = `${list.length} highlight${list.length === 1 ? "" : "s"}`;
+  $("#list").innerHTML = list.length ? list.map(h => `<article class="note-box" data-id="${h.id}">
+      <div class="src"><span>${esc(h.group || "Other")}</span><span style="margin:0 .55em">·</span><a href="${esc(openUrl(h))}">${esc(h.label || "Open")}</a></div>
+      <p class="quote"><span>${esc(h.text)}</span></p>
+      <textarea rows="1" placeholder="Add your note…" data-note="${h.id}">${esc(h.note || "")}</textarea>
+      <div class="foot"><span>${when(h.t)}</span><button data-del="${h.id}">Delete</button></div>
+    </article>`).join("") : `<p class="empty">No notes match.</p>`;
+  document.querySelectorAll("textarea[data-note]").forEach(grow);
+}
+function grow(t) { t.style.height = "auto"; t.style.height = Math.max(44, t.scrollHeight) + "px"; }
+
+document.addEventListener("input", e => {
+  const t = e.target;
+  if (t.id === "q") return render();
+  if (t.dataset && t.dataset.note) {
+    const all = load(), h = all.find(x => x.id === t.dataset.note); if (h) { h.note = t.value; save(all); }
+    grow(t);
+  }
+});
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-g]"); if (g) { group = g.dataset.g; return render(); }
+  const d = e.target.closest("[data-del]"); if (d) { save(load().filter(h => h.id !== d.dataset.del)); return render(); }
+});
+function asText() {
+  const hs = load().sort((a, b) => b.t - a.t);
+  return "BizIn notes\n\n" + hs.map(h => `“${h.text}”\n— ${h.label} (${h.group}), ${when(h.t)}${h.note ? "\nMy note: " + h.note : ""}`).join("\n\n") + "\n";
+}
+$("#copy").onclick = async () => { try { await navigator.clipboard.writeText(asText()); $("#copy").textContent = "Copied ✓"; setTimeout(() => $("#copy").textContent = "Copy all", 1800); } catch { alert("Could not copy. Use Download instead."); } };
+$("#dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([asText()], { type: "text/plain" })); a.download = "bizin-notes.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+$("#clear").onclick = () => { if (confirm("Delete all your highlights and notes? This can't be undone.")) { save([]); render(); } };
+addEventListener("storage", e => { if (e.key === KEY) render(); });
+render();
+
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+</script>
+</body>
+</html>
