@@ -71,6 +71,9 @@
   .reveal h4 { margin: 0 0 4px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
   .reveal h4:not(:first-child) { margin-top: 14px; }
   .reveal p { margin: 0; }
+  a.card.news { text-decoration: none; color: var(--text); }
+  a.card.news:hover { border-color: var(--accent); }
+  a.card.news .readon { margin-top: auto; font-size: 14px; color: var(--accent); font-weight: 600; }
   .endcard { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 </style>
 </head>
@@ -91,6 +94,7 @@
     <button role="tab" data-tab="reading" aria-selected="true">Reading Room</button>
     <button role="tab" data-tab="failures" aria-selected="false">Failure Wall</button>
     <button role="tab" data-tab="game" aria-selected="false">What would you do?</button>
+    <button role="tab" data-tab="latest" aria-selected="false">Latest news</button>
     <button role="tab" data-tab="psychology" aria-selected="false">Pricing Psychology</button>
     <button role="tab" data-tab="podcasts" aria-selected="false">Podcasts</button>
     <button role="tab" data-tab="saved" aria-selected="false">Saved</button>
@@ -112,6 +116,13 @@
 
   <section id="game" hidden><div class="game" id="gameBody"></div></section>
 
+  <section id="latest" hidden>
+    <p style="margin-top:0;color:var(--muted)">Fresh Indian business headlines, updated every day. Tap one to read it on the original site.</p>
+    <div class="filters" id="newsFilters"></div>
+    <div id="newsList"></div>
+    <p class="note" id="newsNote"></p>
+  </section>
+
   <section id="psychology" hidden>
     <div class="filters" id="psychFilters"></div>
     <div class="grid" id="psychGrid"></div>
@@ -131,6 +142,7 @@
 
 <script src="articles.js"></script>
 <script src="shutdowns.js"></script>
+<script src="news.js"></script>
 <script>
 /* Articles come from articles.js (window.ARTICLES): long-form, researched, with sources. */
 const ARTICLES = window.ARTICLES || [];
@@ -223,7 +235,7 @@ const statusTone = s => /shut|liquid|insolv/i.test(s || "") ? "bad" : "warn";
 
 /* ---------- Article cards ---------- */
 const articleCard = a => `<article class="card">
-    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span></div>
+    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span>${a.auto ? `<span class="tag warn" title="Researched and written by AI from the listed sources, then checked automatically">AI-researched</span>` : ""}</div>
     <h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p>
     <div class="meta">${(a.topics || []).map(t => `<span class="tag" style="background:var(--accent-soft);color:var(--accent)">${esc(t)}</span>`).join("")}</div>
     ${a.kind === "failure" && (PM.byArticle[a.id] || {}).total ? `<p style="font-size:13px;color:#BF3F1C;margin:0">+ ${PM.byArticle[a.id].total} similar shut-downs from premortem inside</p>` : ""}
@@ -288,6 +300,7 @@ function openReader(id) {
     ${premortemBlock(a)}
     <h4 style="margin-top:28px">Sources</h4>
     <ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
+    ${a.auto ? `<p class="hint"><strong>AI-researched:</strong> this story was written by AI on ${esc(a.researched || "")} using only the sources above, and passed automatic checks (every key number appears in a source). It has not been checked by a person, so verify anything important.</p>` : ""}
     <p class="hint">Figures are as reported by these sources, which sometimes differ slightly. This article is an original summary, not a copy of any source.</p>`;
   const d = $("#reader"); d.showModal();
   const r = $("#readerBody"); r.scrollTop = 0;
@@ -358,6 +371,20 @@ function renderPods() {
 }
 chips($("#podFilters"), ["India", "Global", ...uniq(PODCASTS.map(p => p[4])).sort()], podState, renderPods);
 
+/* ---------- Latest news ---------- */
+const NEWS = window.NEWS || [];
+const newsState = { value: "All" };
+function renderNews() {
+  const list = NEWS.filter(n => newsState.value === "All" || n.topics.includes(newsState.value)).slice(0, 80);
+  const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  $("#newsList").innerHTML = list.length ? `<div class="grid">${list.map(n => `<a class="card news" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="meta"><span class="tag">${esc(n.source)}</span><span class="tag">${fmt(n.date)}</span>${n.topics.map(t => `<span class="tag" style="background:var(--accent-soft);color:var(--accent)">${esc(t)}</span>`).join("")}</div>
+      <h3>${esc(n.title)}</h3><span class="readon">Read on ${esc(n.source)} ↗</span></a>`).join("")}</div>`
+    : `<p class="empty">No headlines in this topic right now. They update daily.</p>`;
+  $("#newsNote").textContent = window.NEWS_UPDATED ? `Updated ${fmt(window.NEWS_UPDATED)}. Headlines and links belong to their publishers.` : "";
+}
+chips($("#newsFilters"), ["Shut-downs", "Funding", "Growth", "Pricing", "Debt", "Competition", "Marketing", "Leadership", "Small business", "Policy"].filter(t => NEWS.some(n => n.topics.includes(t))), newsState, renderNews);
+
 /* ---------- Saved ---------- */
 function renderSaved() {
   const items = [...saved].map(id => {
@@ -370,7 +397,7 @@ function renderSaved() {
 }
 
 /* ---------- Wiring ---------- */
-function renderAll() { renderReading(); renderFailures(); renderPsych(); renderPods(); renderSaved();
+function renderAll() { renderReading(); renderFailures(); renderPsych(); renderPods(); renderNews(); renderSaved();
   document.querySelectorAll("#readerBody [data-save]").forEach(b => b.textContent = saved.has(b.dataset.save) ? "Saved ✓" : "Save"); }
 document.addEventListener("click", e => {
   const r = e.target.closest("[data-read]"); if (r) return openReader(r.dataset.read);

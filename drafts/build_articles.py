@@ -11,13 +11,14 @@ COMPANY = {"jio": "Jio", "netflix": "Netflix India", "parleg": "Parle-G", "maggi
            "jetairways": "Jet Airways"}
 
 arts = []
-for id_ in ORDER:
+extra = sorted(p.stem for p in SRC.glob("*.json") if p.stem not in ORDER)  # auto-written stories
+for id_ in ORDER + extra:
     f = SRC / f"{id_}.json"
     if not f.exists():
         print(f"MISSING {id_}")
         continue
     a = json.loads(f.read_text())
-    a["company"] = COMPANY[id_]
+    a["company"] = a.get("company") or COMPANY.get(id_) or a["title"].split(":")[0]
     body = " ".join(p for s in a["sections"] for p in s["paragraphs"])
     words = len(body.split())
     probs = []

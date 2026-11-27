@@ -6,7 +6,13 @@ Learn business from real Indian stories. A free, static learning site:
 - **Failure Wall** – Dunzo, Byju's, Café Coffee Day, Kingfisher Airlines, Jet Airways, plus similar shut-downs from [premortem](https://navneetges-wq.github.io/premortem/)
 - **What would you do?** – 12 real business decisions
 - **Business Jargon** – 140 terms in plain English across 18 topics, with a quiz
+- **Latest news** – business headlines refreshed daily
 - **Pricing Psychology** and **Podcasts**
+
+## Automatic updates (GitHub Actions)
+
+- `daily.yml` (06:00 IST): headlines from 6 news feeds + premortem shut-downs
+- `weekly-story.yml` (Mondays): AI researches the next company in `drafts/auto_story.py`, writes a long story from fetched sources only, and publishes it only if automatic checks pass. Needs repo secrets `TAVILY_API_KEY` and `GEMINI_API_KEY`. Results are logged in `drafts/auto_log.md`.
 
 Plain HTML, CSS and JavaScript. No build step, no accounts; saved items stay in the visitor's browser.
 

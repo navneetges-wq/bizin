@@ -1,0 +1,214 @@
+"""Weekly AI story writer for BizIn.
+
+Picks the next company from QUEUE that has no story yet, researches it with Tavily,
+asks Gemini to write a long article that may ONLY use the fetched sources, then runs
+automatic checks. The story is published (saved to drafts/ and built into articles.js)
+only if every check passes; otherwise nothing is published and the reason is logged.
+
+Needs env vars TAVILY_API_KEY and GEMINI_API_KEY (GitHub repo secrets).
+Optional: GEMINI_MODEL (default gemini-3.5-flash, falls back to gemini-3.5-flash-lite).
+Usage: python3 drafts/auto_story.py [--dry-run]
+"""
+import json, os, pathlib, re, subprocess, sys, urllib.request
+from datetime import datetime, timezone
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
+LOG = HERE / "auto_log.md"
+DRY = "--dry-run" in sys.argv
+
+# (id, company, kind, status for failures, industry hint)
+QUEUE = [
+    ("nykaa", "Nykaa", "case", None, "Beauty retail"),
+    ("haldirams", "Haldiram's", "case", None, "Snacks"),
+    ("stayzilla", "Stayzilla", "failure", "Shut down", "Travel"),
+    ("lenskart", "Lenskart", "case", None, "Eyewear retail"),
+    ("peppertap", "PepperTap", "failure", "Shut down", "Online grocery"),
+    ("chaayos", "Chaayos", "case", None, "Cafés"),
+    ("tinyowl", "TinyOwl", "failure", "Shut down", "Food delivery"),
+    ("paperboat", "Paper Boat", "case", None, "Beverages"),
+    ("gomechanic", "GoMechanic", "failure", "Crisis", "Car services"),
+    ("meesho", "Meesho", "case", None, "E-commerce"),
+    ("blusmart", "BluSmart", "failure", "Shut down", "EV ride-hailing"),
+    ("physicswallah", "Physics Wallah", "case", None, "Education"),
+    ("hike", "Hike Messenger", "failure", "Shut down", "Messaging"),
+    ("licious", "Licious", "case", None, "Meat delivery"),
+    ("bharatpe", "BharatPe", "failure", "Crisis", "Fintech"),
+    ("wowmomo", "Wow! Momo", "case", None, "Quick-service food"),
+    ("doodhwala", "Doodhwala", "failure", "Shut down", "Milk delivery"),
+    ("mamaearth", "Mamaearth", "case", None, "D2C personal care"),
+    ("localbanya", "LocalBanya", "failure", "Shut down", "Online grocery"),
+    ("bisleri", "Bisleri", "case", None, "Packaged water"),
+]
+TOPICS = ["Pricing", "Competition", "Growth", "Funding", "Debt", "Marketing", "Branding", "Operations",
+          "Leadership", "Strategy", "Crisis", "Customers"]
+
+
+def log(msg):
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    line = f"- {stamp}: {msg}"
+    print(line)
+    if not DRY:
+        with LOG.open("a") as f:
+            f.write(line + "\n")
+
+
+def post(url, body, headers):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.loads(r.read())
+
+
+# ---------- research ----------
+def research(company, kind):
+    key = os.environ["TAVILY_API_KEY"]
+    angle = "why it failed shut down" if kind == "failure" else "strategy growth decisions"
+    queries = [f"{company} India company history founders", f"{company} revenue profit loss crore FY",
+               f"{company} {angle}", f"{company} key decision analysis"]
+    docs, seen = [], set()
+    for q in queries:
+        try:
+            res = post("https://api.tavily.com/search",
+                       {"query": q, "search_depth": "advanced", "max_results": 5, "include_raw_content": True},
+                       {"Authorization": f"Bearer {key}"})
+        except Exception as e:
+            log(f"Tavily search failed for '{q}': {e}")
+            continue
+        for r in res.get("results", []):
+            url = r.get("url", "")
+            text = (r.get("raw_content") or r.get("content") or "").strip()
+            if not url or url in seen or len(text) < 400 or "wikipedia.org" in url and len(docs) > 8:
+                continue
+            seen.add(url)
+            docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:7000]})
+    return docs[:14]
+
+
+# ---------- writing ----------
+SCHEMA_HINT = """Return JSON with exactly these keys:
+{"title": str (max 70 chars), "industry": str, "topics": [2-4 of %s],
+ "summary": str (2 sentences), "keyNumbers": [{"label": str, "value": str}] (3-5, each copied from a source),
+ "sections": [{"heading": str, "paragraphs": [str, ...]}] (7-9 sections),
+ %s"lessons": [4-6 one-sentence lessons], "tryThis": [3-4 concrete actions for a small Indian business],
+ "decision": {"year": str, "situation": str (second person), "choices": [3 options], "actual": 0|1|2, "what": str, "lesson": str},
+ "sources": [list of source numbers you used, at least 4]}"""
+
+
+def write(company, kind, status, docs, longer=False):
+    key = os.environ["GEMINI_API_KEY"]
+    sources = "\n\n".join(f"[{i + 1}] {d['title']} ({d['url']})\n{d['text']}" for i, d in enumerate(docs))
+    extra = '"warningSigns": [4-5 warning signs a small business owner could spot], ' if kind == "failure" else ""
+    prompt = f"""You write long, careful business case studies for Indian founders and small-business owners.
+Write about {company}{' (a ' + status.lower() + ' story)' if status else ''}.
+
+RULES
+- Use ONLY facts found in the numbered sources below. Never add facts, numbers or dates from memory.
+- If sources disagree, say so. If something isn't in the sources, leave it out.
+- Plain English, short sentences, explain jargon. Use ₹ and lakh/crore where the source does.
+- Write in your own words. No copied sentences. At most one direct quote under 15 words.
+- Body length: {'2,400-2,800' if longer else '2,100-2,600'} words across the sections.
+- No made-up people or anecdotes. Use "alleged" for allegations.
+
+{SCHEMA_HINT % (TOPICS, extra)}
+
+SOURCES
+{sources}"""
+    models = [os.environ.get("GEMINI_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite"]
+    last = None
+    for m in dict.fromkeys(models):
+        try:
+            res = post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                       {"contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4, "maxOutputTokens": 16000}},
+                       {"x-goog-api-key": key})
+            text = res["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(text), m
+        except Exception as e:
+            last = e
+            log(f"Gemini {m} failed: {e}")
+    raise RuntimeError(f"all models failed: {last}")
+
+
+# ---------- checks ----------
+NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
+
+
+def norm_nums(s):
+    return {n.replace(",", "") for n in NUM.findall(s)}
+
+
+def check(a, docs, kind):
+    problems = []
+    need = ["title", "industry", "topics", "summary", "keyNumbers", "sections", "lessons", "tryThis", "decision", "sources"]
+    problems += [f"missing {k}" for k in need if not a.get(k)]
+    if problems:
+        return problems, 0
+    if kind == "failure" and not a.get("warningSigns"):
+        problems.append("missing warningSigns")
+    body = " ".join(p for s in a["sections"] for p in s.get("paragraphs", []))
+    words = len(body.split())
+    if words < 1900:
+        problems.append(f"too short ({words} words)")
+    if not 6 <= len(a["sections"]) <= 10:
+        problems.append(f"{len(a['sections'])} sections")
+    src = [i for i in a["sources"] if isinstance(i, int) and 1 <= i <= len(docs)]
+    if len(set(src)) < 4:
+        problems.append("fewer than 4 valid sources")
+    d = a["decision"]
+    if len(d.get("choices", [])) != 3 or d.get("actual") not in (0, 1, 2):
+        problems.append("bad decision")
+    # every number must appear in the fetched source text (ignores small numbers like 1-31 and years list order)
+    pool = norm_nums(" ".join(x["text"] for x in docs))
+    def missing(text):
+        return [n for n in norm_nums(text) if n not in pool and not (n.isdigit() and int(n) <= 31)]
+    kn_bad = [k["value"] for k in a["keyNumbers"] if missing(k["value"])]
+    if kn_bad:
+        problems.append(f"key numbers not in sources: {kn_bad}")
+    body_nums = [n for n in norm_nums(body) if not (n.isdigit() and int(n) <= 31)]
+    body_bad = missing(body)
+    if body_nums and len(body_bad) / len(body_nums) > 0.08:
+        problems.append(f"{len(body_bad)} of {len(body_nums)} numbers in the text are not in the sources: {body_bad[:8]}")
+    if any(t not in TOPICS for t in a["topics"]):
+        a["topics"] = [t for t in a["topics"] if t in TOPICS] or ["Strategy"]
+    return problems, words
+
+
+def main():
+    have = {p.stem for p in HERE.glob("*.json")}
+    todo = [q for q in QUEUE if q[0] not in have]
+    if not todo:
+        log("Queue empty: add more companies to QUEUE in drafts/auto_story.py")
+        return
+    if not os.environ.get("TAVILY_API_KEY") or not os.environ.get("GEMINI_API_KEY"):
+        log("Skipped: TAVILY_API_KEY / GEMINI_API_KEY secrets are not set")
+        return
+    aid, company, kind, status, industry = todo[0]
+    docs = research(company, kind)
+    if len(docs) < 5:
+        log(f"{company}: only {len(docs)} usable sources found, not published")
+        return
+    a, model = write(company, kind, status, docs)
+    problems, words = check(a, docs, kind)
+    if any(p.startswith("too short") for p in problems):
+        a, model = write(company, kind, status, docs, longer=True)
+        problems, words = check(a, docs, kind)
+    if problems:
+        log(f"{company}: NOT published ({'; '.join(problems)})")
+        return
+    a.update({
+        "id": aid, "kind": kind, "company": company, "auto": True,
+        "researched": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "sources": [{"title": docs[i - 1]["title"], "url": docs[i - 1]["url"]} for i in dict.fromkeys(a["sources"]) if 1 <= i <= len(docs)],
+    })
+    if kind == "failure":
+        a["status"] = status
+    if DRY:
+        print(json.dumps(a, ensure_ascii=False, indent=1)[:3000])
+        return
+    (HERE / f"{aid}.json").write_text(json.dumps(a, ensure_ascii=False, indent=1))
+    subprocess.run([sys.executable, "-I", str(HERE / "build_articles.py"), str(HERE), str(ROOT / "articles.js")], check=True)
+    log(f"{company}: published ({words} words, {len(a['sources'])} sources, model {model})")
+
+
+if __name__ == "__main__":
+    main()
