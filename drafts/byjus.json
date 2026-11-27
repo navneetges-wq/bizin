@@ -1,0 +1,189 @@
+{
+ "id": "byjus",
+ "kind": "failure",
+ "status": "In insolvency",
+ "title": "Byju's: From a $22 billion startup to the insolvency court",
+ "industry": "Education technology",
+ "topics": [
+  "Growth",
+  "Debt",
+  "Leadership",
+  "Customers"
+ ],
+ "summary": "Byju's rode the pandemic boom in online learning to a $22 billion valuation, spending billions on acquisitions and taking a $1.2 billion foreign loan. Late accounts, an auditor's exit, alleged hard-selling and a ₹158.9 crore unpaid cricket sponsorship bill pushed its parent company into insolvency in 2024.",
+ "keyNumbers": [
+  {
+   "label": "Peak valuation (2022)",
+   "value": "$22 billion"
+  },
+  {
+   "label": "FY22 loss vs operating revenue",
+   "value": "₹8,245 crore loss on ₹5,015 crore revenue"
+  },
+  {
+   "label": "Spent on acquisitions in 2021",
+   "value": "Over $2.4 billion"
+  },
+  {
+   "label": "Term loan raised through US unit",
+   "value": "$1.2 billion"
+  },
+  {
+   "label": "Unpaid BCCI dues that triggered insolvency",
+   "value": "₹158.9 crore"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "A teacher's classes become an app",
+   "paragraphs": [
+    "Byju Raveendran started the education business that carries his name in 2011 and launched the Byju's learning app in 2015. His wife, Divya Gokulnath, also helped run the company. The app offered video lessons for school students, and later for exam preparation, mostly through paid courses that families bought for a year or more.",
+    "Byju's grew fast even before the pandemic. TechCrunch reported that by late 2019 it had more than 35 million registered users, about 2.4 million of them paying. Investors loved the story of an Indian company bringing better teaching to millions of children through phones and tablets. In July 2019 it raised money at a valuation of $5.75 billion. Valuation is the price investors put on the whole company when they buy a share of it. A few months later, Tiger Global and General Atlantic invested at about $8 billion.",
+    "The company also became one of India's most visible brands. It sponsored the Indian cricket team's jersey under a 2019 agreement with the BCCI, the country's cricket board, and later ran advertising featuring famous names, including footballer Lionel Messi ahead of the 2022 FIFA World Cup. These big bets on brand-building would matter later, both for costs and for the case that finally pushed the company into insolvency."
+   ]
+  },
+  {
+   "heading": "The pandemic boom",
+   "paragraphs": [
+    "When schools closed in March 2020, Byju's offered free access to its lessons. The company said it added six million students that month and that traffic to its app and website rose 150 per cent. Parents suddenly needed something to keep their children learning at home, and Byju's was the best-known name in the space.",
+    "Investors rushed in. In May 2020 TechCrunch reported that Byju's was in talks to raise money at a $10 billion valuation. By 2022, Reuters reported, the company was valued at $22 billion. By May 2020 it had already raised more than $1.3 billion from investors, with Prosus, the Dutch-listed technology investor, its largest outside backer, according to TechCrunch. Later backers named by Reuters included Blackstone, BlackRock, General Atlantic and Tiger Global. With so many large funds on board, the pressure to keep growing fast, and to justify each higher valuation, was intense. A company valued at $22 billion is expected to grow into that price, and that expectation shapes every decision the founders make, from hiring to marketing to buying other firms. It was by then one of the most talked-about startups in the world.",
+    "Here is the important point for any business owner. The pandemic created demand that was real, but temporary. Children were stuck at home with nothing else to do. Once schools reopened, many families went back to physical classes and tuition centres. A business that plans its future as if a crisis-time spike will last forever is building on sand."
+   ]
+  },
+  {
+   "heading": "A shopping spree worth billions",
+   "paragraphs": [
+    "Flush with investor money, Byju's went on a buying spree. In 2020 it bought WhiteHat Jr, an online coding class company for children, for about $300 million. In 2021 alone, Inc42 counted eight acquisitions worth more than $2.4 billion in total.",
+    "The biggest was Aakash Educational Services, a long-established chain of physical coaching centres, bought in April 2021 for close to $1 billion. In July 2021 Byju's bought Great Learning, a skilling platform for working professionals, for about $600 million, Epic, a US reading platform for children, for about $500 million, and Toppr, an Indian learning app, for about $150 million.",
+    "On paper, each deal added customers and revenue. In practice, buying companies is the easy part. Making them work together, cutting overlapping costs and keeping their staff motivated is much harder. Some of the acquired businesses turned out to be loss-makers. When Byju's finally released its 2021-22 accounts, the company said WhiteHat Jr and Osmo, another of its subsidiaries, had weighed heavily on its performance.",
+    "There is also a timing problem. Many of these deals were made at boom-time prices, when every education company looked like a winner. When the boom ended, those businesses were worth far less than what Byju's had paid."
+   ]
+  },
+  {
+   "heading": "The $1.2 billion loan",
+   "paragraphs": [
+    "In 2021 Byju's also borrowed $1.2 billion from a group of foreign lenders through a loan known as a Term Loan B. This is a large loan, usually from institutional investors, that is repaid mostly at the end. To take it, Byju's set up a special company in the US state of Delaware called Byju's Alpha. The lenders were represented by an agent, GLAS Trust Company.",
+    "Loans like this come with conditions, called covenants. These are promises, for example to report results on time or keep certain financial ratios. If a borrower breaks them, lenders can declare a default and demand their money back early. Between October 2022 and January 2023, Byju's agreed several changes to the loan terms. In March 2023 the lenders issued a default notice, and GLAS moved to take control of Byju's Alpha. In June 2023 Byju's missed an interest payment, according to Business Today.",
+    "Byju's argued that the lenders were unfairly changing the terms and fought them in court in the US. In August 2023 a Delaware court ruled in favour of GLAS, and in September 2024 the Delaware Supreme Court upheld that ruling. Byju's said the decision was narrow and dealt only with who could be a director of Byju's Alpha. The lenders said it confirmed their right to demand the loan back.",
+    "The fight soon turned to money that had left Byju's Alpha. Reports say about $533 million was moved in 2022 to Camshaft Capital, a small Miami-based hedge fund. In November 2025, a US bankruptcy court in Delaware issued a default judgment holding Byju Raveendran personally liable for more than $1 billion. A default judgment is one a court gives when it finds a party has not properly taken part in the case. The court said he had repeatedly failed to follow its orders on sharing information. Raveendran denied any wrongdoing, said the transfers were made on behalf of the company, and said he would appeal. That appeal was pending in the reports we read."
+   ]
+  },
+  {
+   "heading": "Late accounts and an auditor walks away",
+   "paragraphs": [
+    "Every company in India must file audited accounts each year. An auditor is an independent accountant who checks that the numbers are true and fair. For Byju's, the accounts for the year ending March 2022 were badly delayed.",
+    "In June 2023, Deloitte resigned as Byju's auditor. In its letter to the board, Reuters reported, Deloitte said the company had delayed its financial statements for 2021-22 and that it had not received necessary documents despite several requests. Deloitte had earlier signed off on the 2020-21 accounts only after Byju's agreed to change how it recorded some revenue. Recording revenue too early can make a company look bigger than it really is. Around the same time, three board members representing major investors Peak XV Partners, Prosus and the Chan Zuckerberg Initiative stepped down. Byju's appointed BDO as its new auditor.",
+    "The 2021-22 numbers were finally filed in January 2024, about 22 months after the year ended. They showed operating revenue of about ₹5,015 crore and a loss of about ₹8,245 crore, up from a loss of about ₹4,564 crore the year before, according to Inc42. Some outlets reported a slightly different loss figure of around ₹8,370 crore. Total expenses were about ₹13,668 crore. The two largest items were advertising and production at about ₹4,144 crore, and employee costs at about ₹3,552 crore. In other words, Byju's spent more on advertising alone in 2021-22 than its entire income of about ₹2,428 crore in the year before.",
+    "Investors marked the company down. Reuters reported that BlackRock cut its internal valuation of Byju's to about $8.2 billion, down more than 60 per cent. Byju's pointed out that BlackRock held less than 1 per cent of the company."
+   ]
+  },
+  {
+   "heading": "Complaints about how courses were sold",
+   "paragraphs": [
+    "Alongside the money troubles, Byju's faced repeated complaints about its sales methods. Parents described aggressive salespeople and courses sold with loans that some families struggled to repay. These remain allegations, and the company has disputed them.",
+    "In December 2022, India's child rights body, the National Commission for Protection of Child Rights, summoned Byju Raveendran. It said it had seen reports that the company was allegedly luring parents and children into loan-based agreements and hard-selling its courses. Byju's said it was preparing a factual response to what it called unsubstantiated complaints. It also said it did not lend money itself, but connected parents to third-party banks and finance companies.",
+    "According to the commission's chairperson, after the meeting Byju's agreed to check whether parents could afford a course before selling it with a loan, and to refund fees to those who failed that test but had already been sold a course. That account came from the commission's side.",
+    "For a small business, the lesson is that sales targets can quietly damage a brand. If staff are paid mainly to close deals, some will push customers who cannot afford the product. The short-term sales look good on a chart. The long-term cost is anger, refunds, complaints and lost trust."
+   ]
+  },
+  {
+   "heading": "The cricket bill that opened the insolvency door",
+   "paragraphs": [
+    "Of all the disputes, the one that formally pushed Byju's into insolvency was surprisingly small next to its other debts. Under its 2019 sponsorship deal with the BCCI, Byju's paid on time until about the middle of 2022, then stopped. The unpaid amount was about ₹158.9 crore.",
+    "The BCCI went to the National Company Law Tribunal, or NCLT, under the Insolvency and Bankruptcy Code. On 16 July 2024 the NCLT's Bengaluru bench admitted Think & Learn Private Limited, Byju's parent company, into the corporate insolvency resolution process. Under this process, the company's board is suspended and an independent resolution professional runs it, with the goal of finding a buyer or a plan to repay creditors.",
+    "Byju's then reached a settlement with the BCCI. On 2 August 2024 the appeals tribunal, the NCLAT, approved it and halted the insolvency, which briefly returned control to Byju Raveendran. GLAS Trust, acting for the US lenders, challenged that. The Supreme Court stayed the NCLAT order in August, and on 23 October 2024 it set the order aside, saying proper insolvency procedures had not been followed. The insolvency process resumed."
+   ]
+  },
+  {
+   "heading": "How the founder lost control, and where things stand",
+   "paragraphs": [
+    "Even before insolvency, the founders' grip was slipping. In early 2024 Byju's launched a rights issue, an offer to existing shareholders to buy new shares, to raise about $200 million. Reports said it valued the company at a tiny fraction of its $22 billion peak, though outlets disagreed on the exact figure. On 23 February 2024, major investors including Prosus, General Atlantic and Peak XV voted at a special shareholders' meeting to remove Byju Raveendran and his family from leadership. Byju's called the vote invalid, and the Karnataka High Court ordered that the resolutions should not be put into effect until it heard the case.",
+    "Insolvency did what the investor vote could not. Once the NCLT admitted the case, control of Think & Learn passed out of the founders' hands. By mid-2026, Tribune reported, GLAS Trust had an admitted claim of about ₹11,433 crore, which gave it more than 99 per cent of the votes in the committee of creditors, the group that decides the company's fate. The founders, including Byju Raveendran and Riju Ravindran, have challenged GLAS's right to make that claim. They argue, among other things, that it is an agent rather than a lender.",
+    "In July 2026 the NCLT told the resolution professional to pause inviting bids for the company until a hearing on 31 August. The founders argued that the process had run far beyond the 330-day outer limit in the insolvency law. The BCCI's application to withdraw its case, based on the settlement, was listed for hearing in September 2026. As of the latest reports we read, the company remained in insolvency and its future was undecided."
+   ]
+  },
+  {
+   "heading": "What went wrong, and lessons for small businesses",
+   "paragraphs": [
+    "Byju's did not fail because people stopped wanting education. It ran into trouble because it grew as if the pandemic would never end, spent heavily on advertising and acquisitions, took on a large foreign loan with strict conditions, and fell behind on the basic discipline of filing honest, timely accounts. Each problem made the next one worse. Late accounts upset lenders and auditors. Disputes with lenders scared off new investors. And when a single unpaid bill of ₹158.9 crore came due, there was no goodwill or cash left to handle it quietly.",
+    "Much is still disputed. The founders deny wrongdoing over the loan money and blame investors and lenders for the collapse. Courts in India and the US are still hearing cases. What is clear is that a company once worth $22 billion ended up with its founder out of control and its future in the hands of creditors.",
+    "For a small Indian business owner, the message is plain. Keep your books up to date. Do not borrow on terms you do not fully understand. Be careful about buying other businesses at boom prices. And treat every customer and supplier fairly, because the smallest unpaid bill can become the one that brings everything down."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "Your accounts or GST and tax filings are running months behind, and you keep promising to catch up later.",
+  "Your plans assume a sudden jump in demand, like a festival season or a one-time crisis, will continue for years.",
+  "Your sales team is rewarded only for closing deals, and customer complaints or refund requests are rising.",
+  "You have borrowed money with conditions you are not sure you can meet, such as fixed repayments or minimum profit levels.",
+  "Your advertising or sponsorship spending is larger than the profit your business makes."
+ ],
+ "lessons": [
+  "A crisis-driven spike in demand is not the same as permanent growth.",
+  "Buying other businesses at peak prices can saddle you with losses you cannot fix quickly.",
+  "Loan conditions matter as much as the loan amount, so read and understand every covenant.",
+  "Late or unclear accounts destroy the trust of lenders, investors and auditors faster than losses do.",
+  "Hard-selling to customers who cannot afford your product brings complaints, refunds and lasting damage to your name.",
+  "Even a small unpaid bill can trigger legal action that takes control of your business away from you."
+ ],
+ "tryThis": [
+  "Close your books every month and file GST and income tax returns on time, using a chartered accountant if needed.",
+  "Before signing any loan, list every condition in plain language and ask what happens if you miss one.",
+  "Add a simple affordability check before offering any customer credit or EMI options.",
+  "Keep a list of every payment you owe vendors, landlords and partners, and never let one go unpaid without a written agreement."
+ ],
+ "decision": {
+  "year": "2021",
+  "situation": "You run India's best-known online learning company. Pandemic demand has made you rich in investor money, and other education companies are available to buy.",
+  "choices": [
+   "Spend billions buying rivals and related businesses to grow faster",
+   "Keep most of the cash, strengthen your core app and prepare for schools reopening",
+   "Make one or two small, cheap acquisitions and test them before buying more"
+  ],
+  "actual": 0,
+  "what": "Byju's spent more than $2.4 billion on acquisitions in 2021 alone, including Aakash, Great Learning and Epic. Losses widened to about ₹8,245 crore in FY22, and some acquired units weighed heavily on results.",
+  "lesson": "Buying growth at boom-time prices can leave you with costs long after the boom ends."
+ },
+ "sources": [
+  {
+   "title": "Reuters (via Yahoo): Explainer: Top Indian startup Byju's battles auditor criticism, board exits",
+   "url": "https://sg.news.yahoo.com/explainer-top-indian-startup-byjus-090704149.html"
+  },
+  {
+   "title": "TechCrunch: Indian education startup Byju's is fundraising at a $10B valuation",
+   "url": "https://techcrunch.com/2020/05/01/indian-education-startup-byjus-is-fundraising-at-a-10b-valuation"
+  },
+  {
+   "title": "Inc42: IPO-bound BYJU'S spent more than $2.4 Bn on acquisitions in 2021",
+   "url": "https://inc42.com/buzz/ipo-bound-byjus-spent-more-than-2-4-bn-on-acquisitions-in-2021"
+  },
+  {
+   "title": "Inc42: BYJU'S INR 8,200 Cr loss in FY22",
+   "url": "https://inc42.com/buzz/byjus-inr-8200-cr-loss-in-fy22-spent-inr-13600-cr-to-earn-inr-5000-cr"
+  },
+  {
+   "title": "Business Today: Delaware Supreme Court upholds ruling that found Byju's in default on $1.2-bn Term Loan B",
+   "url": "https://www.businesstoday.in/amp/latest/corporate/story/setback-for-byjus-delaware-supreme-court-upholds-ruling-that-found-byjus-in-default-on-12-bn-term-loan-b-447221-2024-09-24"
+  },
+  {
+   "title": "Business Today: SC sets aside NCLAT's verdict stopping insolvency proceedings against Byju's",
+   "url": "https://www.businesstoday.in/amp/latest/corporate/story/byjus-bcci-sc-sets-aside-nclats-verdict-stopping-insolvency-proceedings-against-edtech-451168-2024-10-23"
+  },
+  {
+   "title": "Business Today: Byju's CEO summoned by child rights body NCPCR over alleged hard-selling",
+   "url": "https://www.businesstoday.in/amp/latest/corporate/story/byjus-ceo-summoned-by-child-rights-body-ncpcr-over-allegations-of-hard-selling-its-courses-356747-2022-12-16"
+  },
+  {
+   "title": "Tribune: NCLT stays Byju's Form G bidding process till next hearing",
+   "url": "https://www.tribuneindia.com/news/business/in-relief-to-founders-nclt-stays-byjus-form-g-bidding-process-till-next-hearing/"
+  },
+  {
+   "title": "Business Today: investors vote to remove Byju Raveendran (Feb 2024)",
+   "url": "https://www.businesstoday.in/amp/technology/news/story/byjus-egm-investors-vote-to-sack-byju-raveendran-and-family-heres-what-happens-next-418755-2024-02-23"
+  },
+  {
+   "title": "Gulf News (Reuters): founder liable for over $1 billion default judgment",
+   "url": "https://gulfnews.com/business/markets/byjus-founder-liable-for-over-1-billion-default-judgment-plans-appeal-1.500356751"
+  }
+ ]
+}

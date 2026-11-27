@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn — Proven</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .effect { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .effect h3 { margin: 0 0 4px; font-size: 16px; }
+  .effect p { margin: 0 0 6px; font-size: 15px; }
+  .effect .use { color: var(--muted); font-size: 14px; }
+  .effect .num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+
+  /* Long-form reader */
+  dialog.article { width: min(780px, calc(100vw - 24px)); }
+  .reader { padding: 32px 36px; line-height: 1.75; }
+  .reader h2 { font-size: 28px; margin-bottom: 10px; }
+  .reader .lede { font-size: 18px; color: var(--muted); margin: 0 0 18px; }
+  .reader h3.sec { font-size: 20px; margin: 30px 0 8px; line-height: 1.35; }
+  .reader p { font-size: 17px; margin: 0 0 14px; }
+  .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 18px 0 8px; }
+  .numbers div { background: var(--surface); border-radius: 8px; padding: 12px 14px; }
+  .numbers b { display: block; font-size: 16px; color: var(--accent); line-height: 1.35; }
+  .numbers span { font-size: 13px; color: var(--muted); line-height: 1.4; display: block; margin-top: 2px; }
+  .box { border-radius: 10px; padding: 16px 20px; margin: 24px 0 0; }
+  .box h4 { margin: 0 0 8px !important; }
+  .box ul { margin: 0; padding-left: 20px; }
+  .box li { margin-bottom: 6px; font-size: 16px; }
+  .box.warn { background: var(--warn-soft); } .box.warn h4 { color: var(--warn) !important; }
+  .box.lesson { background: var(--accent-soft); }
+  .box.try { background: var(--good-soft); } .box.try h4 { color: var(--good) !important; }
+  /* premortem collab block */
+  .pm { margin: 32px 0 0; border-radius: 12px; background: #F4F1EA; padding: 20px 22px; border: 1px solid #e7e0d2; }
+  .pm .eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #BF3F1C; font-weight: 700; }
+  .pm h4 { margin: 4px 0 4px !important; font-size: 19px !important; text-transform: none !important; letter-spacing: 0 !important; color: #161616 !important; }
+  .pm > p { margin: 0 0 14px; font-size: 15px; color: #555; }
+  .pm .cos { display: grid; gap: 10px; }
+  .pm .co { background: #fff; border-radius: 10px; padding: 12px 14px; border: 1px solid #ece6da; }
+  .pm .co b { font-size: 16px; }
+  .pm .co .when { font-size: 13px; color: #777; margin-left: 6px; }
+  .pm .co p { margin: 4px 0 6px; font-size: 15px; line-height: 1.5; }
+  .pm .co .cause { display: inline-block; font-size: 12px; background: #fbe9e3; color: #BF3F1C; border-radius: 6px; padding: 1px 8px; margin: 0 4px 4px 0; }
+  .pm .co a.src { font-size: 13px; color: #777; }
+  .pm .go { display: inline-block; margin-top: 14px; background: #E4502F; color: #fff; text-decoration: none; font-weight: 700;
+    padding: 10px 16px; border-radius: 999px; font-size: 15px; }
+  .pm .go + .go { margin-left: 6px; }
+  .pm .fine { font-size: 12px; color: #888; margin: 10px 0 0; }
+  .progressbar { position: sticky; top: 0; height: 4px; background: var(--line); margin: -32px -36px 24px; }
+  .progressbar span { display: block; height: 100%; width: 0; background: var(--accent); }
+  .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  @media (max-width: 560px) {
+    .reader { padding: 22px 18px; }
+    .progressbar { margin: -22px -18px 18px; }
+    .reader h2 { font-size: 23px; }
+    .reader p { font-size: 16px; }
+  }
+
+  /* Decision game */
+  .game { max-width: 720px; }
+  .game .progress { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+  .game .situation { font-size: 17px; margin: 0 0 18px; }
+  .choice { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--bg); color: var(--text);
+    padding: 14px 16px; border-radius: var(--radius); font: inherit; margin-bottom: 10px; cursor: pointer; }
+  .choice:hover:not(:disabled) { border-color: var(--accent); }
+  .choice .letter { font-weight: 700; color: var(--accent); margin-right: 8px; }
+  .choice.picked { border-color: var(--accent); background: var(--accent-soft); }
+  .choice.actual { border-color: var(--good); }
+  .choice:disabled { cursor: default; }
+  .reveal { border-radius: var(--radius); background: var(--surface); padding: 18px; margin: 8px 0 16px; }
+  .reveal h4 { margin: 0 0 4px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  .reveal h4:not(:first-child) { margin-top: 14px; }
+  .reveal p { margin: 0; }
+  .endcard { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="index.html">Prov<span>en</span></a>
+  <nav class="mainnav">
+    <a href="index.html">Home</a>
+    <a href="learn.html" aria-current="page">Learn</a>
+    <a href="jargon.html">Jargon</a>
+  </nav>
+</div></div>
+
+<div class="pagehead"><div class="wrap">
+  <h1>Learn</h1>
+  <p class="sub">In-depth Indian business stories (10+ minute reads), failures, real decisions, pricing psychology and podcasts. Every fact has a source.</p>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="reading" aria-selected="true">Reading Room</button>
+    <button role="tab" data-tab="failures" aria-selected="false">Failure Wall</button>
+    <button role="tab" data-tab="game" aria-selected="false">What would you do?</button>
+    <button role="tab" data-tab="psychology" aria-selected="false">Pricing Psychology</button>
+    <button role="tab" data-tab="podcasts" aria-selected="false">Podcasts</button>
+    <button role="tab" data-tab="saved" aria-selected="false">Saved</button>
+  </nav>
+</div></div>
+
+<main class="wrap">
+  <section id="reading">
+    <p class="pick" style="font-weight:700;margin:0 0 10px">Pick a topic</p>
+    <div class="filters" id="readingFilters"></div>
+    <div class="grid" id="readingGrid"></div>
+  </section>
+
+  <section id="failures" hidden>
+    <p style="margin-top:0;color:var(--muted)">Big companies that fell, or nearly did — and the warning signs you can spot in your own business. Each story also lists similar shut-downs from <a href="https://whotriedit-60093906253.development.catalystserverless.in/app/landing.html" target="_blank" rel="noopener" style="color:#BF3F1C;font-weight:600">premortem</a>, which checks who already tried your idea.</p>
+    <div class="filters" id="failFilters"></div>
+    <div class="grid" id="failGrid"></div>
+  </section>
+
+  <section id="game" hidden><div class="game" id="gameBody"></div></section>
+
+  <section id="psychology" hidden>
+    <div class="filters" id="psychFilters"></div>
+    <div class="grid" id="psychGrid"></div>
+    <p class="note">These are general patterns from consumer research. How strongly each works depends on your customers, so test before changing all your prices.</p>
+  </section>
+
+  <section id="podcasts" hidden>
+    <div class="filters" id="podFilters"></div>
+    <div id="podList"></div>
+    <p class="note">Links open a YouTube search for the show, so you always land on its latest episodes.</p>
+  </section>
+
+  <section id="saved" hidden><div class="grid" id="savedGrid"></div></section>
+</main>
+
+<dialog id="reader" class="article"><div class="reader" id="readerBody"></div></dialog>
+
+<script src="articles.js"></script>
+<script src="shutdowns.js"></script>
+<script>
+/* Articles come from articles.js (window.ARTICLES): long-form, researched, with sources. */
+const ARTICLES = window.ARTICLES || [];
+const PM = window.PREMORTEM || { app: "https://navneetges-wq.github.io/premortem/", byArticle: {} };
+const CASES = ARTICLES.filter(a => a.kind === "case");
+const FAILURES = ARTICLES.filter(a => a.kind === "failure");
+const SCENARIOS = ARTICLES.filter(a => a.decision).map(a => ({ ...a.decision, company: a.company || a.title.split(/[:—–-]/)[0].trim(), ref: a.id }));
+
+const words = a => [a.summary, ...a.sections.flatMap(s => [s.heading, ...s.paragraphs]), ...(a.lessons || []), ...(a.tryThis || []), ...(a.warningSigns || [])].join(" ").split(/\s+/).length;
+const mins = a => Math.max(1, Math.round(words(a) / 220));
+
+const EFFECTS = [
+  ["Charm pricing", "Perception", "₹499 feels like 'four hundred something' because we read left to right.", "Use for everyday, low-cost items. Avoid it for premium services."],
+  ["Round prices signal quality", "Perception", "₹2,000 feels confident and premium compared with ₹1,999.", "Use for bridal, spa, consulting and other emotional purchases."],
+  ["Anchoring", "Perception", "The first price people see sets what feels normal.", "Show your most expensive package first on the menu."],
+  ["Decoy effect", "Perception", "A slightly worse option makes the one you want look like the obvious choice.", "Price the middle combo close to the top combo."],
+  ["Centre-stage effect", "Perception", "Given three options, most people pick the middle one.", "Put your best-margin package in the middle."],
+  ["Pain of paying", "Paying", "Paying hurts less when it's less visible, like UPI or a single bundled bill.", "Show one package price instead of item-by-item charges."],
+  ["Loss aversion", "Paying", "Losing ₹200 hurts more than gaining ₹200 feels good.", "Say 'Don't lose your ₹200 credit' rather than 'Get ₹200 off'."],
+  ["Small units", "Paying", "'₹30 a day' feels smaller than '₹900 a month'.", "Use for gyms, tuition and subscriptions."],
+  ["Bundling", "Paying", "Bundles hide individual prices and make comparing harder.", "Create festival and occasion combos."],
+  ["Price signals quality", "Trust", "Very low prices make people suspect poor quality.", "Don't price far below your area, especially for health, beauty and education."],
+  ["Fairness", "Trust", "Price rises are accepted when there's a visible reason.", "Explain any increase: new products, trained staff, rising costs."],
+  ["Mental accounting", "Trust", "People spend from different 'buckets'. Festival and wedding buckets are bigger.", "Offer higher-value packages in Diwali and wedding season."],
+  ["Reference price", "Trust", "Customers compare your price with what they paid at the last shop.", "Know the price range within 2–3 km of you."],
+  ["Discount fatigue", "Trust", "Constant offers teach customers to wait for the next one.", "Keep offers rare and time-limited."],
+  ["Price per unit", "Comparing", "'₹1,200 for 4 sessions' gets more commitment than '₹300 a session'.", "Sell packs of sessions."],
+  ["Odd vs even endings", "Comparing", "Odd endings (₹349) suggest a deal; even ones (₹400) suggest quality.", "Match the ending to your positioning."],
+  ["Fewer digits feel cheaper", "Comparing", "'₹1200' reads as smaller than '₹1,200.00'.", "Drop paise and extra symbols on menus."],
+  ["Small font, lower price", "Comparing", "Prices printed smaller are judged as cheaper.", "Don't print prices bigger than the service name."],
+  ["Hiding the ₹ symbol", "Comparing", "Showing '450' instead of '₹450' can reduce the feeling of spending.", "Common on café menus. Test it on yours."],
+  ["Contrast effect", "Comparing", "After seeing something expensive, the next item feels cheap.", "Show premium options before mid-range ones."],
+  ["Too many options", "Deciding", "With too many choices, people freeze and leave.", "Keep 3–5 packages."],
+  ["Default effect", "Deciding", "Whatever is pre-selected usually wins.", "Pre-tick a popular add-on (and let people untick it)."],
+  ["The pull of 'free'", "Deciding", "'Free hair wash' pulls more than '₹100 off' of the same value.", "Offer a free add-on instead of a discount."],
+  ["Scarcity", "Deciding", "Limited availability creates urgency.", "'Only 3 bridal slots left in December' — only when true."],
+  ["Deadlines", "Deciding", "Offers with an end date get acted on.", "'Offer ends Sunday' beats an open-ended offer."],
+  ["Social proof", "Deciding", "'Most popular' makes an option feel safe.", "Label your best package 'Most chosen'."],
+  ["Endowment effect", "After the sale", "People value things more once they 'own' them.", "Give loyalty cards with 2 stamps already filled."],
+  ["Sunk cost", "After the sale", "Prepaid customers come back so they don't 'waste' money.", "Sell prepaid packs of 5 or 10 sessions."],
+  ["Peak-end rule", "After the sale", "People remember the best moment and the last moment.", "Add a small free extra at billing time."],
+  ["Reciprocity", "After the sale", "A small free gift makes people want to give back.", "Offer a free skin check or consultation first."]
+];
+
+/* [region, show, host, language, topic, description, YouTube search] */
+const PODCASTS = [
+  ["India", "Figuring Out", "Raj Shamani", "Hindi / English", "Founders", "Long conversations with founders, investors and creators.", "Figuring Out Raj Shamani podcast"],
+  ["India", "WTF is…", "Nikhil Kamath", "English", "Industries", "Deep dives into one industry per episode, with people who run businesses in it.", "Nikhil Kamath WTF podcast"],
+  ["India", "The Barbershop", "Shantanu Deshpande", "English / Hindi", "Founders", "Honest talks on startups, money and life.", "The Barbershop with Shantanu podcast"],
+  ["India", "The Ranveer Show", "Ranveer Allahbadia", "Hindi / English", "Founders", "A general show with many business and founder episodes.", "The Ranveer Show business episode"],
+  ["India", "Think School", "Think School", "English", "Case studies", "Video case studies of Indian and global businesses. More video essay than podcast.", "Think School case study"],
+  ["India", "The Neon Show", "Siddhartha Ahluwalia", "English", "Founders", "Interviews with Indian startup founders and investors.", "The Neon Show Siddhartha Ahluwalia"],
+  ["India", "Paisa Vaisa", "Anupam Gupta", "English / Hindi", "Money", "Personal finance and markets, explained for Indians.", "Paisa Vaisa Anupam Gupta podcast"],
+  ["India", "Ankur Warikoo", "Ankur Warikoo", "Hindi / English", "Money", "Money, careers and startup lessons from a founder.", "Ankur Warikoo"],
+  ["Global", "My First Million", "Sam Parr & Shaan Puri", "English", "Ideas", "Business ideas, market gaps and how people made money.", "My First Million podcast"],
+  ["Global", "How I Built This", "Guy Raz", "English", "Founders", "Founders tell the story of building their companies.", "How I Built This Guy Raz"],
+  ["Global", "Acquired", "Ben Gilbert & David Rosenthal", "English", "Case studies", "Very long, detailed histories of famous companies.", "Acquired podcast"],
+  ["Global", "Founders", "David Senra", "English", "Case studies", "Each episode covers the biography of a great founder.", "Founders podcast David Senra"],
+  ["Global", "Business Wars", "Wondery", "English", "Case studies", "Dramatised stories of famous business rivalries.", "Business Wars podcast"],
+  ["Global", "Lenny's Podcast", "Lenny Rachitsky", "English", "Growth", "Product, growth and pricing advice from operators.", "Lenny's Podcast"],
+  ["Global", "Masters of Scale", "Reid Hoffman", "English", "Growth", "How companies grow from small to huge.", "Masters of Scale podcast"],
+  ["Global", "Invest Like the Best", "Patrick O'Shaughnessy", "English", "Money", "Investors and operators on how great businesses work.", "Invest Like the Best podcast"],
+  ["Global", "20VC", "Harry Stebbings", "English", "Startups", "Interviews with venture investors and founders.", "20VC Harry Stebbings"],
+  ["Global", "The Diary of a CEO", "Steven Bartlett", "English", "Founders", "Founders, experts and psychology.", "The Diary of a CEO"],
+  ["Global", "The Tim Ferriss Show", "Tim Ferriss", "English", "Founders", "Long interviews on habits and methods of top performers.", "The Tim Ferriss Show"],
+  ["Global", "Y Combinator", "Y Combinator", "English", "Startups", "Startup basics: ideas, customers, fundraising.", "Y Combinator startup school"]
+];
+
+/* ---------- Saved ---------- */
+const KEY = "learn.saved.v2";
+let saved = (() => { try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { return new Set(); } })();
+function persist() { try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {} }
+function toggleSave(id) { saved.has(id) ? saved.delete(id) : saved.add(id); persist(); renderAll(); }
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const uniq = arr => [...new Set(arr)];
+const saveBtn = id => `<button class="btn ghost" data-save="${id}">${saved.has(id) ? "Saved ✓" : "Save"}</button>`;
+function chips(container, values, state, onChange) {
+  container.innerHTML = "";
+  ["All", ...values].forEach(v => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = v; b.setAttribute("aria-pressed", v === state.value);
+    b.onclick = () => { state.value = v; container.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.textContent === v)); onChange(); };
+    container.appendChild(b);
+  });
+}
+const statusTone = s => /shut|liquid|insolv/i.test(s || "") ? "bad" : "warn";
+
+/* ---------- Article cards ---------- */
+const articleCard = a => `<article class="card">
+    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span></div>
+    <h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p>
+    <div class="meta">${(a.topics || []).map(t => `<span class="tag" style="background:var(--accent-soft);color:var(--accent)">${esc(t)}</span>`).join("")}</div>
+    ${a.kind === "failure" && (PM.byArticle[a.id] || {}).total ? `<p style="font-size:13px;color:#BF3F1C;margin:0">+ ${PM.byArticle[a.id].total} similar shut-downs from premortem inside</p>` : ""}
+    <div class="actions"><button class="btn" data-read="${a.id}">Read</button>${saveBtn("a:" + a.id)}</div>
+  </article>`;
+
+const readState = { value: "All" }, failState = { value: "All" };
+function renderReading() {
+  const list = CASES.filter(a => readState.value === "All" || (a.topics || []).includes(readState.value));
+  $("#readingGrid").innerHTML = list.length ? list.map(articleCard).join("") : `<p class="empty">No stories in this topic yet.</p>`;
+}
+function renderFailures() {
+  const list = FAILURES.filter(a => failState.value === "All" || (a.topics || []).includes(failState.value));
+  $("#failGrid").innerHTML = list.length ? list.map(articleCard).join("") : `<p class="empty">No stories in this topic yet.</p>`;
+}
+chips($("#readingFilters"), uniq(CASES.flatMap(a => a.topics || [])).sort(), readState, renderReading);
+chips($("#failFilters"), uniq(FAILURES.flatMap(a => a.topics || [])).sort(), failState, renderFailures);
+
+/* ---------- premortem collab ---------- */
+function premortemBlock(a) {
+  const d = PM.byArticle[a.id] || { companies: [], links: [], total: 0, label: "" };
+  const go = d.links.length
+    ? d.links.map(l => `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">See every ${esc(l.niche)} business on premortem →</a>`).join("")
+    : `<a class="go" href="${esc(PM.app)}" target="_blank" rel="noopener">Check your own idea on premortem →</a>`;
+  if (!d.companies.length) {
+    return `<div class="pm"><div class="eyebrow">From premortem</div>
+      <h4>Starting something similar?</h4>
+      <p>premortem searches the news for every company that tried your idea, and shows how the ones that shut down failed.</p>${go}</div>`;
+  }
+  const yrs = c => c.closed ? `${c.founded ? c.founded + "–" : "closed "}${c.closed}` : "";
+  return `<div class="pm"><div class="eyebrow">From premortem · ${d.total} shut-downs found</div>
+    <h4>More ${a.kind === "failure" ? "shut-downs like this" : "businesses in this space that shut down"}</h4>
+    <p>Other businesses in ${esc(d.label)} that closed, with the reason reported in the news.</p>
+    <div class="cos">${d.companies.map(c => `<div class="co">
+      <b>${esc(c.name)}</b><span class="when">${esc([/not reported/i.test(c.country) ? "" : c.country, yrs(c), c.money ? "raised " + c.money : ""].filter(Boolean).join(" · "))}</span>
+      ${c.line ? `<p>${esc(c.line)}</p>` : ""}
+      ${c.causes.filter(x => x !== "reason not reported").map(x => `<span class="cause">${esc(x)}</span>`).join("")}
+      ${c.source ? `<div><a class="src" href="${esc(c.source)}" target="_blank" rel="noopener">Source</a></div>` : ""}
+    </div>`).join("")}</div>
+    ${go}
+    <p class="fine">Data from premortem's news research (updated ${esc(PM.exported || "")}). Reasons are as reported; some closures don't give one.</p>
+  </div>`;
+}
+
+/* ---------- Reader ---------- */
+function openReader(id) {
+  const a = ARTICLES.find(x => x.id === id); if (!a) return;
+  const list = (title, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${title}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
+  $("#readerBody").innerHTML = `
+    <div class="progressbar"><span id="readProg"></span></div>
+    <div class="topbtns">
+      <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span></div>
+      <span>${saveBtn("a:" + a.id)} <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></span>
+    </div>
+    <h2>${esc(a.title)}</h2>
+    <p class="lede">${esc(a.summary)}</p>
+    ${a.keyNumbers && a.keyNumbers.length ? `<div class="numbers">${a.keyNumbers.map(n => `<div><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("")}</div>` : ""}
+    ${a.sections.map(s => `<h3 class="sec">${esc(s.heading)}</h3>${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
+    ${list("Warning signs to watch in your business", a.warningSigns, "warn")}
+    ${list("Lessons", a.lessons, "lesson")}
+    ${list("Try this in your business", a.tryThis, "try")}
+    ${premortemBlock(a)}
+    <h4 style="margin-top:28px">Sources</h4>
+    <ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
+    <p class="hint">Figures are as reported by these sources, which sometimes differ slightly. This article is an original summary, not a copy of any source.</p>`;
+  const d = $("#reader"); d.showModal();
+  const r = $("#readerBody"); r.scrollTop = 0;
+  r.onscroll = () => { const p = r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight); $("#readProg").style.width = (100 * p) + "%"; };
+}
+$("#reader").addEventListener("click", e => { if (e.target.id === "reader") e.target.close(); });
+
+/* ---------- Decision game ---------- */
+let gi = 0, picks = [];
+function renderGame() {
+  if (!SCENARIOS.length) { $("#gameBody").innerHTML = `<p class="empty">Decisions are loading.</p>`; return; }
+  if (gi >= SCENARIOS.length) {
+    const same = picks.filter((p, i) => p === SCENARIOS[i].actual).length;
+    const failed = SCENARIOS.filter(s => (ARTICLES.find(a => a.id === s.ref) || {}).kind === "failure").length;
+    $("#gameBody").innerHTML = `<div class="endcard">
+      <h2 style="margin-top:0">You've played all ${SCENARIOS.length} decisions</h2>
+      <p>You made the same call as the real company in <strong>${same} of ${SCENARIOS.length}</strong>.</p>
+      <p style="color:var(--muted)">${failed} of these companies ran into serious trouble, so matching them isn't always the goal. What matters is spotting <em>why</em> a choice works for one business and fails for another.</p>
+      <button class="btn" id="replay">Play again</button> <button class="btn ghost" data-tabgo="failures">Read the Failure Wall</button>
+    </div>`;
+    $("#replay").onclick = () => { gi = 0; picks = []; renderGame(); };
+    return;
+  }
+  const s = SCENARIOS[gi], picked = picks[gi], answered = picked !== undefined;
+  $("#gameBody").innerHTML = `
+    <div class="progress">Decision ${gi + 1} of ${SCENARIOS.length}</div>
+    <div class="meta" style="margin-bottom:8px"><span class="tag">${esc(s.company)}</span><span class="tag">${esc(s.year)}</span></div>
+    <p class="situation">${esc(s.situation)}</p>
+    ${s.choices.map((c, i) => `<button class="choice ${answered && i === picked ? "picked" : ""} ${answered && i === s.actual ? "actual" : ""}" data-pick="${i}" ${answered ? "disabled" : ""}>
+      <span class="letter">${"ABC"[i]}</span>${esc(c)}${answered && i === s.actual ? ` <span class="tag good" style="margin-left:6px">What they did</span>` : ""}</button>`).join("")}
+    ${answered ? `<div class="reveal">
+      <h4>${picked === s.actual ? "You made the same call" : `They chose ${"ABC"[s.actual]}`}</h4><p>${esc(s.what)}</p>
+      <h4>Lesson</h4><p>${esc(s.lesson)}</p>
+      <p style="margin-top:12px"><button class="btn ghost" data-read="${s.ref}">Read the full story</button></p>
+    </div>
+    <button class="btn big" id="nextQ">${gi + 1 < SCENARIOS.length ? "Next decision" : "See your result"}</button>` : ""}`;
+  if (answered) $("#nextQ").onclick = () => { gi++; renderGame(); window.scrollTo(0, 0); };
+}
+document.addEventListener("click", e => { const p = e.target.closest("[data-pick]"); if (p && !p.disabled) { picks[gi] = +p.dataset.pick; renderGame(); } });
+
+/* ---------- Psychology ---------- */
+const psychState = { value: "All" };
+const effectCard = (e, i) => `<div class="effect">
+    <div class="meta" style="margin-bottom:6px"><span class="tag">${esc(e[1])}</span></div>
+    <h3><span class="num">${i + 1}</span>${esc(e[0])}</h3><p>${esc(e[2])}</p>
+    <p class="use"><strong>Use it:</strong> ${esc(e[3])}</p>
+    <div style="margin-top:8px">${saveBtn("effect:" + i)}</div></div>`;
+function renderPsych() {
+  const list = EFFECTS.map((e, i) => [e, i]).filter(([e]) => psychState.value === "All" || e[1] === psychState.value);
+  $("#psychGrid").innerHTML = list.map(([e, i]) => effectCard(e, i)).join("");
+}
+chips($("#psychFilters"), uniq(EFFECTS.map(e => e[1])), psychState, renderPsych);
+
+/* ---------- Podcasts ---------- */
+const podState = { value: "All" };
+const podCard = (p, i) => `<article class="card">
+    <div class="meta"><span class="tag">${esc(p[4])}</span><span class="tag">${esc(p[3])}</span></div>
+    <h3>${esc(p[1])}</h3>
+    <p><strong style="color:var(--text)">${esc(p[2])}</strong> · ${esc(p[5])}</p>
+    <div class="actions"><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(p[6])}" target="_blank" rel="noopener">Watch on YouTube</a>${saveBtn("pod:" + i)}</div>
+  </article>`;
+function renderPods() {
+  const list = PODCASTS.map((p, i) => [p, i]).filter(([p]) => podState.value === "All" || p[4] === podState.value || p[0] === podState.value);
+  $("#podList").innerHTML = ["India", "Global"].map(g => {
+    const l = list.filter(([p]) => p[0] === g);
+    return l.length ? `<h2 class="section-head">${g === "India" ? "From India" : "Global"}</h2><div class="grid">${l.map(([p, i]) => podCard(p, i)).join("")}</div>` : "";
+  }).join("") || `<p class="empty">No podcasts match.</p>`;
+}
+chips($("#podFilters"), ["India", "Global", ...uniq(PODCASTS.map(p => p[4])).sort()], podState, renderPods);
+
+/* ---------- Saved ---------- */
+function renderSaved() {
+  const items = [...saved].map(id => {
+    const [type, key] = id.split(":");
+    if (type === "a") { const a = ARTICLES.find(x => x.id === key); return a && articleCard(a); }
+    if (type === "effect") { const e = EFFECTS[+key]; return e && effectCard(e, +key); }
+    if (type === "pod") { const p = PODCASTS[+key]; return p && podCard(p, +key); }
+  }).filter(Boolean);
+  $("#savedGrid").innerHTML = items.length ? items.join("") : `<p class="empty">Nothing saved yet. Tap “Save” on any story, effect or podcast.</p>`;
+}
+
+/* ---------- Wiring ---------- */
+function renderAll() { renderReading(); renderFailures(); renderPsych(); renderPods(); renderSaved();
+  document.querySelectorAll("#readerBody [data-save]").forEach(b => b.textContent = saved.has(b.dataset.save) ? "Saved ✓" : "Save"); }
+document.addEventListener("click", e => {
+  const r = e.target.closest("[data-read]"); if (r) return openReader(r.dataset.read);
+  const s = e.target.closest("[data-save]"); if (s) return toggleSave(s.dataset.save);
+  const t = e.target.closest("[data-tabgo]"); if (t) return showTab(t.dataset.tabgo);
+});
+function showTab(tab) {
+  if (!document.getElementById(tab)) tab = "reading";
+  document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === tab));
+  document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== tab);
+  try { history.replaceState(null, "", "#" + tab); } catch {}
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
+renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
+</script>
+</body>
+</html>

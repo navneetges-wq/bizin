@@ -1,0 +1,175 @@
+{
+  "id": "zerodha",
+  "kind": "case",
+  "title": "Zerodha: How a bootstrapped broker made free its selling point",
+  "industry": "Finance",
+  "topics": [
+    "Pricing",
+    "Growth",
+    "Funding",
+    "Strategy"
+  ],
+  "summary": "Zerodha grew into one of India's biggest stockbrokers with flat fees, free share investing and no outside investors. Then SEBI rule changes hit the trading income that paid for it all, and the company had to rethink.",
+  "keyNumbers": [
+    {
+      "label": "Started operations",
+      "value": "15 August 2010"
+    },
+    {
+      "label": "Brokerage on equity delivery since Dec 2015",
+      "value": "₹0 (retail investors)"
+    },
+    {
+      "label": "FY23 revenue / profit",
+      "value": "₹6,875 cr / ₹2,907 cr"
+    },
+    {
+      "label": "FY25 revenue / profit (RoC filings, as reported)",
+      "value": "₹8,847 cr / ₹4,237 cr"
+    },
+    {
+      "label": "Cash and bank balance, March 2025",
+      "value": "₹22,679 cr"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A broker named after removing barriers",
+      "paragraphs": [
+        "Zerodha opened for business on 15 August 2010. It was started by Nithin Kamath, with his younger brother Nikhil Kamath as co-founder. The name joins two words: zero and rodha, a Sanskrit word for barrier. The idea was to remove the things that kept ordinary Indians away from the stock market.",
+        "A stockbroker is the company that places your buy and sell orders on an exchange such as the NSE or BSE. For this, the broker charges a fee called brokerage. In 2010 most Indian brokers charged brokerage as a percentage of the value of each trade. Zerodha's own later writing puts common market rates for share investing at 0.1% to 0.3% of the trade value, with no upper limit. On a ₹1 lakh purchase, that meant paying ₹100 to ₹300 in brokerage.",
+        "Zerodha took a different line. It charged the lower of a small percentage or ₹20 per order. So no matter how large the trade, the brokerage was capped at ₹20. For a person buying a few thousand rupees of shares, the bill was tiny. For a person trading lakhs every day, the saving was very large. This kind of company came to be called a discount broker: it offered no research tips or relationship managers, just cheap and simple trading on its own software."
+      ]
+    },
+    {
+      "heading": "The 2015 bet: charge nothing for investing",
+      "paragraphs": [
+        "Until late 2015, Zerodha charged the lower of 0.1% or ₹20 on equity delivery trades. A delivery trade is when you buy shares and keep them in your demat account for longer than a day. This is what most long-term investors do. Intraday trades, which are bought and sold the same day, and futures and options, which are bets on price moves, also carried a cap of ₹20 per order.",
+        "On 30 November 2015, Zerodha announced that from 1 December, equity delivery would be completely free for retail individual investors. There was no minimum volume and no upfront fee. Companies, partnership firms, HUFs and other institutions still had to pay.",
+        "The reasoning in the announcement was mostly about market size. Zerodha estimated that only about one million Indians were active investors, less than 0.1% of the population. Most Indians were young, under 35. The company wanted to make investing feel easy and cheap enough to pull them in. It pointed to its Kite trading app, its free Varsity lessons and plans for features such as equity SIPs and regional languages.",
+        "Free delivery did not mean Zerodha had stopped earning. The same announcement listed where money would come from: paid software access for institutions that wanted to plug into its systems, fees on loans for delivery trades, and brokerage from intraday and futures and options trading. Zerodha also hoped some new investors would later become active traders. In plain words, the free product was paid for by the paid products.",
+        "In a March 2025 blog post, Zerodha estimated that over nine years, free delivery had saved its customers somewhere between ₹2,000 crore and ₹20,000 crore, depending on which rate it compared against. That is a wide range, and it is the company's own estimate, but it shows how much revenue it chose to give up."
+      ]
+    },
+    {
+      "heading": "Growing without investors, ads or a sales team",
+      "paragraphs": [
+        "Most Indian fintech companies raised large sums from venture capital funds. Zerodha did not. It was bootstrapped, which means it grew using its own earnings rather than outside investors. Even as funded rivals raised hundreds of millions of dollars, Zerodha kept to that path.",
+        "Growth was slow at first. In a September 2023 post, Kamath said it took Zerodha six years to reach 60,000 customers and another six years to reach one crore. He gave much of the credit for the later jump to government-backed digital tools: eKYC, eSign and DigiLocker. These let people open a trading account online in minutes, with no paper forms.",
+        "Zerodha also kept its marketing unusual. Kamath has written that the company does not advertise, does not have a sales team with targets and does little marketing. That is not quite zero spending. Filings reported by Entrackr show ₹47 crore spent on advertising in FY25, which is small next to its revenue of nearly ₹8,850 crore. Referral and partner programmes brought in about 10% of new business, Kamath said in 2023. Zerodha even charged an account opening fee, which he said helped filter out people who were not serious.",
+        "The biggest marketing tool was arguably free education. Zerodha Varsity is a set of plain-language lessons on stock markets and personal finance, written largely by Karthik Rangappa, who heads education. Varsity has no paywall, no sign-up and no ads. In a 2020 interview, Rangappa said the company had no plans to ever make it paid, and that Varsity does not push Zerodha's products beyond a small link to open an account. The logic is simple: people who learn from a source tend to trust it, and some of them will open an account there.",
+        "Its products are deliberately few: Kite for trading, Coin for mutual funds and Console for reports and account records. Its fund and incubator, Rainmatter, invests in other fintech startups."
+      ]
+    },
+    {
+      "heading": "The numbers: from steady to spectacular",
+      "paragraphs": [
+        "Zerodha is a private company, so its full accounts appear only in filings with the Registrar of Companies and in posts by Kamath. News outlets then report them. The figures below are as reported, and they do not always match, partly because some reports use the main broking company alone and others use the whole group.",
+        "The Covid years changed everything, as a wave of new retail investors entered the market. Zerodha's revenue rose from about ₹2,729 crore in FY21 to about ₹4,964 crore in FY22, according to filings reported by several outlets. Profit for FY22 was reported at ₹2,094 crore, although one Inc42 report gave a slightly higher figure of about ₹2,120 crore. In FY23, Kamath reported revenue of about ₹6,875 crore and profit of about ₹2,907 crore, a rise of close to 39%.",
+        "FY24 was the peak. Entrackr, using consolidated group filings, reported revenue from operations of ₹9,993 crore and profit of ₹5,496 crore. Another report, in Entrepreneur, put FY24 at ₹8,370 crore of revenue and ₹4,700 crore of profit. The gap probably reflects group versus single-company accounts, but the reports do not explain it. Either way, a company that never raised outside money was earning thousands of crores a year.",
+        "Kamath himself warned about how this money was made. In 2023 he said most of Zerodha's revenue came from futures and options traders, not long-term investors. He also said that about 25% of revenue was exchange transaction charges that passed through Zerodha's books. And he said the active client base had been roughly flat at about 64 lakh for around 18 months. Behind the big profit, the business had become dependent on one group of customers and one kind of trading."
+      ]
+    },
+    {
+      "heading": "Competitors catch up",
+      "paragraphs": [
+        "Low prices alone could not keep rivals away. The strongest challenger was Groww, a younger investing app. Unlike Zerodha, Groww raised heavily from investors. In October 2021 it raised $251 million at a $3 billion valuation, according to Inc42.",
+        "The two companies chose very different paths. In FY22, Groww reported total revenue of about ₹427 crore and a loss of about ₹239 crore, while Zerodha earned a profit of over ₹2,000 crore. Groww spent to win users. Zerodha earned money from the users it already had.",
+        "By user count, Groww won. NSE data showed that at the end of September 2023, Groww had about 66.3 lakh active clients against Zerodha's 64.8 lakh, ending Zerodha's long run as number one. The gap then widened. Business Today, citing Kotak Institutional Equities, reported that in FY26 Groww had about 1.29 crore active clients. Zerodha had about 68.9 lakh, down nearly 10 lakh in a year. Zerodha has argued that counting active clients is a distraction, and that its share of retail investment assets keeps growing. Both things can be true at once: Zerodha has fewer active users, but Inc42 reported it held about ₹9.05 lakh crore of customer assets in FY26."
+      ]
+    },
+    {
+      "heading": "When SEBI changed the rules",
+      "paragraphs": [
+        "The Securities and Exchange Board of India, or SEBI, is the market regulator. Between 2024 and 2025, a series of its decisions cut directly into the income that had funded Zerodha's free investing.",
+        "The first was the true to label circular, issued in July 2024. Exchanges charge brokers a transaction fee, and the rate falls as a broker's monthly volume rises. Large brokers like Zerodha charged customers the standard rate but paid the exchange a lower one. The difference, called a rebate, stayed with the broker. SEBI said exchanges must charge the same rate to everyone, which ended these rebates from 1 October 2024. Zerodha said rebates made up about 10% of its revenue, up from about 3% four years earlier, and that about 90% of this came from options trading. It estimated the hit at 10% to 50% of revenue for other brokers.",
+        "Zerodha first said publicly that it would probably have to let go of free delivery to make up the gap. In the end it kept equity delivery free, and on 1 October 2024 it said its brokerage was unchanged for now. Inc42 later reported that Zerodha's net transaction charge income fell from about ₹400 crore in FY25 to zero in FY26.",
+        "The second change was aimed at futures and options trading itself. A SEBI study covering FY22 to FY24 found that more than 93% of over one crore individual traders in this segment lost money. Their combined losses were about ₹1.8 lakh crore, or roughly ₹2 lakh per trader on average. In response, SEBI announced tighter rules in late 2024. These included a much higher minimum contract size, from ₹5 to 10 lakh up to ₹15 lakh, weekly expiry contracts limited to one benchmark index per exchange, and collection of option premiums upfront. Separately, the Union Budget raised the securities transaction tax on futures and options from 1 October 2024.",
+        "For a broker earning most of its money from active options traders, these rules meant fewer trades and fewer new traders. Zerodha also listed other changes that hurt revenue, including a new blocked-funds system for share purchases, known as ASBA, and a higher limit for basic, low-cost demat accounts."
+      ]
+    },
+    {
+      "heading": "After the boom: falling profits and a pivot",
+      "paragraphs": [
+        "The effect showed up in the next set of filings. For FY25, Entrackr reported revenue from operations of ₹8,847 crore, down about 11.5%, and profit of ₹4,237 crore, down about 23%. Inc42 later put FY25 profit at ₹4,231 crore, a small difference. Kamath's own chart showed a fall of up to 15%, before full accounts were out. Margins stayed high, and Zerodha had about ₹22,679 crore in cash and bank balances and no debt in March 2025.",
+        "The worst was concentrated in 2025. Kamath said brokerage revenue in the April to June 2025 quarter was about 40% lower than a year earlier. Marking Zerodha's 15th year in 2025, he wrote: \"The time has finally come for business to pivot.\" He said the company was planning over 10 to 20 years, not the next few quarters.",
+        "For FY26, Inc42 reported that Zerodha's profit was ₹4,283 crore, up only about 1%, with revenue at roughly the FY25 level. Brokerage income fell about 11% to ₹2,738 crore. Interest income was ₹2,269 crore. A growing share came from margin trading, where Zerodha lends customers money to buy shares. This book was about ₹9,000 crore and brought in around 10% of revenue. Kamath said he was uneasy about how fast it was growing. Zerodha also said it planned to add US stock investing and mutual fund transactions to Kite."
+      ]
+    },
+    {
+      "heading": "Criticisms and open questions",
+      "paragraphs": [
+        "The hardest question is about where the money came from. Zerodha built a famous free product for investors. But for years most of its profit came from futures and options traders, a group SEBI found overwhelmingly loses money. Kamath has supported some tighter rules, such as curbs on unregistered finfluencers, even when they could hurt Zerodha's referral income. Still, its peak profits and its customers' losses came from the same activity.",
+        "A second question is whether free delivery can last. Zerodha has kept it so far. Kamath has said openly that if weekly options are scrapped, the company may have to start charging for delivery trades, as most rivals already do. A third is growth. Groww and others now have far more active users, and Zerodha's number has been falling. Its bet is that wealthier, long-term investors matter more than headcount. That bet is still being tested.",
+        "Finally, Zerodha's figures come mostly from filings reported by the media and from the founders' posts, not from audited quarterly results like a listed company. The numbers in this story are as reported, and some differ between outlets."
+      ]
+    },
+    {
+      "heading": "What a small business can take from this",
+      "paragraphs": [
+        "Zerodha's story is not really about stocks. It is about pricing, trust and staying in control of your own business. A flat, simple price is easy to explain and hard to argue with. A free product can bring in crowds, but only if something else reliably pays for it. And when that something depends on a regulator, a platform or one type of customer, the whole model can wobble overnight.",
+        "Zerodha's choice to skip outside funding also had a real cost. It moved slower than funded rivals and lost the user-count race. But it never had to chase growth to please investors, and it entered a hard period with thousands of crores in cash. For a small Indian business, that trade-off between speed and control is one worth thinking about on purpose, not by accident."
+      ]
+    }
+  ],
+  "lessons": [
+    "A simple flat price, like ₹20 per order, is easier for customers to understand and trust than a percentage buried in fine print.",
+    "A free offer works only when you know exactly which paid product covers its cost.",
+    "Teaching customers for free, without a hard sell, can build more trust than advertising.",
+    "If most of your profit comes from one customer group or one rule, treat that as a risk, not a strength.",
+    "Growing from your own earnings is slower, but it leaves you with cash and control when a bad year comes.",
+    "Watch regulators and platforms closely; a single circular can remove a large slice of income."
+  ],
+  "tryThis": [
+    "Write down which of your products or services actually earn the profit, and which ones mainly bring customers in; check that the first group can carry the second.",
+    "Replace one confusing price, such as a percentage commission or a long rate card, with a single flat price and see whether more customers say yes.",
+    "Create free, useful content for your customers, such as a short WhatsApp guide from a salon on hair care or a shop's guide to choosing the right product, with no sales pitch attached.",
+    "List the outside rules your income depends on, such as GST rates, platform commissions or delivery app fees, and plan what you would do if the biggest one changed."
+  ],
+  "decision": {
+    "year": "2015",
+    "situation": "You run a fast-growing online broker. You charge long-term investors the lower of 0.1% or ₹20 per trade, but most of your income comes from active traders, and only about a million Indians invest actively.",
+    "choices": [
+      "Raise the fee on investor trades, since they are a small part of income and the money could fund growth",
+      "Make investing completely free for retail investors and keep earning from trading, loans and software",
+      "Keep prices the same and spend heavily on advertising to win new investors"
+    ],
+    "actual": 1,
+    "what": "From 1 December 2015 Zerodha made equity delivery free for retail investors while keeping fees on intraday and futures and options trades. It went on to become one of India's largest brokers, though the model later came under strain when SEBI rules cut trading income.",
+    "lesson": "A free product can be a powerful magnet, but its future depends on the paid products that fund it."
+  },
+  "sources": [
+    {
+      "title": "Zerodha: Zerodha going zero brokerage",
+      "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage"
+    },
+    {
+      "title": "Zerodha: SEBI's true to label circular",
+      "url": "https://zerodha.com/z-connect/business-updates/sebis-true-to-label-circular"
+    },
+    {
+      "title": "Business Today: Zerodha annual results, Nithin Kamath shares 13-year growth chart",
+      "url": "https://www.businesstoday.in/markets/top-story/story/zerodha-annual-results-nithin-kamath-says-40-yearly-jump-in-revenues-in-fy23-shares-13-year-growth-chart-399774-2023-09-26"
+    },
+    {
+      "title": "Entrackr: Zerodha cash reserve stands at Rs 22,679 Cr in FY25",
+      "url": "https://entrackr.com/fintrackr/zerodha-cash-reserve-stands-at-rs-22679-cr-in-fy25-10799921"
+    },
+    {
+      "title": "Inc42: Zerodha's bland FY26, net profit up a mere 1% at ₹4,283 Cr",
+      "url": "https://inc42.com/buzz/zerodhas-bland-fy26-net-profit-up-a-mere-1-at-"
+    },
+    {
+      "title": "Entrepreneur: Zerodha hints at pivot as revenue, profit take a hit",
+      "url": "https://india.entrepreneur.com/news-and-trends/zerodha-hints-at-pivot-as-revenue-profit-take-a-hit/497904"
+    },
+    {
+      "title": "Outlook Business: SEBI moves to protect investors as 93% of F&O traders face losses",
+      "url": "https://www.outlookbusiness.com/markets/sebi-moves-to-protect-investors-as-93-of-fo-traders-face-losses"
+    },
+    {
+      "title": "Business Today: Zerodha, Groww, Angel One, Upstox active clients over 8 years",
+      "url": "https://www.businesstoday.in/markets/stocks/story/zerodha-groww-angel-one-upstox-how-active-clients-changed-in-past-8-years-full-table-526520-2026-04-20"
+    }
+  ]
+}

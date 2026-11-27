@@ -1,0 +1,137 @@
+{
+  "id": "dunzo",
+  "kind": "failure",
+  "status": "Shut down",
+  "title": "Dunzo: How Bengaluru's 'anything delivery' app ran out of road",
+  "industry": "Quick commerce",
+  "topics": ["Funding", "Competition", "Strategy", "Operations"],
+  "summary": "Dunzo began as a WhatsApp errand service that Bengaluru loved, then bet everything on 15-minute grocery delivery with Reliance money behind it. Losses ran far ahead of revenue, salaries and vendor bills went unpaid, and by 2025 the app was offline and the company was in insolvency.",
+  "keyNumbers": [
+    {"label": "Jan 2022 round led by Reliance Retail", "value": "$240 million (Reliance: $200M for 25.8%)"},
+    {"label": "FY23 loss vs revenue from operations", "value": "₹1,801 crore loss on ₹226 crore revenue"},
+    {"label": "Spent for every ₹1 earned (FY23)", "value": "About ₹9"},
+    {"label": "Reliance write-off in FY25 annual report", "value": "₹1,645 crore"},
+    {"label": "App went offline", "value": "January 2025"}
+  ],
+  "sections": [
+    {
+      "heading": "A WhatsApp errand service that Bengaluru took to",
+      "paragraphs": [
+        "Dunzo started in Bengaluru in 2014 as something very simple. You sent a message on WhatsApp, and someone went and fetched what you needed. It might be a forgotten charger from a friend's flat, medicine from a chemist, or a packet of bread from the shop down the road. The company called this a concierge service. In plain terms, it was a paid errand runner on your phone.",
+        "The co-founders were Kabeer Biswas, who became chief executive, along with Ankur Agarwal, Dalvir Suri and Mukund Jha. The idea fitted Bengaluru well. The city had heavy traffic, many young working people living away from family, and a habit of trying new apps.",
+        "In 2017 Dunzo became the first Indian startup to receive a direct investment from Google. That was a big signal. It told other investors that a global technology giant saw promise in local, short-distance delivery in Indian cities. Over the following years Dunzo raised money from a long list of backers, including Lightbox, Blume Ventures, Aspada, STIC and Lightrock. Reports put the total it raised over its life at somewhere between about $450 million and nearly $500 million, depending on the source.",
+        "An important detail about the early model is that Dunzo did not own stock. It picked things up from shops that already existed. Its job was to connect neighbourhood stores with customers who did not want to step out. One early investor later told Rest of World that this was the original point of the company: to help local shops, not replace them. Keep that in mind, because the later strategy moved in a very different direction."
+      ]
+    },
+    {
+      "heading": "The pivot: from running errands to running dark stores",
+      "paragraphs": [
+        "In 2020 Dunzo launched Dunzo Daily. Instead of collecting goods from other people's shops, Dunzo now stocked groceries and daily items in its own small warehouses. The industry calls these dark stores. A dark store looks like a shop inside, with shelves and stock, but customers never walk in. It exists only to pack online orders fast.",
+        "This is what people now call quick commerce. The promise is that milk, vegetables, snacks or soap reach your door in 10 to 20 minutes. TechCrunch reported that Dunzo began offering delivery within 15 to 20 minutes in Bengaluru in 2021. The model became hugely popular across Indian cities during and after the pandemic, when people got used to ordering everything online.",
+        "But dark stores change the economics of a business completely. An errand app that uses other people's shops needs riders and software. A quick commerce company also needs rented space in busy areas, stock sitting on shelves, staff to pick and pack, and enough orders from each store every day to cover all of that. If a dark store does not get enough orders, it loses money every single day it stays open.",
+        "Dunzo was now competing head-on with companies that had much deeper pockets and larger scale. Blinkit, which Zomato bought in 2022, Zepto, and Swiggy's Instamart all raced to open stores. Rest of World reported that at its peak Dunzo ran about 120 dark stores across 15 cities, but had roughly half the capacity of Blinkit. Being smaller in a scale game is a dangerous position."
+      ]
+    },
+    {
+      "heading": "The big cheque: Reliance's $200 million bet",
+      "paragraphs": [
+        "In January 2022 Dunzo announced a $240 million funding round led by Reliance Retail, part of Mukesh Ambani's Reliance group. Reliance put in $200 million of that for a 25.8 per cent stake, which made it Dunzo's largest shareholder. Existing investors such as Lightbox, Lightrock, 3L Capital and Alteria Capital made up the rest. TechCrunch reported that the round valued Dunzo at $775 million, while some other reports, quoting sources, put it above $800 million.",
+        "The deal was not only about money. Dunzo was to handle quick, local delivery for Reliance Retail stores and last-mile delivery for merchants on JioMart, Reliance's online grocery platform. At the time Dunzo operated in seven cities and planned to add eight more. Kabeer Biswas said the aim was to become one of the most reliable quick commerce providers in India within three years.",
+        "On paper this looked like a powerful combination: a startup with a loved brand and delivery know-how, backed by India's largest retailer. In practice, a large strategic investor can bring its own complications. Outlook Business later reported allegations that Reliance's veto rights made it harder for Dunzo to bring in further funding. Reliance has not publicly confirmed this, and it remains an allegation rather than a proven fact.",
+        "With fresh money in hand, Dunzo spent heavily on growth and marketing. Rest of World reported that in October 2022 Dunzo spent about ₹40 crore on a 20-second advertisement during the IPL final. App traffic jumped after the ad, but according to the report the boost did not last."
+      ]
+    },
+    {
+      "heading": "The numbers that told the real story",
+      "paragraphs": [
+        "Dunzo's financial filings, reported by Entrackr from documents filed with the Registrar of Companies, show how fast the gap between spending and earning grew. In FY22, the year ending March 2022, Dunzo's revenue from operations was about ₹54 crore and its loss was about ₹464 crore. That means it lost more than eight rupees for every rupee of revenue it earned.",
+        "In FY23, revenue from operations rose about four times to roughly ₹226 crore. That sounds like strong growth. But total expenses also nearly quadrupled, from about ₹532 crore to about ₹2,054 crore. The loss for the year was about ₹1,801 crore. Entrackr calculated that Dunzo spent about ₹9.09 to earn each rupee of operating revenue in FY23. Inc42 reported a similar figure.",
+        "Where did the money go? Delivery costs, mostly fees and incentives paid to delivery partners, came to about ₹367 crore. Employee costs were about ₹338 crore. Advertising also rose sharply, though the exact figure was not given in the report we read. Note that one sum mentioned in coverage differs between outlets. Entrackr gave sales of traded goods as ₹141 crore, while another outlet quoting the same report said ₹114 crore. We have used the numbers from Entrackr's own article.",
+        "Here is the simple lesson in those figures. Growth in revenue is not the same as growth in the business. If every new order adds more cost than income, then selling more makes the hole deeper, not smaller. Dunzo's revenue grew, but its losses grew faster."
+      ]
+    },
+    {
+      "heading": "2023: layoffs, delayed salaries and unpaid bills",
+      "paragraphs": [
+        "By 2023 the funding climate had turned. Investors around the world became cautious, and startups that burned cash found it much harder to raise more. Dunzo started cutting. Rest of World reported a first round of layoffs in January 2023, which the company described as routine restructuring. In April 2023 senior staff left, whole teams were closed and the number of dark stores was reduced. By July, TechCrunch reported, about 400 jobs had been cut that year and another round of more than 200 was being planned. By December 2023, Inc42 reported, Dunzo had cut more than 30 per cent of its workforce.",
+        "Dunzo did raise some new money in early 2023, but far less than it wanted. TechCrunch reported that it had hoped for up to $150 million and raised only about $45 million to $50 million, with many existing backers staying out. It was also seeking another $20 million to $25 million and was talking to Reliance Retail about more funding. Reports at the time differed on the exact amount raised.",
+        "Then the salaries slipped. TechCrunch reported that Dunzo held back part of its June 2023 payroll and said the rest could not be paid until early September, with August salaries pushed to 4 September. Inc42 reported in December 2023 that June and July salaries had been delayed for months, and that November salaries had not been paid either, while the company waited for money from its investors. Former employees told Rest of World that from mid-2023 the company also delayed appraisals and failed to deposit tax it had already deducted from their wages.",
+        "Suppliers were hurting too. Inc42 reported that in July 2023 Dunzo received legal notices from at least seven companies, including Google and Facebook, over unpaid dues. Rest of World put the money owed to Facebook, Google and several smaller firms at over ₹11 crore. Meanwhile the company shut more than half of its dark stores and shifted attention to its business-to-business delivery service. In a statement at the time, Dunzo said it was 'streamlining our cash flow' to build a more sustainable business."
+      ]
+    },
+    {
+      "heading": "The slow fade and the final shutdown",
+      "paragraphs": [
+        "Through late 2023 and 2024 the company shrank quietly. Co-founder Dalvir Suri left in late 2023. Mukund Jha also exited and later started an artificial intelligence company. Rest of World reported that by August 2024 Dunzo was down to a skeleton team of about 50 people. Some laid-off staff said they were still owed money months later.",
+        "Rescue options did not work out. Outlook Business reported that talks with Swiggy and with Tata's BigBasket about a possible acquisition did not succeed, and that Dunzo's value had reportedly fallen to around ₹300 crore with no buyer found. That is a tiny fraction of the $775 million valuation from early 2022.",
+        "In January 2025 Dunzo's app and website went offline. Around the same time Kabeer Biswas, the last co-founder still at the company, left and reportedly joined Flipkart to lead its quick commerce unit, Minutes. Rest of World reported that the shutdown left consultants, vendors, employees and delivery workers unpaid."
+      ]
+    },
+    {
+      "heading": "Write-off and insolvency",
+      "paragraphs": [
+        "Reports that Reliance had written off its Dunzo investment first appeared in January 2025. A write-off means an investor accepts in its accounts that the money is effectively gone. Outlook Business later reported that Reliance's annual report for 2024-25 recorded a write-off of its entire ₹1,645 crore, or about $200 million, investment in Dunzo. Some outlets have described the amount as $240 million, which appears to mix up Reliance's share with the size of the whole 2022 round.",
+        "Unpaid suppliers turned to the courts. Under India's Insolvency and Bankruptcy Code, a creditor who is owed money can ask the National Company Law Tribunal, or NCLT, to start an insolvency process. If the tribunal admits the case, the company's board loses control and an independent insolvency professional takes charge to try to find a buyer or a plan to repay creditors. If nothing works, the company is wound up.",
+        "A packaging supplier, Velvin Packaging Solutions, filed an insolvency plea against Dunzo in September 2024. In early September 2025, Inc42 reported that the NCLT's Bengaluru bench had admitted a separate plea filed by Exotel, a cloud telephony vendor, and started the corporate insolvency resolution process. Inc42 said vendor claims against Dunzo totalled nearly ₹80 crore. Note that the consumer business has shut down, but as of the reports we read, the company had not been formally liquidated. It was in insolvency proceedings."
+      ]
+    },
+    {
+      "heading": "What went wrong, and what is still debated",
+      "paragraphs": [
+        "Looking back, several problems piled on top of each other. First, Dunzo moved from a light model, using other people's shops, to a heavy one, running its own stores, without the scale to make that heavy model pay. Second, it entered a race against well-funded rivals that kept opening stores at great speed. Rest of World reported that Blinkit, Zepto and Swiggy Instamart together held about 80 per cent of the quick commerce market, each with more than 1,000 dark stores.",
+        "Third, its costs ran far ahead of revenue. Spending about ₹9 for every ₹1 earned only works if investors keep refilling the tank. When funding dried up in 2023, the company had no cushion. Fourth, the brand weakened. An analyst at Elara Capital told Rest of World that Dunzo's app experience was mixed and it did not build a strong enough brand while competitors fought hard for customers.",
+        "Some questions remain open. People disagree about how much Reliance's position as the biggest shareholder helped or hurt. Some reports suggest its veto rights blocked new investors, but this has not been established. Others argue that the whole quick commerce sector depends on heavy investor funding and cheap delivery labour, so Dunzo's fall reflects the model's weakness as much as the company's own decisions. What is clear is that the people with the least power, such as junior staff, delivery partners and small vendors, were among those left waiting for money."
+      ]
+    },
+    {
+      "heading": "What a small Indian business can take from this",
+      "paragraphs": [
+        "You may not be running a delivery startup, but the pattern in Dunzo's story is common in small businesses too. A shop owner opens a second branch because the first is busy, then finds the new rent and staff eat up all the profit. A caterer takes every order to look bigger, but loses money on each one after transport and labour. Growth feels like success, until the bank balance says otherwise.",
+        "The first question to ask about any growth plan is simple: does each sale make money after its direct costs? If the answer is no, growth will only make things worse. The second question is how long you can survive if new money stops coming in. Dunzo's answer to that question in 2023 was: not very long.",
+        "Finally, be honest when things go wrong. Delaying salaries, holding back deducted taxes and leaving vendors unpaid destroys trust that took years to build. If you must cut back, talk early to staff and suppliers, agree on realistic payment plans, and pay deducted taxes first, since those belong to the government and your employees, not to the business."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Your sales are growing every month, but so is the gap between what you spend and what you earn.",
+    "You are relying on the next loan or investor cheque to pay this month's salaries and rent.",
+    "You have changed your business model to copy bigger, richer competitors without checking whether you can match their scale.",
+    "Supplier payments and staff salaries are being pushed back, even by a few weeks.",
+    "You are spending large sums on one-off advertising that brings a spike in customers who do not stay."
+  ],
+  "lessons": [
+    "Revenue growth means little if each sale costs you more than it brings in.",
+    "Moving from a light model that uses other people's assets to a heavy model with your own stock and premises changes the economics completely.",
+    "In a race decided by scale, being the smaller, less funded player is a serious risk.",
+    "One big investor can bring money and also limits, so read the fine print on veto and control rights.",
+    "When cash runs short, unpaid salaries and dues damage trust faster than almost anything else.",
+    "Always know how many months your business can survive with no new money coming in."
+  ],
+  "tryThis": [
+    "Work out the profit on one typical order after direct costs like goods, packing, delivery and payment fees, and stop any product or service that loses money on every sale.",
+    "Calculate your runway: divide the cash you have by your monthly loss, and if it is under six months, make a cost-cutting plan now.",
+    "Before opening a new branch or warehouse, write down how many orders a day it needs to break even and test that target for a month first.",
+    "Pay TDS, GST and PF deducted from others on time, even in a bad month, and talk to vendors early if you need extra time on bills."
+  ],
+  "decision": {
+    "year": "2020",
+    "situation": "You run a popular errand-delivery app that picks up goods from neighbourhood shops. Rivals are opening their own dark stores to promise groceries in 10 to 20 minutes, and investors are excited about it.",
+    "choices": [
+      "Open your own dark stores and compete on super-fast grocery delivery",
+      "Stay asset-light, partner with local shops and focus on profitable cities",
+      "Sell the business to a larger player while your brand is strong"
+    ],
+    "actual": 0,
+    "what": "Dunzo launched Dunzo Daily with its own dark stores and later took $200 million from Reliance to grow it. Losses rose to about ₹1,801 crore in FY23, and the app shut down in January 2025.",
+    "lesson": "Copying a richer rival's heavy model only works if you can match their scale and funding."
+  },
+  "sources": [
+    {"title": "Rest of World: Dunzo shutdown and India's quick commerce race", "url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"},
+    {"title": "TechCrunch: Reliance Retail backs Dunzo in $240 million funding", "url": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding"},
+    {"title": "Entrackr: Dunzo posts Rs 1,800 Cr loss, Rs 226 Cr revenue in FY23", "url": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23"},
+    {"title": "TechCrunch: Reliance-backed Dunzo defers staff pay amid funding search", "url": "https://techcrunch.com/2023/07/19/reliance-backed-dunzo-defers-staff-pay-amid-funding-search"},
+    {"title": "Outlook Business: Dunzo's downfall explained and Reliance's write-off", "url": "https://www.outlookbusiness.com/start-up/e-commerce/dunzos-downfall-explained-what-led-reliance-to-write-off-entire-200-million-stake-in-start-up"},
+    {"title": "Inc42: Reliance-backed Dunzo admitted into insolvency", "url": "https://inc42.com/?p=530442"},
+    {"title": "Inc42: Cash-strapped Dunzo fails to pay November salaries", "url": "https://inc42.com/?p=430570"}
+  ]
+}

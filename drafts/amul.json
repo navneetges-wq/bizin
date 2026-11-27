@@ -1,0 +1,171 @@
+{
+  "id": "amul",
+  "kind": "case",
+  "title": "Amul: How farmer ownership built India's biggest food brand",
+  "industry": "Food & Dairy",
+  "topics": [
+    "Strategy",
+    "Pricing",
+    "Branding",
+    "Operations"
+  ],
+  "summary": "Amul began in 1946 as a protest by Gujarat's dairy farmers against a private buyer and grew into a brand with turnover above ₹1 lakh crore. Its model pays farmers most of the consumer's rupee, keeps prices low and relies on volume and trust.",
+  "keyNumbers": [
+    {
+      "label": "Kaira union registered",
+      "value": "December 1946"
+    },
+    {
+      "label": "Farmer members (GCMMF, 2025)",
+      "value": "36 lakh in 18,600 villages"
+    },
+    {
+      "label": "GCMMF turnover, FY25 / FY26",
+      "value": "₹65,911 cr / ₹73,450 cr"
+    },
+    {
+      "label": "Amul brand turnover, FY26 (as reported)",
+      "value": "Over ₹1 lakh crore"
+    },
+    {
+      "label": "Farmer share of liquid milk price (Amul, 2018)",
+      "value": "About 86%"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Before Amul: a monopoly and angry farmers",
+      "paragraphs": [
+        "In the 1940s, milk from Kaira district in Gujarat was big business, but not for the people who produced it. A private company, Polson, had built a butter factory in the district back in 1926. Its brand was well known across India.",
+        "Bombay at the time worried about dirty, unsafe milk. In 1945, under what became the Bombay Milk Scheme, Polson began collecting milk in Kaira, pasteurising it and sending it about 330 km to the city. This gave it a near-monopoly. A monopoly is when one buyer or seller controls a market. Farmers in Kaira had nowhere else to sell, so they had to accept whatever price Polson offered. Later accounts say they received only a small share of what Bombay families paid.",
+        "The farmers took their complaint to Sardar Vallabhbhai Patel, the freedom movement leader. Patel's advice went further than a better price. He argued that farmers should own the whole chain themselves, from collection to processing to sales, through cooperatives. A cooperative is a business owned and run by its members, who share in its gains. Patel asked his colleague Morarji Desai to organise the effort, and Desai chose a local leader, Tribhuvandas Patel, to head it."
+      ]
+    },
+    {
+      "heading": "1946: the strike that started it",
+      "paragraphs": [
+        "In January 1946, Kaira's farmers decided to stop selling milk to Polson and to set up village cooperatives that would supply a common union in Anand. The government's milk scheme refused to deal with them at first. So the farmers went on strike and stopped supplying milk for about 15 days. According to ThePrint's account, the strike crippled Polson's supply and the scheme's arrangement with it collapsed.",
+        "In December 1946, the Kaira District Cooperative Milk Producers' Union was registered. Most sources give the date as 14 December, though at least one gives 19 December. This union is the body that later became known as Amul. It started small: by one account, it handled about 2,000 litres of milk a day in 1948, rising to about 20,000 litres by 1952.",
+        "The early union was built around villages. Each village had its own society, and each society sent its milk to the union's plant in Anand. That simple idea, many small suppliers pooling their milk into one large buyer that they themselves owned, is still the core of Amul today."
+      ]
+    },
+    {
+      "heading": "Verghese Kurien and the engineers of Anand",
+      "paragraphs": [
+        "Verghese Kurien arrived in Anand in 1949, posted to a government creamery after training at Michigan State University in the United States. He was a metallurgy graduate, not a dairy specialist. But he began helping the young cooperative fix its old equipment, then persuaded Tribhuvandas Patel to replace it. The new plant cost about ₹40,000, a large bet for a union that was only a few years old. It showed early on that the farmers were willing to invest their own money in better equipment. In 1950 he became the union's general manager. Some sources say he joined in 1949, others say 1950; the difference is between his arrival in Anand and his formal appointment.",
+        "One technical problem stood in the way. Most of Kaira's milk came from buffaloes, and experts believed buffalo milk could not be turned into milk powder. That mattered because fresh milk spoils within hours, while powder can be stored and sold later. Without powder, any milk the cities did not buy that day was of little value. Kurien's classmate from Michigan, Harichand Dalaya, found a way to spray-dry buffalo milk into powder. A plant for milk powder and butter was opened by Prime Minister Jawaharlal Nehru on 31 October 1955.",
+        "The brand name Amul was adopted in 1956 and registered in 1957. In 1965 the government set up the National Dairy Development Board, or NDDB, to spread dairy cooperatives across India. In 1973 the district unions of Gujarat formed the Gujarat Cooperative Milk Marketing Federation, or GCMMF, to sell their products under one brand."
+      ]
+    },
+    {
+      "heading": "How farmers own it: the Anand pattern",
+      "paragraphs": [
+        "The structure that grew in Kaira is called the Anand pattern. It has three tiers, and the NDDB describes each one.",
+        "At the bottom is the village dairy cooperative society. Any milk producer can join by buying a share and agreeing to sell milk only to that society. Members bring milk to the village collection centre every day. Each member's milk is tested, and payment depends on its fat and SNF content. SNF means solids-not-fat, the proteins and minerals in milk. At the end of the year, part of the society's profit is returned to members as a bonus, based on how much milk each one supplied.",
+        "In the middle is the district union, which is owned by the village societies. It buys all their milk, processes it in its own dairies and sells milk and products. Most unions also provide services such as cattle feed, veterinary care and artificial insemination. At the top is the state federation, which in Gujarat is GCMMF. It is formed by the district unions and markets their products under the Amul name.",
+        "The key point is control. Farmers elect the leaders, and professional managers run daily operations while answering to those elected leaders. The NDDB says the plants, the feed factories and the marketing network are all owned by farmers. In FY25, GCMMF said it had 36 lakh farmer members in 18,600 villages, organised into 18 member unions that together collect about 300 lakh litres of milk a day, as reported by PTI."
+      ]
+    },
+    {
+      "heading": "Operation Flood: taking Anand national",
+      "paragraphs": [
+        "In July 1970, the NDDB launched Operation Flood, a programme to copy the Anand pattern across India. The goal was to link rural milk producers with city buyers, raise farm incomes and keep milk affordable in the cities.",
+        "The early money came from an unusual place. The programme was built on milk powder and butter oil donated by the European Economic Community, the forerunner of today's European Union. Instead of handing out the donated products free, India sold them and used the money to build dairies, chilling centres and cooperatives. Later, the World Bank lent money too. ThePrint reports that in the second phase, from 1981 to 1985, a World Bank loan of about ₹200 crore helped expand milksheds, the milk-producing regions linked to a dairy, from 18 to 136. By then there were about 43,000 village cooperatives. The third phase, from 1985 to 1996, added about 30,000 more.",
+        "The result was large. India passed the United States in 1998 to become the world's largest milk producer. By 2023, according to ThePrint, India was producing about 220 million tonnes of milk a year, and dairy made up nearly 5% of the economy. The programme is often called the White Revolution, and Kurien is widely known as its father."
+      ]
+    },
+    {
+      "heading": "Low margin, high volume pricing",
+      "paragraphs": [
+        "Amul's pricing logic is different from that of most companies. A private firm tries to buy cheap and sell dear, and keep the gap as profit for its owners. At Amul the owners are the suppliers. So the aim is to pay farmers as much as possible while keeping prices low enough for buyers to keep buying more.",
+        "Amul's leaders put numbers on this. In 2018, then managing director R S Sodhi told DNA that farmers received about 86% of the sale price of liquid milk, and as much as 80% for other products. In his example, out of a ₹50 litre of milk, ₹43 went to the farmer. He compared this with roughly 38% in the US and 36% in the UK, where retailers and processors each take about a third. These are the cooperative's own estimates, and the exact share varies by product and year.",
+        "How do rivals compete with this? In the same interview, Sodhi named other state cooperative brands, such as Nandini in Karnataka, Milma in Kerala and Saras in Rajasthan, as Amul's real competitors. He said that in that period private dairies had cut the milk they bought from farmers, while cooperatives had raised their buying by 18%. In his view, the hard part of dairy is not the machines, which anyone can buy. It is the brand, the cold chain that keeps milk chilled from village to shop, and the steady daily buying from lakhs of farmers. Those take decades to build. That is why, even with many private dairies in the market, GCMMF ranks 8th among the world's top 20 dairy companies by milk handled, according to the International Farm Comparison Network as reported by PTI.",
+        "Sodhi summed up the idea as value for many, meaning farmers, and value for money, meaning buyers. Profit comes mainly from branded products such as butter, cheese, ice cream and packaged milk, sold in huge volumes. Raw milk, Sodhi said, makes up about 80% of Amul's costs, which leaves little room for anything else.",
+        "Recent results show the approach at work. GCMMF reported turnover of ₹65,911 crore in FY25, up about 11%. PTI put the FY24 base at ₹59,259 crore. Mehta said growth came mainly from selling more, not charging more. Amul raised milk prices in June 2024 because of higher costs. In January 2025 it cut the price of one-litre packs by ₹1. In FY26, GCMMF's turnover rose 11.4% to ₹73,450 crore. Counting sales by member unions in their own areas, the total Amul brand turnover was reported at about ₹90,000 crore in FY25 and above ₹1 lakh crore in FY26. GCMMF also exports to about 50 countries and in 2024 began selling fresh milk in the United States, aimed mainly at Indian and Asian families there."
+      ]
+    },
+    {
+      "heading": "The Amul girl: a brand built on wit, not big budgets",
+      "paragraphs": [
+        "In 1966, Sylvester daCunha, whose Mumbai agency handled Amul's advertising, and his art director Eustace Fernandes created a chubby, big-eyed little girl in a polka-dot frock. Part of the aim was to take on Polson again, this time in butter, since Polson's logo also showed a young girl. The tagline Utterly Butterly Delicious followed.",
+        "What made the campaign unusual was its format. Instead of the same ad running for years, the Amul girl comments on current events with a pun and a joke, on hoardings, in newspapers and now on social media. It is often described as the longest continuously running ad campaign built around a single character. daCunha died in June 2023, aged 80, and the agency is now led by his son Rahul.",
+        "The ads were also cheap compared with rivals. In 2018 Sodhi said Amul spent less than 1% of its turnover on advertising, about 0.8% that year, while multinational food companies often spent 10% to 20%. For a brand that keeps prices low, a small, clever ad budget was not a luxury. It was a necessity."
+      ]
+    },
+    {
+      "heading": "Criticism, conflict and open questions",
+      "paragraphs": [
+        "Amul's story is not free of controversy. Operation Flood drew sharp critics. In a 1984 paper titled Milk Imperialism, writer Bharat Dogra argued that cheap donated European milk products hurt traditional milk producers near cities. He claimed that the share of Delhi's milk coming from nearby villages fell from about 90% to about 60%, that subsidised imports undercut local prices, that benefits went more to larger farmers than to the landless, and that equipment makers and multinational firms gained. Supporters point to the results instead. ThePrint cites a World Bank estimate that the ₹200 crore invested produced an annual rural return of about ₹24,000 crore. Both views can hold some truth, and the debate has never fully closed.",
+        "Amul's growth outside Gujarat has also caused friction. In April 2023, when Amul announced it would supply milk and curd in Bengaluru, opposition parties in Karnataka said it threatened Nandini, the state's own cooperative brand. Some leaders alleged a plan to merge Karnataka's milk federation into Amul. The state government said Nandini would simply compete, and a minister pointed out that 16 to 18 private dairy firms already operated in Karnataka without such protests. The row raised a real question: when one cooperative grows very large, does it help or crowd out other cooperatives?",
+        "Finally, many of Amul's key claims, such as the farmer share of the rupee, come from the organisation itself. Its brand turnover figure also adds up sales across many separate unions. These numbers are widely reported, but readers should treat them as what Amul says, not as independently checked facts."
+      ]
+    },
+    {
+      "heading": "Lessons on trust and scale",
+      "paragraphs": [
+        "Amul's real advantage is trust on both ends. Farmers trust that the milk test is fair, that payment will come on time and that profits come back to them. Buyers trust that the product will be consistent and that the price will not jump suddenly. That trust lets Amul run on thin margins and huge volumes, which few private rivals can match. It also explains why Amul has rarely needed big price hikes or big ad budgets: the trust was earned slowly, one milk payment at a time, over almost eight decades.",
+        "A small Indian business cannot copy a 36-lakh-member cooperative. But it can copy the habits behind it: fair and visible pricing for suppliers, steady prices for customers, a brand voice that is fun and cheap to run, and a structure where the people who create value can see their share of it. Above all, Amul shows that a low price is not the same as a cheap business. Its prices are low because its costs are tightly managed and its volumes are huge, not because it squeezes the people who supply it."
+      ]
+    }
+  ],
+  "lessons": [
+    "When suppliers trust that they are paid fairly and on time, they stay loyal and supply more.",
+    "Low margins can work if volume is high and costs are kept tightly under control.",
+    "A brand voice that comments on daily life can build fame on a very small advertising budget.",
+    "Ownership changes behaviour; people work harder for a business when they share in its gains.",
+    "Solving one technical bottleneck, like storing surplus milk, can unlock growth for a whole system.",
+    "Scale brings new conflicts, inside the organisation and with neighbours, that leaders must plan for."
+  ],
+  "tryThis": [
+    "If you buy from small suppliers, such as a café buying from local bakers, publish a simple, fair rate card and pay on a fixed date every week.",
+    "Test a small price cut on your best-selling item for a month and track whether higher volume makes up for the lower margin.",
+    "Post one short, witty comment on a local event each week on WhatsApp or Instagram in your shop's own voice, instead of paying for ads.",
+    "Share a slice of profits with key staff or suppliers, for example a yearly bonus linked to what each person contributed."
+  ],
+  "decision": {
+    "year": "1946",
+    "situation": "You are a dairy farmer leader in Kaira district. One private company holds a near-monopoly on buying your milk for Bombay and pays farmers only a small share of the city price.",
+    "choices": [
+      "Negotiate with the company for a slightly higher price and keep selling to it",
+      "Stop selling to the company and form farmer-owned village cooperatives that sell together",
+      "Look for traders in other towns and let each farmer sell wherever he can"
+    ],
+    "actual": 1,
+    "what": "Kaira's farmers stopped supplying Polson, held a strike of about 15 days and registered their own cooperative union in December 1946. That union grew into Amul, which today reports brand turnover above ₹1 lakh crore.",
+    "lesson": "Small producers gain real power when they organise and own the route to market together."
+  },
+  "sources": [
+    {
+      "title": "ThePrint: Polson to Amul, Gujarat farmers helmed White Revolution",
+      "url": "https://theprint.in/opinion/polson-to-amul-gujarat-farmers-helmed-white-revolution-first-they-took-on-a-parsi-dairy/1580846/"
+    },
+    {
+      "title": "NDDB: The Anand Pattern",
+      "url": "https://www.nddb.coop/about/genesis/pattern"
+    },
+    {
+      "title": "SOCHARA Archives: Milk Imperialism, a critique of Operation Flood (Bharat Dogra, 1984)",
+      "url": "https://archives.sochara.org/s/communityhealth/item/1673"
+    },
+    {
+      "title": "The Week (PTI): Amul brand FY25 revenue rises 12 pc to Rs 90k cr, GCMMF turnover up 11 pc",
+      "url": "https://www.theweek.in/wire-updates/business/2025/04/02/dcm69-biz-ld-amul-revenue.html"
+    },
+    {
+      "title": "NewKerala: Amul brand's turnover crosses Rs 1 lakh crore",
+      "url": "https://www.newkerala.com/news/a/amul-brands-turnover-crosses-rs-lakh-crore-11-700.htm"
+    },
+    {
+      "title": "DNA: We are focusing on branded products to maximise Amul's profits, says RS Sodhi",
+      "url": "https://www.dnaindia.com/business/interview-we-are-focusing-on-branded-products-to-maximise-amul-s-profits-rs-sodhi-2057932"
+    },
+    {
+      "title": "ThePrint: Ad guru Sylvester daCunha dies at 80, his Amul girl lives on",
+      "url": "https://theprint.in/india/ad-guru-sylvester-dacunha-dies-at-80-his-amul-girl-lives-on/1637991"
+    },
+    {
+      "title": "ThePrint: Opposition sees red over Amul's entry to Karnataka",
+      "url": "https://theprint.in/india/opposition-sees-red-over-amuls-entry-to-karnataka-calls-it-attempt-to-finish-off-states-nandini-brand/1506708"
+    }
+  ]
+}
