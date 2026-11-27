@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learn — BizIn</title>
 <link rel="stylesheet" href="style.css?v=2">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BizIn">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   /* Reader (long article) */
   .reader { line-height: 1.75; }
@@ -445,6 +453,12 @@ function showTab(tab) {
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
 renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
+</script>
+<script>
+/* Install support: lets the site work as an app and offline. Only runs on https or localhost. */
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
 </script>
 </body>
 </html>

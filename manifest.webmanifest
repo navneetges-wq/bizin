@@ -1,0 +1,22 @@
+{
+  "name": "BizIn — Learn business",
+  "short_name": "BizIn",
+  "description": "Learn business from real Indian stories.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Stories", "url": "learn.html#reading" },
+    { "name": "Decisions", "url": "learn.html#game" },
+    { "name": "News", "url": "learn.html#latest" },
+    { "name": "Jargon", "url": "jargon.html" }
+  ]
+}
