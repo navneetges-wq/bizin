@@ -2155,6 +2155,196 @@ window.ARTICLES = [
   "company": "Jet Airways"
  },
  {
+  "id": "aircel",
+  "kind": "failure",
+  "status": "Shut down",
+  "title": "Aircel: a price war, a failed merger and a 2018 insolvency",
+  "industry": "Telecom",
+  "topics": [
+   "Debt",
+   "Competition",
+   "Pricing",
+   "Funding"
+  ],
+  "summary": "Aircel was a mobile operator with about 80 million subscribers and a Malaysian owner that had put in close to $7 billion. After Reliance Jio's 2016 price war, a failed merger and a refusal by its owner to keep funding it, Aircel filed for insolvency on 28 February 2018, and lenders eventually accepted a small fraction of their dues.",
+  "keyNumbers": [
+   {
+    "label": "Debt Aircel cited when it filed (28 Feb 2018)",
+    "value": "About Rs 15,500 crore"
+   },
+   {
+    "label": "Owner Maxis's total investment, as reported",
+    "value": "Close to $7 billion"
+   },
+   {
+    "label": "Subscribers (Jan 2018, Economic Times)",
+    "value": "About 80 million"
+   },
+   {
+    "label": "Operating loss, December 2017",
+    "value": "Rs 120 crore"
+   },
+   {
+    "label": "Lenders' dues vs recovery (2019-20 reports)",
+    "value": "Rs 20,000 crore dues; plan offered about 1.5%"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Background: a crowded market and a Chennai entrepreneur",
+    "paragraphs": [
+     "In 2006, fewer than one in ten Indians owned a mobile phone. Almost a dozen companies were fighting for the rest, and call rates had fallen to some of the lowest in the world. That is the market in which Aircel grew up, as Bloomberg described it in a 2018 report.",
+     "Aircel was founded by Chinnakannan Sivasankaran, a businessman from Tamil Nadu. Economic Times says he founded it about 19 years before its 2018 bankruptcy. Wikipedia says it began operations in Tamil Nadu in 1999 and became a leading operator there. Mobile phone licences in India are issued by telecom circle, which is a geographic zone such as a state or a metro city. A company needs a licence and radio airwaves, called spectrum, for each circle. Both are expensive and both are tightly controlled by the government.",
+     "Sivasankaran did not keep the company. Economic Times reports that he sold it to the Malaysian group Maxis for about $1 billion in 2005. Bloomberg says the Maxis owner, Ananda Krishnan, spent about $800 million in 2006. The two reports differ on the year and the price, and neither source explains the gap. Maxis Communications ended up with 74 per cent of Aircel. Wikipedia says the other 26 per cent sat with Sindya Securities and Investments, a company promoted by Suneeta Reddy of Apollo Hospitals.",
+     "From then on Aircel was an Indian operator with a foreign owner whose pockets were deep, at least at first."
+    ]
+   },
+   {
+    "heading": "Early success: a fast-growing network funded by its owner",
+    "paragraphs": [
+     "Under Maxis, Aircel grew into one of the larger private mobile companies in the country. By January 2018 it still had about 80 million subscribers, according to Economic Times. Aircel was unlisted, so treat the count as a rough figure.",
+     "Growth was paid for by the owner. Bloomberg reported that Maxis Communications, in which Krishnan holds a 45 per cent stake, made about $3.4 billion in shareholder advances to Aircel. It also bought $1.2 billion of common stock and put $1.6 billion into redeemable preference shares, which are shares the company must buy back later. Business Standard put Maxis's total at close to $7 billion by January 2018. Bloomberg's own sums, adding the purchase price, also come to roughly $7 billion.",
+     "Wikipedia's summary of the 2010 auctions says Aircel bought airwaves for third-generation (3G) service in 13 circles and broadband wireless spectrum in eight circles. The summary puts the broadband bill at about Rs 3,438 crore. Wikipedia also reports that in 2012 Aircel reorganised and cut back in five circles, then began 4G service in Tamil Nadu and Jammu and Kashmir in 2014. Each new band of spectrum added to the bill."
+    ]
+   },
+   {
+    "heading": "Key decisions and trade-offs",
+    "paragraphs": [
+     "Three decisions shaped the outcome.",
+     "The first was the sale to Maxis. It gave Sivasankaran an exit and gave Aircel a rich parent. It also tied the company to one owner. When that owner stopped paying, there was no second source of cash. Economic Times said the Maxis group stopped funding Aircel. Lenders asked Maxis in January 2018 to put in at least $1 billion. Business Standard noted that Aircel was planning to shut services in six circles, which lenders expected to weaken its numbers further.",
+     "The second was the plan to merge the wireless business with Reliance Communications (RCom). Business Standard said it would have created a fourth big player in the market. Aircel said the efforts lapsed in September 2017. Bloomberg said the deal collapsed in October 2017. Agency reports carried by Business Standard blamed regulatory and legal uncertainties and interventions by various parties.",
+     "The third was the decision to file for insolvency itself. On 28 February 2018 Aircel's board filed under Section 10 of the Insolvency and Bankruptcy Code, which lets a company start its own resolution process. Aircel's statement said the 12 February 2018 RBI guidelines made that route appropriate. Economic Times described it as likely the first major Indian company to start bankruptcy proceedings on its own. Aircel stressed that this was not a proceeding for liquidation. It said the goal was to protect and preserve the value of the company."
+    ]
+   },
+   {
+    "heading": "What went wrong, step by step",
+    "paragraphs": [
+     "Step one: a price war. Reliance Jio entered in 2016 with free voice calls and cut-price data. Business Standard wrote that Jio's free voice and cut-price data plans forced smaller operators to exit the crowded market, while bigger players such as Idea and Vodafone merged. Economic Times said Aircel could not service debt as revenue and cash flow fell after prices were slashed.",
+     "Step two: a legal cloud over the airwaves. Bloomberg reports that in January 2017 the Supreme Court barred Aircel from selling or leasing its spectrum, as part of a broader graft case. Economic Times reported that the merger with RCom was scuppered by delays in approvals and by that Supreme Court order, which was connected to a separate 2G case. Business Standard wrote in January 2018 that the two companies could not get the Department of Telecommunications to agree because of the pending case.",
+     "Step three: money ran short. By December 2017 Aircel's operating loss was Rs 120 crore, said Economic Times. Business Standard reported that lenders were facing about Rs 17,000 crore of non-performing assets, meaning loans that are not being repaid, and that Aircel had defaulted on interest on its borrowings, which it blamed on weak cash after Jio's free services began. The lenders called a meeting for 19 January 2018 to decide the company's future. They also looked at a merger with the tower company GTL Infrastructure, but minority shareholders there did not favour it.",
+     "Step four: customers felt it. Economic Times reported that one tower company had switched off some of Aircel's base stations and two telcos had stopped connecting calls with it over unpaid dues. Aircel was trying to work out pacts with other operators to keep its network running and to help users who wanted to port out, which means moving to another operator while keeping the same number.",
+     "Step five: the filing. Aircel said it entered a Strategic Debt Restructuring (SDR) in January 2018, a scheme in which lenders convert loans to shares. It said no agreement was reached with lenders and shareholders. Economic Times says that Aircel moved to the tribunal after the RBI's decision to scrap debt revamp schemes in favour of the Insolvency and Bankruptcy Code. Aircel then filed on 28 February for itself and two units, Aircel Cellular and Dishnet Wireless. The Wire reported later that all its directors resigned just before the filing.",
+     "Step six: the resolution. In May 2019, The Wire, quoting Business Standard, reported that lenders had agreed to take a loss of about 99 per cent. The plan was approved by 73.88 per cent of lenders by voting share, with Canara Bank and China Development Bank voting against. The National Company Law Tribunal approved a plan from the asset reconstruction company UV ARC in June 2020. Economic Times counted Aircel as the fourth company hurt after Jio's entry. Telenor was handing its business to Airtel, Tata Teleservices was doing the same with its wireless arm, and RCom had shut its wireless services."
+    ]
+   },
+   {
+    "heading": "The numbers",
+    "paragraphs": [
+     "Debt first. Aircel's own filing figure was about Rs 15,500 crore, which Business Standard converted to $2.38 billion. A January 2018 Business Standard story cited about Rs 17,000 crore in non-performing assets, a larger number, with no breakdown given. By 2019 and 2020 Business Standard and The Wire spoke of Rs 20,000 crore of bank dues. So the debt depends on the date and what is counted.",
+     "Owner money. Maxis put close to $7 billion into Aircel over 12 years, according to Business Standard and Bloomberg. Bloomberg said, citing unnamed people, that the holding company stands to lose all of it.",
+     "Customers and staff. The company had about 80 million subscribers in January 2018 and about 5,000 employees, according to Economic Times. By May 2019, Business Standard said that it had under 2,000 towers, about 15,000 km of fibre, around 85 MHz of spectrum and roughly 200 employees. Its wireless services had already shut.",
+     "Recovery. In the 2019 vote, lenders accepted an upfront offer of Rs 150 crore against Rs 20,000 crore of dues. Business Standard's 2020 report on the tribunal's approval said the plan offered just 1.5 per cent of those dues. Simple arithmetic puts that near Rs 300 crore, so the two reports describe the offer differently, and The sources do not explain the difference.",
+     "Other claims. The Department of Telecommunications had filed claims of about Rs 10,000 crore, of which the resolution professional was said to have approved Rs 2,000 crore. GTL Infrastructure had made a claim of Rs 13,000 crore over termination of its contract, according to a source in the Wire's report. Aircel told the tribunal its spectrum was worth Rs 1,100 to 2,000 crore, and that spectrum was valid until 2026."
+    ]
+   },
+   {
+    "heading": "Warning signs that were visible at the time",
+    "paragraphs": [
+     "A debt load far above what the business could carry was one sign. The company's own filing described its debt as unsustainable. Unpaid dues were another: interconnect partners and a tower firm acted, in public view.",
+     "Reliance on a single parent was a third. Business Standard noted that Maxis had already put in close to $7 billion with little to show for it. When a lender asks for more than a billion dollars, the parent has to decide whether to keep going.",
+     "A fourth was a strategy that depended on approvals that were not in your hands. The merger needed government clearance, and it was exposed to a separate court case about the spectrum.",
+     "The last was a rule change that took away the room to negotiate. The RBI's February 2018 guidelines ended debt revamp schemes in favour of the Insolvency Code. Business Standard reported lenders had already said they would go to the tribunal if no money came by March."
+    ]
+   },
+   {
+    "heading": "What critics, investors and the company said",
+    "paragraphs": [
+     "Aircel's public position was that it faced troubled times in a highly financially stressed industry. It listed intense competition after a new player's disruptive entry, legal and regulatory challenges, unsustainable debt and rising losses. It said these had hurt its business and its reputation.",
+     "Sanjay Kapoor, a former chief executive of Bharti Airtel India, was quoted by Economic Times. He said consolidation would not give smaller players reasonable exits. In his view, all stakeholders lose, including customers, bankers and vendors.",
+     "A fund manager, Sampath Reddy of Bajaj Allianz Life Insurance, told Bloomberg that the episode would carry lessons. A Maxis spokesperson declined to comment. In January 2018 Business Standard, citing banking sources, said lenders would have no choice but to send Aircel to the tribunal if no new money came in by March. In effect, lenders were making fresh owner money the price of staying out of the tribunal.",
+     "Business Standard's 2020 report added the view of analysts that Aircel could not service its debt because revenue and cash flows fell after Jio arrived and set off a price war. It also noted that AT&T had held talks in 2008 to buy Maxis's stake, but the valuation was a stumbling block."
+    ]
+   },
+   {
+    "heading": "What is still disputed",
+    "paragraphs": [
+     "Why did Aircel fail? The company and many analysts point to Jio and debt. Bloomberg's report says Maxis had put money into Aircel for 12 years and stood to lose it all. That raises the question of whether the problem started with Jio or was already there. Both can be partly true, and the sources do not weigh them.",
+     "The sale to Maxis is also contested. In June 2011, The Hindu reported that Sivasankaran told the CBI that the then Telecom Minister Dayanidhi Maran forced him to sell his stake to Maxis. He alleged his licence applications were rejected in 2006. The CBI was looking at financial links between Maxis, through Astro, and Sun TV. Maran has said he did not arm-twist Aircel, and Maxis has denied coercion, according to headlines on the same page. These are allegations. The sources used here do not give a court's final finding on them.",
+     "Who bears the loss is disputed. The Wire said some operational creditors planned to challenge the creditors' decision in local and US courts, and that Maxis had given indemnities to local operational creditors. GTL Infrastructure moved the tribunal as an operational creditor. The Wire also reported that two lenders voted against the plan.",
+     "Whether the merger with RCom would have worked cannot be known. Aircel and Bloomberg give different months for its collapse, and different reasons: legal uncertainty and interventions, delays in approvals, or a Supreme Court order."
+    ]
+   },
+   {
+    "heading": "Practical lessons for a small Indian business",
+    "paragraphs": [
+     "You do not need a telecom licence to meet these problems. A shop, a transport business or a small factory can follow the same path.",
+     "Do not rely on one source of cash. If a single investor, lender or customer pays for your growth, plan for the day they stop.",
+     "Match debt to your lowest, not your best, quarter. Aircel's own filing called its debt unsustainable, at Rs 15,500 crore. A small business can ask a simple question: can I pay this loan if my sales fall by a third?",
+     "Watch the early warnings, such as late payments to suppliers and shut-off notices. They usually arrive months before the formal crisis.",
+     "Know the legal rules that sit on top of your plan. A deal that needs outside approval can be delayed or blocked by things you do not control, so keep a plan B."
+    ]
+   }
+  ],
+  "warningSigns": [
+   "Your growth depends on one investor or lender who can stop funding at any time.",
+   "A new competitor cuts prices and you can only match them by losing money.",
+   "Suppliers and partners start cutting you off over unpaid dues.",
+   "Your rescue plan needs approvals or court outcomes that you do not control.",
+   "Debt is far above the level your own business can carry, and you are only paying interest."
+  ],
+  "lessons": [
+   "A rich owner is not a business model. Plan for the day the money stops.",
+   "Debt should fit your worst quarter, not your best. If a price cut by a rival leaves you short of cash, the debt was too large.",
+   "In a price war, scale and a low cost base matter more than product features. Smaller players struggle first.",
+   "A rescue deal that needs outside clearance is only a hope until it is signed. Keep a second plan ready.",
+   "Late payments to suppliers are a public signal. Once partners cut services, customers notice quickly and leave.",
+   "When creditors recover very little, everyone loses: lenders, vendors, staff and customers. Act earlier, while there is still value to protect."
+  ],
+  "tryThis": [
+   "Work out how many months you could pay all loan instalments if your sales fell by 30 per cent. If the answer is under six, reduce debt or build a cash reserve.",
+   "Write down your top three sources of money. If one of them disappeared next month, which bills would you miss first?",
+   "Keep a simple list of all payments overdue to suppliers, and clear the oldest first. Late supplier payments are an early alarm.",
+   "If your plan depends on a licence, approval or deal, write a second plan that works without it."
+  ],
+  "decision": {
+   "year": "2018",
+   "situation": "Your lenders have told your Malaysian owner to put in at least $1 billion or face the insolvency tribunal. The owner will not commit more. The RBI has just ended its older debt-restructuring schemes.",
+   "choices": [
+    "Keep negotiating with lenders for a restructuring, hoping the owner changes its mind.",
+    "File for insolvency yourselves under the Insolvency and Bankruptcy Code.",
+    "Sell the wireless business quickly to a larger rival at a low price."
+   ],
+   "actual": 1,
+   "what": "Aircel's board filed under Section 10 of the Insolvency and Bankruptcy Code on 28 February 2018. Lenders later accepted a plan that recovered only a small fraction of Rs 20,000 crore in dues.",
+   "lesson": "When the money is gone and the rules leave little room, a clear and early decision protects more value than waiting."
+  },
+  "sources": [
+   {
+    "title": "Economic Times: Aircel, country's last small mobile phone operator, files for bankruptcy",
+    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/aircel-countrys-last-small-mobile-phone-firm-file-for-bankruptcy-today/articleshow/63110441.cms"
+   },
+   {
+    "title": "Business Standard: Aircel files for bankruptcy, cites Jio's disruptive entry as a reason",
+    "url": "https://business-standard.com/article/companies/aircel-files-for-bankruptcy-cites-jio-s-disruptive-entry-as-a-reason-118022800709_1.html"
+   },
+   {
+    "title": "Business Standard: Invest at least $1 billion into Aircel or go to NCLT, lenders warn Maxis",
+    "url": "https://business-standard.com/article/companies/invest-at-least-1-billion-into-aircel-or-go-to-nclt-lenders-warn-maxis-118011600003_1.html"
+   },
+   {
+    "title": "Bloomberg via Dawn: Tycoon's dream of India riches turns into a $7bn nightmare",
+    "url": "https://dawn.com/news/1393151/tycoons-dream-of-india-riches-turns-into-a-7bn-nightmare"
+   },
+   {
+    "title": "The Wire (from Business Standard): Aircel lenders agree to take 99% haircut on dues worth Rs 20,000 crore",
+    "url": "https://m.thewire.in/article/business/aircel-lenders-agree-to-take-99-haircut-on-dues-worth-rs-20000-crore/amp"
+   },
+   {
+    "title": "Business Standard: NCLT approves a resolution plan for Aircel; UVARCL likely to get assets",
+    "url": "https://business-standard.com/article/companies/nclt-nod-to-resolution-plan-for-aircel-given-by-asset-reconstruction-firm-120060901630_1.html"
+   },
+   {
+    "title": "The Hindu: Forced to sell stake to Maxis: ex-Aircel owner (June 2011)",
+    "url": "https://www.thehindu.com/news/national/forced-to-sell-stake-to-maxis-exaircel-owner/article2082593.ece"
+   },
+   {
+    "title": "Wikipedia: Aircel",
+    "url": "https://en.wikipedia.org/wiki/Aircel"
+   }
+  ],
+  "company": "Aircel"
+ },
+ {
   "id": "bisleri",
   "kind": "case",
   "brief": true,
@@ -6420,6 +6610,198 @@ window.ARTICLES = [
    }
   ],
   "company": "Royal Enfield"
+ },
+ {
+  "id": "sahara",
+  "kind": "failure",
+  "status": "Crisis",
+  "title": "Sahara's Rs 24,000 crore bond case: SEBI, the courts and refunds",
+  "industry": "Finance and real estate",
+  "topics": [
+   "Funding",
+   "Crisis",
+   "Customers",
+   "Strategy"
+  ],
+  "summary": "Two Sahara real estate companies raised about Rs 24,000 crore from millions of investors through debentures, and in 2012 the Supreme Court upheld SEBI's order to refund it. By March 2023 SEBI had refunded about Rs 138 crore directly and held about Rs 25,000 crore in accounts, while Sahara says it had already repaid most investors.",
+  "keyNumbers": [
+   {
+    "label": "Raised through OFCDs (per Supreme Court order, 2012)",
+    "value": "Rs 24,029 crore from 29.6 million investors"
+   },
+   {
+    "label": "Refunded directly by SEBI (to March 2023)",
+    "value": "Rs 138.07 crore"
+   },
+   {
+    "label": "Held in SEBI-linked refund accounts (March 2023)",
+    "value": "About Rs 25,163 crore"
+   },
+   {
+    "label": "Still due, as told to court by SEBI (Oct 2025)",
+    "value": "About Rs 9,000 crore"
+   },
+   {
+    "label": "Interim bail condition set by the court (March 2014)",
+    "value": "Rs 10,000 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Background: a finance business that ran on small savers",
+    "paragraphs": [
+     "Sahara India Pariwar is a group based in Lucknow. By 2012 it had interests in real estate, media, hotels, financial services and cricket. Its founder, Subrata Roy, gave himself the title of managing worker. In a statement that year, the group said it had operated for 33 years and had repaid Rs 1,40,000 crore to 12 crore investors in that time, without a single complaint of non-payment. That is the group's own claim. The sources used for this article do not verify it.",
+     "The engine of the business was a finance company called Sahara India Financial Corporation (SIFCL). The Reserve Bank of India (RBI) classed it as a residuary non-banking company, or RNBC. In plain terms, that means a finance company that may take deposits from the public but is not a bank. Business Standard reported that in 2008 SIFCL had 39.4 million deposit accounts, about double the number of demat accounts in the country, serviced by an army of 685,000 agents.",
+     "Its flagship scheme, Sahara Minor, took small daily deposits and paid 3.5 per cent a year on terms of 12 to 21 months. According to a company filing reported by Business Standard, SIFCL had received Rs 59,076 crore in deposits up to June 2008 and had repaid maturities worth Rs 41,563 crore. That left it owing depositors Rs 17,513 crore.",
+     "After the 2012 judgment, the group said ninety per cent of its depositors were small, unbanked savers, and that its workers, about a million of them, collected the money. The account numbers show how wide that reach was."
+    ]
+   },
+   {
+    "heading": "Early success: scale, trophies and a stock market plan",
+    "paragraphs": [
+     "Business Standard's 2012 profile of Roy described a tycoon who owned two famous hotels, Grosvenor House in London and the Plaza in New York. His group owned the Pune Warriors team in the Indian Premier League, sponsored the Indian cricket team and had invested in a Formula One team, Force India.",
+     "In 2014 the group claimed a net worth of over Rs 68,000 crore and assets worth over Rs 1.5 lakh crore. These were Sahara's own figures, as relayed by the Press Trust of India. Roy said the group's move into packaged food retail, the Sahara Q Shops, was driven by what he called stifling rules in financial services.",
+     "A big part of the group's wealth was held in land. Company filings showed that two Sahara firms had put Rs 6,687 crore into shares and debentures of Aamby Valley, a luxury township off the Mumbai-Pune highway. A news website, quoting a Sahara affidavit, reported that the group held 90 to 95 per cent stakes in 64 real estate projects on 4,378 acres, valued by the group at Rs 21,361 crore. Business Standard attributed the first figure to company filings and the second to a news report.",
+     "In September 2009 another group company, Sahara Prime City, filed a draft prospectus with the market regulator, the Securities and Exchange Board of India (SEBI), for an initial public offer of shares. It was meant to be a step up. It turned out to be the document that drew SEBI's attention to something else."
+    ]
+   },
+   {
+    "heading": "Key decisions: one door closes, another opens",
+    "paragraphs": [
+     "Two decisions, taken within months of each other, matter most.",
+     "The first was about the OFCDs. On 3 March 2008, Sahara India Real Estate Corporation (SIREC) passed a special resolution to raise money through unsecured optionally fully convertible debentures. An OFCD is a bond that the holder may later choose to convert into shares. The company described the issue as a private placement to friends, associates, group companies, workers and others connected with the group, with no advertising. It filed a red herring prospectus, a pre-issue offer document, with the Registrar of Companies in Kanpur on 13 March 2008. It said the money would go into real estate and infrastructure and that it did not plan to list the OFCDs on any exchange. A second company, Sahara Housing Investment Corporation (SHIC), filed a similar document in Mumbai in October 2009.",
+     "The second was the RBI's order. On 4 June 2008, the RBI barred SIFCL from taking any deposits, fresh or renewed. It said the company had continuously breached its rules. The listed breaches included how deposits were invested, the minimum rate of interest, asset-liability management, know-your-customer checks on deposits and agents, and timely repayment on maturity. SIFCL was told to repay deposits as they fell due. Under the glide path, its total liability to depositors was to fall to Rs 15,000 crore by June 2009, Rs 12,600 crore by June 2010 and Rs 9,000 crore by June 2011.",
+     "Collection on the OFCDs began on 25 April 2008, about six weeks before the RBI order. The sources do not say whether the two decisions were linked, and nothing here suggests they were. The timing is simply part of the record.",
+     "The legal question was simple to state. Sahara said the OFCDs were a private placement to a defined group, so the regulator for unlisted companies was the Ministry of Corporate Affairs, not SEBI. SEBI said that an offer to 50 or more people is a public issue, and public issues fall under its watch. On its reading, investors numbering in the crores meant the issue was public, whatever it was called."
+    ]
+   },
+   {
+    "heading": "What went wrong, step by step",
+    "paragraphs": [
+     "SEBI received two complaints, on 25 December 2009 and 4 January 2010. The second came from a person named Roshan Lal, who wrote a short note in Hindi to the National Housing Bank. It was forwarded to SEBI. SEBI asked questions through Sahara Prime City's merchant bank, Enam Securities. Sahara answered that the OFCDs complied with all rules, and argued that SEBI's powers under section 55A of the Companies Act covered only listed companies or those planning to list.",
+     "In May 2010 Sahara told SEBI that its officials were on summer holiday with their children. Justice J S Khehar later wrote in the Supreme Court judgment that one wondered whether the companies were 'running a kindergarten'. In November 2010, SEBI ordered both companies to stop raising money. The Lucknow bench of the Allahabad High Court stayed that order on 13 December 2010. SEBI went to the Supreme Court, which on 4 January 2011 upheld its right to seek the information.",
+     "In April 2011, SEBI received a password-protected CD that was supposed to list about 6.6 million investors. SEBI said Sahara would not give the password. The High Court then lifted its stay, and over the next two months SEBI ordered both companies to refund the money. The government's own position shifted in between. In early 2011 an Additional Solicitor General said unlisted companies like these should be regulated by the corporate affairs ministry. After a ministerial reshuffle in July 2011, the ministry said SEBI had full jurisdiction over public issues.",
+     "On 31 August 2012 the Supreme Court ordered the two companies to return Rs 24,029 crore to 29.6 million investors, with 15 per cent annual interest. The money was to be deposited with SEBI within 90 days, and SEBI was to find the investors and pay them. Sahara had placed an investor list before the court. The judgment picked out one entry, for an investor named Kalawati, which lacked basic details such as a husband's or father's name and named an agent with an uncommon name. The court wrote that this single entry seemed totally unrealistic and might be fictitious.",
+     "Compliance became its own saga. Sahara sent 127 trucks carrying 31,669 cartons, with over three crore application forms and two crore redemption vouchers, to SEBI's office in Mumbai, which created a traffic jam. In February 2013 SEBI attached properties of the two companies, including development rights in Aamby Valley land. Roy was arrested on 28 February 2014 and was in Tihar jail from 4 March, in a contempt case over the unpaid deposit.",
+     "On 26 March 2014 the Supreme Court set conditions for interim bail: Rs 10,000 crore, with Rs 5,000 crore in cash and Rs 5,000 crore as a bank guarantee from a public-sector bank in favour of SEBI. Sahara had proposed paying Rs 2,500 crore within three working days, three instalments of Rs 3,500 crore, and the remaining Rs 7,000 crore by 31 March 2015. The court noted that this was not in line with its earlier orders, and SEBI's counsel called the proposal unworkable."
+    ]
+   },
+   {
+    "heading": "The numbers",
+    "paragraphs": [
+     "Start with what the Supreme Court dealt with. SIREC collected over Rs 19,400 crore from 22.1 million investors between 25 April 2008 and 13 April 2011. After redemptions, Rs 17,656 crore was left on 31 August 2011. SHIC raised Rs 6,373 crore from 7.5 million investors. Add the two and you get Rs 24,029 crore, the figure in the order. Other reports say over Rs 24,000 crore, and a March 2014 Business Standard report on the contempt case refers to Rs 20,000 crore. Figures differ between reports, so check which one is meant.",
+     "Now the money in SEBI's hands. By 31 March 2023, SEBI said it had recovered Rs 15,646.68 crore through Supreme Court orders and attachments. With interest, the total sitting in nationalised banks was about Rs 25,163 crore. The same pot stood at Rs 21,770.70 crore in March 2020, Rs 23,191 crore in 2021 and Rs 24,076 crore in 2022. The balance includes accrued interest.",
+     "Now the money going out. SEBI had received 19,650 applications covering 53,687 accounts. It made refunds on 17,526 applications covering 48,326 accounts, totalling Rs 138.07 crore, of which Rs 67.98 crore was interest. PTI's report of SEBI's annual report said the remaining applications were closed because their records could not be traced in the data supplied by the two Sahara firms. Over the 2022-23 financial year, the refunds total rose by only about Rs 7 lakh, while the balance rose by Rs 1,087 crore.",
+     "A different pool of money was involved too. The Supreme Court later allowed Rs 5,000 crore to be moved from the SEBI-Sahara account to the Central Registrar of Cooperative Societies to pay depositors of four Sahara cooperative societies. According to LiveLaw's report of the Centre's application in September 2025, claims filed so far were worth roughly Rs 1.13 lakh crore. Rs 5,053.01 crore had been paid to 26,25,090 verified depositors. A further 13,34,994 claims, worth about Rs 27,850 crore, were under scrutiny. The court allowed another Rs 5,000 crore to move and extended the disbursal deadline to 31 December 2026."
+    ]
+   },
+   {
+    "heading": "Warning signs that were visible at the time",
+    "paragraphs": [
+     "Several signals appeared well before the 2012 judgment, and each is a lesson in its own right. The RBI had already restricted the group's deposit arm in 2008, citing breaches of its rules. A business that depends on one licence has little room when that licence is cut.",
+     "The group's legal label did not match its size. It called the OFCD issue a private placement to people connected with the group. Yet by April 2011 it had collected money from 22.1 million investors in one company alone. When your own numbers outgrow your description of your business, someone will eventually ask why.",
+     "Different government voices gave different answers on who was the regulator. Betting on the friendlier reading is risky, because the reading can change, as it did in July 2011.",
+     "Record-keeping was the most practical red flag. SEBI said the CD of about 6.6 million investors was password-protected and the password was withheld, and the Supreme Court later called one sample entry unrealistic. Both pointed in the same direction. If you cannot quickly show a third party who you owe, how much and since when, you cannot easily prove that you have paid.",
+     "Finally, the tone of the replies. Telling SEBI that staff were away on summer holiday may have felt like a way to buy time. A Supreme Court judge later answered it with a sharp remark."
+    ]
+   },
+   {
+    "heading": "What the regulator, the courts and the group said",
+    "paragraphs": [
+     "SEBI's finding was that the funds were raised through OFCDs after prospectuses were filed with the Registrar of Companies, though the rules required SEBI's permission for an issue to 50 or more investors. In these cases the investors ran into crores.",
+     "The Supreme Court upheld SEBI's refund direction in its judgment of 31 August 2012, with interest at 15 per cent a year. In a later contempt case over non-compliance, Roy and two directors were held in judicial custody.",
+     "On the day of the 2012 judgment, Sahara said it was an honest custodian of investors' money and that there would not be even one day's delay in any payment commitment. It said investors were mostly small and unbanked, and that its workers collected the money. Lawyers for the group argued there were no investor complaints. Fali Nariman, for SIREC, said SEBI protected investment bankers rather than small investors. Roy said that if he started Sahara today, he would probably reach a business of only a crore or two, given the regulation.",
+     "Sahara's lawyers also pointed out that the complainant, Roshan Lal, could not be traced. Enam's reply to his Indore address came back undelivered, and the Business Standard reporter could not find him either."
+    ]
+   },
+   {
+    "heading": "What is still disputed",
+    "paragraphs": [
+     "How much did Sahara already repay? The group has maintained that it refunded more than 95 per cent of investors directly. SEBI's data show that few investors have come to it for money, and PTI's report noted the absence of claims from most bondholders. Sahara reads that as proof that most were already paid. The sources I used do not settle which reading is right.",
+     "How much is still owed? In October 2025, SEBI's counsel told the Supreme Court that about Rs 9,000 crore remained due in the SEBI-Sahara account. Sahara said it had deposited a substantial portion of the original Rs 24,000 crore, but the report did not give a figure. The reports do not show the court fixing either number as final.",
+     "What happens to the properties? In 2025 a Sahara company, Sahara India Commercial Corporation, asked the Supreme Court to approve the sale of 88 properties, including Aamby Valley and Sahara Shahar in Lucknow, to Adani Properties under a term sheet. Its counsel estimated proceeds of over Rs 12,000 crore. SEBI said it would not object if prices were at least 90 per cent of market value. Another lawyer said some properties were disputed or tied up in agreements with other parties, and the court appointed an amicus curiae to sort the properties into categories.",
+     "Who are the real investors? SEBI has said it could not find many of the people on the lists. Sahara's side has said they exist. The cooperative societies' depositors are a separate group, with claims worth lakhs of crores of rupees. The group also told the court that its ability to manage and sell properties had weakened after the founder's death."
+    ]
+   },
+   {
+    "heading": "Practical lessons for a small Indian business",
+    "paragraphs": [
+     "You do not need to run a conglomerate to learn from this. Three habits would have changed the story, whatever your view of either side.",
+     "First, know which regulator applies to you and write down why. If a rule changes once you pass a number of customers, count your customers every quarter.",
+     "Second, keep clean records. Every customer, every payment, every receipt, in a form a stranger can check. A customer list you cannot produce quickly will be treated as a customer list that does not exist.",
+     "Third, answer regulators fast, in writing, with facts. A clear position with documents attached helps you. Vague assurances and delays do not.",
+     "Last, avoid building a business on money that you cannot quickly repay. Deposits, advance bookings and customer prepayments feel like income. They are loans from your customers, and your obligation to return them does not shrink because you spent the money on something that cannot be sold quickly."
+    ]
+   }
+  ],
+  "warningSigns": [
+   "A regulator has already restricted one part of your business, and you are growing another part fast.",
+   "Your legal label (small private group) no longer matches your real scale (millions of customers).",
+   "Two government bodies give different answers on who regulates you, and you choose the lighter reading.",
+   "You cannot produce a complete, checkable list of whom you owe and how much, within days.",
+   "Replies to authorities are slow, procedural or defensive rather than factual."
+  ],
+  "lessons": [
+   "Customer money is a liability, not income. Treat prepayments, deposits and advances as debts you must be able to repay.",
+   "If your size crosses a legal threshold, assume the rules for that size apply to you. Do not rely on a label.",
+   "Do not depend on one licence or one product. When a regulator closes a door, you need a second business that is already healthy.",
+   "Keep records a stranger can verify. In a dispute, a claim that you already paid is only as strong as your paperwork.",
+   "Answer regulators quickly, in writing and with facts. Delay and technical arguments can cost goodwill, even when the legal questions are open.",
+   "Never confuse a large balance sheet with spare cash. Land and stakes can be worth a lot on paper and still be slow to sell."
+  ],
+  "tryThis": [
+   "List every legal threshold that applies to your business (number of customers, turnover, deposits taken) and note how close you are to each one.",
+   "Pick ten customers at random and check that you can show who they are, what they paid and what you still owe within one hour.",
+   "Write down which authority regulates each activity you run, and keep the exact rule or letter that says so.",
+   "If you take advance payments, keep that cash in a separate account and review monthly that it covers what you owe customers."
+  ],
+  "decision": {
+   "year": "2012",
+   "situation": "The Supreme Court has just ordered your two companies to return about Rs 24,000 crore, with 15 per cent interest, through SEBI within 90 days. Your group says it has already repaid most investors directly.",
+   "choices": [
+    "Deposit the full amount with SEBI within 90 days and seek credit later for what was already paid.",
+    "Send SEBI the repayment records and investor documents, argue that most investors have been paid, and deposit only part of the money.",
+    "Sell group properties quickly to raise the cash and wind down the business."
+   ],
+   "actual": 1,
+   "what": "The group said it had already repaid most investors and sent SEBI truckloads of forms. In 2014 Roy and two directors were held in custody in a contempt case over the unpaid deposit, and the court set bail conditions of Rs 10,000 crore.",
+   "lesson": "When a court asks for money, records you cannot get a third party to check carry little weight against cash that is already in the account."
+  },
+  "sources": [
+   {
+    "title": "Business Standard: Sebi Vs. Sahara (Sep 2012, updated 2013)",
+    "url": "https://www.business-standard.com/article/companies/sebi-vs-sahara-112090800001_1.html"
+   },
+   {
+    "title": "Business Standard/PTI: Sebi-Sahara case: A saga of big numbers and innocuous names",
+    "url": "https://www.business-standard.com/article/pti-stories/sebi-sahara-case-a-saga-of-big-numbers-and-innocuous-names-114022800481_1.html"
+   },
+   {
+    "title": "Business Standard: Bring Rs 10,000 cr to get interim bail: SC to Roy",
+    "url": "https://www.business-standard.com/article/companies/supreme-court-grants-conditional-bail-to-subrata-roy-114032600494_1.html"
+   },
+   {
+    "title": "Business Standard: Sahara to wind up parabanking by Dec, repay Rs 9k cr",
+    "url": "https://www.business-standard.com/article/finance/sahara-to-wind-up-parabanking-by-dec-repay-rs-9k-cr-111083100098_1.html"
+   },
+   {
+    "title": "Reserve Bank of India: Sahara India Financial Corporation Ltd prohibited from accepting deposits (4 June 2008)",
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=18393"
+   },
+   {
+    "title": "Business Standard/PTI: Sebi's refund to Sahara investors reach Rs 138.07 cr in 11 yrs",
+    "url": "https://www.business-standard.com/markets/news/sebi-s-refund-to-sahara-investors-reach-to-rs-138-07-cr-in-11-yrs-123080700537_1.html"
+   },
+   {
+    "title": "LiveLaw: Supreme Court allows fresh disbursal of Rs 5,000 crores from SEBI-Sahara refund account",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-allows-fresh-disbursal-of-rs5000-crores-from-sebi-sahara-refund-account-for-payment-to-depositors-extends-time-for-payment-303702"
+   },
+   {
+    "title": "LiveLaw: Supreme Court seeks Union, SEBI responses on Sahara company's plea to sell assets to Adani Properties",
+    "url": "https://www.livelaw.in/amp/top-stories/supreme-court-seeks-union-sebi-responses-on-sahara-companys-plea-to-sell-assets-to-adani-properties-ltd-306888"
+   }
+  ],
+  "company": "Sahara's Rs 24,000 crore bond case"
  },
  {
   "id": "satyam",

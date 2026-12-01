@@ -1,0 +1,189 @@
+{
+ "id": "aircel",
+ "kind": "failure",
+ "status": "Shut down",
+ "title": "Aircel: a price war, a failed merger and a 2018 insolvency",
+ "industry": "Telecom",
+ "topics": [
+  "Debt",
+  "Competition",
+  "Pricing",
+  "Funding"
+ ],
+ "summary": "Aircel was a mobile operator with about 80 million subscribers and a Malaysian owner that had put in close to $7 billion. After Reliance Jio's 2016 price war, a failed merger and a refusal by its owner to keep funding it, Aircel filed for insolvency on 28 February 2018, and lenders eventually accepted a small fraction of their dues.",
+ "keyNumbers": [
+  {
+   "label": "Debt Aircel cited when it filed (28 Feb 2018)",
+   "value": "About Rs 15,500 crore"
+  },
+  {
+   "label": "Owner Maxis's total investment, as reported",
+   "value": "Close to $7 billion"
+  },
+  {
+   "label": "Subscribers (Jan 2018, Economic Times)",
+   "value": "About 80 million"
+  },
+  {
+   "label": "Operating loss, December 2017",
+   "value": "Rs 120 crore"
+  },
+  {
+   "label": "Lenders' dues vs recovery (2019-20 reports)",
+   "value": "Rs 20,000 crore dues; plan offered about 1.5%"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Background: a crowded market and a Chennai entrepreneur",
+   "paragraphs": [
+    "In 2006, fewer than one in ten Indians owned a mobile phone. Almost a dozen companies were fighting for the rest, and call rates had fallen to some of the lowest in the world. That is the market in which Aircel grew up, as Bloomberg described it in a 2018 report.",
+    "Aircel was founded by Chinnakannan Sivasankaran, a businessman from Tamil Nadu. Economic Times says he founded it about 19 years before its 2018 bankruptcy. Wikipedia says it began operations in Tamil Nadu in 1999 and became a leading operator there. Mobile phone licences in India are issued by telecom circle, which is a geographic zone such as a state or a metro city. A company needs a licence and radio airwaves, called spectrum, for each circle. Both are expensive and both are tightly controlled by the government.",
+    "Sivasankaran did not keep the company. Economic Times reports that he sold it to the Malaysian group Maxis for about $1 billion in 2005. Bloomberg says the Maxis owner, Ananda Krishnan, spent about $800 million in 2006. The two reports differ on the year and the price, and neither source explains the gap. Maxis Communications ended up with 74 per cent of Aircel. Wikipedia says the other 26 per cent sat with Sindya Securities and Investments, a company promoted by Suneeta Reddy of Apollo Hospitals.",
+    "From then on Aircel was an Indian operator with a foreign owner whose pockets were deep, at least at first."
+   ]
+  },
+  {
+   "heading": "Early success: a fast-growing network funded by its owner",
+   "paragraphs": [
+    "Under Maxis, Aircel grew into one of the larger private mobile companies in the country. By January 2018 it still had about 80 million subscribers, according to Economic Times. Aircel was unlisted, so treat the count as a rough figure.",
+    "Growth was paid for by the owner. Bloomberg reported that Maxis Communications, in which Krishnan holds a 45 per cent stake, made about $3.4 billion in shareholder advances to Aircel. It also bought $1.2 billion of common stock and put $1.6 billion into redeemable preference shares, which are shares the company must buy back later. Business Standard put Maxis's total at close to $7 billion by January 2018. Bloomberg's own sums, adding the purchase price, also come to roughly $7 billion.",
+    "Wikipedia's summary of the 2010 auctions says Aircel bought airwaves for third-generation (3G) service in 13 circles and broadband wireless spectrum in eight circles. The summary puts the broadband bill at about Rs 3,438 crore. Wikipedia also reports that in 2012 Aircel reorganised and cut back in five circles, then began 4G service in Tamil Nadu and Jammu and Kashmir in 2014. Each new band of spectrum added to the bill."
+   ]
+  },
+  {
+   "heading": "Key decisions and trade-offs",
+   "paragraphs": [
+    "Three decisions shaped the outcome.",
+    "The first was the sale to Maxis. It gave Sivasankaran an exit and gave Aircel a rich parent. It also tied the company to one owner. When that owner stopped paying, there was no second source of cash. Economic Times said the Maxis group stopped funding Aircel. Lenders asked Maxis in January 2018 to put in at least $1 billion. Business Standard noted that Aircel was planning to shut services in six circles, which lenders expected to weaken its numbers further.",
+    "The second was the plan to merge the wireless business with Reliance Communications (RCom). Business Standard said it would have created a fourth big player in the market. Aircel said the efforts lapsed in September 2017. Bloomberg said the deal collapsed in October 2017. Agency reports carried by Business Standard blamed regulatory and legal uncertainties and interventions by various parties.",
+    "The third was the decision to file for insolvency itself. On 28 February 2018 Aircel's board filed under Section 10 of the Insolvency and Bankruptcy Code, which lets a company start its own resolution process. Aircel's statement said the 12 February 2018 RBI guidelines made that route appropriate. Economic Times described it as likely the first major Indian company to start bankruptcy proceedings on its own. Aircel stressed that this was not a proceeding for liquidation. It said the goal was to protect and preserve the value of the company."
+   ]
+  },
+  {
+   "heading": "What went wrong, step by step",
+   "paragraphs": [
+    "Step one: a price war. Reliance Jio entered in 2016 with free voice calls and cut-price data. Business Standard wrote that Jio's free voice and cut-price data plans forced smaller operators to exit the crowded market, while bigger players such as Idea and Vodafone merged. Economic Times said Aircel could not service debt as revenue and cash flow fell after prices were slashed.",
+    "Step two: a legal cloud over the airwaves. Bloomberg reports that in January 2017 the Supreme Court barred Aircel from selling or leasing its spectrum, as part of a broader graft case. Economic Times reported that the merger with RCom was scuppered by delays in approvals and by that Supreme Court order, which was connected to a separate 2G case. Business Standard wrote in January 2018 that the two companies could not get the Department of Telecommunications to agree because of the pending case.",
+    "Step three: money ran short. By December 2017 Aircel's operating loss was Rs 120 crore, said Economic Times. Business Standard reported that lenders were facing about Rs 17,000 crore of non-performing assets, meaning loans that are not being repaid, and that Aircel had defaulted on interest on its borrowings, which it blamed on weak cash after Jio's free services began. The lenders called a meeting for 19 January 2018 to decide the company's future. They also looked at a merger with the tower company GTL Infrastructure, but minority shareholders there did not favour it.",
+    "Step four: customers felt it. Economic Times reported that one tower company had switched off some of Aircel's base stations and two telcos had stopped connecting calls with it over unpaid dues. Aircel was trying to work out pacts with other operators to keep its network running and to help users who wanted to port out, which means moving to another operator while keeping the same number.",
+    "Step five: the filing. Aircel said it entered a Strategic Debt Restructuring (SDR) in January 2018, a scheme in which lenders convert loans to shares. It said no agreement was reached with lenders and shareholders. Economic Times says that Aircel moved to the tribunal after the RBI's decision to scrap debt revamp schemes in favour of the Insolvency and Bankruptcy Code. Aircel then filed on 28 February for itself and two units, Aircel Cellular and Dishnet Wireless. The Wire reported later that all its directors resigned just before the filing.",
+    "Step six: the resolution. In May 2019, The Wire, quoting Business Standard, reported that lenders had agreed to take a loss of about 99 per cent. The plan was approved by 73.88 per cent of lenders by voting share, with Canara Bank and China Development Bank voting against. The National Company Law Tribunal approved a plan from the asset reconstruction company UV ARC in June 2020. Economic Times counted Aircel as the fourth company hurt after Jio's entry. Telenor was handing its business to Airtel, Tata Teleservices was doing the same with its wireless arm, and RCom had shut its wireless services."
+   ]
+  },
+  {
+   "heading": "The numbers",
+   "paragraphs": [
+    "Debt first. Aircel's own filing figure was about Rs 15,500 crore, which Business Standard converted to $2.38 billion. A January 2018 Business Standard story cited about Rs 17,000 crore in non-performing assets, a larger number, with no breakdown given. By 2019 and 2020 Business Standard and The Wire spoke of Rs 20,000 crore of bank dues. So the debt depends on the date and what is counted.",
+    "Owner money. Maxis put close to $7 billion into Aircel over 12 years, according to Business Standard and Bloomberg. Bloomberg said, citing unnamed people, that the holding company stands to lose all of it.",
+    "Customers and staff. The company had about 80 million subscribers in January 2018 and about 5,000 employees, according to Economic Times. By May 2019, Business Standard said that it had under 2,000 towers, about 15,000 km of fibre, around 85 MHz of spectrum and roughly 200 employees. Its wireless services had already shut.",
+    "Recovery. In the 2019 vote, lenders accepted an upfront offer of Rs 150 crore against Rs 20,000 crore of dues. Business Standard's 2020 report on the tribunal's approval said the plan offered just 1.5 per cent of those dues. Simple arithmetic puts that near Rs 300 crore, so the two reports describe the offer differently, and The sources do not explain the difference.",
+    "Other claims. The Department of Telecommunications had filed claims of about Rs 10,000 crore, of which the resolution professional was said to have approved Rs 2,000 crore. GTL Infrastructure had made a claim of Rs 13,000 crore over termination of its contract, according to a source in the Wire's report. Aircel told the tribunal its spectrum was worth Rs 1,100 to 2,000 crore, and that spectrum was valid until 2026."
+   ]
+  },
+  {
+   "heading": "Warning signs that were visible at the time",
+   "paragraphs": [
+    "A debt load far above what the business could carry was one sign. The company's own filing described its debt as unsustainable. Unpaid dues were another: interconnect partners and a tower firm acted, in public view.",
+    "Reliance on a single parent was a third. Business Standard noted that Maxis had already put in close to $7 billion with little to show for it. When a lender asks for more than a billion dollars, the parent has to decide whether to keep going.",
+    "A fourth was a strategy that depended on approvals that were not in your hands. The merger needed government clearance, and it was exposed to a separate court case about the spectrum.",
+    "The last was a rule change that took away the room to negotiate. The RBI's February 2018 guidelines ended debt revamp schemes in favour of the Insolvency Code. Business Standard reported lenders had already said they would go to the tribunal if no money came by March."
+   ]
+  },
+  {
+   "heading": "What critics, investors and the company said",
+   "paragraphs": [
+    "Aircel's public position was that it faced troubled times in a highly financially stressed industry. It listed intense competition after a new player's disruptive entry, legal and regulatory challenges, unsustainable debt and rising losses. It said these had hurt its business and its reputation.",
+    "Sanjay Kapoor, a former chief executive of Bharti Airtel India, was quoted by Economic Times. He said consolidation would not give smaller players reasonable exits. In his view, all stakeholders lose, including customers, bankers and vendors.",
+    "A fund manager, Sampath Reddy of Bajaj Allianz Life Insurance, told Bloomberg that the episode would carry lessons. A Maxis spokesperson declined to comment. In January 2018 Business Standard, citing banking sources, said lenders would have no choice but to send Aircel to the tribunal if no new money came in by March. In effect, lenders were making fresh owner money the price of staying out of the tribunal.",
+    "Business Standard's 2020 report added the view of analysts that Aircel could not service its debt because revenue and cash flows fell after Jio arrived and set off a price war. It also noted that AT&T had held talks in 2008 to buy Maxis's stake, but the valuation was a stumbling block."
+   ]
+  },
+  {
+   "heading": "What is still disputed",
+   "paragraphs": [
+    "Why did Aircel fail? The company and many analysts point to Jio and debt. Bloomberg's report says Maxis had put money into Aircel for 12 years and stood to lose it all. That raises the question of whether the problem started with Jio or was already there. Both can be partly true, and the sources do not weigh them.",
+    "The sale to Maxis is also contested. In June 2011, The Hindu reported that Sivasankaran told the CBI that the then Telecom Minister Dayanidhi Maran forced him to sell his stake to Maxis. He alleged his licence applications were rejected in 2006. The CBI was looking at financial links between Maxis, through Astro, and Sun TV. Maran has said he did not arm-twist Aircel, and Maxis has denied coercion, according to headlines on the same page. These are allegations. The sources used here do not give a court's final finding on them.",
+    "Who bears the loss is disputed. The Wire said some operational creditors planned to challenge the creditors' decision in local and US courts, and that Maxis had given indemnities to local operational creditors. GTL Infrastructure moved the tribunal as an operational creditor. The Wire also reported that two lenders voted against the plan.",
+    "Whether the merger with RCom would have worked cannot be known. Aircel and Bloomberg give different months for its collapse, and different reasons: legal uncertainty and interventions, delays in approvals, or a Supreme Court order."
+   ]
+  },
+  {
+   "heading": "Practical lessons for a small Indian business",
+   "paragraphs": [
+    "You do not need a telecom licence to meet these problems. A shop, a transport business or a small factory can follow the same path.",
+    "Do not rely on one source of cash. If a single investor, lender or customer pays for your growth, plan for the day they stop.",
+    "Match debt to your lowest, not your best, quarter. Aircel's own filing called its debt unsustainable, at Rs 15,500 crore. A small business can ask a simple question: can I pay this loan if my sales fall by a third?",
+    "Watch the early warnings, such as late payments to suppliers and shut-off notices. They usually arrive months before the formal crisis.",
+    "Know the legal rules that sit on top of your plan. A deal that needs outside approval can be delayed or blocked by things you do not control, so keep a plan B."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "Your growth depends on one investor or lender who can stop funding at any time.",
+  "A new competitor cuts prices and you can only match them by losing money.",
+  "Suppliers and partners start cutting you off over unpaid dues.",
+  "Your rescue plan needs approvals or court outcomes that you do not control.",
+  "Debt is far above the level your own business can carry, and you are only paying interest."
+ ],
+ "lessons": [
+  "A rich owner is not a business model. Plan for the day the money stops.",
+  "Debt should fit your worst quarter, not your best. If a price cut by a rival leaves you short of cash, the debt was too large.",
+  "In a price war, scale and a low cost base matter more than product features. Smaller players struggle first.",
+  "A rescue deal that needs outside clearance is only a hope until it is signed. Keep a second plan ready.",
+  "Late payments to suppliers are a public signal. Once partners cut services, customers notice quickly and leave.",
+  "When creditors recover very little, everyone loses: lenders, vendors, staff and customers. Act earlier, while there is still value to protect."
+ ],
+ "tryThis": [
+  "Work out how many months you could pay all loan instalments if your sales fell by 30 per cent. If the answer is under six, reduce debt or build a cash reserve.",
+  "Write down your top three sources of money. If one of them disappeared next month, which bills would you miss first?",
+  "Keep a simple list of all payments overdue to suppliers, and clear the oldest first. Late supplier payments are an early alarm.",
+  "If your plan depends on a licence, approval or deal, write a second plan that works without it."
+ ],
+ "decision": {
+  "year": "2018",
+  "situation": "Your lenders have told your Malaysian owner to put in at least $1 billion or face the insolvency tribunal. The owner will not commit more. The RBI has just ended its older debt-restructuring schemes.",
+  "choices": [
+   "Keep negotiating with lenders for a restructuring, hoping the owner changes its mind.",
+   "File for insolvency yourselves under the Insolvency and Bankruptcy Code.",
+   "Sell the wireless business quickly to a larger rival at a low price."
+  ],
+  "actual": 1,
+  "what": "Aircel's board filed under Section 10 of the Insolvency and Bankruptcy Code on 28 February 2018. Lenders later accepted a plan that recovered only a small fraction of Rs 20,000 crore in dues.",
+  "lesson": "When the money is gone and the rules leave little room, a clear and early decision protects more value than waiting."
+ },
+ "sources": [
+  {
+   "title": "Economic Times: Aircel, country's last small mobile phone operator, files for bankruptcy",
+   "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/aircel-countrys-last-small-mobile-phone-firm-file-for-bankruptcy-today/articleshow/63110441.cms"
+  },
+  {
+   "title": "Business Standard: Aircel files for bankruptcy, cites Jio's disruptive entry as a reason",
+   "url": "https://business-standard.com/article/companies/aircel-files-for-bankruptcy-cites-jio-s-disruptive-entry-as-a-reason-118022800709_1.html"
+  },
+  {
+   "title": "Business Standard: Invest at least $1 billion into Aircel or go to NCLT, lenders warn Maxis",
+   "url": "https://business-standard.com/article/companies/invest-at-least-1-billion-into-aircel-or-go-to-nclt-lenders-warn-maxis-118011600003_1.html"
+  },
+  {
+   "title": "Bloomberg via Dawn: Tycoon's dream of India riches turns into a $7bn nightmare",
+   "url": "https://dawn.com/news/1393151/tycoons-dream-of-india-riches-turns-into-a-7bn-nightmare"
+  },
+  {
+   "title": "The Wire (from Business Standard): Aircel lenders agree to take 99% haircut on dues worth Rs 20,000 crore",
+   "url": "https://m.thewire.in/article/business/aircel-lenders-agree-to-take-99-haircut-on-dues-worth-rs-20000-crore/amp"
+  },
+  {
+   "title": "Business Standard: NCLT approves a resolution plan for Aircel; UVARCL likely to get assets",
+   "url": "https://business-standard.com/article/companies/nclt-nod-to-resolution-plan-for-aircel-given-by-asset-reconstruction-firm-120060901630_1.html"
+  },
+  {
+   "title": "The Hindu: Forced to sell stake to Maxis: ex-Aircel owner (June 2011)",
+   "url": "https://www.thehindu.com/news/national/forced-to-sell-stake-to-maxis-exaircel-owner/article2082593.ece"
+  },
+  {
+   "title": "Wikipedia: Aircel",
+   "url": "https://en.wikipedia.org/wiki/Aircel"
+  }
+ ]
+}
