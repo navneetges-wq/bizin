@@ -117,6 +117,23 @@ for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
         continue
     seen.update([key, item["url"]])
     merged.append(item)
+STOP = set("the a an and or of to in on for at by with from as is are was were be been it its this that these those into over after before about up down out new says say said will may could how why what who when where than more less not no vs".split())
+def keywords(t):
+    t = re.sub(r"[^a-z0-9 ]", " ", t.lower().replace("'s", ""))
+    return {w for w in t.split() if len(w) > 2 and w not in STOP}
+def same_story(a, b):
+    """Headlines from different outlets about the same event: most of the shorter one's key words appear in the other."""
+    if not a or not b: return False
+    inter = len(a & b)
+    return inter >= 3 and inter / min(len(a), len(b)) >= 0.6
+unique, seen_kw = [], []
+for it in merged:                      # newest first: keep the first outlet that reported it
+    kw = keywords(it["title"])
+    if any(same_story(kw, k) for k in seen_kw[-400:]): continue
+    seen_kw.append(kw); unique.append(it)
+print(f"removed {len(merged) - len(unique)} repeated stories")
+merged = unique
+
 IPO = re.compile(r"\b(ipo|gmp|listing|drhp|allotment|sensex|nifty|stock market|share price|shares of)\b", re.I)
 capped, cnt_ipo, per_src = [], 0, {}
 for it in merged:                      # newest first; keep a balanced mix, not an IPO/stock wall

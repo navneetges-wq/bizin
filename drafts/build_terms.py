@@ -44,7 +44,7 @@ out, dropped = [], []
 
 
 # entries the writers themselves flagged as not standard terms; renames to the usual name
-DROP = {"anchor content", "category approval", "bridge to profitability", "product-line profitability", "customer profitability"}
+DROP = {"nondisclosure agreement (nda)", "memorandum of understanding (mou)", "anchor content", "category approval", "bridge to profitability", "product-line profitability", "customer profitability"}
 RENAME = {"Concierge test": "Concierge MVP"}
 
 
