@@ -21,3 +21,12 @@
   if (slot) { slot.replaceWith(top); } else { document.body.prepend(top); }
   document.body.appendChild(bar);
 })();
+
+/* Always land at the top of a page. Links like learn.html#reading would otherwise jump to the middle. */
+try { history.scrollRestoration = "manual"; } catch (e) {}
+(function () {
+  const top = () => { if (!document.querySelector("dialog[open]")) window.scrollTo(0, 0); };
+  addEventListener("load", () => { top(); setTimeout(top, 80); setTimeout(top, 400); });
+  addEventListener("pageshow", top);
+  addEventListener("hashchange", () => window.scrollTo(0, 0));
+})();
