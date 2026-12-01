@@ -10,7 +10,9 @@
   const cur = f => (f === page || (page === "" && f === "index.html")) ? ' aria-current="page"' : "";
   const top = document.createElement("div");
   top.className = "topbar";
-  top.innerHTML = '<div class="wrap"><a class="brand" href="index.html" aria-label="BizIn home">B</a><nav class="mainnav">' +
+  const LINES = ["All of business. One place.", "Business, decoded.", "Wins, flops and everything between.", "Where business gets interesting.", "Learn it the way it really happened.", "Stories. Words. Signals. One place.", "Every business lesson, minus the boring."];
+  const line = LINES[Math.floor(Math.random() * LINES.length)];
+  top.innerHTML = '<div class="wrap"><div class="brandwrap"><a class="brand" href="index.html" aria-label="BizIn home">B</a><span class="tagline">' + line + '</span></div><nav class="mainnav">' +
     items.map(i => `<a href="${i[0]}"${cur(i[0])}>${i[1]}</a>`).join("") + "</nav></div>";
   const bar = document.createElement("nav");
   bar.className = "tabbar"; bar.setAttribute("aria-label", "Main");
