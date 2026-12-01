@@ -1,0 +1,107 @@
+{
+  "id": "micromax",
+  "kind": "failure",
+  "status": "Crisis",
+  "brief": true,
+  "title": "Micromax: from India's top phone brand to near silence",
+  "industry": "Smartphones",
+  "topics": [
+    "Competition",
+    "Strategy",
+    "Crisis"
+  ],
+  "summary": "Micromax briefly led India's smartphone market, then lost ground to Chinese brands, Jio's 4G shift and a string of exits. Its last phone launched in April 2022.",
+  "keyNumbers": [
+    {
+      "label": "Peak smartphone share, 2014 (IDC)",
+      "value": "22%"
+    },
+    {
+      "label": "Market share, Q1 2017",
+      "value": "2.74%, ranked 9th"
+    },
+    {
+      "label": "Reported revenue, 2016 to 2022",
+      "value": "$1.33 billion to $94 million"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The rise",
+      "paragraphs": [
+        "Micromax was founded in New Delhi in 2000 by four partners and began selling phones in 2008. It sold low-priced phones built by Chinese contract makers such as Coolpad, Gionee and Oppo. Around 2014-15 it passed Samsung to become India's leading smartphone brand. IDC puts its peak share at 22% in 2014.",
+        "It launched more than 40 models in 2015. Reuters says it had raised nearly $90 million, and the four founders still controlled about 80%. Alibaba walked away in May 2015 from a mooted $1.2 billion purchase of a 20% stake, citing unclear growth plans.",
+        "It also sold abroad, becoming the third-largest handset seller in Russia, and signed Hugh Jackman as brand ambassador. In Bangalore it hired 80 to 90 people for in-house software and design, but that team was later scaled back."
+      ]
+    },
+    {
+      "heading": "Squeezed by Chinese brands",
+      "paragraphs": [
+        "Chinese brands doubled their Indian share to 18% in 2015, according to Counterpoint. Some, like Oppo and Gionee, were Micromax's own suppliers. In Q4 2015, Micromax's shipments fell 12.1% while the market grew 15.4%, and its share dropped to 13%.",
+        "By 2018 Chinese brands held over 67% of the market, according to an opinion piece in ThePrint. Some readers disputed its other claims.",
+        "India's smartphone shipments rose 29% to 103 million units in 2015, and Indian brands as a group lost share, from 48% to 43%. Co-founder Vikas Jain told Reuters that big stock write-downs in China were being passed to India at cut prices."
+      ]
+    },
+    {
+      "heading": "4G, cash and exits",
+      "paragraphs": [
+        "At least five senior executives resigned from November 2015. CEO Vineet Taneja left in early 2016, two years after joining. In September 2016 Reliance Jio launched its 4G network. TechCrunch says Micromax had no 4G-ready phones. TheNewsMinute says over three-fourths of its phones were 2G or 3G. ThePrint says unsold 4G-incompatible stock was left stored in China.",
+        "Demonetisation in November 2016 then hit sales, because a large part of Micromax's business was in cash. By Q1 2017 it ranked ninth with a 2.74% share.",
+        "Sharma called this phase 'Micromax 3.0', after earlier fights with Nokia in 2010-11 and with Samsung. He said the firm wanted to move about 350 million feature-phone users to smartphones. That is his own account, and the comeback did not arrive in time."
+      ]
+    },
+    {
+      "heading": "The long fade",
+      "paragraphs": [
+        "Micromax is private and does not publish accounts. TechCrunch reported revenue falling from $1.33 billion in 2016 to $94.26 million in 2022, and IDC shipments from 9.65 million to 370,000 phones. A 2020 comeback with the 'In' series, backed by $61 million, failed.",
+        "Rahul Sharma stepped down as managing director in April 2021. Its last phone launched in April 2022. In 2023 the company reportedly cut jobs, its auditor resigned over unpaid fees, and a new company was formed for electric two-wheelers. Micromax declined to comment."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "A supplier that also sells under its own brand and can reach your customers.",
+    "Your sales are falling while the overall market is growing.",
+    "Senior staff leaving one after another, while your stock is built for yesterday's technology."
+  ],
+  "lessons": [
+    "If a supplier can become a rival, build something they cannot copy, such as your own brand or service.",
+    "Watch for technology shifts; stock made for the old standard can become unsellable overnight.",
+    "Selling mostly for cash leaves you exposed when payment habits or rules suddenly change.",
+    "Winning share through low prices alone is easy for rivals to attack."
+  ],
+  "tryThis": [
+    "List your three biggest suppliers and ask for each whether they could sell directly to your customers. Find a second source for any that could.",
+    "List every item unsold for 90 days. Stop reordering them and clear them at a small discount.",
+    "Compare your monthly sales growth with your local market. If you grow slower for two quarters in a row, change something."
+  ],
+  "decision": {
+    "year": "2017",
+    "situation": "You run Micromax. Chinese brands are spending heavily on marketing, Jio's 4G has made your stock harder to sell, and your share is falling.",
+    "choices": [
+      "Match the Chinese brands' high spending on marketing.",
+      "Stay low-profile, watch the market and respond in a measured way.",
+      "Drop smartphones and go back to feature phones only."
+    ],
+    "actual": 1,
+    "what": "Rahul Sharma said matching the Chinese spending could have threatened the company's survival, so it chose a calibrated response. By Q1 2017 its share was 2.74%, and later comebacks did not work.",
+    "lesson": "Waiting is a decision too, and a slow answer to a fast-moving market can cost your place."
+  },
+  "sources": [
+    {
+      "title": "The Hans India (Reuters): Micromax, once a rising star, struggles",
+      "url": "https://www.thehansindia.com/posts/index/Business/2016-03-13/Micromax-once-a-rising-star-struggles/213265"
+    },
+    {
+      "title": "TechCrunch: Micromax, once India's smartphone leader (August 2023)",
+      "url": "https://techcrunch.com/2023/08/08/micromax-india-ev-smartphone/"
+    },
+    {
+      "title": "TheNewsMinute: Micromax at the crossroads, can it beat Chinese brands and regain market share",
+      "url": "https://www.thenewsminute.com/atom/micromax-crossroads-can-it-beat-chinese-brands-xiaomi-vivo-and-regain-market-share-63549"
+    },
+    {
+      "title": "ThePrint: India ditched Micromax for cheap Chinese phones, but now loves its Atmanirbhar credentials",
+      "url": "https://theprint.in/opinion/pov/india-ditched-micromax-for-cheap-chinese-phones-but-now-loves-its-atmanirbhar-credentials/501572"
+    }
+  ]
+}

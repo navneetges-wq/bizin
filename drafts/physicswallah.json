@@ -1,0 +1,105 @@
+{
+ "id": "physicswallah",
+ "kind": "case",
+ "brief": true,
+ "title": "PhysicsWallah: from free YouTube lessons to a listed edtech",
+ "industry": "Education",
+ "topics": [
+  "Pricing",
+  "Growth",
+  "Strategy"
+ ],
+ "summary": "A physics teacher's free YouTube channel became PhysicsWallah, an edtech with ₹2,887 crore revenue in FY25. It added offline centres, turned EBITDA-positive and listed on the stock exchanges in November 2025.",
+ "keyNumbers": [
+  {
+   "label": "FY25 operating revenue",
+   "value": "₹2,886.6 crore (up 49%)"
+  },
+  {
+   "label": "Offline centres, March 2025",
+   "value": "198 (up from 126)"
+  },
+  {
+   "label": "Online JEE/NEET courses start from",
+   "value": "₹2,999"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "From free lessons to a company",
+   "paragraphs": [
+    "Alakh Pandey, a physics teacher from Prayagraj, began posting free lessons for JEE exam students on YouTube. Sources disagree on the year: Inc42 says 2014, Wikipedia says 2016. The company, PhysicsWallah (PW), was formally founded in 2020 with Prateek Boob, also written as Maheshwari. Its channel had already passed 2 million followers in 2019, according to Wikipedia.",
+    "PW launched an app for the JEE engineering and NEET medical entrance exams, with courses priced below competitors. PW's own fee page today lists online JEE and NEET courses from ₹2,999.",
+    "PW earns most of its money from coaching, but not all of it. In FY25 it also earned ₹259.3 crore from traded goods such as test-prep materials and ₹87.7 crore from student accommodation. Total enrolled students reached about 48 lakh, up 21% from 39.5 lakh."
+   ]
+  },
+  {
+   "heading": "Going offline",
+   "paragraphs": [
+    "PW became a unicorn (a startup valued above $1 billion) in June 2022. In September 2024 it raised $210 million at a $2.8 billion valuation, says Wikipedia. In 2022 it opened its first offline centre, Vidyapeeth, in Kota. By 31 March 2025 it had 198 centres, up from 126 a year before.",
+    "The per-student numbers show why. Online, PW had about 41.3 lakh students, earning roughly ₹3,683 each. Offline, it had about 3.3 lakh students, earning roughly ₹40,405 each. Offline revenue was ₹1,351.9 crore, close to online revenue of ₹1,404.1 crore.",
+    "Inc42 reports PW plans to spend about ₹548 crore on offline centres over three years. Marketing spend rose 41% to ₹276.2 crore in FY25, and about 22% of the IPO money was earmarked for marketing and brand visibility."
+   ]
+  },
+  {
+   "heading": "Growth, with a loss still attached",
+   "paragraphs": [
+    "In FY25 (April 2024 to March 2025), operating revenue rose 49% to ₹2,886.6 crore from ₹1,940.7 crore. The net loss fell 78% to about ₹243 crore. Inc42 cautions that after removing one-time FY24 costs, the fall is nearer 35%, leaving a loss near ₹376 crore.",
+    "EBITDA, which is operating profit before interest, tax and wear-and-tear costs, turned positive at ₹193.2 crore, a 6.7% margin.",
+    "Not every move worked. Revenue at the Kota hub fell nearly 40% because fewer students enrolled. JEE, NEET and foundation courses still make up 50 to 60% of revenue. PW has also bought several smaller coaching firms, and three of them (Xylem, Knowledge Planet and Utkarsh) together lose about ₹100 crore, Inc42 reports."
+   ]
+  },
+  {
+   "heading": "The listing",
+   "paragraphs": [
+    "PW's updated draft papers sought about ₹3,820 crore: ₹3,100 crore of new shares and ₹720 crore sold by existing holders. Wikipedia gives the final IPO size as ₹3,480 crore, so sources differ.",
+    "Shares listed in November 2025 with an issue price of ₹109. On the NSE they opened at ₹145, 33% above the issue price, and closed the first day at ₹155.24, up 42.4%. For July to September 2025, PW reported a profit of ₹69.7 crore on revenue of ₹1,051.2 crore."
+   ]
+  }
+ ],
+ "lessons": [
+  "A free channel built an audience before PW charged anyone anything.",
+  "A premium in-person product can earn about ten times more per student than the cheap online one, but only if the seats fill.",
+  "Read the loss figure carefully: a 78% fall in reported loss was about 35% after adjusting for one-time costs.",
+  "Relying on two exams (JEE and NEET) for most revenue is a concentration risk."
+ ],
+ "tryThis": [
+  "Share one useful free tip or short video every week, and count how many viewers later buy from you.",
+  "Sell a low-priced entry product and a premium in-person version, then compare the revenue per customer for each.",
+  "Before opening a second branch, track how full the first one is for three months."
+ ],
+ "decision": {
+  "year": "2022",
+  "situation": "You run a fast-growing online test-prep company. Your online courses sell from a few thousand rupees, and you have just become a unicorn. You must decide where the next rupee of growth comes from.",
+  "choices": [
+   "Stay online-only and keep cutting prices",
+   "Open physical centres under the same brand, starting in Kota",
+   "Sell the company to a larger education business"
+  ],
+  "actual": 1,
+  "what": "PW opened its first offline centre in Kota in 2022 and had 198 centres by March 2025. Offline revenue reached ₹1,351.9 crore in FY25, though the Kota hub's own revenue fell nearly 40%.",
+  "lesson": "A higher-priced offline product can double your revenue base, but each new centre needs enough students to pay for itself."
+ },
+ "sources": [
+  {
+   "title": "Inc42: PhysicsWallah FY25: Loss Down 78% To INR 243 Cr, Revenue Nears INR 3,000 Cr Mark",
+   "url": "https://inc42.com/?p=530697"
+  },
+  {
+   "title": "Inc42: Can PhysicsWallah Break The Indian Edtech Jinx With A Blockbuster IPO?",
+   "url": "https://inc42.com/?p=531240"
+  },
+  {
+   "title": "Outlook Business: PhysicsWallah's Q2 FY26 Profit Surge, Revenue Growth Trigger 5% Stock Upswing",
+   "url": "https://www.outlookbusiness.com/start-up/news/physicswallahs-q2-fy26-profit-surge-revenue-growth-trigger-5-stock-upswing"
+  },
+  {
+   "title": "Wikipedia: PhysicsWallah",
+   "url": "https://en.wikipedia.org/wiki/PhysicsWallah"
+  },
+  {
+   "title": "PW: Physics Wallah fee structure",
+   "url": "https://www.pw.live/exams/vidyapeeth/physics-wallah-fee-structure/"
+  }
+ ]
+}

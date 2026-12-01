@@ -1,0 +1,77 @@
+{
+  "id": "haldirams",
+  "kind": "case",
+  "brief": true,
+  "title": "Haldiram's: one family name, three businesses and a $10 billion value",
+  "industry": "Packaged snacks and sweets",
+  "topics": ["Branding", "Leadership", "Funding"],
+  "summary": "A Bikaner sweet shop grew into a packaged-snack giant, split across family branches, then merged two of them. In 2025 Temasek bought about 10% at a roughly $10 billion value.",
+  "keyNumbers": [
+    {"label": "Temasek stake, 2025", "value": "About 10% at a valuation of about $10 billion (₹85,000 crore)"},
+    {"label": "FY24 revenue (reports differ)", "value": "₹12,500 to ₹14,000 crore"},
+    {"label": "Damages and costs awarded in 2024 trademark case", "value": "₹50 lakh plus ₹2 lakh"}
+  ],
+  "sections": [
+    {
+      "heading": "From a Bikaner shop to a national brand",
+      "paragraphs": [
+        "Haldiram's began as a small retail shop selling sweets and namkeen in Bikaner, Rajasthan. Outlook Business and Wikipedia date it to 1937 and name Ganga Bhishen Agarwal as the founder. A court-case summary on Legal 500 traces the roots to 1941, so sources differ on the year.",
+        "Over the decades the business set up factories in other cities. Wikipedia lists plants in Kolkata, then Jaipur in 1970 and New Delhi in the early 1990s. Today the family-owned business sells over 400 products, reports say, across namkeen, sweets and other packaged foods."
+      ]
+    },
+    {
+      "heading": "One name, several family branches",
+      "paragraphs": [
+        "Outlook Business describes three units run by different parts of the Agarwal family: Delhi, Nagpur and Kolkata. A grandson of the founder, Shiv Ratan Agarwal, split away and started Bikaji, which is now listed on the stock market.",
+        "The same report says the Kolkata unit was barred from using the Haldiram name in 2010 after a court dispute, and now operates as Haldiram Bhujiawala. This is from one report and I could not confirm it in a second source. A court ruling summarised by Legal 500 also mentions past family disputes over the mark in West Bengal.",
+        "Shared names are risky. Customers cannot tell the units apart, so a weak product from one unit can hurt the others."
+      ]
+    },
+    {
+      "heading": "Guarding the name in court",
+      "paragraphs": [
+        "In April 2024 the Delhi High Court declared the word HALDIRAM and its red oval logo to be well-known trademarks for food items, restaurants and eateries. Bar and Bench reported the ruling.",
+        "Legal 500 reports that the case was against Berachah Sales Corporation. A court-appointed inspector found products sold as Haldiram Bhujiawala. The court issued a permanent injunction and ordered ₹50 lakh in damages plus ₹2 lakh in costs. A well-known mark gets stronger protection against copycats."
+      ]
+    },
+    {
+      "heading": "Merger and the Temasek deal",
+      "paragraphs": [
+        "In 2022 it was announced that the packaged snacks arms from Delhi and Nagpur would be combined into Haldiram Snacks Food. Wikipedia says the Delhi side got 56% and the Nagpur side 44%. Wikipedia cites the Competition Commission's approval as dated 3 April 2023.",
+        "In March 2025 Press Trust of India reported that Temasek, Singapore's state-owned investor, signed a term sheet for a 10% stake at about $10 billion, or ₹85,000 crore. The family had first planned to sell more, but chose a minority stake. Outlook Business also reports talks with other investors, including a possible listing in the next two to three years, and a further 5% sale. Those are reports, not confirmed deals.",
+        "Outlook Business says the group has added sub-brands such as Minute Khana, Cup Shup and Cookie Heaven, entered chocolate, and bought Babaji Namkeen, Akash Namkeen and Atop Foods. It also reports that Tata Consumer Products once offered for a majority stake, but no deal happened.",
+        "FY24 revenue was over ₹12,500 crore according to PTI, about ₹14,000 crore according to another Outlook Business report, and ₹12,800 crore on Wikipedia. The sources do not agree."
+      ]
+    }
+  ],
+  "lessons": [
+    "A trusted brand name is one of your most valuable assets, so register it and defend it.",
+    "Family branches that share a name need clear rules, or customers and courts end up sorting out the mess.",
+    "Merging two strong units can create one bigger, easier-to-value company.",
+    "Selling a minority stake brings in money and a valuation without giving up control."
+  ],
+  "tryThis": [
+    "Check that your business name and logo are registered as trademarks, and search the market for lookalike names.",
+    "If you share a brand with relatives or partners, write down who may use the name, for which products, and who sets quality rules.",
+    "Photograph and keep dated records of your packaging and shop boards, since courts look for proof of long use."
+  ],
+  "decision": {
+    "year": "2022",
+    "situation": "You are in the Delhi or Nagpur branch of a family snack business. Both of you sell under the same famous name and compete for the same shelf space.",
+    "choices": [
+      "Keep running two separate packaged-snack businesses.",
+      "Demerge the packaged snacks arms and merge them into one company.",
+      "Sell the whole business to a single buyer."
+    ],
+    "actual": 1,
+    "what": "The Delhi and Nagpur packaged snacks arms were merged into Haldiram Snacks Food. In 2025 Temasek agreed to buy a minority stake at about a $10 billion valuation.",
+    "lesson": "Joining forces can turn a family dispute into a single, investable company."
+  },
+  "sources": [
+    {"title": "Outlook Business: Temasek Acquires 10% Stake in Haldiram Snacks Food at $10 Billion Valuation", "url": "https://www.outlookbusiness.com/corporate/temasek-acquires-10-stake-in-haldiram-snacks-food-at-10-billion-valuation"},
+    {"title": "Outlook Business: Haldiram's $10 Billion Valuation: What It Reveals About India's Snack Market", "url": "https://www.outlookbusiness.com/corporate/haldirams-10-billion-valuation-what-it-reveals-about-indias-snack-market"},
+    {"title": "Wikipedia: Haldiram's", "url": "https://en.wikipedia.org/wiki/Haldiram's"},
+    {"title": "Legal 500: Haldiram declared a well-known trademark; Delhi HC's ruling", "url": "https://www.legal500.com/intelligence/india/intellectual-property/haldiram-declared-a-well-known-trademark%3B-delhi-hc%27s-ruling-makes-for-a-sweet-ending-in-infringement-battle"},
+    {"title": "Bar and Bench: Delhi High Court declares Haldiram as a well-known mark", "url": "https://www.barandbench.com/news/delhi-high-court-declares-haldiram-as-a-well-known-mark"}
+  ]
+}

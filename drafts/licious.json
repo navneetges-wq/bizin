@@ -1,0 +1,105 @@
+{
+ "id": "licious",
+ "kind": "case",
+ "brief": true,
+ "title": "Licious: owning the meat supply chain and paying for it",
+ "industry": "Food and D2C",
+ "topics": [
+  "Operations",
+  "Funding",
+  "Strategy"
+ ],
+ "summary": "Licious built its own farm-to-fork chain to sell fresh meat online. It became a unicorn, lost hundreds of crores, then cut its EBITDA loss by 45% in FY25 while revenue grew 16%.",
+ "keyNumbers": [
+  {
+   "label": "FY25 operating revenue",
+   "value": "₹795 crore (up 16%)"
+  },
+  {
+   "label": "FY25 EBITDA loss",
+   "value": "₹163 crore (FY24: ₹296 crore)"
+  },
+  {
+   "label": "Total funding raised",
+   "value": "About $554 million"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Fresh meat, owned chain",
+   "paragraphs": [
+    "Vivek Gupta and Abhay Hanjura started Licious in 2015. Hanjura described buying meat in India as a choice between \"adulteration or frozen food\". They bet on fresh meat and decided to control the whole chain themselves.",
+    "Licious says every gram it sells is sourced, processed, quality-checked and delivered by the company. This is called a farm-to-fork model. They grew slowly: Bengaluru in 2015, then Hyderabad and Delhi-NCR in 2017. By April 2022 the company said it handled over 2 million orders a month in 17 cities, with a team of more than 5,000.",
+    "Entrackr reports that the company says it now has over 1.2 million monthly customers in 20 cities, with more than 85% of revenue coming from online sales."
+   ]
+  },
+  {
+   "heading": "Funding, and the cost of control",
+   "paragraphs": [
+    "Investors backed the plan. A $52 million round in October 2021 took Licious to a $1 billion valuation, and a $150 million round followed in March 2022. Inc42 reports about $554 million raised in total, from investors including Temasek, 3one4 Capital and IIFL.",
+    "Owning the chain was costly. Entrackr reports FY22 revenue of ₹682.5 crore with a net loss of ₹485 crore, and FY23 revenue of ₹747.7 crore with a loss of ₹500 crore. Buying meat was the biggest cost: ₹644 crore in FY23, about 49% of all spending. Inc42 puts the FY23 loss at ₹528.5 crore, so the figure depends on how it is counted.",
+    "Entrackr puts the EBITDA margin at minus 62.75% in FY22 and minus 55.45% in FY23. In plain terms, Licious lost about ₹55 to ₹63 on operations for every ₹100 of sales before interest, tax and wear-and-tear costs."
+   ]
+  },
+  {
+   "heading": "Growth stalls, then a reset",
+   "paragraphs": [
+    "Then growth stopped. FY24 revenue fell 8.4% to about ₹685 crore, and Licious let go of around 80 employees in a restructuring, Inc42 reports. It shut its plant-based brand UnCrave to focus on profit. It also bought the offline chain My Chicken and More, adding 23 stores, and pushed into quick commerce, the ultra-fast delivery apps.",
+    "Store counts differ by source. Entrackr, citing the company, says over 50 retail outlets including those acquired, with 80 to 100 stores planned by FY26. Inc42 says over 15 brand stores in Delhi-NCR and Bengaluru, and plans to take its online service to 50 cities. Entrackr also reports first-half FY26 revenue of ₹530 crore, up 42%."
+   ]
+  },
+  {
+   "heading": "What FY25 showed",
+   "paragraphs": [
+    "Operating revenue rose 16% to about ₹795 crore (Entrackr; Inc42 gives ₹797.2 crore from filings). The EBITDA loss, meaning the operating loss before interest, tax and wear-and-tear costs, shrank 45% to ₹163 crore from ₹296 crore. The net loss fell 27% to ₹218.3 crore.",
+    "Total expenses stayed almost flat at about ₹1,060 crore. Advertising fell 24% to ₹77.6 crore and staff costs fell 16.5% to ₹164.8 crore, while meat purchases rose 10.7% to ₹521.6 crore.",
+    "Licious is still loss-making. In February 2025, reports citing Bloomberg said it planned to list in 2026 at a valuation above $2 billion, after a $1.5 billion valuation in March 2023."
+   ]
+  }
+ ],
+ "lessons": [
+  "Owning your supply chain can protect quality, but it needs a lot of cash.",
+  "Losses of ₹485-500 crore on about ₹700 crore of revenue show how fast fixed costs can outrun sales.",
+  "Cutting advertising and staff costs while revenue still rose 16% is how Licious narrowed its loss.",
+  "Even a funded market leader can see revenue fall, as it did in FY24."
+ ],
+ "tryThis": [
+  "List your three biggest costs and calculate each as a share of total spending, as Licious's meat purchases were about 49%.",
+  "Before building something in-house, such as delivery or sourcing, start in one area first, as Licious did in Bengaluru.",
+  "Check each month which marketing spend actually brings repeat customers, and cut the rest."
+ ],
+ "decision": {
+  "year": "2015",
+  "situation": "You are two founders about to sell meat online in Bengaluru. Wholesale markets are the quickest way to get stock, but quality varies. Building your own sourcing and processing will cost far more.",
+  "choices": [
+   "Buy from wholesale markets and focus only on delivery",
+   "Sell frozen meat from a partner supplier",
+   "Build your own sourcing, processing and cold chain, and sell fresh"
+  ],
+  "actual": 2,
+  "what": "Licious built the whole chain itself and sold fresh meat. It reached a $1 billion valuation by 2021, but net losses were ₹485 crore in FY22 and ₹500 crore in FY23 per Entrackr.",
+  "lesson": "Controlling quality end to end can win loyal customers, but you must plan how to pay for it."
+ },
+ "sources": [
+  {
+   "title": "Entrackr: Licious reports Rs 795 Cr revenue in FY25; cuts EBITDA losses by 45%",
+   "url": "https://entrackr.com/news/licious-reports-rs-795-cr-revenue-in-fy25-cuts-ebitda-losses-by-45-10575891"
+  },
+  {
+   "title": "Inc42: Licious Trims FY25 Loss By 27% To INR 218.3 Cr",
+   "url": "https://inc42.com/buzz/licious-trims-fy25-loss-by-27-to-inr-218-3-cr"
+  },
+  {
+   "title": "Inc42: Temasek-Backed Licious Targets $2 Bn IPO: Report",
+   "url": "https://inc42.com/buzz/temasek-backed-licious-targets-2-bn-ipo-report/"
+  },
+  {
+   "title": "Entrackr: Licious gets a reality check, Rs 500 Cr loss, flat revenue in FY23",
+   "url": "https://entrackr.com/2023/09/licious-gets-a-reality-check-rs-500-cr-loss-flat-revenue-in-fy23"
+  },
+  {
+   "title": "Entrepreneur India: The Meatpreneurs Building A Delicious Business",
+   "url": "https://india.entrepreneur.com/entrepreneurs/the-meatpreneurs-building-a-delicious-business/423930"
+  }
+ ]
+}

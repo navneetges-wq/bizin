@@ -1,0 +1,106 @@
+{
+  "id": "snapdeal",
+  "kind": "failure",
+  "status": "Nearly died",
+  "brief": true,
+  "title": "Snapdeal: from a $6.5 billion valuation to a near fire sale",
+  "industry": "E-commerce",
+  "topics": [
+    "Funding",
+    "Strategy",
+    "Crisis"
+  ],
+  "summary": "Snapdeal was valued at up to $6.5 billion, then spent heavily on side bets and lost its race with Flipkart and Amazon. It survived only by shrinking.",
+  "keyNumbers": [
+    {
+      "label": "Peak valuation",
+      "value": "$6.5 billion (2015-16)"
+    },
+    {
+      "label": "Freecharge: bought, then sold",
+      "value": "about $400 million (2015), $60 million (2017)"
+    },
+    {
+      "label": "Revenue from operations, FY16 to FY18",
+      "value": "₹1,158.9 crore to ₹436.1 crore"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A big valuation, a big gap",
+      "paragraphs": [
+        "Snapdeal was valued at up to $6.5 billion. TechCrunch dates this to 2015 and FactorDaily to early 2016. FactorDaily reports its market share in 2015 as 26%, against Flipkart's 45% and Amazon's 12%.",
+        "It had raised about $1.56 billion by April 2017, against $3.15 billion for Flipkart. In July 2016 it reportedly had around ₹2,700 crore in the bank, about two and a half years of cash at the then spending rate.",
+        "In August 2015, co-founder Kunal Bahl predicted Snapdeal would beat Flipkart on gross merchandise value, the total value of goods sold, by March 2016. FactorDaily says headcount quadrupled after a July 2015 move to Gurugram."
+      ]
+    },
+    {
+      "heading": "Where the money went",
+      "paragraphs": [
+        "Snapdeal bought the payments app Freecharge in April 2015 for about $400 million, although one report says just under $500 million. It also put reported sums into PepperTap, which later shut, a logistics firm called GoJavas, and its own delivery arm.",
+        "FactorDaily reports monthly burn, meaning cash spent beyond cash earned, fell from ₹200 crore to ₹100 crore between November 2015 and August 2016. It also says the company spent ₹200 crore on a rebrand around Diwali 2016. The same report blames shifting metrics, frequent strategy changes and a rush into side businesses."
+      ]
+    },
+    {
+      "heading": "The Flipkart deal that died",
+      "paragraphs": [
+        "In 2017 Snapdeal's biggest investors reportedly pushed for a merger with Flipkart. The reported price was about $850 million to $1 billion, under one-sixth of the peak value. The founders chose to stay independent and the talks ended in 2017.",
+        "Snapdeal laid off about 500 to 600 people in February 2017. FactorDaily says headcount fell from about 6,000 to under 2,000. In July 2017 it sold Freecharge to Axis Bank for $60 million. Co-founder Kunal Bahl later said that without that money, the company's survival would have been at risk. Anonymous sources told FactorDaily that SoftBank blocked other funding offers. SoftBank declined to comment."
+      ]
+    },
+    {
+      "heading": "Snapdeal 2.0 and today",
+      "paragraphs": [
+        "Snapdeal relaunched as a leaner business in August 2017. It exited smartphones and large appliances, which Business Today says were about 50% to 60% of the business. Revenue from operations fell from ₹1,158.9 crore in FY16 to ₹436.1 crore in FY18.",
+        "Today it sells low-priced goods. More than 90% of its products cost under ₹1,000, and 75% of business comes from Tier II cities and beyond. Marketplace losses rose to ₹350 crore in FY22 after it dropped shipping fees. Its CEO says it is near break-even, but this is his claim and no FY23 accounts had been filed.",
+        "The company said it aimed for ₹150 crore in gross profit in the 12 months after the relaunch. It also said its net margin was six times higher in the 2017 festive season. These are company claims. SoftBank is still its largest shareholder, with 35.40%, and an IPO plan from 2021 was shelved about a year later."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Spending on side businesses such as payments, apps and delivery before the main shop makes money.",
+    "Changing the key measure and the strategy every few months, so no one can tell if the business is improving.",
+    "Spending heavily on brand and discounts while profit on each sale is thin; its gross margin was reported at 5% in late 2015."
+  ],
+  "lessons": [
+    "A high valuation is a paper figure; cash and profit per order decide survival.",
+    "Buying another company can destroy cash fast, as Freecharge shows.",
+    "Cut spending while you still have a long runway, not after it is nearly gone.",
+    "Serving a clear customer, such as value shoppers in smaller cities, can be a way back."
+  ],
+  "tryThis": [
+    "Pick two or three numbers, such as profit per order and repeat customers, and track only those for a full year.",
+    "Cap any new side venture at an amount you can lose completely without touching your main business.",
+    "Each month divide your cash in hand by your monthly cash outflow. If the answer is under six, cut costs now."
+  ],
+  "decision": {
+    "year": "2017",
+    "situation": "You are Snapdeal's founders. Cash is draining, and your biggest investors want you to sell to Flipkart for a fraction of your peak valuation.",
+    "choices": [
+      "Accept the Flipkart deal.",
+      "Refuse, sell Freecharge for cash, and shrink into a leaner Snapdeal.",
+      "Raise fresh money and keep expanding to catch up with Flipkart."
+    ],
+    "actual": 1,
+    "what": "The founders turned down Flipkart, sold Freecharge to Axis Bank for $60 million and relaunched as Snapdeal 2.0. The company survived but became far smaller.",
+    "lesson": "Staying independent kept the company alive, but at a much smaller size."
+  },
+  "sources": [
+    {
+      "title": "FactorDaily: Death of a unicorn: Inside the fall of Snapdeal, once a $6.5 bn startup",
+      "url": "https://archive.factordaily.com/snapdeal-flipkart-merger-kunal-bahl-rohit-bansal/"
+    },
+    {
+      "title": "TechCrunch: Flipkart, flipdeal, Snapdeal, snapdead",
+      "url": "https://techcrunch.com/2017/07/31/flipkart-flipdeal-snapdeal-snapdead/"
+    },
+    {
+      "title": "Inc42: Snapdeal sold Freecharge for company's survival, reveals Kunal Bahl",
+      "url": "https://inc42.com/features/snapdeal-sold-freecharge-for-companys-survival-reveals-kunal-bahl"
+    },
+    {
+      "title": "Business Today: Will Snapdeal, a veteran of multiple pivots, finally get it right by focusing on value commerce",
+      "url": "https://www.businesstoday.in/interactive/photo-essay/will-snapdeal-a-veteran-of-multiple-pivots-finally-get-it-right-by-focussing-on-value-commerce-131-22-12-2023"
+    }
+  ]
+}

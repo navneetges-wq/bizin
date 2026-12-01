@@ -1,0 +1,112 @@
+{
+ "id": "satyam",
+ "kind": "failure",
+ "status": "Discontinued",
+ "brief": true,
+ "title": "Satyam: the 2009 accounts confession and its aftermath",
+ "industry": "IT services",
+ "topics": [
+  "Leadership",
+  "Crisis",
+  "Strategy"
+ ],
+ "summary": "In January 2009, Satyam's chairman said in a letter that the IT firm's accounts were false. Tech Mahindra won control by auction within months, while court and SEBI cases ran for years.",
+ "keyNumbers": [
+  {
+   "label": "Cash reported vs called non-existent (30 Sep 2008)",
+   "value": "₹5,361 crore reported; ₹5,040 crore non-existent, per Raju's letter"
+  },
+  {
+   "label": "Operating margin, Jul–Sep 2008",
+   "value": "24% reported; 3% actual, per the letter"
+  },
+  {
+   "label": "Tech Mahindra's winning bid, April 2009",
+   "value": "₹58 a share, for 31% plus an open offer"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The letter",
+   "paragraphs": [
+    "On 7 January 2009, chairman B. Ramalinga Raju resigned and sent the board a letter. In it, he said the accounts had been manipulated. The letter's figures, as of 30 September 2008, were these. Cash and bank balances of ₹5,040 crore did not exist, against ₹5,361 crore in the books. Accrued interest of ₹376 crore did not exist. Liabilities were understated by ₹1,230 crore, and debtors overstated by ₹490 crore.",
+    "For July to September 2008, the letter said reported revenue was ₹2,700 crore against actual ₹2,112 crore, and the reported operating margin of ₹649 crore (24%) was really ₹61 crore (3%). Raju wrote that neither he nor the managing director took money from the company. Business Today noted that cash of about ₹5,300 crore sat on the balance sheet and was not being used effectively. Media described the total as over ₹7,000 crore.",
+    "In July 2010, Raju's lawyers told a court he never wrote the letter. The CBI charged that he sent it."
+   ]
+  },
+  {
+   "heading": "What came before",
+   "paragraphs": [
+    "On 16 December 2008, Satyam announced plans to buy Maytas Properties and Maytas Infra for about $1.6 billion (₹8,000 crore), which would have used all its cash. Both firms were promoted by the Raju family, who held about 8.6% of Satyam but over 30% of those two firms. The deal was called off the next day, and the US-listed shares fell 52% in a day.",
+    "An independent director resigned, and three more left on 29 December. That day, Satyam said its promoters had pledged all their shares to lenders. The letter later called the Maytas bid \"the last attempt to fill the fictitious assets with real ones\"."
+   ]
+  },
+  {
+   "heading": "Rescue and merger",
+   "paragraphs": [
+    "On 14 January 2009, auditor Price Waterhouse said its audits had relied on management information that may have been false, so they could not be relied on. The government replaced Satyam's board. On 13 April 2009, Tech Mahindra's Venturbay won the auction at ₹58 a share for 31%, plus an open offer for 20% more. L&T, which already held 12%, bid ₹45.90. Satyam had about 48,000 employees, and dozens of clients had reportedly terminated or planned to leave contracts. The Andhra Pradesh High Court approved the merger into Tech Mahindra on 11 June 2013, at two Tech Mahindra shares for every 17 Satyam shares. Some minority shareholders objected to that ratio."
+   ]
+  },
+  {
+   "heading": "Legal outcomes",
+   "paragraphs": [
+    "In April 2015 a Hyderabad court convicted Raju and others of offences including criminal conspiracy, cheating and breach of trust, and sentenced them to seven years. In May 2015 a sessions court suspended the sentences and granted bail. Later appeals were not covered in the sources I read.",
+    "On 30 November 2023, SEBI ordered Raju and five others to return unlawful gains of ₹624.09 crore, with 12% interest from 7 January 2009. SEBI found they traded Satyam shares from 2001 to 2008 while holding unpublished price-sensitive information. Raju and Rama Raju are barred from the market until 14 July 2028, subject to pending Supreme Court appeals."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "A leader proposing a big deal with businesses owned by his own family, which would be hard to price independently.",
+  "A very large cash balance that sits idle, with no one outside the finance team checking it against bank statements.",
+  "Independent directors, auditors or key advisers resigning suddenly, or promoters pledging their shares."
+ ],
+ "lessons": [
+  "Cash on paper is not cash in the bank, so someone independent must check it.",
+  "Deals with family-owned firms need outside approval and a fair price.",
+  "Auditors rely on what management shows them, so owners cannot treat an audit as a guarantee.",
+  "Shareholders, staff and clients all suffer when trust in the accounts breaks."
+ ],
+ "tryThis": [
+  "Each month, log into your bank yourself and match the closing balance to your books.",
+  "Before any deal with a relative's firm, get a written quote from an outside party and a second opinion from your CA.",
+  "Keep personal and business money apart, and write down every transfer between them."
+ ],
+ "decision": {
+  "year": "2008",
+  "situation": "You are on the board of a listed IT firm. The firm has announced plans to spend $1.6 billion, nearly all its cash, on two infrastructure companies promoted by the chairman's family. Investors react angrily and the share price crashes.",
+  "choices": [
+   "Press on with the deal and wait for the storm to pass",
+   "Call off the deal the next day",
+   "Delay it until an independent valuation is done"
+  ],
+  "actual": 1,
+  "what": "Satyam called off the Maytas deal on 17 December 2008, and its US-listed shares fell 52% in a day. Three weeks later, on 7 January 2009, Raju's letter was sent.",
+  "lesson": "A deal that benefits insiders can destroy outside trust faster than it creates value."
+ },
+ "sources": [
+  {
+   "title": "SEC filing: Resignation letter from B. Ramalinga Raju (7 Jan 2009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1106056/000114554909000025/u00107exv99w2.htm"
+  },
+  {
+   "title": "Business Today: Satyam's six deadly sins",
+   "url": "https://www.businesstoday.in/magazine/features/story/satyams-six-deadly-sins-245763-2009-01-08"
+  },
+  {
+   "title": "The News Minute: The confession letter Ramalinga Raju wrote in 2009, and later denied",
+   "url": "https://www.thenewsminute.com/article/confession-letter-ramalinga-raju-wrote-2009-and-later-denied-23332"
+  },
+  {
+   "title": "Phys.org: India's Tech Mahindra trumps rivals to win Satyam",
+   "url": "https://phys.org/news/2009-04-india-tech-mahindra-trumps-rivals.html"
+  },
+  {
+   "title": "Tribune India: Satyam case, SEBI asks Raju, 5 others to disgorge unlawful gains of Rs 624 cr",
+   "url": "https://www.tribuneindia.com/news/business/satyam-case-sebi-asks-raju-5-others-to-disgorge-unlawful-gains-of-rs-624-cr-568020"
+  },
+  {
+   "title": "Wikipedia: Satyam scandal",
+   "url": "https://en.wikipedia.org/wiki/Satyam_scandal"
+  }
+ ]
+}

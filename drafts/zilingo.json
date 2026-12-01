@@ -1,0 +1,108 @@
+{
+ "id": "zilingo",
+ "kind": "failure",
+ "status": "In insolvency",
+ "brief": true,
+ "title": "Zilingo: how a $970 million startup ended in liquidation",
+ "industry": "Fashion e-commerce",
+ "topics": [
+  "Funding",
+  "Leadership",
+  "Crisis"
+ ],
+ "summary": "Singapore's Zilingo raised $226 million in 2019 at a $970 million valuation. After allegations of financial irregularities, its CEO was fired in 2022 and its board moved towards liquidation in 2023.",
+ "keyNumbers": [
+  {
+   "label": "Valuation, 2019 round",
+   "value": "$970 million"
+  },
+  {
+   "label": "FY2019 audited loss (Inc42)",
+   "value": "$236.5 million"
+  },
+  {
+   "label": "Last accounts publicly filed",
+   "value": "FY2019"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Fast rise",
+   "paragraphs": [
+    "Ankiti Bose and Dhruv Kapoor founded Zilingo in Singapore in 2015. It became a fashion supply-chain marketplace linking small merchants and buyers, with operations in India, Indonesia and Thailand. Inc42 counts $308 million raised through December 2019.",
+    "In 2019 it raised $226 million at a $970 million valuation, with investors including Sequoia Capital India and Temasek. Fortune reports that revenue then fell about a third in fiscal 2021 to roughly $40 million."
+   ]
+  },
+  {
+   "heading": "Cash burn and a split",
+   "paragraphs": [
+    "Inc42 reported an audited FY2019 loss of $236.5 million. Its own analysis of unaudited reports put cumulative losses for 2019 to 2021 above $430 million. Sources told Inc42 that by mid-2021 the company had gone two years without fresh capital.",
+    "Inc42's sources also described a rift between Bose and Sequoia from around January 2021 over cash burn and profitability. These accounts are unverified. Zilingo had not filed annual accounts since 2019.",
+    "Zilingo's headcount was about 900 in early 2020 and fell to around 500 after several layoff rounds, Inc42 reports. Fortune says Bose took a pay cut of about 30%."
+   ]
+  },
+  {
+   "heading": "Suspension and allegations",
+   "paragraphs": [
+    "The board suspended Bose on 31 March 2022 and hired Kroll to investigate. It cited complaints of serious financial irregularities, including how transactions and revenue from thousands of small merchants were recorded. Kroll's findings have not been made public. The board also spoke of alleged \"wilful fraud\", though Inc42 said the nature of the fraud was unclear.",
+    "Inc42's unnamed sources alleged further problems, including emails sent from fake addresses to confirm vendor balances for auditors. Inc42 could not verify these claims.",
+    "Bose denies wrongdoing and says the suspension rested on an anonymous whistleblower complaint. Zilingo fired her on 20 May 2022 after 51 days, saying it was partly for insubordination. I found no court ruling on the fraud allegations.",
+    "Other alleged problems reported by Inc42's sources include 2 to 5% discounts to vendors for recording transactions on the platform, booked against net revenue, and $14 million of supplier loans written off after no risk assessment. Inc42 also reported a legal dispute with the Indian government over 10 million KN95 masks worth $22.5 million, pending in the Delhi High Court."
+   ]
+  },
+  {
+   "heading": "Collapse",
+   "paragraphs": [
+    "Creditors decided to recall their loans and the board hired an independent financial adviser. In June 2022 the board was weighing options including liquidation or a buyout.",
+    "In January 2023, Bloomberg Línea reported that the board had appointed EY Corporate Services as provisional liquidator, according to sources. It also reported that creditors Varde Partners and Indies Capital had found a buyer for some of the assets, at an undisclosed price.",
+    "Fortune reports that Temasek, a major investor, worried the dispute was damaging its reputation. Bloomberg Línea adds that the former CFO and COO left in 2022, that the pandemic had hurt the business and forced layoffs, and that by January 2023 the company had fewer than 100 employees across India, Indonesia, Sri Lanka and Bangladesh."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "Annual accounts were not filed, or signed off by auditors, for years.",
+  "Spending ran far ahead of income, with losses of $236.5 million in FY2019 and no new funding for two years, as reported.",
+  "Founders and investors disagreed over how fast to burn cash, and reportedly one founder lacked a clear view of it."
+ ],
+ "lessons": [
+  "Keep clean, filed accounts every year, because investors, lenders and auditors rely on them.",
+  "A big valuation does not pay bills; Zilingo's money ran out while the valuation was still on paper.",
+  "When partners disagree about cash burn, settle it early and in writing.",
+  "Unproven allegations can still end a company's access to lenders and investors."
+ ],
+ "tryThis": [
+  "Have your accounts closed and reviewed by a chartered accountant every quarter, and keep every invoice and bank record.",
+  "Calculate your cash runway each month: cash in the bank divided by monthly cash going out.",
+  "Agree in writing who approves spending above a set amount, and make sure both partners see the bank balance."
+ ],
+ "decision": {
+  "year": "2019",
+  "situation": "You run a fast-growing fashion marketplace and have just raised $226 million at a valuation near $1 billion. Losses are already large. You must decide how to spend the money.",
+  "choices": [
+   "Cut costs and aim for profit within the existing business",
+   "Expand into new products, markets and acquisitions at once",
+   "Return part of the money to investors and stay small"
+  ],
+  "actual": 1,
+  "what": "Zilingo bought the Sri Lankan startup nCinga in December 2019, reportedly for $15.5 million, and Inc42's sources say it put about $20 million into US mini brands. Cumulative losses for 2019 to 2021 were above $430 million by Inc42's analysis, and it was heading for liquidation by January 2023.",
+  "lesson": "Large funding rounds tempt you to grow in many directions, so decide first how each rupee will become revenue."
+ },
+ "sources": [
+  {
+   "title": "Inc42: Zilingo's House Of Cards Falls: How Founders Burnt Millions And The Company To The Ground",
+   "url": "https://inc42.com/features/zilingo-house-of-cards-how-founders-burnt-millions-and-the-company"
+  },
+  {
+   "title": "Fortune: Zilingo fires CEO Ankiti Bose after 51-day suspension for insubordination",
+   "url": "https://fortune.com/2022/05/20/zilingo-fires-ceo-ankiti-bose-after-51-day-suspension-insubordination/"
+  },
+  {
+   "title": "Bloomberg Línea: Zilingo, de Singapur, se liquida tras crisis en la empresa de moda",
+   "url": "https://www.bloomberglinea.com/2023/01/20/zilingo-de-singapur-se-liquida-tras-crisis-en-la-empresa-de-moda/"
+  },
+  {
+   "title": "Mothership: Zilingo liquidation",
+   "url": "https://mothership.sg/2023/01/zilingo-liquidation"
+  }
+ ]
+}

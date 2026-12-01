@@ -1,0 +1,107 @@
+{
+ "id": "yesbank",
+ "kind": "failure",
+ "status": "Nearly died",
+ "brief": true,
+ "title": "Yes Bank: fast lending growth, then a 2020 rescue",
+ "industry": "Banking",
+ "topics": [
+  "Debt",
+  "Crisis",
+  "Leadership"
+ ],
+ "summary": "Yes Bank's loans grew more than threefold in four years, then bad loans rose and deposits fled. In March 2020 the RBI froze the bank and SBI-led banks put in fresh capital.",
+ "keyNumbers": [
+  {
+   "label": "Net advances (loans), FY15 to FY19",
+   "value": "₹75,500 crore to ₹2.41 lakh crore"
+  },
+  {
+   "label": "Gross NPA ratio (share of loans not repaid)",
+   "value": "3.2% in FY19 to 16.8% in FY20"
+  },
+  {
+   "label": "Deposits (per ThePrint)",
+   "value": "₹2.27 lakh crore down to ₹1.05 lakh crore"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Fast growth, thin cushion",
+   "paragraphs": [
+    "ThePrint reports that Yes Bank's net advances rose from ₹75,500 crore in FY15 to ₹2.41 lakh crore in FY19. Corporate lending made up 66% of that by FY19. A Yale study of the rescue notes that deposits grew much more slowly than loans.",
+    "Loans linked to DHFL, IL&FS, Essel Group, Jet Airways and Anil Ambani's firms went bad, ThePrint says. The gross NPA ratio (the share of loans not being repaid) rose from 3.2% in FY19 to 16.8% in FY20. Founder Rana Kapoor stepped down as MD in January 2019. According to Yale, deposits fell 34% between September 2019 and March 2020, to ₹1.4 trillion. Its core capital ratio was 6.3% in March 2020, against a requirement of 7.375%. These sources measure deposits over different periods, so the figures differ."
+   ]
+  },
+  {
+   "heading": "The freeze",
+   "paragraphs": [
+    "On 5 March 2020 the RBI placed Yes Bank under a 30-day moratorium (a legal pause on normal operations). It cited a worsening position, loan losses, rating downgrades, deposit withdrawals, governance problems and a failure to raise capital. Withdrawals were capped at ₹50,000 per depositor.",
+    "RBI said depositors' interests would be protected. The final scheme came on 13 March. SBI would hold 49%. Reports differ on SBI's outlay: ThePrint says ₹7,250 crore, Yale says about ₹6,050 crore. Other banks, including HDFC, ICICI, Axis and Kotak, also invested, about ₹10,000 crore in total. The moratorium ended on 18 March. The RBI also provided a ₹50,000 crore special liquidity facility, which Yes Bank repaid by September 2020, according to Yale."
+   ]
+  },
+  {
+   "heading": "Who bore the loss",
+   "paragraphs": [
+    "About ₹8,400 crore of AT1 bonds (risky bonds banks sell to raise capital) were written down on 14 March 2020. Bondholders challenged this. Yale reports that the Bombay High Court stayed the write-down in January 2023, and the government appealed to the Supreme Court. ThePrint says shareholders were heavily diluted but no depositor lost money.",
+    "Investigators have made allegations about Kapoor. The ED filed a chargesheet in a money-laundering court against him, his wife and his daughters. The CBI alleges that Yes Bank invested about ₹3,700 crore in DHFL while also giving a ₹600 crore loan to a company owned by his daughters. ThePrint says Kapoor denies the allegations. The sources I read report no court verdict."
+   ]
+  },
+  {
+   "heading": "The recovery",
+   "paragraphs": [
+    "In July 2020 a follow-on share sale at ₹12 raised about ₹15,000 crore, including a shortfall covered by underwriters. Gross NPAs were 1.3% by Q4 FY26. Net profit was ₹3,476 crore for FY26, after a ₹3,462 crore loss in FY21. In 2022, Carlyle and Advent bought stakes, raising ₹8,898 crore, and the bank sold up to ₹48,000 crore of stressed loans to JC Flowers ARC for ₹8,046 crore. The share of deposits from its 20 biggest depositors fell from 17.5% in FY21 to 11.3% in FY25. In September 2025, SMBC became the largest shareholder with 24.9%."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "Sales or lending growing far faster than the steady cash coming in.",
+  "Too much of the business resting on a few big customers or borrowers.",
+  "Overdue payments rising quarter after quarter, while the owner keeps hoping they will be repaid."
+ ],
+ "lessons": [
+  "Growth funded by money that can leave quickly is fragile.",
+  "Putting a large share of lending or sales with a few big names magnifies a single failure.",
+  "Confidence is hard to rebuild, and a loss of it can empty accounts within days.",
+  "In a rescue, those holding the riskiest claims, such as shareholders and AT1 bondholders, take the first hit."
+ ],
+ "tryThis": [
+  "Work out what share of your sales and unpaid invoices comes from your top three customers, and set a limit you are comfortable with.",
+  "Every month, list invoices overdue by 30 and 60 days, and follow up before they pile up.",
+  "Calculate how many weeks of rent, salaries and supplier bills you could pay if collections stopped, and build a cash reserve toward that."
+ ],
+ "decision": {
+  "year": "2020",
+  "situation": "You are the banking regulator in early March 2020. A large private bank cannot raise capital, depositors are pulling money out, and its losses keep growing.",
+  "choices": [
+   "Let it fail and rely on deposit insurance",
+   "Freeze it for 30 days, cap withdrawals and arrange an SBI-led rescue",
+   "Wait for its owners to find new investors on their own"
+  ],
+  "actual": 1,
+  "what": "The RBI announced a moratorium on 5 March 2020 and a final scheme on 13 March, with SBI taking a 49% stake. Normal banking resumed on 18 March, but AT1 bondholders were written down.",
+  "lesson": "A fast rescue with a clear plan can stop a panic, but investors in the riskiest instruments can still lose."
+ },
+ "sources": [
+  {
+   "title": "ThePrint: The rebirth of Yes Bank",
+   "url": "https://www.theprint.in/economy/the-rebirth-of-yes-bank-a-financial-thriller-how-captains-of-industry-brought-it-back-from-the-brink/2908678/"
+  },
+  {
+   "title": "RBI press release: Yes Bank Ltd. placed under moratorium (5 March 2020)",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=49476"
+  },
+  {
+   "title": "RBI press release: Draft Yes Bank Reconstruction Scheme, 2020 (6 March 2020)",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=49479"
+  },
+  {
+   "title": "Yale Program on Financial Stability: Yes Bank capital injection, 2020",
+   "url": "https://newbagehot.yale.edu/docs/india-yes-bank-capital-injection-2020"
+  },
+  {
+   "title": "Scroll.in: ED files chargesheet against Rana Kapoor and family in Yes Bank case",
+   "url": "https://scroll.in/latest/961212/scroll_in"
+  }
+ ]
+}

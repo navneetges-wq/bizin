@@ -1,0 +1,80 @@
+{
+  "id": "gomechanic",
+  "kind": "failure",
+  "status": "Nearly died",
+  "brief": true,
+  "title": "GoMechanic: the car-repair startup whose books did not add up",
+  "industry": "Car services",
+  "topics": ["Funding", "Leadership", "Crisis"],
+  "summary": "GoMechanic raised tens of millions of dollars and sought a $1.2 billion valuation. In January 2023, investors said founders had misstated revenue. Police later registered a case, which is still an allegation.",
+  "keyNumbers": [
+    {"label": "Valuation sought in 2022 vs reported valuation before sale", "value": "$1.2 billion vs $30 million"},
+    {"label": "Gross revenue, Nov 2022: reported vs alleged actual (per FIR)", "value": "₹194.11 crore vs about ₹100 crore"},
+    {"label": "Workforce laid off in January 2023", "value": "About 70%"}
+  ],
+  "sections": [
+    {
+      "heading": "Fast growth, big backers",
+      "paragraphs": [
+        "GoMechanic was founded in 2016 by Amit Bhasin, Kushal Karwa, Rishabh Karwa and Nitin Rana. It set out to bring order to India's unorganised car-repair market. Backers included Tiger Global, Sequoia Capital India (now Peak XV), Orios Venture Partners and Chiratae Ventures. Reports put the total raised at about $55 million (Inc42) or $62 million (TechCrunch). In June 2021 it raised $42 million, led by Tiger Global, at a post-money valuation of $285 million, Inc42 reports.",
+        "Its filings showed fast growth. Revenue from operations rose 2.6 times, from ₹34.1 crore in FY21 to ₹90.5 crore in FY22. But spending rose faster. Expenses went from ₹74 crore to ₹210 crore, and the FY22 loss reached ₹114 crore."
+      ]
+    },
+    {
+      "heading": "Early cracks",
+      "paragraphs": [
+        "Inc42 spotted something odd in the filings. The FY21 loss was first reported as ₹27.4 crore in October 2021. The FY22 filing in September 2022 showed it as ₹74 crore, with no explanation. A Mint report, cited by Entrepreneur India, says auditors had flagged non-compliance with accounting standards in FY20, FY21 and FY22.",
+        "In 2022 the company sought a new round. Media reports say that talks with SoftBank stalled when the founders asked for $1.2 billion against an offer of $800 to 950 million. By August or September the company was reportedly running low on cash and willing to accept $600 to 650 million. In October 2022, SoftBank and Khazanah of Malaysia hired EY to check the books."
+      ]
+    },
+    {
+      "heading": "January 2023: the admission",
+      "paragraphs": [
+        "TechCrunch, citing sources, reported that EY found \"scores of issues\", including inflated revenue and claims that some garages did not exist. In January 2023 the investors said the founders had told them of serious inaccuracies in reporting. The investors said the founders knowingly misstated facts, including inflating revenue, and that the founders acknowledged this.",
+        "Co-founder Amit Bhasin wrote on LinkedIn that the company had followed growth at all costs. About 70% of staff were laid off, and headcount reportedly fell from nearly 1,000 to about 300. In March 2023 a consortium led by Lifelong Group won an auction to buy GoMechanic. The price was not disclosed. TechCrunch reported that the valuation had been cut to $30 million in the weeks before the sale."
+      ]
+    },
+    {
+      "heading": "The criminal case (allegations only)",
+      "paragraphs": [
+        "Orios, Peak XV and Chiratae complained in June 2023. Delhi Police's Economic Offences Wing registered an FIR on 20 October 2023 against the four founders and several finance and admin executives. Inc42 reports what the FIR alleges. The misreporting allegedly began in 2017. Gross revenue for November 2022 was allegedly shown as ₹194.11 crore against about ₹100 crore actual. One executive allegedly sent investors a bank statement showing ₹19.92 crore when the real balance was about minus ₹10 crore.",
+        "These are allegations. In the sources we read, there were no arrests or court findings. We did not find a response from the founders to the FIR."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Last year's numbers are restated with no explanation, as when the FY21 loss changed from ₹27.4 crore to ₹74 crore.",
+    "Your auditors repeat the same accounting complaints year after year (reported for FY20, FY21 and FY22).",
+    "Spending races ahead of sales, with a large \"other expenses\" line you cannot explain. Here expenses went from ₹74 crore to ₹210 crore, and \"other\" costs were ₹108 crore."
+  ],
+  "lessons": [
+    "A lie to win funding does not go away. Every new investor will check, and one audit can undo years of work.",
+    "Compare your reports with real bank statements every month.",
+    "Growth at all costs puts pressure on the people who report the numbers, so strengthen your controls when growth is fastest.",
+    "A company can survive scandal only if the business underneath is real, and even then it may be sold cheaply."
+  ],
+  "tryThis": [
+    "Each month, check that your books' cash balance matches your bank statement, and keep a signed copy of the comparison.",
+    "If you change any past figure, write down what changed and why, and share the note with your CA and partners.",
+    "Read your CA's or auditor's remarks every year and write down how each one was fixed."
+  ],
+  "decision": {
+    "year": "2022",
+    "situation": "You are running a fast-growing car-service startup that wants a big new round. Your cash is running low, and the investors who might lead the round will not fund you until they audit your books.",
+    "choices": [
+      "Hold out for your original $1.2 billion price and refuse a full audit.",
+      "Cut costs hard and run on your own cash instead of raising money.",
+      "Accept a lower price of $600 to 650 million and let the investors' auditors check everything."
+    ],
+    "actual": 2,
+    "what": "Reports say GoMechanic accepted a lower price, and SoftBank and Khazanah hired EY. The checks reportedly found inflated revenue and doubtful garages, the round fell through, and the founders later acknowledged misreporting.",
+    "lesson": "Once outside money is involved, someone will audit your numbers, so keep books that survive it."
+  },
+  "sources": [
+    {"title": "Inc42: Fake it till you make it, how GoMechanic cheated investors for growth at all costs", "url": "https://inc42.com/features/gomechanic-fake-numbers-growth-cheating-investors"},
+    {"title": "TechCrunch: Sequoia India-backed GoMechanic faces severe trouble", "url": "https://techcrunch.com/2023/01/18/sequoia-india-backed-gomechanic-faces-severe-trouble/amp/"},
+    {"title": "TechCrunch: Distressed Indian startup GoMechanic acquired by Lifelong Group-led consortium", "url": "https://techcrunch.com/2023/03/28/distressed-indian-startup-gomechanic-acquired-by-lifelong-group-led-consortium"},
+    {"title": "Inc42: GoMechanic modus operandi, alleged founder fraud laid bare in EOW FIR", "url": "https://inc42.com/?p=422104"},
+    {"title": "Entrepreneur India: GoMechanic, the perils of growing by all means", "url": "https://india.entrepreneur.com/en-in/news-and-trends/gomechanic-the-perils-of-growing-by-all-means/443541"}
+  ]
+}

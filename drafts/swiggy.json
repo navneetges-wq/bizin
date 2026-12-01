@@ -1,0 +1,98 @@
+{
+  "id": "swiggy",
+  "kind": "case",
+  "brief": true,
+  "title": "Swiggy: cutting a ₹4,179 crore loss on the road to listing",
+  "industry": "Food delivery and quick commerce",
+  "topics": [
+    "Funding",
+    "Competition",
+    "Growth"
+  ],
+  "summary": "Swiggy grew fast on investor money, then cut spending to shrink its losses before listing in November 2024. It was still not profitable, and rivals were stronger.",
+  "keyNumbers": [
+    {
+      "label": "FY24 operating revenue",
+      "value": "₹11,247 crore (up 36%)"
+    },
+    {
+      "label": "FY24 net loss (FY23: ₹4,179 crore)",
+      "value": "₹2,350 crore"
+    },
+    {
+      "label": "IPO issue price, Nov 2024",
+      "value": "₹390 per share"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "From start-up to stock market",
+      "paragraphs": [
+        "Swiggy was founded in Bengaluru in 2014 by Sriharsha Majety, Nandan Reddy, Phani Kishan Addepalli and Rahul Jaimini, who left in 2020. Backers include Prosus, Accel, SoftBank and Invesco. After an early-2022 funding round it was valued at $10.7 billion, and Prosus held about 33%.",
+        "On 13 November 2024 it listed on the stock exchange at ₹390 per share. Shares opened at ₹420 on the NSE. The $1.4 billion share sale, reported by Reuters, was oversubscribed more than three times.",
+        "The share sale had two parts. The company raised ₹3,750 crore from new shares. Existing investors, including Accel, Alpha Wave, Coatue, Elevation, Norwest and Tencent, also sold shares in an offer for sale. Swiggy itself gets no money from those."
+      ]
+    },
+    {
+      "heading": "Losses shrinking, not gone",
+      "paragraphs": [
+        "According to its filing with the market regulator, Swiggy's FY24 operating revenue rose 36% to ₹11,247.3 crore. Its net loss fell from ₹4,179.3 crore to ₹2,350 crore. Other reports quote a slightly different loss figure.",
+        "The cuts were visible. Advertising and promotion spending fell from ₹2,501 crore to ₹1,850.7 crore, and employee cost fell 6%. Its EBITDA margin, a rough measure of operating profit before some costs, improved from minus 46.4% to minus 16.2%. Food delivery brought in ₹5,160 crore of revenue.",
+        "Costs still ran ahead of income. Total expenses were ₹13,947.3 crore against total revenue of ₹11,634.3 crore, which includes other income. In the first three months of FY25 the net loss was ₹611 crore."
+      ]
+    },
+    {
+      "heading": "The quick commerce fight",
+      "paragraphs": [
+        "Instamart delivers groceries in minutes. Its revenue almost doubled, from ₹451.3 crore to ₹978.5 crore. But rivals were gaining. A report produced by Zepto with the bank HSBC, which may be biased, put Instamart's share of quick commerce at 52% in March 2022 and 32% in January 2024. It gave Blinkit 40% and Zepto 28%.",
+        "Swiggy responded with layoffs and spending cuts. It merged its InsanelyGood business into Instamart and charged a platform fee of ₹3 to ₹4 per order.",
+        "Rivals were also growing. Zepto claimed it was on pace for $1.2 billion in annual sales in FY24. Blinkit's contribution margin, which is profit per order after direct costs as a share of order value, rose to 2.4% in the third quarter of FY24 from 1.3% in the one before."
+      ]
+    },
+    {
+      "heading": "Zomato is the yardstick",
+      "paragraphs": [
+        "Zomato reported a FY24 net profit of ₹351 crore on operating revenue of ₹12,114 crore. Swiggy had about 34% of food delivery against Zomato's 58%, Reuters reported. One analyst said Swiggy still had a long and winding road to profitability.",
+        "The ₹3,750 crore of fresh money from the share sale was planned for marketing, technology and cloud costs, and possible acquisitions.",
+        "Other lines moved too. Revenue from newer ideas such as Minis, Genie and private labels fell 46% to ₹171.9 crore, while out-of-home dining, such as Dineout, roughly doubled to ₹157.1 crore."
+      ]
+    }
+  ],
+  "lessons": [
+    "Falling losses buy time, but only profit gives safety.",
+    "Cutting ad and discount spending can shrink losses without stopping revenue growth.",
+    "A rival that is already profitable changes what lenders and investors expect from you.",
+    "In fast delivery, a small per-order fee can matter more than a headline discount."
+  ],
+  "tryThis": [
+    "Work out profit per order, after delivery, packing and discount, for your five best-selling items. Stop discounts that lose money on every order.",
+    "Test a small delivery or handling fee, or a minimum order value, for one month and see whether customers still buy.",
+    "Every month, note your orders next to your two nearest rivals' and see whether your local share is rising or falling."
+  ],
+  "decision": {
+    "year": "2024",
+    "situation": "You lead Swiggy. You lost ₹4,179 crore in FY23 on ₹8,264 crore of revenue. Zomato is profitable, and Blinkit and Zepto are chasing Instamart.",
+    "choices": [
+      "Keep spending heavily on ads and discounts to win every segment.",
+      "Cut ad spend and costs, keep growing Instamart, and prepare to list on the stock market.",
+      "Shut Instamart and focus only on food delivery."
+    ],
+    "actual": 1,
+    "what": "Swiggy cut advertising by about 26%, kept Instamart growing, filed IPO papers in September 2024 and listed in November. Its FY24 loss narrowed to ₹2,350 crore, but it was not yet profitable.",
+    "lesson": "Controlling spending is the first step, but it does not by itself create a profit."
+  },
+  "sources": [
+    {
+      "title": "Inc42: Swiggy DRHP: Revenue crosses INR 10,000 Cr mark in FY24, loss almost halves",
+      "url": "https://inc42.com/buzz/swiggy-drhp-revenue-crosses-inr-10000-cr-mark-in-fy24-loss-almost-halves"
+    },
+    {
+      "title": "Inc42: Swiggy IPO out for delivery",
+      "url": "https://inc42.com/features/swiggy-ipo-competition-food-delivery-quick-commerce"
+    },
+    {
+      "title": "ThePrint (Reuters): Swiggy's shares jump 15% in Indian debut, value company at $11.9 billion",
+      "url": "https://theprint.in/india/swiggys-shares-jump-15-in-indian-debut-value-company-at-11-9-billion/2354168"
+    }
+  ]
+}

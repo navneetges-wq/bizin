@@ -1,0 +1,102 @@
+{
+  "id": "meesho",
+  "kind": "case",
+  "brief": true,
+  "title": "Meesho: selling to small-town India by charging sellers nothing",
+  "industry": "E-commerce",
+  "topics": [
+    "Pricing",
+    "Growth",
+    "Strategy"
+  ],
+  "summary": "Meesho started as a failed fashion app and became a low-price marketplace with no commission on most sales. It earns from ads and logistics, and listed on the stock exchange in December 2025.",
+  "keyNumbers": [
+    {
+      "label": "Revenue from operations, FY25",
+      "value": "₹9,389 crore (up 64% from FY23)"
+    },
+    {
+      "label": "Annual transacting users",
+      "value": "234.2 million"
+    },
+    {
+      "label": "Adjusted EBITDA margin, FY23 to FY25",
+      "value": "-29.5% to -2.3%"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "From a failed idea to WhatsApp resellers",
+      "paragraphs": [
+        "Meesho began in December 2015 as Fashnear, a hyperlocal fashion platform started by IIT Delhi graduates Vidit Aatrey and Sanjeev Barnwal. That idea failed. An essay by venture investor Arjun Malhotra says Aatrey noticed that a Bengaluru boutique got 50 to 60% of its business through WhatsApp groups.",
+        "The same essay says the most active users were not shop owners. They were women in smaller cities running small reselling businesses over WhatsApp. They resold products, added a 10 to 20% margin plus shipping, and collected cash on delivery. Meesho built its business around these resellers."
+      ]
+    },
+    {
+      "heading": "Charging sellers nothing",
+      "paragraphs": [
+        "A commission is a cut the platform takes from every sale. Meesho moved to a marketplace model in 2021, and sellers of low-value unbranded goods pay no commission. It earns instead from ads, logistics fees and other seller services. TechCrunch calls this model commission-light, because Meesho still charges commission on its separate Meesho Mall channel. CEO Vidit Aatrey told Inc42 that \"zero commission is core to our philosophy\" and that Meesho will not add a platform fee.",
+        "Delivery is where costs build up. In 2024 Meesho launched Valmo, a marketplace of logistics partners. The Malhotra essay says Valmo handled 62% of orders by 2024 and cut logistics costs by about 12% compared with outside partners. That is the essay's figure, not an audited one."
+      ]
+    },
+    {
+      "heading": "What the numbers show",
+      "paragraphs": [
+        "FY25 revenue was ₹9,389 crore, up 64% from ₹5,730 crore in FY23, Inc42 reports. The headline FY25 net loss was ₹3,914.7 crore. But about ₹3,883 crore of that was one-time exceptional items tied to a corporate reorganisation and reverse flip tax adjustments. Without them, the loss was about ₹108 crore.",
+        "Operating losses did shrink. The adjusted EBITDA margin improved from minus 29.5% in FY23 to minus 2.3% in FY25. Free cash flow improved from minus ₹2,335 crore to ₹591 crore. The company reported no debt as of June 2025. Net merchandise value (NMV, Meesho's measure of the value of goods sold) was ₹29,998 crore in FY25, up 29%. Revenue in the six months to September 2025 was ₹5,578 crore, up 29% from a year earlier.",
+        "Sources disagree on the first half of FY26. TechCrunch reports a restated loss before tax of ₹433 crore, up from ₹24 crore a year earlier. Inc42 reports a loss of ₹701 crore, down 72%. We could not reconcile these. They may be different measures."
+      ]
+    },
+    {
+      "heading": "The IPO",
+      "paragraphs": [
+        "Meesho's IPO of about $606 million opened on 3 December 2025 at ₹105 to ₹111 a share. The post-issue valuation was about ₹50,100 crore (₹501 billion). The last private valuation was about $5 billion in 2021. Over the 12 months to September 2025 it had 234.2 million transacting users and 706,471 transacting sellers. The shares began trading on the BSE and NSE in December 2025. Meesho only recently reached near break-even, so how well a no-commission model earns over time is still to be seen."
+      ]
+    }
+  ],
+  "lessons": [
+    "Watch who actually buys and sells, not who you planned for. Meesho's real users were resellers, not shopkeepers.",
+    "If you remove one fee, you need another honest way to earn, such as ads or delivery services.",
+    "Controlling the costly step, such as delivery, can matter more than the price you charge.",
+    "Split one-time accounting items from everyday results before judging a headline loss."
+  ],
+  "tryThis": [
+    "List your top ten repeat customers and call three of them. Ask who they sell to or how they use what they buy, and see if that is a bigger market than you assumed.",
+    "If you charge partners or suppliers a fee, try one month with no fee for new ones and track whether volume and your other income rise.",
+    "Keep a separate list of one-time costs and income, such as a big repair or a one-off order, so your monthly profit shows what your regular business earns."
+  ],
+  "decision": {
+    "year": "2021",
+    "situation": "You run a reseller-led shopping app with fast-growing orders. Your sellers offer cheap, unbranded goods and are very price-sensitive. Marketplaces often take a commission on each sale.",
+    "choices": [
+      "Charge sellers a commission on every sale.",
+      "Charge buyers a platform fee on each order.",
+      "Charge sellers no commission and earn from ads and logistics."
+    ],
+    "actual": 2,
+    "what": "Meesho moved to a marketplace in 2021 where most sellers pay no commission, and it earns from ads, logistics and other services. Revenue reached ₹9,389 crore in FY25.",
+    "lesson": "A free offer can pull in sellers and orders, but profit then depends on the other ways you earn."
+  },
+  "sources": [
+    {
+      "title": "TechCrunch: SoftBank stays in as Meesho $606M IPO becomes India's first major e-commerce listing",
+      "url": "https://techcrunch.com/2025/11/28/softbank-stays-in-as-meesho-606m-ipo-becomes-indias-first-major-e-commerce-listing/"
+    },
+    {
+      "title": "Inc42: Meesho IPO, zero commission model in focus after INR 2,440 Cr anchor round",
+      "url": "https://inc42.com/?p=540533"
+    },
+    {
+      "title": "Inc42: From burn to break-even, Meesho shows signs of turnaround",
+      "url": "https://inc42.com/?p=536095"
+    },
+    {
+      "title": "Entrepreneur India: Inside Meesho, insights from India's most misunderstood unicorn",
+      "url": "https://india.entrepreneur.com/news-and-trends/inside-meesho-insights-from-indias-most-misunderstood/502064"
+    },
+    {
+      "title": "Wikipedia: Meesho",
+      "url": "https://en.wikipedia.org/wiki/Meesho"
+    }
+  ]
+}

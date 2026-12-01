@@ -1,0 +1,101 @@
+{
+  "id": "zoho",
+  "kind": "case",
+  "brief": true,
+  "title": "Zoho: how a software firm grew to ₹12,000 crore with no investors",
+  "industry": "Software",
+  "topics": [
+    "Funding",
+    "Growth",
+    "Strategy"
+  ],
+  "summary": "Zoho never took outside investment. After the dotcom crash wiped out most of its customers, it widened its product range. Press reports put FY25 revenue at ₹12,313 crore.",
+  "keyNumbers": [
+    {
+      "label": "Reported revenue, FY25",
+      "value": "₹12,313 crore"
+    },
+    {
+      "label": "Paying businesses (2022)",
+      "value": "600,000+"
+    },
+    {
+      "label": "Outside funding taken",
+      "value": "None"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A refusal that shaped the company",
+      "paragraphs": [
+        "Zoho began in 1996 as AdventNet, a software company founded in Chennai. Its leader, Sridhar Vembu, has said he turned down venture capital (VC) money around 2001. VC means investors who buy a share of a young company, hoping to sell it later at a profit.",
+        "In a 2016 interview, Vembu said money always comes with strings attached. One string was a clause that wanted the investor to be able to cash out within a fixed number of years. He felt he could not promise that, so he said no."
+      ]
+    },
+    {
+      "heading": "The crash that forced a rethink",
+      "paragraphs": [
+        "AdventNet's network-management product had over 150 customers before the 2000 dotcom bust. Only three survived. The company then spread its bets. It started ManageEngine, a line of IT management software, in 2003, and Zoho.com in 2005.",
+        "Today Zoho sells more than 50 products, from an office suite to finance and customer-service tools. Zoho One bundles them together. It uses a freemium model: you start free and pay when you need more users or advanced features.",
+        "Zoho competes with Salesforce, Google, Microsoft and Oracle. TechCrunch says new customers often arrive free and move to paid plans as their team grows."
+      ]
+    },
+    {
+      "heading": "Patient growth, home-grown talent",
+      "paragraphs": [
+        "Zoho aimed first at small and mid-sized businesses. A 2022 report counted about 80 million users, over 600,000 paying businesses and more than 11,000 staff. Vembu says 25% to 30% of business now comes from larger customers.",
+        "It trains its own people at Zoho Schools of Learning, where students get a stipend and a job offer if they finish. It also opens offices in smaller towns, and Vembu himself lives in a village. In 2020 he pledged no layoffs, and the report says salary cuts were never needed.",
+        "Vembu describes Zoho as a business that creates and nurtures talent, rather than buying ready-made talent. He links the rural offices to growth and to employee loyalty."
+      ]
+    },
+    {
+      "heading": "What the numbers say",
+      "paragraphs": [
+        "Zoho is private and does not publish full results. These figures come from press reports of its filings, and one outlet did not name its source. Revenue was reported at ₹6,711 crore in FY22 and ₹12,313 crore in FY25. Profit was ₹3,191 crore in FY25, against ₹3,299 crore the year before.",
+        "Bootstrapped does not mean no marketing. The same report says Zoho spent ₹2,230 crore on advertising in FY25. Vembu also said profit fell about 50% a few years before 2023 because of heavy spending on research and data centres. He treats that as an investment, not a mistake.",
+        "Zoho's FY25 revenue split, as reported, was about 57% from the Zoho suite (₹7,051 crore) and 39% from ManageEngine (₹4,863 crore). North America gave about 41%, Asia 30% and Europe 23%. India was its third-largest market in 2023, and Vembu expected it to rise to second within three to five years."
+      ]
+    }
+  ],
+  "lessons": [
+    "Read the conditions attached to any money, such as exit clauses, before you accept it.",
+    "When one customer group collapses, spread into more products and more customer types.",
+    "Reinvest profit in your product and your people; Zoho took a profit dip to do so.",
+    "A free tier plus a bundle lowers the barrier for small customers to start."
+  ],
+  "tryThis": [
+    "Before taking any loan or investor money, write down what it will require from you each year, and what happens if you miss it.",
+    "Offer a free trial or a small starter pack, and bundle your two or three best products at one price.",
+    "Hire two or three fresh recruits locally, pay a stipend and train them yourself before hiring costly experienced staff."
+  ],
+  "decision": {
+    "year": "2001",
+    "situation": "You run a software company whose customers are vanishing after the dotcom crash. A venture investor offers money, but wants a guaranteed way to cash out within a few years.",
+    "choices": [
+      "Accept the money and the exit clause to stay safe.",
+      "Decline the money, and widen into new products funded from your own earnings.",
+      "Stay with your one product and cut costs until the market returns."
+    ],
+    "actual": 1,
+    "what": "Vembu declined the offer. The company launched ManageEngine in 2003 and Zoho.com in 2005, and later grew into a company with reported revenue above ₹12,000 crore.",
+    "lesson": "Not taking investor money keeps your choices open, but you must then earn the growth yourself."
+  },
+  "sources": [
+    {
+      "title": "TechCrunch: How Zoho became a $1B company without a dime of external investment",
+      "url": "https://techcrunch.com/2022/09/10/how-zoho-became-1b-company-without-a-dime-of-external-investment"
+    },
+    {
+      "title": "Business Today: If you don't invest in R&D, you won't have long-term growth, says Zoho's boss Sridhar Vembu",
+      "url": "https://businesstoday.in/magazine/interview/story/if-you-dont-invest-in-rd-you-wont-have-long-term-growth-says-zoho-corps-boss-sridhar-vembu-381656-2023-05-17"
+    },
+    {
+      "title": "Entrepreneur India: Money always comes with strings attached",
+      "url": "https://india.entrepreneur.com/entrepreneurs/money-always-comes-with-strings-attached/283500"
+    },
+    {
+      "title": "Angel One: Zoho crosses ₹12,000 crore revenue mark in FY25, profit stands at ₹3,191 crore",
+      "url": "https://www.angelone.in/news/market-updates/zoho-crosses-12-000-crore-revenue-mark-in-fy25-profit-stands-at-3-191-crore"
+    }
+  ]
+}

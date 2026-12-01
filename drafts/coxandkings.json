@@ -1,0 +1,107 @@
+{
+  "id": "coxandkings",
+  "kind": "failure",
+  "status": "Shut down",
+  "brief": true,
+  "title": "Cox & Kings: a travel name that ended in liquidation",
+  "industry": "Travel and tourism",
+  "topics": [
+    "Debt",
+    "Crisis",
+    "Leadership"
+  ],
+  "summary": "Cox & Kings, a travel firm with roots in 1758, listed in 2009 and bought a UK rival with borrowed money. It missed payments in 2019 and was ordered into liquidation in 2021.",
+  "keyNumbers": [
+    {
+      "label": "Holidaybreak purchase, 2011",
+      "value": "₹2,770 crore, plus its ₹1,132 crore debt"
+    },
+    {
+      "label": "Yes Bank outstanding, per the ED",
+      "value": "₹3,642 crore"
+    },
+    {
+      "label": "Liquidation ordered by the NCLT",
+      "value": "16 December 2021"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "An old name goes public",
+      "paragraphs": [
+        "Cox & Kings traces its origins to 1758. In the early 1980s a majority stake was bought by Ajit Kerkar and a British executive, Anthony Good. Peter Kerkar joined the London office in 1986 and became an executive director in 1994.",
+        "From 2006 to 2009 the company bought several small and mid-sized firms. In 2009 it listed on the stock exchange. The share sale raised ₹509 crore and was oversubscribed about six times, with the Kerkar family holding close to 78%. By FY2011 it reported a net cash surplus of over ₹300 crore."
+      ]
+    },
+    {
+      "heading": "The big debt-funded bet",
+      "paragraphs": [
+        "In 2011 Cox & Kings agreed to buy the British firm Holidaybreak for ₹2,770 crore and took on its ₹1,132 crore debt. ThePrint, drawing on a book by Mukherjea, reports that from FY2011 to FY2018 only about 60% of the company's operating profit before tax (EBITDA) turned into operating cash.",
+        "ThePrint also reports that in 2018 related-party transactions made up 92% of total revenue. Related parties are firms linked to the company or its owners, so sales to them are harder to check."
+      ]
+    },
+    {
+      "heading": "Missed payments and insolvency",
+      "paragraphs": [
+        "In 2019 the company failed to repay a ₹150 crore commercial paper, which is a short-term IOU, even though it reportedly held ₹1,666 crore in cash and liquid investments. That year the NCLT admitted an insolvency petition from creditor RattanIndia Finance, and the chief financial officer resigned in October.",
+        "In May 2021 the NCLT admitted a petition from Yes Bank, one of the company's top borrowers. On 16 December 2021 it ordered liquidation to begin. The ED has said Yes Bank's outstanding against the group was ₹3,642 crore.",
+        "ThePrint also reports that the EOW alleged balance sheets had been manipulated from 2010, using about 15 shell companies to move money. A draft forensic audit by PwC reportedly found overstated sales and debtors, understated debt and fictitious transactions. These are reported findings of a draft, not court judgments.",
+        "Ownership changed too. The promoters held close to 78% at the 2009 listing, but ThePrint reports they held 12.2% by 30 June 2021."
+      ]
+    },
+    {
+      "heading": "Allegations and cases",
+      "paragraphs": [
+        "The Enforcement Directorate (ED) alleges the group forged financial statements and board resolutions given to banks, and made ₹3,908 crore of sales in FY2015 to FY2019 to non-existent customers. It also alleges ₹1,100 crore was diverted to another stressed company. It arrested the former chief financial officer and an internal auditor in October 2020 and Peter Kerkar in late November 2020. The agency says the then head of Yes Bank pushed the loans through. These are allegations by the agency.",
+        "As of March 2022, ThePrint reported that investigators had filed at least 10 cases alleging fraud of over ₹5,500 crore. Kerkar has alleged that employees conspired with bank officials. The sources used here report no court ruling on these claims.",
+        "A Free Press Journal report from July 2024 describes a separate EOW case alleging a fraud of about ₹400 crore against Yes Bank, based on a complaint from the bank's chief vigilance officer. These are allegations. The same report says the NCLT dissolved Cox & Kings Financial Service Limited on 24 July 2024 after its assets were sold."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "A big purchase paid for mostly with borrowed money, such as the ₹2,770 crore Holidaybreak deal plus its ₹1,132 crore debt.",
+    "Profit that does not turn into cash. ThePrint reports only about 60% of EBITDA became operating cash from FY2011 to FY2018.",
+    "Most sales going to related companies. ThePrint reports 92% of revenue came from related-party transactions in 2018."
+  ],
+  "lessons": [
+    "Paying for a big acquisition with debt leaves little room for a bad year.",
+    "Profit on paper only helps if it becomes cash in the bank.",
+    "Sales to related companies need extra checking, because they may not reflect real demand.",
+    "A large cash balance does not help if payments are still missed, so lenders may lose trust."
+  ],
+  "tryThis": [
+    "Each month, compare your reported profit with the cash that actually reached your bank account.",
+    "Record how much of your sales come from companies linked to you or your family, and keep it low.",
+    "Before taking a loan to buy another business or machine, work out whether you could still repay if sales fell 30% for six months."
+  ],
+  "decision": {
+    "year": "2011",
+    "situation": "You run a profitable travel group with over ₹300 crore of spare cash. A British holiday company, Holidaybreak, is available to buy.",
+    "choices": [
+      "Keep buying small firms using your own cash.",
+      "Buy Holidaybreak for ₹2,770 crore and take on its ₹1,132 crore debt.",
+      "Skip the deal and expand only within India."
+    ],
+    "actual": 1,
+    "what": "Cox & Kings agreed to buy Holidaybreak in 2011 and took on its debt. In 2019 it failed to repay a ₹150 crore commercial paper, and the NCLT ordered liquidation in December 2021.",
+    "lesson": "A large purchase funded by debt must keep generating cash, or the debt becomes the story."
+  },
+  "sources": [
+    {
+      "title": "ThePrint: From global travel empire to liquidation, the fall of Cox & Kings",
+      "url": "https://theprint.in/economy/from-global-travel-tourism-empire-to-liquidation-promoter-in-jail-the-fall-of-cox-kings/853978"
+    },
+    {
+      "title": "The Quint: ED arrests Peter Kerkar of Cox & Kings in money laundering case",
+      "url": "https://www.thequint.com/news/breaking-news/ed-arrests-peter-kerkar-of-cox-and-kings-in-money-laundering-case"
+    },
+    {
+      "title": "The News Minute: Cox & Kings promoter Peter Kerkar arrested by ED",
+      "url": "https://www.thenewsminute.com/amp/story/news/cox-kings-promoter-peter-kerkar-arrested-ed-money-laundering-case-138503"
+    },
+    {
+      "title": "Free Press Journal: NCLT dissolves Cox & Kings Financial Service Limited",
+      "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-nclt-dissolves-cox-kings-financial-service-limited-after-asset-liquidation-eow-arrests-ajit-menon-in-400-crore-fraud-case"
+    }
+  ]
+}

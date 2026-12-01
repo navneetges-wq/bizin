@@ -1,0 +1,104 @@
+{
+ "id": "hike",
+ "kind": "failure",
+ "status": "Shut down",
+ "brief": true,
+ "title": "Hike: an Indian WhatsApp rival that kept changing course",
+ "industry": "Messaging and gaming apps",
+ "topics": [
+  "Competition",
+  "Strategy",
+  "Crisis"
+ ],
+ "summary": "Hike was backed by Tencent, Tiger Global and SoftBank and valued at $1.4 billion in 2016. It dropped its chat app in 2021, then closed entirely in 2025 after India banned real-money gaming.",
+ "keyNumbers": [
+  {
+   "label": "Valuation in 2016 (TechCrunch)",
+   "value": "$1.4 billion"
+  },
+  {
+   "label": "Peak monthly users (Business Today)",
+   "value": "40 million"
+  },
+  {
+   "label": "Runway after the 2025 gaming ban",
+   "value": "Cut from 7 months to 4"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Taking on WhatsApp",
+   "paragraphs": [
+    "Hike was founded in 2012 by Kavin Bharti Mittal, son of Airtel chairman Sunil Bharti Mittal. TechCrunch reports it raised more than $260 million from backers such as Tencent, Tiger Global and SoftBank. At its peak, Business Today says, it had 40 million monthly users.",
+    "The problem was WhatsApp, which TechCrunch says had over 450 million users in India. In 2021 Mittal said global network effects were too strong, meaning people stay where their friends already are. He argued that an Indian chat app could only win if Western rivals were banned."
+   ]
+  },
+  {
+   "heading": "Changing direction, again and again",
+   "paragraphs": [
+    "Hike tried many ideas. Inc42 says it built a super app with a wallet, ticket booking and shopping, which did not pay off, and unbundled it in 2019. In 2018 it launched Total OS for cheap phones on slow data. TechCrunch reports it shut that down after Reliance Jio arrived and data prices fell, which Mittal said solved the problem Total OS was built for.",
+    "The money side was thin. Inc42 reports that in FY19, Hike's expenses were ₹231.98 crore against operational income of just ₹3.5 lakh. Its loss was ₹205.6 crore, down from ₹423.03 crore the year before."
+   ]
+  },
+  {
+   "heading": "Leaving chat for games",
+   "paragraphs": [
+    "In January 2021, Hike announced it was closing its messaging app, Sticker Chat. This came as a WhatsApp privacy-policy row sent tens of millions of users to Signal and Telegram, according to TechCrunch. Hike had signalled this turn earlier. Inc42 says that in late 2019 Mittal pointed to PUBG Mobile and in-game purchases, and said Sticker Chat would become a gateway for in-app spending. HikeLand launched in June 2020, with Ludo added to test games. Mittal called virtual worlds a much better fit for a world with cheap, fast data and powerful phones. Hike instead moved to two apps: Vibe, a virtual social world that was HikeLand renamed, and Rush, a casual-games platform.",
+    "Rush grew fast. Business Today and Entrepreneur India report that it reached 10 million users and over $500 million in gross revenue in four years. Mittal said real-money gaming was a way to prove the unit economics, meaning profit on each customer, and was never the final goal."
+   ]
+  },
+  {
+   "heading": "The 2025 closure",
+   "paragraphs": [
+    "On or around 13 September 2025, Mittal told investors that all Hike businesses would close, including a US unit launched about nine months earlier. Earlier in 2025, Entrepreneur India reports, Hike had planned to expand to the US, UK, Canada and Australia. India's ban on real-money gaming cut the company's runway from seven months to four. Mittal wrote that going global would need a full recapitalisation, meaning a new round of funding.",
+    "Entrepreneur India reports that about $4 million remained. It was to go to vendors and staff severance, with any surplus returned to investors. Reports use slightly different dates for the announcement, so treat the exact day with care."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "The main product changed every year or two, from chat to super app to Total OS to virtual worlds to games, without one thing customers clearly paid for.",
+  "Spending was far above income. In FY19 expenses were about ₹232 crore against operational income of ₹3.5 lakh.",
+  "Most of the money came from one activity that a single government rule could switch off."
+ ],
+ "lessons": [
+  "Taking on a giant on its home ground needs a clear reason for people to switch, not only a better feature.",
+  "Chasing every new trend splits your team and cash; find who pays you and stay with it.",
+  "Do not rest your income on a rule or platform you do not control.",
+  "If you must close, set aside money to pay staff and suppliers first, as Hike's founder reported doing."
+ ],
+ "tryThis": [
+  "List your income sources with each share of sales. If one source is over half and depends on a rule, licence or platform, start a second one this quarter.",
+  "Before adding a product, ask ten likely buyers to pay a small advance. Set a stop date if they will not.",
+  "Each month, work out how many months of cash you have if sales fell by half, and write down the number."
+ ],
+ "decision": {
+  "year": "2021",
+  "situation": "You run a chat app that once had 40 million monthly users. A WhatsApp privacy row has people trying Signal and Telegram, but your money has been going out far faster than it comes in.",
+  "choices": [
+   "Fight for chat users while the WhatsApp privacy row lasts",
+   "Close the chat app and move to virtual-world and gaming apps",
+   "Return to the super-app plan with a wallet and shopping"
+  ],
+  "actual": 1,
+  "what": "Hike closed Sticker Chat in January 2021 and moved to Vibe and Rush. Rush reached 10 million users, but India's 2025 gaming ban led to the full closure.",
+  "lesson": "A new bet only helps if it rests on something you control, and Hike's new income depended on rules it did not."
+ },
+ "sources": [
+  {
+   "title": "TechCrunch: Tencent-backed Hike, once India's answer to WhatsApp, has given up on messaging",
+   "url": "https://techcrunch.com/2021/01/18/tencent-backed-hike-once-indias-answer-to-whatsapp-has-given-up-on-messaging"
+  },
+  {
+   "title": "Inc42: From super app to shutdown, Hike gives up on chat app in yet another revamp",
+   "url": "https://inc42.com/?p=240112"
+  },
+  {
+   "title": "Entrepreneur India: Kavin Mittal's Hike shuts down after 13 years of operations",
+   "url": "https://india.entrepreneur.com/news-and-trends/kavin-mittals-hike-shuts-down-after-13-years-of-operations/497108"
+  },
+  {
+   "title": "Business Today: First time in 13 years, my answer is no, Kavin Mittal announces Hike closure",
+   "url": "https://www.businesstoday.in/tech-today/news/story/first-time-in-13-years-my-answer-is-no-kavin-mittal-announces-hike-closure-amid-real-money-game-ban-493887-2025-09-13"
+  }
+ ]
+}

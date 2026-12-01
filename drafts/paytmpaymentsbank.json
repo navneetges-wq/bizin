@@ -1,0 +1,112 @@
+{
+  "id": "paytmpaymentsbank",
+  "kind": "failure",
+  "status": "Shut down",
+  "brief": true,
+  "title": "Paytm Payments Bank: RBI curbs in 2024, licence cancelled in 2026",
+  "industry": "Payments and banking",
+  "topics": [
+    "Crisis",
+    "Operations",
+    "Strategy"
+  ],
+  "summary": "RBI barred Paytm Payments Bank from taking new deposits in 2024 and cancelled its licence in 2026. Parent Paytm moved its payments to other banks and later reported profit.",
+  "keyNumbers": [
+    {
+      "label": "Date new deposits and credits stopped",
+      "value": "29 February 2024"
+    },
+    {
+      "label": "Paytm's investment in the bank written off (March 2024)",
+      "value": "about ₹227 crore"
+    },
+    {
+      "label": "Date RBI cancelled the bank's licence",
+      "value": "24 April 2026"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A bank tied to the Paytm app",
+      "paragraphs": [
+        "Paytm Payments Bank began operating on 23 May 2017. Entrepreneur India says it was a joint venture of Paytm founder Vijay Shekhar Sharma (51%) and One97 Communications (49%). TechCrunch also reports that One97, Paytm's parent, owned 49%. A payments bank can take deposits and offer many banking services, with some limits.",
+        "Before 2024, Paytm's UPI payments ran through this bank, which was registered as the app provider, according to Business Today. On 11 March 2022, RBI told the bank to stop signing up new customers. TechCrunch also reported that RBI had penalised the bank in 2022 for letting data flow to servers outside India and for not properly verifying customers."
+      ]
+    },
+    {
+      "heading": "The January 2024 order",
+      "paragraphs": [
+        "On 31 January 2024, RBI said external audit reports had found \"persistent non-compliances and continued material supervisory concerns\". It acted under Section 35A of the Banking Regulation Act. After 29 February 2024, the bank could not take new deposits, credits or top-ups in accounts, wallets, FASTags or NCMC cards. Customers could still withdraw or spend what they held. Other services, including fund transfers and UPI, were stopped.",
+        "RBI also told One97 and Paytm Payments Services to terminate their nodal accounts, which are pooled accounts used to settle payments, by 29 February. Pending transactions had to be settled by 15 March. Industry executives told TechCrunch the order could badly disrupt Paytm's offline merchant and payment gateway businesses. Bernstein analysts said it effectively ended the bank's operations."
+      ]
+    },
+    {
+      "heading": "How the parent company adapted",
+      "paragraphs": [
+        "On 14 March 2024, the day before RBI's deadline, NPCI approved One97 to run UPI as a third-party app using four banks: Axis, HDFC, SBI and YES Bank. YES Bank would also act as the merchant bank. The @Paytm handle was redirected to YES Bank so users and merchants could keep paying, says Business Today.",
+        "Entrepreneur India reports that in March 2024 Paytm ended its inter-company agreements with the bank, Sharma stepped down as the bank's chairman, and Paytm wrote off about ₹227 crore invested in it. In April to June 2025, One97 reported its first-ever consolidated net profit, ₹122.5 crore, against a loss of ₹840 crore a year earlier. ThePrint attributes this mainly to cost cuts and higher payment revenue. Revenue from operations was ₹1,917.5 crore, up about 28%."
+      ]
+    },
+    {
+      "heading": "The licence is cancelled",
+      "paragraphs": [
+        "On 24 April 2026, RBI cancelled the bank's licence under Section 22(4) of the Banking Regulation Act. It gave four grounds. These included that the bank's affairs were run in a way harmful to depositors, that the general character of its management was prejudicial to depositors and the public interest, and that it had not met its licence conditions. RBI said it would ask the High Court to wind up the bank, and that the bank had enough liquidity to repay all its deposits.",
+        "The sources we read do not say whether the winding-up is finished. Paytm said the cancellation had no direct impact on it, because it had fully written down its investment by 31 March 2024. RBI's release did not mention One97, and the bank and the parent are separate companies."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "A regulator acts against you more than once: RBI restricted the bank in March 2022 and again in January 2024, citing persistent non-compliance.",
+    "One partner or licence carries most of your payments or sales, so a single order can stop a core service. Paytm's UPI ran through this bank.",
+    "Your own accounts and services depend heavily on a related company, so a problem at one spreads to the other."
+  ],
+  "lessons": [
+    "Do not let one licence, bank or partner carry all of your core business.",
+    "Treat repeated warnings from a regulator as a deadline, not as background noise.",
+    "Keep a ready backup for payments and settlement, so you can switch within days.",
+    "Separating a risky unit early limits how far its problems can spread."
+  ],
+  "tryThis": [
+    "List every bank, payment app and supplier your business depends on, and mark any that carries more than half of your money flow. Open a second option for each.",
+    "Set up a second payment collection route, such as another bank's UPI QR or a second payment gateway, and test it with a small payment this month.",
+    "Keep a simple calendar of your own licence, GST and compliance dates, and clear every notice from an authority within its deadline."
+  ],
+  "decision": {
+    "year": "2024",
+    "situation": "You run a payments app. The regulator has told your partner bank to stop taking new deposits from 29 February, and your UPI payments run through that bank. Pending transactions must be settled by 15 March.",
+    "choices": [
+      "Wait and hope the curbs are eased before the deadline.",
+      "Quickly move UPI and merchants to other banks, and seek approval to run UPI with several banks.",
+      "Ask customers to move their money into a new bank account you plan to open."
+    ],
+    "actual": 1,
+    "what": "On 14 March 2024, NPCI approved One97 to run UPI with Axis, HDFC, SBI and YES Bank. Paytm kept operating, and in April to June 2025 its parent reported its first consolidated profit.",
+    "lesson": "Having more than one banking partner kept the app running when one was cut off."
+  },
+  "sources": [
+    {
+      "title": "RBI press release: action against Paytm Payments Bank under Section 35A (31 January 2024)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57224"
+    },
+    {
+      "title": "TechCrunch: RBI widens curbs on Paytm Payments Bank",
+      "url": "https://techcrunch.com/2024/01/31/rbi-paytm-payments-bank-penalty/amp"
+    },
+    {
+      "title": "Business Today: Paytm gets NPCI nod for TPAP, Axis, HDFC, SBI and YES Bank come on board",
+      "url": "https://businesstoday.in/latest/corporate/story/paytm-gets-npci-nod-for-tpap-axis-bank-hdfc-bank-sbi-and-yes-bank-come-on-board-421522-2024-03-14"
+    },
+    {
+      "title": "RBI press release: cancellation of Paytm Payments Bank licence (24 April 2026)",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62621"
+    },
+    {
+      "title": "Entrepreneur India: How Paytm neutralized RBI's PPBL licence blow",
+      "url": "https://india.entrepreneur.com/business-news/decoupling-strategy-helps-paytm-limit-impact-from-rbis-move-to-revoke-paytm-payments-bank-license"
+    },
+    {
+      "title": "ThePrint: Paytm posts first-ever profit of ₹122.5 crore in Q1 FY26",
+      "url": "https://theprint.in/economy/paytm-posts-first-ever-profit-of-rs-122-5-crore-in-q1-fy26/2698575/"
+    }
+  ]
+}

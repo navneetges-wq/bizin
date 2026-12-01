@@ -1,0 +1,75 @@
+{
+  "id": "royalenfield",
+  "kind": "case",
+  "brief": true,
+  "title": "Royal Enfield: from a closure threat to a 92% segment share",
+  "industry": "Motorcycles",
+  "topics": ["Strategy", "Growth", "Branding"],
+  "summary": "Royal Enfield was making large losses in 2000. A young CEO fixed the engine, dropped side businesses and built a rider community, and the brand grew in India and abroad.",
+  "keyNumbers": [
+    {"label": "Eicher businesses sold in 2005 to focus on bikes and trucks", "value": "13 of 15"},
+    {"label": "Royal Enfield India sales, FY2022-23", "value": "734,840 bikes (up 41%)"},
+    {"label": "Share of India's 250-350cc segment, 2023", "value": "92%"}
+  ],
+  "sections": [
+    {
+      "heading": "A division slated for closure",
+      "paragraphs": [
+        "In 2000, Siddhartha Lal became CEO of Royal Enfield at age 26. Eicher Motors' chairman later said the division was making large losses and was slated for closure. The bikes had real problems. Outlook Business reports oil leaks, engine seizures, a squeeze on working capital and weak sales. Dealers also complained that the company was slow to respond to them.",
+        "Lal set up a client-servicing team for dealers and worked on engine performance while keeping the bike's signature sound. One account says he also told staff to stop using company cars and ride Enfields, so they would feel what riders felt. We found that claim in only one source. By 2004, annual sales had reached about 25,000 bikes, according to Outlook Business."
+      ]
+    },
+    {
+      "heading": "Betting on one business",
+      "paragraphs": [
+        "In 2005, Lal sold 13 of Eicher's 15 businesses to focus on motorcycles and trucks. Critics called the move foolhardy. Sources call the sold units \"businesses\" or \"divisions\", and none we read names them all. One profile says the proceeds helped fund a North American branch and a UK design centre, but it does not date this clearly.",
+        "The bet paid off for the group. One source says Royal Enfield now brings in about 80% of Eicher's income and profit. Another says up to 90%. The sources disagree, so treat both as rough."
+      ]
+    },
+    {
+      "heading": "One new engine, then a long climb",
+      "paragraphs": [
+        "In 2009, Royal Enfield launched a new unit-construction engine on the Classic. Autocar Professional says the engine moved to pressure die-cast aluminium parts, and CNC machines replaced manual machining. That meant tighter tolerances and more reliable engines. One profile says Lal then moved all models onto this platform, and calls it an \"all or nothing\" gamble.",
+        "Sales were close to 50,000 bikes in all of 2010. In the third quarter of 2012 the company sold 30,046 bikes, against 20,068 a year earlier, up 49.7%. Some models had waiting lists of six months to a year. In March 2016 it sold 51,321 bikes including exports, its first month above 50,000. In the 15 months to March 2016 it sold 589,293 bikes in India, against 386,872 in the previous 15 months. That is a 15-month total, not one year."
+      ]
+    },
+    {
+      "heading": "Selling a feeling, then going abroad",
+      "paragraphs": [
+        "Royal Enfield put money into riding culture. It ran events such as the Himalayan Odyssey, Rider Mania and REUnion, and planned 600 dealer rides in 2012. ThePrint reports that the average buyer was over 45 five to six years before 2023, and about 36 to 37 by 2023.",
+        "India sales were 521,243 bikes in FY2021-22 and 734,840 in FY2022-23, up 41%. ThePrint also says the brand holds 92% of the 250-350cc segment and sold over 100,000 bikes abroad in FY2022-23. International revenue grew from ₹147 crore in FY16 to ₹1,732 crore in FY22, per Outlook Business. These are press figures, so check Eicher's filings before relying on them."
+      ]
+    }
+  ],
+  "lessons": [
+    "Fix what customers complain about before you spend on marketing.",
+    "Focusing on one business can beat spreading thin, even if critics call it risky.",
+    "Keep what customers love, here the sound and the look, while you fix what they hate.",
+    "A riding community and events can do work that adverts cannot."
+  ],
+  "tryThis": [
+    "List the top three complaints you heard from customers this year, and fix the most common one before your next ad spend.",
+    "Work out the profit from each product or service line you sell. Pause the weakest one for a quarter and see if the rest improves.",
+    "Start a monthly customer meetup, workshop or WhatsApp group around your product, and ask members what to improve."
+  ],
+  "decision": {
+    "year": "2009",
+    "situation": "You run a motorcycle maker that sells close to 50,000 bikes a year. Your cast-iron engines are known for oil leaks and breakdowns, and buyers see the brand as old-fashioned.",
+    "choices": [
+      "Keep the old engine and cut prices to win buyers.",
+      "Build a new, precisely machined engine and launch it on your most popular model.",
+      "Drop the classic look and make cheap commuter bikes."
+    ],
+    "actual": 1,
+    "what": "Royal Enfield launched a new unit-construction engine on the Classic in 2009, with more precise machining. By late 2012 its quarterly sales had grown 49.7% over a year earlier, and some models had waiting lists.",
+    "lesson": "Fixing the core product can matter more than changing the brand's look."
+  },
+  "sources": [
+    {"title": "Outlook Business: Siddhartha Lal, an Indian powerhouse on two wheels", "url": "https://www.outlookbusiness.com/magazine/business/story/siddhartha-lal-an-indian-powerhouse-on-two-wheels-6676"},
+    {"title": "Autocar Professional: 2012 News Maker, Siddhartha Lal", "url": "https://www.autocarpro.in/feature/2012-news-maker-siddhartha-lal-3369"},
+    {"title": "Autocar Professional: Royal Enfield records sales milestone in March 2016", "url": "https://www.autocarpro.in/news-national/royal-enfield-records-sales-milestone-march-2016-11017"},
+    {"title": "ThePrint: Royal Enfield renaissance is an old story", "url": "https://theprint.in/opinion/dashboard/royal-enfield-renaissance-is-an-old-story-here-is-whats-driving-the-brands-future/1521565"},
+    {"title": "WebBikeWorld: Royal Enfield brand resurgence", "url": "https://www.webbikeworld.com/royal-enfield-brand-resurgence/"},
+    {"title": "Siasat: How Siddharth Lal saved Royal Enfield from going bankrupt", "url": "https://www.siasat.com/how-siddharth-lal-saved-royal-enfield-from-going-bankrupt-2720298"}
+  ]
+}

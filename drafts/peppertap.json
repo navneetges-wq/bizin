@@ -1,0 +1,76 @@
+{
+  "id": "peppertap",
+  "kind": "failure",
+  "status": "Shut down",
+  "brief": true,
+  "title": "PepperTap: 30 cities, $50 million and a grocery app closed in 2016",
+  "industry": "Grocery delivery",
+  "topics": ["Operations", "Funding", "Pricing"],
+  "summary": "PepperTap raised over $50 million to deliver groceries from local shops within hours. It closed six cities in February 2016 and shut its grocery app that April.",
+  "keyNumbers": [
+    {"label": "Funding raised", "value": "More than $50 million"},
+    {"label": "Cities served at peak", "value": "30"},
+    {"label": "Cities closed in February 2016", "value": "6"}
+  ],
+  "sections": [
+    {
+      "heading": "Groceries without a warehouse",
+      "paragraphs": [
+        "PepperTap was founded in 2014 by Navneet Singh and Millind Sharma, Inc42 reports. It was a subsidiary of Nuvo Logistics. The app connected shoppers to nearby grocery stores and offered over 5,000 products across groceries, fruit and vegetables, and household goods.",
+        "Singh told TechCrunch it was the only business in town running a fully inventory-less model. That means PepperTap did not hold stock of its own. It relied on partner shops' stock and delivered within two hours.",
+        "Singh said that by October 2015, about a year after launch, it was one of India's top three grocery delivery services. TechCrunch reports it fulfilled 20,000 orders daily. Inc42 gives two figures: an average of 10,000 to 12,000 orders a day, and over 20,000 a day as of February 2016.",
+        "Its rivals included Grofers and Bigbasket. TechCrunch notes that Bigbasket had operated since 2011 and had raised $150 million the previous month."
+      ]
+    },
+    {
+      "heading": "Money in, cities out",
+      "paragraphs": [
+        "Inc42 lists the funding rounds. There was a Sequoia seed in February 2015, then a $10 million Series A from SAIF Partners and Sequoia in April 2015. A $36 million round led by Snapdeal followed in September 2015, plus $4 million in December. TechCrunch puts the total at over $50 million.",
+        "The company bought Bengaluru-based Jiffstore in December 2015. Earlier plans, reported by Yahoo News, included 75 cities and 6,000 staff.",
+        "It had already pulled out of Agra and Meerut in September 2015, saying people there had not accepted the concept. In February 2016 it closed six more cities, including Mumbai, Chennai and Kolkata, with about 400 delivery staff affected according to Livemint, cited by Yahoo. The CEO said it would focus on \"depth rather than breadth.\""
+      ]
+    },
+    {
+      "heading": "Closing the grocery app",
+      "paragraphs": [
+        "The remaining grocery service shut in late April 2016. TechCrunch reports Singh listed three problems. First, connecting the app to partner shops' stock records was hard. Some small stores had to install software for the first time, and bigger partners' data had to be refreshed at least three times a day.",
+        "Second, deep discounts were needed to build customer loyalty. Third, the delivery network had to be ready for two-hour deliveries even when orders were slow. Singh wrote that the cost of each order kept rising quickly, with no end in sight.",
+        "PepperTap said it would move into e-commerce logistics, serving smaller Indian cities. Singh's argument was that such orders can take up to 30 days to arrive. The Economic Times reported 150 layoffs, which TechCrunch had not confirmed. I did not find the later result of the logistics plan.",
+        "The parent, Nuvo, already ran a reverse logistics business with clients such as Paytm, Snapdeal and Shopclues, Inc42 reports. Nuvo had reported a profit of ₹87 lakh on revenue of ₹19.5 crore in 2014-15. The new plan built on that existing business."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Customers only stay loyal while discounts are running.",
+    "The cost of serving each order keeps rising, while your delivery team sits idle between orders.",
+    "You expand to many new places and then have to pull out of some of them within months."
+  ],
+  "lessons": [
+    "Fast delivery promises are expensive to keep when orders are uneven through the day.",
+    "A business that depends on discounts to hold customers has not yet found real loyalty.",
+    "Expanding to many cities before one city is profitable multiplies losses.",
+    "Relying on other people's stock records means your service is only as reliable as their data."
+  ],
+  "tryThis": [
+    "Work out the full cost of one delivery, including rider time, fuel and packaging, and compare it with the margin on the average order.",
+    "Offer a small minimum order or a delivery slot to bunch deliveries, and see whether your cost per order drops.",
+    "Prove that one area or one neighbourhood makes a profit before you spend on opening the next."
+  ],
+  "decision": {
+    "year": "2015",
+    "situation": "You run a grocery delivery start-up and have just raised $36 million. Orders are growing, but discounts and two-hour delivery costs are high.",
+    "choices": [
+      "Stay in a few cities and fix the cost per order first.",
+      "Expand quickly to many more cities and buy a rival to grow faster.",
+      "Switch immediately to holding your own stock in warehouses."
+    ],
+    "actual": 1,
+    "what": "PepperTap kept expanding, bought Jiffstore in December 2015 and planned 75 cities. In February 2016 it closed six cities, and in April it shut the grocery app.",
+    "lesson": "Scale only helps once each order makes money."
+  },
+  "sources": [
+    {"title": "TechCrunch: After struggling with rising costs, Sequoia-backed PepperTap pivots from grocery deliveries to e-commerce logistics", "url": "https://techcrunch.com/2016/04/25/after-struggling-with-rising-costs-sequoia-backed-peppertap-pivots-from-grocery-deliveries-to-e-commerce-logistics/"},
+    {"title": "Inc42: Grocery Startup Peppertap To Shut Down Its Hyperlocal Delivery Operations", "url": "https://inc42.com/?p=45601"},
+    {"title": "Yahoo News: More troubles for India foodtech; PepperTap closes operations in 6 cities", "url": "https://sg.news.yahoo.com/more-troubles-india-foodtech-peppertap-closes-operations-6-062815018.html"}
+  ]
+}

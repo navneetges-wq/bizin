@@ -1,0 +1,111 @@
+{
+  "id": "ilfs",
+  "kind": "failure",
+  "status": "In insolvency",
+  "brief": true,
+  "title": "IL&FS: how a web of 302 companies missed its payments",
+  "industry": "Infrastructure finance",
+  "topics": [
+    "Debt",
+    "Crisis",
+    "Operations"
+  ],
+  "summary": "IL&FS, a lender and builder of roads and other projects, began missing payments in 2018. The government replaced its board, and clean-up has run for more than eight years.",
+  "keyNumbers": [
+    {
+      "label": "Group entities at the time of the crisis",
+      "value": "302 (169 domestic, 133 offshore)"
+    },
+    {
+      "label": "External debt outstanding at the crisis",
+      "value": "₹99,355 crore (other reports say over ₹91,000 crore)"
+    },
+    {
+      "label": "Debt repaid by 30 June 2026",
+      "value": "₹50,387 crore, against a ₹61,000 crore target"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A big group with many parts",
+      "paragraphs": [
+        "IL&FS was a core investment company regulated by the Reserve Bank of India. That means it lent to, and invested in, its own group companies. Its original promoters were Central Bank of India, HDFC Limited and Unit Trust of India.",
+        "When the crisis hit in October 2018, the group had 302 entities, 169 in India and 133 abroad. Sources give different debt figures. One report says more than ₹91,000 crore. Later IL&FS status reports, as covered by Outlook Business and the Free Press Journal, give ₹99,355 crore of external debt. The figures differ in what they count and when they were taken.",
+        "Sources do not fully explain why the group got into trouble, so this brief sticks to what is documented. One documented point is that IL&FS says manager pay was set on profits that were later recast as losses. The group's size and many links also made its position hard to see from outside."
+      ]
+    },
+    {
+      "heading": "The missed payments of 2018",
+      "paragraphs": [
+        "In July 2018 the group's roads arm had trouble repaying bond obligations. In early September a subsidiary could not repay a ₹1,000 crore short-term loan from SIDBI. Other group companies also defaulted on deposits and commercial papers, which are short-term IOUs that companies issue to raise cash.",
+        "The Centre went to the National Company Law Tribunal (NCLT) in Mumbai, citing mismanagement of public funds. On 1 October 2018 the tribunal suspended the old board and appointed a new one proposed by the Centre, with Uday Kotak as chairman. The new directors were given protection from action over past acts without the tribunal's approval. A court-ordered pause on creditor action, called a moratorium, was later allowed by the appellate tribunal.",
+        "After the board change, the courts also restricted the suspended directors. They were restrained from selling personal assets. On 3 December 2018 the NCLT extended that restraint to more respondents, 318 in all. In January 2019 it let the Centre reopen the books of account for the past five financial years."
+      ]
+    },
+    {
+      "heading": "Questions about the accounts",
+      "paragraphs": [
+        "Several agencies looked at the books. The Serious Fraud Investigation Office filed a chargesheet in May 2019 against 30 parties, including two audit firms. A chargesheet is an allegation, not a finding. The Institute of Chartered Accountants of India's disciplinary directorate held the statutory auditors prima facie guilty of professional misconduct, which means on first view. In 2019 the auditors argued the tribunal lacked jurisdiction over a five-year ban the government sought. The sources used here give no final outcome.",
+        "A report dated 1 November 2026 says IL&FS asked the NCLT to recover about ₹186 crore of excess pay from 23 former directors. IL&FS says pay was set on profits that later turned into losses when accounts were recast. The directors dispute this, saying recast accounts cannot cancel pay approved under the audited originals. No ruling had been reported."
+      ]
+    },
+    {
+      "heading": "A long clean-up",
+      "paragraphs": [
+        "By 30 September 2024, ₹37,700 crore of debt had been resolved and 188 of 302 entities were done. The appellate tribunal ordered the remaining 58 to be resolved by 31 March 2025.",
+        "By 30 June 2026 IL&FS reported ₹50,387 crore repaid, about 82.6% of its ₹61,000 crore target. Of this, ₹26,027 crore came from selling or moving assets, about ₹8,347 crore from other repayments, and ₹16,013 crore from interim payouts to creditors. The group held ₹7,259 crore in cash.",
+        "One example of an asset sale is the Chenani-Nashri Tunnel, which ITNL transferred to Singapore-based Cube Highways. At 9.28 km, it is India's longest highway tunnel. By September 2025, 202 of the 302 entities were fully resolved, 36 had applications pending approval and 62 had not yet filed."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Small payments start to slip. A ₹1,000 crore short-term loan went unpaid in September 2018, after bond problems in July.",
+    "The business is spread over so many linked companies that nobody can easily see where the debt sits. IL&FS had 302 entities.",
+    "Reported profits that do not match cash. IL&FS says profits used to set pay were later recast as losses, which the former directors dispute."
+  ],
+  "lessons": [
+    "Short-term borrowing and missed payments can spread quickly across linked companies.",
+    "The more entities in a group, the harder it is for outsiders to see the real risk.",
+    "When many lenders are owed money, one coordinated plan can protect more value than a race to claim assets.",
+    "Once trust breaks, the clean-up can take much longer than the crisis."
+  ],
+  "tryThis": [
+    "Draw a one-page chart of every loan you owe, who gave it, and when it falls due.",
+    "Compare each month's reported profit with the cash that actually came in.",
+    "If you own more than one business, keep separate bank accounts and books for each, and note any money moved between them."
+  ],
+  "decision": {
+    "year": "2018",
+    "situation": "You are in government. A large infrastructure lender has missed payments on bonds, deposits and a ₹1,000 crore bank loan. Lenders are worried they will be left unpaid.",
+    "choices": [
+      "Leave each lender to chase its own recovery through courts.",
+      "Ask the tribunal to replace the board with a new one to manage an orderly resolution.",
+      "Use government money to pay all the lenders at once."
+    ],
+    "actual": 1,
+    "what": "The NCLT suspended the old board on 1 October 2018 and appointed a new one proposed by the Centre. By 30 June 2026 about ₹50,387 crore had been repaid, against a ₹61,000 crore target.",
+    "lesson": "A single managed process can recover a large share of debt, but it can still take many years."
+  },
+  "sources": [
+    {
+      "title": "Bar & Bench: IL&FS insolvency, the journey so far",
+      "url": "https://www.barandbench.com/amp/story/columns/litigation-columns/ilfs-insolvency-the-journey-so-far"
+    },
+    {
+      "title": "Outlook Business: NCLAT directs IL&FS to complete resolution of remaining 58 firms",
+      "url": "https://www.outlookbusiness.com/news/nclat-directs-ilfs-to-complete-resolution-of-remaining-58-firms-by-mar-31-2025-extends-moratorium"
+    },
+    {
+      "title": "HDFC Sky: IL&FS repays Rs 50,387 crore debt, resolution hits 82.6%",
+      "url": "https://hdfcsky.com/news/ilfs-repays-rs-50387-crore-debt-resolution-hits-82-6percent"
+    },
+    {
+      "title": "Free Press Journal: IL&FS group repays Rs 48,463 crore to creditors",
+      "url": "https://www.freepressjournal.in/business/debt-ridden-ilfs-group-repays-48463-crore-to-creditors-out-of-the-total-61000-crore-debt-resolution-target"
+    },
+    {
+      "title": "Daily Pioneer: IL&FS asks NCLT to claw back Rs 185 crore from 23 ex-directors",
+      "url": "https://dailypioneer.com/law-justice/ilfs-asks-nclt-to-claw-back-rs-185-crore-from-23-ex-directors"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "gofirst",
+ "kind": "failure",
+ "status": "Shut down",
+ "title": "Go First: the airline that ran out of engines and then cash",
+ "industry": "Aviation",
+ "topics": [
+  "Operations",
+  "Debt",
+  "Crisis",
+  "Customers"
+ ],
+ "summary": "Go First, India's third-biggest airline, stopped flying on 3 May 2023 and filed for insolvency, saying half its planes were stuck on the ground because of failing Pratt & Whitney engines. After two years of failed rescue attempts and a legal fight over its leased aircraft, a tribunal ordered it liquidated in January 2025.",
+ "keyNumbers": [
+  {
+   "label": "Planes grounded on 1 May 2023",
+   "value": "25, about half the A320neo fleet"
+  },
+  {
+   "label": "Losses from grounding, as claimed by the airline",
+   "value": "₹10,800 crore"
+  },
+  {
+   "label": "Owed to banks and other financial creditors at filing",
+   "value": "₹6,521 crore"
+  },
+  {
+   "label": "Passenger refunds sought by the resolution professional",
+   "value": "₹597.54 crore, about 15.5 lakh passengers"
+  },
+  {
+   "label": "Reserve price for six lots in the 2026 asset sale",
+   "value": "₹18.06 crore"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "An airline built to be cheap",
+   "paragraphs": [
+    "Go First began life as GoAir. It started flying in 2005 and was owned by the Wadia Group, one of India's oldest business houses. By 2023 it was the country's third-biggest airline. Its pitch to passengers was simple: low fares, no frills.",
+    "Low fares in aviation come from tight costs. Go First flew one type of plane, the Airbus A320neo, a newer jet built to burn less fuel. One type means pilots, engineers and spare parts can all be standardised, and that saves money. Reports on its filing described this near-total reliance on one aircraft type as part of its ultra-low-cost model.",
+    "It did not own most of those planes. All 54 of its aircraft were dry-leased, meaning an outside company, called a lessor, owned each plane and the airline paid monthly rent. The lessors included well-known names such as Carlyle Aviation, SMBC Aviation Capital and DAE Capital.",
+    "The business was not hopeless. Before the pandemic the airline was reported to be profitable, in a market where two big carriers had collapsed in the previous 11 years. Indian air travel is price-sensitive, so staying alive at all was an achievement."
+   ]
+  },
+  {
+   "heading": "The key decision: one plane, one engine maker",
+   "paragraphs": [
+    "Every A320neo needs engines, and the buyer chooses between makers. Go First's jets used Pratt & Whitney's engines, and Pratt & Whitney was the only engine supplier for that whole fleet. If the engines failed, there was no second source.",
+    "This is a classic trade-off. Concentrating on one supplier gives you simple operations and, usually, better prices. It also puts your whole business on one point of failure. The larger rival IndiGo also had trouble with Pratt & Whitney engines, but IndiGo had a bigger fleet, a mix of engine types and deeper finances. It could absorb the shock. Go First could not.",
+    "Keeping the airline going also took fresh money. By its own account, its promoters put in about ₹3,200 crore over three years, including ₹290 crore in April 2023, and about ₹6,500 crore since the airline began. It also received support under the government's emergency credit guarantee scheme, which backs bank loans to businesses hurt by the pandemic."
+   ]
+  },
+  {
+   "heading": "How the engines wore down the airline",
+   "paragraphs": [
+    "Go First said the engine trouble began roughly five years before it filed. Its own figures show the share of its fleet grounded by engine problems rising from 7% in December 2019 to 31% in December 2020 and 50% in December 2022. On 1 May 2023, 25 aircraft, about half the fleet, were parked.",
+    "A parked plane earns nothing but still costs money. The airline said it paid lessors ₹5,657 crore over two years, including about ₹1,600 crore in rent for planes that were grounded. It estimated the total damage from the engine failures at ₹10,800 crore in lost revenue and extra costs. These are the airline's own claims, made in its filing.",
+    "The pandemic made it worse. Travel restrictions cut revenue just as the engine problems were growing. In the month before it stopped flying, the airline cancelled 4,118 flights, affecting 77,500 passengers.",
+    "Go First went to a Singapore arbitrator for urgent relief. The emergency arbitrator ordered Pratt & Whitney to send at least 10 serviceable spare engines by 27 April 2023 and 10 more each month through December. The airline said Pratt & Whitney did not comply. It also asked a US federal court in Delaware to enforce the orders. Pratt & Whitney's public reply, in the reports I read, was brief: it said it was committed to its customers and prioritising delivery schedules for all of them."
+   ]
+  },
+  {
+   "heading": "The week the flights stopped",
+   "paragraphs": [
+    "On Tuesday 2 May 2023, Go First filed for voluntary insolvency at the National Company Law Tribunal (NCLT), the court that handles company insolvency in India. The filing was made under Section 10 of the Insolvency and Bankruptcy Code, which lets a company itself ask for a formal rescue process. The airline told the tribunal it had “exhausted all financial resources”.",
+    "It stopped fresh bookings for 3 and 4 May and cancelled flights from 3 May. The aviation regulator, the DGCA, issued a show-cause notice, saying the grounding had come without prior notice, and gave the airline 24 hours to reply. The airline said it could be back to full operations by August or September 2023 if the engine orders were followed. Its chief executive said the Wadia family would not walk away and was seeking a settlement with Pratt & Whitney.",
+    "Why file at that moment? Insolvency law offers one big benefit: a moratorium, a legal freeze that stops creditors from taking action against the company while a rescue plan is sought. Lessors had already begun moving to take their planes back. The freeze was meant to stop that.",
+    "On 10 May 2023 the NCLT admitted the plea and the process began. At that point it owed its financial creditors, mainly banks, ₹6,521 crore. The banks were reported to be waiting for the tribunal's decision."
+   ]
+  },
+  {
+   "heading": "A year of frozen planes and leaving staff",
+   "paragraphs": [
+    "The freeze was fiercely contested. Lessors wanted their planes released. The NCLT rejected their pleas, saying the aircraft were still in the airline's possession, and told the resolution professional, the person appointed to run the rescue, to keep the fleet in good condition. In May 2023 the appeals tribunal, the NCLAT, upheld the tribunal's order on the freeze.",
+    "A restart plan took shape. In June 2023 the resolution professional proposed flying again with 26 aircraft and 160 daily flights. In July the DGCA approved a smaller restart, with 15 aircraft and 114 daily flights, subject to conditions. Investors were invited to show interest, with the deadline moved from 8 August to 8 September.",
+    "Meanwhile the people left. Go First had about 4,200 employees in July 2023 and a little over 3,000 by 21 August. Reports said about 500 of its 600 pilots had joined other airlines. Salaries had not been paid since May.",
+    "Passengers were stuck too. The resolution professional asked the NCLT for permission to refund ₹597.54 crore to about 15.5 lakh people who held tickets for travel from 3 May onwards. The tribunal asked for a specific approval from the lenders' committee first. In October 2023 the corporate affairs ministry clarified that the freeze provision does not apply to aircraft, engines and airframes. That cleared the way for lessors.",
+    "Each month of delay made recovery harder. Aircraft that sit unused need regular upkeep to stay airworthy, and the tribunal had told the resolution professional to maintain the fleet to the highest standards. Staff, who might have flown the restart plan, were being hired away. By the time bidders arrived, the airline had fewer pilots, no pay for months and a legal fight over its main assets."
+   ]
+  },
+  {
+   "heading": "From rescue to liquidation",
+   "paragraphs": [
+    "On 26 April 2024 the Delhi High Court delivered a 141-page judgment directing the DGCA to deregister Go First's leased planes within five working days. Thirteen lessor groups were named in it. By early May 2024 the process was completed for all 54 aircraft.",
+    "The background matters. After the filing, lessors tried to take their planes back, but the DGCA refused to deregister them, pointing to the earlier appeals tribunal ruling on the freeze. The High Court changed that. It told the resolution professional to give lessors full, current information about each aircraft, and it barred him from using the planes or removing parts from them. It asked the Airports Authority of India to help lessors with exporting the aircraft and checking that they were airworthy. The judge also refused the resolution professional's request for a one-week pause so he could appeal.",
+    "Without planes, a restart was close to impossible. Two bids had arrived: one from Sky One of Sharjah and one from EaseMyTrip founder Nishant Pitti and SpiceJet chief Ajay Singh. Reports said the lenders thought the offers were too low and tied to the outcome of an ₹8,000 crore lawsuit against Pratt & Whitney. Creditors had filed claims of more than ₹6,200 crore in total.",
+    "In July 2024 the committee of creditors, the group of lenders that votes on the airline's fate, voted unanimously to liquidate, saying the resolution plans were not viable or did not comply with the rules. The tribunal said it should not override this commercial judgment. On 20 January 2025 the NCLT ordered liquidation and named Dinkar T. Venkatasubramanian as liquidator. In early April 2025 the NCLAT dismissed appeals, including one from Busy Bee Airways, a former bidder that argued the lenders had decided too early.",
+    "The lenders were betting on the arbitration against Pratt & Whitney. They approved a deal with Burford Capital, a litigation funder that agrees to pay legal costs. The tribunal treated those costs as part of the liquidation costs, which it estimated at ₹21.6 crore overall, to be funded by the lenders in proportion to their votes."
+   ]
+  },
+  {
+   "heading": "The numbers, in plain terms",
+   "paragraphs": [
+    "The planes: 54 leased A320neos, 25 grounded on the day before the filing. The money owed: ₹6,521 crore to banks and other financial creditors when it filed, and total debt reported at around ₹11,000 crore by 2026. The claimed damage: ₹10,800 crore from the engine failures. The rent: ₹5,657 crore paid to lessors in two years.",
+    "The people: about 4,200 staff in July 2023, a little over 3,000 a month later, and about 100 pilots left out of 600. The customers: ₹597.54 crore in tickets for roughly 15.5 lakh passengers.",
+    "Set these next to the end result. In March 2026 the liquidator put six small lots up for auction at a combined reserve price of about ₹18 crore. They included two auxiliary power units, an engine inlet cowl, radomes, catering trolleys and a Tata Indica car. The report I read gave the total as ₹18.06 crore, though its own lots add up to slightly more. I did not find a report of how the 6 April 2026 auction went."
+   ]
+  },
+  {
+   "heading": "Warning signs, critics and what is still disputed",
+   "paragraphs": [
+    "The warning signs were in the airline's own figures. The grounded share rose every year for three years. Promoters kept injecting money. A rival with a mixed fleet coped, while Go First, with one engine type, could not. Each sign alone could be survived. Together they left almost no room for error.",
+    "Two details stand out for any owner. First, the promoters added ₹290 crore in April 2023, the month before the filing. That money bought weeks, not a fix, because the real problem was planes with no working engines. Second, the rent bill for idle planes, about ₹1,600 crore, was a cost the airline could see growing for years. When a fixed cost keeps running while the thing it pays for produces nothing, the clock is already ticking.",
+    "Opinion was split on the way out. Supporters of a restart argued the airline needed to keep its aircraft to relaunch. Lessors wanted their planes back. Lenders judged the offers too low and chose liquidation, hoping the Pratt & Whitney arbitration would return more than a sale. Whether that bet pays off is not known. I found no reported outcome of the arbitration.",
+    "Go First blamed Pratt & Whitney for the collapse. Pratt & Whitney's detailed position was not available in the pages I read, and the claims have not been finally decided. Whether engine failures alone caused the collapse, or whether thin finances made any shock fatal, is also argued. The airline reported heavy losses in each of the last three financial years before it filed.",
+    "The freeze itself stays contested. Courts first protected it, then the High Court sided with lessors on deregistering planes, and the ministry's clarification pointed the same way."
+   ]
+  },
+  {
+   "heading": "What a small Indian business can take from this",
+   "paragraphs": [
+    "Know which single supplier could stop you. Keep cash for a long outage, not a short one. And remember that a legal shield buys time only if you have something left to restart with.",
+    "Go First's liquidation also shows what happens to customers who pay in advance. Passengers had paid for tickets and were then dealt with through a claims process. If your customers prepay, treat that money as theirs until you have delivered.",
+    "Finally, look at who owns the assets you depend on. Go First's planes belonged to lessors, so when the courts turned against it, the planes left and the airline was left with little to restart with.",
+    "You do not need to run an airline to face the same shape of problem. A bakery that buys all its flour from one mill, a transport firm that depends on one make of truck, or a shop that sells only one brand all carry the same risk. A simple stress test helps. Ask: if my main supplier stopped for two months, how long could I pay rent, salaries and loan instalments? If the answer is under a month, the fix is cheaper now than later. Options include a second supplier, a small buffer of stock, or a credit line you arranged while your finances still looked healthy.",
+    "Also think about how early you talk to lenders. In Go First's case the engine problem had been growing for years before the filing, and by then the choices left were narrow. Talking to your bank when a problem first appears, rather than when the cash is gone, gives you more options than a last-minute filing does."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "One supplier or one product that nearly all your sales depend on, with no backup.",
+  "A growing share of your assets sitting idle while you still pay rent or interest on them, as when Go First's grounded share climbed from 7% to 50% over three years.",
+  "Rising cancellations and complaints. Go First cancelled 4,118 flights in a single month before it stopped.",
+  "Owners repeatedly putting in fresh money just to cover running costs, which is a sign the business cannot fund itself.",
+  "Relying on a court or an outside party to fix a supply problem by a fixed date, without a plan if they do not."
+ ],
+ "lessons": [
+  "Single-supplier models are cheap in good years and dangerous in bad ones. Cost the downside before you copy the upside.",
+  "Idle assets are not free. Work out how many weeks you can pay for stock, equipment or space that is not earning.",
+  "Customer prepayments are a liability. If people have paid you in advance, keep a plan to refund them, because insolvency law puts them far down the queue.",
+  "A legal freeze protects you from creditors but does not bring back customers, staff or planes. Staff leave first, and the best people leave fastest.",
+  "When others own your key equipment, read what happens to it if you fail. Go First's lessors eventually recovered their planes."
+ ],
+ "tryThis": [
+  "List your top three suppliers and, for each, write what you would do if they stopped delivering for 60 days.",
+  "Count how many months of fixed costs (rent, salaries, loan instalments) your cash can cover, and set a target of at least three.",
+  "If you take advance payments or bookings, open a separate account for them so they are not spent on daily costs.",
+  "Ask one backup supplier for a quote this month, even if you do not switch."
+ ],
+ "decision": {
+  "year": "2023",
+  "situation": "Half your planes are grounded because of engine problems, your cash is almost gone, and lessors are asking to take their aircraft back. The engine maker is not sending the spare engines an arbitrator ordered.",
+  "choices": [
+   "Keep selling tickets on a thinner schedule and wait for the engines to arrive.",
+   "Stop flying and file for voluntary insolvency to get a legal freeze on creditors.",
+   "Hand the leased planes back and shrink into a small regional airline."
+  ],
+  "actual": 1,
+  "what": "Go First filed for insolvency on 2 May 2023 and cancelled flights from 3 May. The tribunal admitted the case on 10 May, but the airline did not return to the skies and was ordered into liquidation in January 2025.",
+  "lesson": "A legal freeze buys time, but it only helps if you still have the cash, assets and staff to restart."
+ },
+ "sources": [
+  {
+   "title": "Gulf News: Engine failures have cost Go First Rs108 billion in lost revenue and expenses",
+   "url": "https://gulfnews.com/amp/story/business%2Faviation%2Fgo-first-how-engine-troubles-covid-brought-down-indias-third-largest-airline-1.95513704"
+  },
+  {
+   "title": "ThePrint: Go First files for insolvency, blames failing engines supplied by Pratt & Whitney",
+   "url": "https://theprint.in/economy/go-first-files-for-insolvency-blames-failing-engines-supplied-by-pratt-whitney/1551386"
+  },
+  {
+   "title": "ch-aviation: Indian court orders deregistration of Go First aircraft",
+   "url": "https://www.ch-aviation.com/news/139697-indian-court-orders-deregistration-of-go-first-aircraft"
+  },
+  {
+   "title": "Business Today: Go First crisis, 500 of the airline's 600 pilots joined other carriers",
+   "url": "https://www.businesstoday.in/latest/corporate/story/go-first-crisis-500-of-the-airlines-600-pilots-joined-other-carriers-says-report-394958-2023-08-21"
+  },
+  {
+   "title": "Outlook Business: Go First to return Rs 597 cr to around 15.5 lakh passengers",
+   "url": "https://www.outlookbusiness.com/news/go-first-to-return-rs-597-cr-to-around-15-5-lakh-passengers-nclt-issues-notice-to-coc-ibbi-news-307207"
+  },
+  {
+   "title": "SCC Online: NCLT allows liquidation of Go First Airways",
+   "url": "https://www.scconline.com/blog/post/2025/01/21/nclt-allows-liquidation-of-go-first-airways-scc-times/"
+  },
+  {
+   "title": "Lawyers Arc: NCLAT dismisses appeals against NCLT order for Go First liquidation",
+   "url": "https://lawyersarc.in/nclat-dismisses-appeals-against-nclt-order-for-go-first-liquidation/"
+  },
+  {
+   "title": "Insolvency Tracker: Go Airlines hits final runway, e-auction announced for key assets",
+   "url": "https://insolvencytracker.in/2026/03/26/go-airlines-hits-final-runway-e-auction-announced-for-key-assets/"
+  }
+ ]
+}

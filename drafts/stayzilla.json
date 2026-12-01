@@ -1,0 +1,78 @@
+{
+  "id": "stayzilla",
+  "kind": "failure",
+  "status": "In insolvency",
+  "brief": true,
+  "title": "Stayzilla: $34 million raised, discounts matched, then insolvency",
+  "industry": "Homestay and travel marketplace",
+  "topics": ["Pricing", "Funding", "Crisis"],
+  "summary": "Stayzilla raised about $34 million but earned a fraction of that in revenue. It suspended bookings in February 2017 and was later pushed into insolvency over an unpaid vendor bill.",
+  "keyNumbers": [
+    {"label": "Total funding raised", "value": "About $34 million"},
+    {"label": "FY16 revenue vs loss", "value": "₹13.8 crore revenue, ₹95 crore loss"},
+    {"label": "Staff cut before closing", "value": "From 600 to 200 (founder's account)"}
+  ],
+  "sections": [
+    {
+      "heading": "A homestay marketplace with big backers",
+      "paragraphs": [
+        "Stayzilla let travellers book homestays, guest houses and budget hotels in India. TechCrunch reports it raised $34 million in total, including a $20 million Series B round in 2015 and a $13 million Series C in 2016. Inc42 names Indian Angel Network as the seed investor and Nexus and Matrix as lead investors in the Series B.",
+        "Sources disagree on its age. Inc42 says it began in 2005 as Inasra and became Stayzilla in 2010, while Skift calls it six years old. In December 2016 the founders had set a goal of 5 lakh homestay rooms by 2021, Inc42 reports.",
+        "For comparison, TechCrunch notes that rival Oyo had raised close to $190 million. Citing Tech in Asia, it says both companies had about $2 million in revenue in their last fiscal year. Losses were $14 million for Stayzilla and $52.5 million for Oyo."
+      ]
+    },
+    {
+      "heading": "Why it stopped",
+      "paragraphs": [
+        "On 23 February 2017 founder Yogendra Vasupal announced that Stayzilla would stop operating in its current form and reboot. Inc42 reports revenue of ₹13.8 crore and a loss of ₹95 crore for the year to March 2016.",
+        "In his blog post, Vasupal gave several reasons. Discounting across Indian travel meant, in his words, \"we could not even recoup what we put in.\" He also said travel marketplaces lack local network effects, so supply and demand had to be built across the country at once.",
+        "He admitted that in the last three to four years he put room-nights and total booking value ahead of cash flow. He called these vanity metrics. He also said about half the marketing spend went to 600 town-hall events that raised revenue by only 4%. Staff fell from 600 to 200, TechCrunch reports.",
+        "Vasupal said the first seven years had been run for positive cash flow with self-funded growth. TechCrunch noted that Stayzilla looked like it had run out of money, but the CEO did not mention its finances. His plan was to reboot as a distribution channel working with online and offline travel partners."
+      ]
+    },
+    {
+      "heading": "The unpaid vendor and the courts",
+      "paragraphs": [
+        "In March 2017 the advertising vendor JigSaw Solutions filed a criminal complaint alleging fraud over unpaid dues. Vasupal was arrested on 14 March 2017 and received bail about a month later, The News Minute reports. Stayzilla said JigSaw's service was deficient and that it owed nothing.",
+        "JigSaw then went to the National Company Law Tribunal in Chennai. OfficeChai reports the tribunal said it was established that Stayzilla had defaulted. The claim was put at ₹1.69 crore in one place and ₹1.72 crore in another. The tribunal ordered insolvency proceedings in September 2017 and an interim professional took over management.",
+        "Inc42 reports that the Supreme Court dismissed Vasupal's appeal on 21 March 2018. By May 2018 the resolution professional was inviting bids for the brand, assets and patents. I did not find a later outcome, so the status above is as of those reports."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "You match competitors' discounts even though your revenue can no longer cover your own costs.",
+    "You track bookings or sales volume closely but not cash flow or what each sale actually earns.",
+    "A big share of your marketing budget goes to awareness events that barely move revenue."
+  ],
+  "lessons": [
+    "Volume numbers such as bookings or room-nights can look healthy while the business loses money on every sale.",
+    "Matching a rival's discounts is only safe if your costs can survive the price.",
+    "Raising a lot of money does not fix a model where revenue is far below spending.",
+    "Dispute unpaid bills early and in writing, because a vendor dispute can turn into a court case that decides the company's fate."
+  ],
+  "tryThis": [
+    "Calculate your profit per sale after discounts, delivery and platform fees, and stop any discount that takes it below zero.",
+    "Track cash in hand and the monthly cash burn, not only sales volume, and review both every week.",
+    "Pay or formally dispute every supplier invoice within its due date, and keep written records of any disagreement."
+  ],
+  "decision": {
+    "year": "2015",
+    "situation": "You are the founder of a homestay marketplace and have just raised a $20 million Series B. Rivals are discounting heavily and investors want to see bookings grow.",
+    "choices": [
+      "Grow only as fast as your cash flow allows and keep prices firm.",
+      "Chase bookings and room-nights nationwide and match rivals' discounts.",
+      "Drop consumers and sell only to travel companies right away."
+    ],
+    "actual": 1,
+    "what": "Vasupal later said he put room-nights and booking value first and was forced to match prices. Revenue for FY16 was ₹13.8 crore against a ₹95 crore loss, and Stayzilla stopped operating in February 2017.",
+    "lesson": "Growth that is paid for with discounts is borrowed time unless costs fall too."
+  },
+  "sources": [
+    {"title": "TechCrunch: Stayzilla, India's Airbnb for homestays, closes its service", "url": "https://techcrunch.com/?p=1456690"},
+    {"title": "Skift: Stayzilla closes Indian alternative lodging business despite raising $34 million", "url": "https://skift.com/2017/02/23/stayzilla-closes-indian-alternative-lodging-business-despite-raising-34-million"},
+    {"title": "Inc42: Godzilla Of Home And Alternate Stays, Stayzilla Shuts Down", "url": "https://inc42.com/buzz/stayzilla-shutdown"},
+    {"title": "Inc42: Defunct Homestay Aggregator Stayzilla To Sell Its Remaining Brand Value And Assets", "url": "https://inc42.com/?p=123751"},
+    {"title": "The News Minute: Court orders Stayzilla to become insolvent", "url": "https://www.thenewsminute.com/article/court-orders-stayzilla-become-insolvent-yogi-loses-company-control-forced-pay-68609"},
+    {"title": "OfficeChai: Court says Stayzilla had indeed defaulted on dues", "url": "https://officechai.com/news/court-says-stayzilla-indeed-defaulted-dues-initiates-process-sell-assets/"}
+  ]
+}

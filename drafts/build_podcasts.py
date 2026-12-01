@@ -1,7 +1,7 @@
 """Latest podcast episodes for BizIn, from YouTube's free public channel feeds (no key needed).
 
 Usage: python3 drafts/build_podcasts.py podcasts.js
-Keeps the 3 newest videos per show (title, link, date). If a feed fails, the previous data for
+Keeps the 15 newest videos per show (title, link, date). If a feed fails, the previous data for
 that show is kept. Shows without a verified channel simply have no auto-episodes.
 """
 import json, pathlib, sys, urllib.request, xml.etree.ElementTree as ET
@@ -45,16 +45,16 @@ for show, cid in CHANNELS.items():
         req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers={"User-Agent": "Mozilla/5.0"})
         root = ET.fromstring(urllib.request.urlopen(req, timeout=25).read())
         eps = []
-        for e in root.findall("a:entry", NS)[:12]:
+        for e in root.findall("a:entry", NS)[:15]:
             vid = e.findtext("yt:videoId", namespaces=NS)
             title = (e.findtext("a:title", namespaces=NS) or "").strip()
             if not vid or not title or "#shorts" in title.lower():
                 continue
             eps.append({"title": title, "id": vid, "date": (e.findtext("a:published", namespaces=NS) or "")[:10]})
         if eps:
-            result[show] = eps[:3]
+            result[show] = eps[:15]
             ok += 1
-        print(f"{show:24} {len(eps[:3])} episodes, newest {eps[0]['date'] if eps else '-'}")
+        print(f"{show:24} {len(eps[:15])} episodes, newest {eps[0]['date'] if eps else '-'}")
     except Exception as ex:
         print(f"{show:24} FAILED ({ex}); keeping old data")
 

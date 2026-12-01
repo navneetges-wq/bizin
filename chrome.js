@@ -1,0 +1,21 @@
+/* BizIn shared chrome: top bar (desktop/tablet) and bottom tab bar (phones). */
+(function () {
+  const page = location.pathname.split("/").pop() || "index.html";
+  const items = [
+    ["index.html", "Home", '<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>'],
+    ["learn.html", "Learn", '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/>'],
+    ["jargon.html", "Words", '<path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/>'],
+    ["notes.html", "Notes", '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>']
+  ];
+  const cur = f => (f === page || (page === "" && f === "index.html")) ? ' aria-current="page"' : "";
+  const top = document.createElement("div");
+  top.className = "topbar";
+  top.innerHTML = '<div class="wrap"><a class="brand" href="index.html" aria-label="BizIn home">B</a><nav class="mainnav">' +
+    items.map(i => `<a href="${i[0]}"${cur(i[0])}>${i[1]}</a>`).join("") + "</nav></div>";
+  const bar = document.createElement("nav");
+  bar.className = "tabbar"; bar.setAttribute("aria-label", "Main");
+  bar.innerHTML = items.map(i => `<a href="${i[0]}"${cur(i[0])}><svg viewBox="0 0 24 24">${i[2]}</svg><span>${i[1]}</span></a>`).join("");
+  const slot = document.getElementById("chrome");
+  if (slot) { slot.replaceWith(top); } else { document.body.prepend(top); }
+  document.body.appendChild(bar);
+})();

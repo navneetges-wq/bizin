@@ -1,0 +1,81 @@
+{
+  "id": "blusmart",
+  "kind": "failure",
+  "status": "In insolvency",
+  "brief": true,
+  "title": "BluSmart: an EV cab firm undone by its founders' sister company",
+  "industry": "Ride-hailing",
+  "topics": ["Debt", "Leadership", "Crisis"],
+  "summary": "BluSmart ran about 8,700 electric cabs and stopped on 17 April 2025, after SEBI alleged loans for its cars were diverted. It was later admitted to insolvency over a ₹1.28 crore default.",
+  "keyNumbers": [
+    {"label": "Annual recurring revenue, 2024 (company figure)", "value": "₹840 crore (₹8.4 billion)"},
+    {"label": "Loans taken by sister firm Gensol, FY22 to FY24", "value": "₹977.75 crore"},
+    {"label": "Default that led to the insolvency order", "value": "₹1.28 crore"}
+  ],
+  "sections": [
+    {
+      "heading": "A fast-growing EV cab company",
+      "paragraphs": [
+        "BluSmart was an all-electric cab service based in Gurugram. It operated in Delhi-NCR, Bengaluru and Mumbai. Its co-founders were brothers Anmol Singh Jaggi and Puneet Singh Jaggi, and Punit K Goyal. TechCrunch reported that its fleet grew from about 6,000 EVs in early 2024 to about 8,700. It told investors its 2024 annual recurring revenue was ₹840 crore, or about ₹70 crore a month. Its last valuation was reported as about $250 million in one TechCrunch article and $300 million in another.",
+        "The cars were mainly leased from Gensol Engineering, a listed company that the same Jaggi brothers ran. That made Gensol both BluSmart's lessor and a related party."
+      ]
+    },
+    {
+      "heading": "Where the loan money allegedly went",
+      "paragraphs": [
+        "SEBI is India's market regulator. Its interim order of 15 April 2025 alleged serious problems at Gensol. These are SEBI's findings so far, not a final court ruling. Between FY22 and FY24 Gensol took term loans of ₹977.75 crore from the lenders IREDA and PFC. Of that, ₹663.89 crore was meant to buy 6,400 EVs for lease to BluSmart. Only 4,704 were bought.",
+        "The supplier was paid ₹567.73 crore. Inc42's report of the order puts the expected total cost, with a 20% margin, at ₹829.86 crore. That leaves ₹262.13 crore unaccounted for. Wikipedia's summary of the order says at least ₹400 crore. The sources differ.",
+        "SEBI alleged that the money went to the promoters' personal expenses and private entities, including a flat in a DLF development. It also alleged that Gensol gave rating agencies letters from the lenders saying it was paying on time, and that both lenders denied issuing them. Gensol said the financial impact could not be assessed yet. We did not find a response from the brothers in the sources we read."
+      ]
+    },
+    {
+      "heading": "The sudden stop",
+      "paragraphs": [
+        "Warning signs came weeks earlier. BluSmart missed payments of ₹64.17 lakh in March and ₹63.31 lakh in April 2025 on ₹15 crore of debentures. Gensol's first loan default, on 31 December 2024, was not disclosed to shareholders, SEBI said.",
+        "SEBI's order came on 15 April. On 16 April the brothers stepped down from their managerial roles and the app stopped working. On 17 April all bookings were suspended. About 600 employees had reportedly gone unpaid, and pending dues were put at about ₹250 crore. TechCrunch reported in May that investors weighed putting in $30 million as unsecured debt, but only if Anmol Jaggi resigned. That plan was not confirmed as completed in what we read."
+      ]
+    },
+    {
+      "heading": "Insolvency",
+      "paragraphs": [
+        "In July 2025 the NCLT Ahmedabad admitted a petition from Catalyst Trusteeship, a debenture trustee, over unpaid dues of only ₹1.28 crore. The tribunal rejected BluSmart's defence of temporary financial trouble and relied partly on an email from Anmol Jaggi acknowledging the dues. By August 2025, more than 200 creditors had claimed about ₹500 crore. Catalyst claimed ₹250 crore and IREDA ₹130 crore. An interim resolution professional took control. We found no final plan in the sources we read."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Your biggest supplier or lender is owned by the same people as you, so one weak link can pull the whole business down.",
+    "Small payments and salaries start slipping while sales still look strong.",
+    "Big announcements are not backed by contracts. Gensol claimed 30,000 EV pre-orders, but SEBI found agreements with 9 entities for 29,000 cars with no price or delivery terms."
+  ],
+  "lessons": [
+    "Growth bought with borrowed money only works while every loan is repaid on time. A ₹1.28 crore default ended a ₹840 crore revenue business.",
+    "Keep money from one company in a group separate from the others, and match every loan to the assets it bought.",
+    "Tell investors and lenders about trouble early. TechCrunch reported the board gave investors no update until 16 April 2025.",
+    "Related-party dealings need the same paperwork and prices as dealings with strangers."
+  ],
+  "tryThis": [
+    "Once a month, match each loan you took to the invoices and assets it paid for. Fix any gap before a lender asks.",
+    "Make a 13-week cash calendar of every payment due (EMIs, GST, rent, salaries) and treat any payment more than a week late as an alarm to act on.",
+    "If you rent a shop, vehicle or machine from a relative or another company you own, write a lease with a market rent and keep it on file."
+  ],
+  "decision": {
+    "year": "2022",
+    "situation": "You are growing an EV cab service and need thousands more cars. A listed sister company that you also run can borrow large sums to buy cars and lease them to you.",
+    "choices": [
+      "Lease cars from independent lessors at market terms and grow more slowly.",
+      "Keep leasing from the sister company, funded by its large loans.",
+      "Limit growth to what ride revenue can pay for."
+    ],
+    "actual": 1,
+    "what": "BluSmart leased mainly from Gensol, which took ₹977.75 crore in loans between FY22 and FY24. SEBI alleged part of that was diverted. Gensol defaulted, and BluSmart suspended service in April 2025.",
+    "lesson": "Letting one company in your group fund another gets risky when cash is not tracked separately."
+  },
+  "sources": [
+    {"title": "Inc42: Six red flags that sank Gensol & BluSmart", "url": "https://inc42.com/buzz/inside-gensol-the-six-sins-of-jaggi-brothers"},
+    {"title": "TechCrunch: India's Uber rival BluSmart appears to suspend service in wake of EV loan probe", "url": "https://techcrunch.com/2025/04/16/indias-uber-rival-blusmart-appears-to-suspend-service-in-wake-of-ev-loan-probe"},
+    {"title": "TechCrunch: Uber rival BluSmart investors propose resolution with $30M backing for its revival", "url": "https://techcrunch.com/2025/05/07/uber-rival-blusmart-investors-propose-resolution-with-30m-backing-for-its-revival"},
+    {"title": "Inc42: NCLT Ahmedabad admits insolvency proceedings against BluSmart over INR 1.28 Cr default", "url": "https://inc42.com/?p=524896"},
+    {"title": "Outlook Business: BluSmart faces ₹500 Cr creditor claims after NCLT admits insolvency plea", "url": "https://www.outlookbusiness.com/news/blusmart-faces-500-cr-creditor-claims-for-assets-after-nclt-admits-insolvency-plea"},
+    {"title": "Wikipedia: BluSmart", "url": "https://en.wikipedia.org/wiki/BluSmart"}
+  ]
+}

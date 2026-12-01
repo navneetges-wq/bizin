@@ -35,9 +35,9 @@ def key(s):
     return k[:-1] if k.endswith("s") and len(k) > 4 else k
 
 
-base = open(ROOT / "jargon.html").read()
-a = base.index("const BASE_TERMS = ["); b = base.index("const TERMS = BASE_TERMS")
-taken = {key(n) for n in re.findall(r'^\s*\["([^"]+)"', base[a:b], re.M)}
+base = open(ROOT / "terms_base.js").read()
+base = base[base.index("window.BASE_TERMS ="):]
+taken = {key(t[0]) for t in json.loads(base[base.index("["):base.rindex("]") + 1])}
 print(f"{len(taken)} hand-written terms already in the dictionary")
 
 out, dropped = [], []
@@ -62,12 +62,16 @@ def add(term, full, tags, meaning, example, where):
 
 
 # 1) negotiation (from the glossary you supplied)
-src = SRC / "negotiation_source.txt"
-if src.exists():
-    ex = json.loads((SRC / "negotiation_examples.json").read_text()) if (SRC / "negotiation_examples.json").exists() else {}
-    for line in src.read_text().splitlines():
-        if not line.strip():
-            continue
+ex = {}
+for f in ("negotiation_examples.json", "negotiation_examples2.json"):
+    if (SRC / f).exists():
+        ex.update(json.loads((SRC / f).read_text()))
+lines = []
+for f in ("negotiation_source.txt", "negotiation_source2.txt"):
+    if (SRC / f).exists():
+        lines += (SRC / f).read_text().splitlines()
+if lines:
+    for line in sorted((l for l in lines if l.strip()), key=lambda l: int(l.split("|", 1)[0])):
         num, term, meaning = line.split("|", 2)
         n = int(num); sub = next(name for lim, name in SUBS if n <= lim)
         full = ""

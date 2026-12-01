@@ -1,0 +1,103 @@
+{
+  "id": "chaayos",
+  "kind": "case",
+  "brief": true,
+  "title": "Chaayos: from a ₹109 crore loss to ₹25 crore in two years",
+  "industry": "Cafés",
+  "topics": [
+    "Marketing",
+    "Operations",
+    "Customers"
+  ],
+  "summary": "Chaayos grew to about 200 cafés but lost ₹109.3 crore in FY23. After halving ad spend and tightening costs, its loss fell to ₹25.4 crore in FY25 as sales grew 25%.",
+  "keyNumbers": [
+    {
+      "label": "Operating revenue, FY25",
+      "value": "₹310.6 crore (up 25%)"
+    },
+    {
+      "label": "Net loss: FY23 to FY25",
+      "value": "₹109.3 crore to ₹25.4 crore"
+    },
+    {
+      "label": "EBITDA, FY25",
+      "value": "About ₹37 crore (11.85% margin)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A small start, then a chain",
+      "paragraphs": [
+        "Nitin Saluja started Chaayos in 2012. He had worked in the US before this. The first café opened in November 2012. Saluja has said he split his ₹25 lakh savings in two and put ₹12.5 lakh into that first café. His co-founder, Raghav Verma, joined about seven months later.",
+        "The idea was chai made your way. Reports say the chain now offers more than 80,000 drink combinations. By July 2022 it had opened its 200th café, in Bengaluru. Today it has about 200 cafés in Delhi-NCR, Mumbai and Bengaluru. Counts differ slightly by article, from 194 to over 200. In 2023 Entrepreneur India put its customer count at over 1 million a month, with about 2,500 employees."
+      ]
+    },
+    {
+      "heading": "Growth that burned cash",
+      "paragraphs": [
+        "Chaayos raised a lot of money. Reports say $85 million to over $90 million across several rounds, from investors including Tiger Global, Alpha Wave and Elevation Capital. The totals differ by source. The size of the 2022 Series C also differs: $45 million in one report, $53 million in another.",
+        "In FY23 (April 2022 to March 2023), Inc42 reports, Chaayos earned ₹237 crore from operations but lost ₹109.3 crore. Its EBITDA, which is profit from running the business before interest, tax and depreciation, was negative at about ₹22 crore."
+      ]
+    },
+    {
+      "heading": "The turn: spend less, sell more",
+      "paragraphs": [
+        "In FY24 the company halved advertising from ₹27.1 crore to ₹13.3 crore. Inc42 describes this as a deliberate step to cut losses. Sales barely moved, up 4.9% to ₹248.6 crore, but the loss fell to about ₹54 crore and EBITDA turned positive at ₹28.3 crore.",
+        "In FY25, sales rose 25% to ₹310.6 crore. The loss fell another 53% to ₹25.4 crore. EBITDA reached about ₹37 crore. Staff costs fell 3% to ₹78.65 crore while the cost of materials rose 26%, broadly in line with sales. These figures come from the company's filings with the Registrar of Companies, as reported by Entrackr.",
+        "The company told Inc42 in 2025 that it had dropped performance marketing (paid Google and Facebook ads) in 2024 and relied on word of mouth and social media. It says customers still came in at earlier levels. That is the company's own claim. The filings still show ₹14.55 crore of advertising in FY25, so \"zero\" probably does not mean no spend at all."
+      ]
+    },
+    {
+      "heading": "What is still unproven",
+      "paragraphs": [
+        "Chaayos still lost money in FY25. Depreciation was ₹51.8 crore and finance cost was ₹29.4 crore. Cash and bank balances were ₹17 crore in March 2025. The company says 45% of revenue comes from digital and in-app orders, and that its system remembers each customer's past orders. It aims for 400 outlets, which would roughly double the chain. Competitors include Chai Point, Chai Sutta Bar and MBA Chaiwala.",
+        "Chaayos also says new menu changes for its 200-plus cafés now roll out in under a day, down from three days, and that IoT-powered brewing machines called Chai Monks handle the drink combinations. These are company claims reported by Inc42, not tested by us."
+      ]
+    }
+  ],
+  "lessons": [
+    "Cutting your weakest spending can fix losses faster than chasing more sales.",
+    "Look at profit from running the business (EBITDA) separately from interest and depreciation, so you know which problem you have.",
+    "Remembering a customer's usual order is a cheaper way to bring them back than buying ads.",
+    "Treat a company's own claims, such as \"zero ads\", as claims until the accounts agree."
+  ],
+  "tryThis": [
+    "List your ad and promotion spend by channel. Pause the weakest one for two months and note whether walk-ins or orders actually fall.",
+    "Start writing down your regulars' names, numbers and usual orders (a simple WhatsApp list works), and message them when you launch something new.",
+    "Ask your accountant to show your profit before interest and depreciation as well as after, so you can see whether daily operations make money."
+  ],
+  "decision": {
+    "year": "2023",
+    "situation": "You run a café chain that lost ₹109 crore on ₹237 crore of sales last year. Investors want a path to profit, and advertising is one of your largest costs.",
+    "choices": [
+      "Cut advertising sharply and rely on word of mouth, an app and customer data.",
+      "Spend more on ads to grow sales fast and fix losses later.",
+      "Close a third of your cafés at once to stop the losses."
+    ],
+    "actual": 0,
+    "what": "Chaayos halved advertising to ₹13.3 crore in FY24 and later said it dropped paid performance marketing. Its loss fell to about ₹54 crore in FY24 and ₹25.4 crore in FY25.",
+    "lesson": "If you cut ads, you need another way to bring customers back, such as repeat orders and an app."
+  },
+  "sources": [
+    {
+      "title": "Entrackr: Chaayos crosses Rs 300 Cr revenue in FY25; EBITDA jumps 6.5X",
+      "url": "https://entrackr.com/fintrackr/chaayos-crosses-rs-300-cr-revenue-in-fy25-ebitda-jumps-65x-11088950"
+    },
+    {
+      "title": "Inc42: Chaayos' loss halves to INR 54 Cr in FY24",
+      "url": "https://inc42.com/?p=492471"
+    },
+    {
+      "title": "Inc42: Zero ad spend, maximum recall: the Chaayos way of revamping India's chai experience",
+      "url": "https://inc42.com/startups/zero-ad-spend-maximum-recall-the-chaayos-way-of-revamping-indias-chai-experience"
+    },
+    {
+      "title": "Entrepreneur India: Nitin Saluja, host to the Indian tea party",
+      "url": "https://india.entrepreneur.com/entrepreneurs/nitin-saluja-host-to-the-indian-tea-party/442606"
+    },
+    {
+      "title": "Karo Startup: Missing chai in the US to building a 300 cr brand, Chaayos",
+      "url": "https://www.karostartup.com/startup-stories/missing-chai-in-the-us-to-building-a-300-cr-brand-chaayos"
+    }
+  ]
+}

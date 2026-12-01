@@ -1,0 +1,106 @@
+{
+ "id": "lenskart",
+ "kind": "case",
+ "brief": true,
+ "title": "Lenskart: from online shop to eyewear maker and retailer",
+ "industry": "Eyewear retail",
+ "topics": [
+  "Strategy",
+  "Operations",
+  "Growth"
+ ],
+ "summary": "Lenskart began as an online glasses seller, then added stores and its own factories. It listed on the stock market in November 2025, after reporting its first full-year profit.",
+ "keyNumbers": [
+  {
+   "label": "Stores worldwide by 2024",
+   "value": "Over 2,500"
+  },
+  {
+   "label": "Cost saving from in-house making (as reported)",
+   "value": "35-40%"
+  },
+  {
+   "label": "FY24 revenue",
+   "value": "₹5,610 crore, up 43%"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "From online start-up to eyewear focus",
+   "paragraphs": [
+    "Peyush Bansal and his co-founders started Lenskart as an online glasses seller. Sources disagree on the dates. Lenskart's own website says the company was founded in 2008 as Valyoo Technologies and went online in 2010. Another report says it was founded in 2010.",
+    "Bansal had earlier run a campus site called SearchMyCampus. VisionFund reports that investors put about $4 million into the parent company, but asked the team to shut that site and move into luxury goods. Within six months, sites for jewellery, watches and bags were added. The four sites together reportedly made over $100 million a year in sales, yet every category except eyewear lost money. So the team closed the others and stayed with eyewear."
+   ]
+  },
+  {
+   "heading": "Why an online shop opened stores",
+   "paragraphs": [
+    "An online-only eyewear shop had a conversion problem. Inc42 reports that only about 3% of visitors became buyers. To lift that, Lenskart tested a physical store in 2012, according to Inc42. The company's own website dates its first store, in New Delhi, to 2013. Inc42 says the gains came mainly from eye tests done in the store.",
+    "Stores then became central. Outlook Business reports over 2,500 stores worldwide by 2024. Bansal himself is cautious about calling this mix a lasting formula. He has said channels will change, and that a business should be built around the customer's problem, not around online or offline."
+   ]
+  },
+  {
+   "heading": "Making its own glasses",
+   "paragraphs": [
+    "Lenskart also moved into manufacturing. VisionFund reports it began making its own lenses in 2017 at a small factory near Delhi. In 2019 it began making plastic frames with a Chinese manufacturing partner. Zerodha's Daily Brief says it now runs two large factories, in Bhiwadi (Rajasthan) and Gurugram (Haryana). Outlook Business also reports a planned ₹1,500 crore plant in Telangana.",
+    "Why take on factories? Zerodha's Daily Brief says doing more in-house cut costs by 35-40%. It also says a typical optical shop takes 5-7 days to make a pair, while Lenskart delivers within a day in 40 major cities. It adds that traditional shops can mark glasses up to four times their trade cost. Treat these as reported claims, since the article does not show how they were measured."
+   ]
+  },
+  {
+   "heading": "Going public",
+   "paragraphs": [
+    "Lenskart filed draft papers for a stock market listing in 2025 and listed on 10 November 2025. The issue price was ₹402 a share. The offer was subscribed about 28 times, yet shares listed at ₹390 on BSE and ₹395 on NSE, both below the issue price. Entrepreneur India reports that early investors did well. SoftBank's fund received ₹1,025 crore for shares it first bought for $46 million in 2020.",
+    "The money numbers show fast growth and a recent turn to profit. A company filing shows FY24 revenue of ₹5,610 crore and a net loss of ₹10 crore. Zerodha's Daily Brief reports a first annual profit of ₹297 crore in the following year, with growth slowing from about 43% to about 22.5%. Some experts warned that the valuation was high."
+   ]
+  }
+ ],
+ "lessons": [
+  "Test a new channel in one small place before you commit to it, as Lenskart did with its first store.",
+  "Extra product lines only help if each one can pay for itself; Lenskart's non-eyewear sites reportedly lost money.",
+  "Making a costly step yourself can lower prices and speed up delivery, but only once you sell enough to keep the factory busy.",
+  "Fast growth is judged on profit sooner or later, and slower growth makes investors question the price."
+ ],
+ "tryThis": [
+  "Count how many enquiries turn into sales. If few do, try one low-cost in-person step (a stall, a demo day or a free check) for a month and compare.",
+  "List every product or service you sell and mark each as profit or loss. Pause the one that loses money.",
+  "Find the step where middlemen add the most cost or delay for your best-selling item, and price what it would take to do that step yourself."
+ ],
+ "decision": {
+  "year": "2012",
+  "situation": "You run an online-only eyewear store. Only about 3 in 100 visitors buy, and the people who do buy often want an eye test before paying.",
+  "choices": [
+   "Spend more on online ads to bring in many more visitors",
+   "Test a physical store that offers eye tests",
+   "Add more product categories to the website"
+  ],
+  "actual": 1,
+  "what": "Lenskart tested an offline store around 2012 (its own site dates the first New Delhi store to 2013). Gains came mainly from eye tests, and it grew to over 2,500 stores worldwide by 2024.",
+  "lesson": "When customers hesitate online, find out what they need to try or see, then build that."
+ },
+ "sources": [
+  {
+   "title": "Outlook Business: Lenskart's $10Bn IPO playbook",
+   "url": "https://www.outlookbusiness.com/start-up/explainers/lenskarts-10bn-ipo-playbook-public-drhp-peyush-bansals-stake-buyback-global-expansion"
+  },
+  {
+   "title": "VisionFund: E-commerce success stories, Lenskart",
+   "url": "https://visionfund.com/insights/e-commerce-success-stories-lenskart"
+  },
+  {
+   "title": "Zerodha Daily Brief: Can bad eyes make for a good business?",
+   "url": "https://thedailybrief.zerodha.com/p/can-bad-eyes-make-for-a-good-business"
+  },
+  {
+   "title": "Inc42: Business should be built around problem areas, not channels: Peyush Bansal",
+   "url": "https://inc42.com/buzz/business-should-be-built-around-problem-areas-not-channels-peyush-bansal"
+  },
+  {
+   "title": "Entrepreneur India: Lenskart's muted listing, early-investor gains and market caution",
+   "url": "https://india.entrepreneur.com/news-and-trends/lenskarts-muted-listing-early-investor-gains-and-market/499386"
+  },
+  {
+   "title": "Lenskart: Eyewear for All (corporate page)",
+   "url": "https://www.lenskart.com/corporate"
+  }
+ ]
+}

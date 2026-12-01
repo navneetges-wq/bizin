@@ -1,0 +1,111 @@
+{
+ "id": "tatanano",
+ "kind": "failure",
+ "status": "Discontinued",
+ "brief": true,
+ "title": "Tata Nano: the ₹1 lakh car buyers would not be proud to own",
+ "industry": "Automobiles",
+ "topics": [
+  "Pricing",
+  "Branding",
+  "Customers"
+ ],
+ "summary": "Tata promised a car near ₹1 lakh. Sales peaked at 74,527 in FY2011-12, then collapsed, as buyers saw a cheap car, and production had effectively stopped by 2019.",
+ "keyNumbers": [
+  {
+   "label": "Peak annual sales (FY2011-12)",
+   "value": "74,527 units"
+  },
+  {
+   "label": "Sales in FY2016-17",
+   "value": "7,591 units"
+  },
+  {
+   "label": "Units sold in all of 2019",
+   "value": "1"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The ₹1 lakh promise",
+   "paragraphs": [
+    "Ratan Tata reportedly got the idea from seeing a family of four squeezed onto a two-wheeler. The target was a car at about ₹1 lakh. The Nano was unveiled at the 2008 Auto Expo and launched on 23 March 2009, using a 700 cc engine from the Tata Ace small truck.",
+    "The factory was first planned for Singur in West Bengal, but protests over land forced a move. On 3 October 2008, Tata announced that production would shift to Sanand in Gujarat. Tata planned capacity for 250,000 cars a year, and Wikipedia says sales never came close.",
+    "Autocar Professional says a 500-member team led by Girish Wagh began with only a cost target, using the Maruti 800 as a comparison. At its best the Nano sold about 10,000 units a month."
+   ]
+  },
+  {
+   "heading": "A quick peak and a long slide",
+   "paragraphs": [
+    "Sales rose at first: about 30,000 in FY2009-10, 70,432 in FY2010-11 and a peak of 74,527 in FY2011-12. Then they fell to 53,848, 21,129, 16,903 and 21,012, and just 7,591 in FY2016-17 (Wikipedia).",
+    "The price also drifted. Autocar Professional says the car never sold at ₹1 lakh once excise and local taxes were included. Wikipedia says the basic model started near ₹2.15 lakh by 2017. As the gap to small Maruti cars narrowed, a low price counted for less."
+   ]
+  },
+  {
+   "heading": "Why buyers backed away",
+   "paragraphs": [
+    "The Nano was widely called the \"cheapest car\". Ratan Tata said in a 2013 interview that the label, used by the public and the company itself, was unfortunate and became a stigma. He felt it should have been sold as an affordable all-weather vehicle for two-wheeler owners.",
+    "Marketing experts cited by Autocar Professional said the low price made buyers see low quality. Three Nanos caught fire after launch, deliveries were delayed, and many buyers treated it as a second or weekend car. Wikipedia adds a zero-star Global NCAP crash-test result.",
+    "Sources weigh the causes differently. Engadget and Autocar Professional stress image and cost-cutting. Wikipedia also points to the delay from moving the factory."
+   ]
+  },
+  {
+   "heading": "The end of the road",
+   "paragraphs": [
+    "In June 2018 Tata Motors made one Nano, against 275 in June 2017. Tata said the car could not continue in its present form beyond 2019.",
+    "Filings reported by Tribune India showed no Nano produced in the first nine months of 2019, and only one sold all year, in February. Officials hinted that production and sales would stop from April 2020, when BS-VI emission rules began, because Tata did not plan to invest more to meet them. The Sanand plant now builds the Tiago and Tigor.",
+    "Late 2018 was already thin. Tribune India's comparison figures show Tata made 71 Nanos and sold 54 in October 2018, made 66 and sold 77 in November, and made 82 and sold 88 in December. Engadget also notes that car-hailing apps and rentals reduce the need to own a car, and that India's growing middle class seemed ready to save for a car it would be happy to own."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "The product's main identity is its low price (\"cheapest\"), so customers read it as lower quality.",
+  "Early product failures, such as the fires, and late deliveries reached buyers before trust was built.",
+  "The final price crept far above the advertised price, so the main reason to buy faded."
+ ],
+ "lessons": [
+  "Cheap is a price, not a brand; customers also want to feel proud of what they buy.",
+  "Early quality problems and delays are hard to undo once they are public.",
+  "Capacity built for 250,000 cars a year was far above the peak of 74,527 sold.",
+  "If the real price drifts above the advertised one, your main promise is gone."
+ ],
+ "tryThis": [
+  "Describe your product by the benefit to the customer, such as safe or all-weather, not by being the cheapest. Test two taglines with 20 customers.",
+  "If you launch a low-price version, list what you cut and check that nothing touches safety or reliability.",
+  "Add up your final selling price with taxes and delivery, and compare it with the price you advertise."
+ ],
+ "decision": {
+  "year": "2009",
+  "situation": "You are about to launch a car that costs far less than any other in India. Your marketing team can sell it as the world's cheapest car, or sell it as a safe, affordable step up from a scooter.",
+  "choices": [
+   "Market it as the world's cheapest car",
+   "Market it as a safe, all-weather upgrade for two-wheeler owners",
+   "Launch only a higher-priced premium version first"
+  ],
+  "actual": 0,
+  "what": "The Nano was labelled the \"cheapest car\", by the public and by the company itself, per Ratan Tata. Sales peaked at 74,527 in FY2011-12, then fell to 7,591 in FY2016-17.",
+  "lesson": "A product that is known mainly for being cheap can be avoided by the very customers it was made for."
+ },
+ "sources": [
+  {
+   "title": "Autocar Professional: INDIA@75: Nano, the dream that died",
+   "url": "https://www.autocarpro.in/feature/india@75-nano-the-dream-that-died-92498"
+  },
+  {
+   "title": "Wikipedia: Tata Nano",
+   "url": "https://en.wikipedia.org/wiki/Tata_Nano"
+  },
+  {
+   "title": "Business Today: Not the car I envisioned, Ratan Tata on Nano's marketing misfire",
+   "url": "https://www.businesstoday.in/latest/corporate/story/not-the-car-i-envisioned-when-ratan-tata-opened-up-about-nanos-marketing-misfire-449454-2024-10-10"
+  },
+  {
+   "title": "Tribune India: Tata Nano ends 2019 with zero output, sale of 1 unit",
+   "url": "https://www.tribuneindia.com/news/business/tata-nano-ends-2019-with-zero-output-sale-of-1-unit-22766"
+  },
+  {
+   "title": "Engadget: Tata will stop selling the 'world's cheapest car'",
+   "url": "https://www.engadget.com/2018/07/23/tata-to-stop-selling-nano/"
+  }
+ ]
+}

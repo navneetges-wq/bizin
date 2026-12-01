@@ -13,25 +13,35 @@ FEEDS = [
     ("YourStory", "https://yourstory.com/feed"),
     ("ET Small Business", "https://economictimes.indiatimes.com/small-biz/rssfeeds/5575607.cms"),
     ("ET Startups", "https://economictimes.indiatimes.com/tech/startups/rssfeeds/78570550.cms"),
+    ("ET Startups", "https://economictimes.indiatimes.com/small-biz/startups/rssfeeds/11993034.cms"),
+    ("ET Industry", "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms"),
     ("Mint", "https://www.livemint.com/rss/companies"),
+    ("Mint", "https://www.livemint.com/rss/industry"),
     ("Business Standard", "https://www.business-standard.com/rss/companies-101.rss"),
+    ("Business Standard", "https://www.business-standard.com/rss/economy-102.rss"),
+    ("BusinessLine", "https://www.thehindubusinessline.com/companies/feeder/default.rss"),
+    ("BusinessLine", "https://www.thehindubusinessline.com/economy/feeder/default.rss"),
+    ("Indian Express", "https://indianexpress.com/section/business/feed/"),
 ]
 # topic -> keywords (lowercase, matched on word boundaries)
 TOPICS = {
-    "Shut-downs": ["shut down", "shuts down", "shutting down", "shutdown", "winds up", "wind up", "insolvency", "bankrupt",
-                   "liquidation", "closes operations", "ceases operations", "layoff", "layoffs", "lays off"],
-    "Funding": ["raises", "raised", "funding", "series a", "series b", "series c", "seed round", "pre-seed", "valuation",
-                "investors", "venture", "vc fund", "unicorn", "ipo", "listing", "drhp"],
-    "Pricing": ["price", "prices", "pricing", "tariff", "discount", "subscription", "fee", "fees", "cheaper", "costlier"],
-    "Debt": ["debt", "loan", "loans", "default", "lender", "lenders", "nclt", "creditors", "npa"],
-    "Growth": ["revenue", "profit", "growth", "expands", "expansion", "turnover", "crore", "fy25", "fy26", "fy27", "scale"],
-    "Competition": ["rival", "rivals", "competition", "competitor", "market share", "takes on", "vs"],
-    "Marketing": ["brand", "marketing", "campaign", "advertising", "ad spend", "influencer", "d2c"],
-    "Leadership": ["ceo", "founder", "co-founder", "steps down", "appoints", "resigns", "board"],
-    "Small business": ["msme", "small business", "kirana", "sme", "udyam", "mudra", "gst"],
-    "Policy": ["sebi", "rbi", "government", "ministry", "regulation", "regulator", "policy", "tax", "budget"],
+    "Shut-downs": ["shut down", "shuts down", "shutting down", "shutdown", "shuts", "closure", "winds up", "wind up", "insolvency", "bankrupt",
+                   "liquidation", "ceases operations", "layoff", "layoffs", "lays off", "sacks", "job cuts"],
+    "Funding": ["raises", "raised", "funding", "series a", "series b", "series c", "seed", "pre-seed", "valuation", "investors", "investment",
+                "venture", "vc ", "unicorn", "ipo", "listing", "drhp", "stake", "backed", "round"],
+    "Pricing": ["price", "prices", "pricing", "tariff", "discount", "subscription", "fee", "fees", "cheaper", "costlier", "hike", "inflation", "mrp", "cost"],
+    "Debt": ["debt", "loan", "loans", "default", "lender", "lenders", "nclt", "creditors", "npa", "borrow", "bond", "credit", "bank"],
+    "Growth": ["revenue", "profit", "growth", "expands", "expansion", "turnover", "crore", "fy25", "fy26", "fy27", "sales", "results", "quarter",
+               "earnings", "loss", "margin", "surge", "jumps", "doubles"],
+    "Competition": ["rival", "rivals", "competition", "competitor", "market share", "takes on", "vs", "battle", "war", "challenge"],
+    "Brands & retail": ["brand", "retail", "fmcg", "consumer", "d2c", "store", "stores", "shopping", "launch", "launches", "marketing", "campaign", "ad "],
+    "Leadership": ["ceo", "founder", "co-founder", "steps down", "appoints", "resigns", "board", "chairman", "md ", "promoter", "exits"],
+    "Tech & AI": ["ai", "artificial intelligence", "tech", "software", "app", "digital", "data", "cloud", "startup", "startups", "platform", "saas"],
+    "Small business": ["msme", "small business", "kirana", "sme", "udyam", "mudra", "gst", "shopkeeper", "trader", "traders", "self-employed"],
+    "Policy": ["sebi", "rbi", "government", "ministry", "regulation", "regulator", "policy", "tax", "budget", "rules", "law", "court", "supreme court"],
+    "Markets": ["sensex", "nifty", "shares", "stock", "stocks", "market", "markets", "investors", "rupee", "ipo", "fii"],
 }
-KEEP = 200
+KEEP = 700
 UA = {"User-Agent": "Mozilla/5.0 (compatible; BizIn news reader)"}
 
 
@@ -83,7 +93,7 @@ for name, url in FEEDS:
         print(f"{name:18} FAILED: {e}")
 
 seen, merged = set(), []
-cutoff = (datetime.now(timezone.utc) - timedelta(days=45)).strftime("%Y-%m-%d")
+cutoff = (datetime.now(timezone.utc) - timedelta(days=120)).strftime("%Y-%m-%d")
 for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
     key = re.sub(r"[^a-z0-9]", "", item["title"].lower())[:80]
     if key in seen or item["url"] in seen or item["date"] < cutoff:

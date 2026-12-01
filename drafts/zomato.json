@@ -1,0 +1,100 @@
+{
+ "id": "zomato",
+ "kind": "case",
+ "brief": true,
+ "title": "Zomato's all-share bet on Blinkit and the shift to quick commerce",
+ "industry": "Food delivery",
+ "topics": [
+  "Strategy",
+  "Growth",
+  "Competition"
+ ],
+ "summary": "In 2022 Zomato bought quick-commerce firm Blinkit with its own shares while its stock was falling. By 2025 Blinkit was bigger than food delivery and the parent company had renamed itself Eternal.",
+ "keyNumbers": [
+  {
+   "label": "IPO size, July 2021",
+   "value": "₹9,375 crore, at ₹76 a share"
+  },
+  {
+   "label": "Blinkit deal, June 2022",
+   "value": "₹4,447 crore, paid in shares"
+  },
+  {
+   "label": "First profit, Apr–Jun 2023",
+   "value": "₹2 crore, helped by a ₹17 crore tax benefit"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "From restaurant listings to delivery",
+   "paragraphs": [
+    "Deepinder Goyal and Pankaj Chaddah launched a restaurant-listing site called FoodieBay in July 2008, while working at Bain & Company. It was renamed Zomato in November 2010. Food delivery in India began in March 2015.",
+    "Zomato also pulled back from some places. It sold its UAE delivery business to Talabat in March 2019 and exited most other overseas markets by 2021 to 2024. In January 2020, it bought Uber Eats' India business in an all-stock deal, which gave Uber a 9.99% stake in Zomato. Uber's filing put the value at $206 million, which TechCrunch noted was well below earlier press estimates. That left Zomato and Swiggy as the two big players. In July 2021, Zomato listed on the stock market. The issue raised ₹9,375 crore at ₹76 a share, and the shares closed the first day at ₹126."
+   ]
+  },
+  {
+   "heading": "The Blinkit bet",
+   "paragraphs": [
+    "In June 2022, Zomato's board agreed to buy Blinkit (earlier called Grofers) for ₹4,447 crore. No cash changed hands. Zomato issued up to 62.85 crore new shares at ₹70.76 each. A year earlier it had lent Blinkit's parent $50 million.",
+    "The market was unhappy. On 27 June 2022 the stock fell 6.5% to ₹65.90, and it was already down 53% for the year. One analyst said the deal would add to Zomato's high operating losses. JM Financial said it could push the group's profit target back by at least a year, from FY25 to FY26.",
+    "Zomato's reasoning was practical. Food delivery riders are busy at lunch and dinner and idle at other times, and quick commerce (groceries in about 15 to 20 minutes) peaks at other hours. Zomato said quick delivery gave better conversion, retention and order frequency than next-day delivery. It also said it had tried to build a grocery business itself twice without success. Buying Blinkit gave it a ready team, technology and supplier ties. Zomato expected quick commerce to bring higher average order values and advertising income than food delivery, with lower delivery costs because trips are shorter."
+   ]
+  },
+  {
+   "heading": "What happened next",
+   "paragraphs": [
+    "In April to June 2023, Zomato reported its first profit, ₹2 crore. Look closely, though. Before tax it still lost ₹15 crore, and a ₹17 crore deferred tax benefit turned that into a profit. In that quarter, food delivery's gross order value (GOV, the total value of orders) was ₹7,318 crore. Blinkit's was ₹2,140 crore, and June alone was contribution-positive (profit after direct costs).",
+    "In February 2025, the parent company was renamed Eternal. Blinkit's net order value passed food delivery's for a full quarter in Q1 FY26. Inc42 also reports that food delivery growth has slowed to low single digits, and that a Nuvama report says Swiggy's food delivery has outpaced Zomato's for four straight quarters. Blinkit had more than 1,000 dark stores (small warehouses that serve nearby homes) by Q3 FY25, and about 2,100 were expected by the end of FY26. Eternal also wound down two smaller services, Zomato Quick and Zomato Everyday. Inc42 says Eternal's market value rose 48% during 2025, to ₹2.87 lakh crore."
+   ]
+  }
+ ],
+ "lessons": [
+  "Use what you already own, such as riders, customers and brand, to enter a nearby market where costs can be shared.",
+  "Buying a team can be faster than building one, especially after your own attempts have failed.",
+  "A first profit can hide how it was made, so always check one-off items such as tax benefits.",
+  "A good long-term bet can look bad on the day it is announced."
+ ],
+ "tryThis": [
+  "List what sits idle in your business at certain hours, such as staff, a vehicle or shop space, and test one product that could use that gap.",
+  "Before adding a new product line, run a two-week pilot with an existing supplier or partner instead of building a full set-up.",
+  "When you read any profit figure, including your own, separate one-off gains from what normal operations earned."
+ ],
+ "decision": {
+  "year": "2022",
+  "situation": "You run a food delivery company whose shares have fallen by more than half this year. A cash-strapped quick-commerce firm, which you lent $50 million last year, is up for sale. Your own two tries at grocery delivery have failed.",
+  "choices": [
+   "Build a new grocery service in-house for a third time",
+   "Buy the firm by paying its owners in your own shares",
+   "Stay with food delivery and leave quick commerce to others"
+  ],
+  "actual": 1,
+  "what": "Zomato's board approved buying Blinkit for ₹4,447 crore in shares, and the stock fell 6.5% that Monday. By Q1 FY26, Blinkit's net order value was higher than food delivery's for a full quarter.",
+  "lesson": "A move that looks costly when announced can pay off if it fills a gap you could not fill yourself."
+ },
+ "sources": [
+  {
+   "title": "Wikipedia: Zomato",
+   "url": "https://en.wikipedia.org/wiki/Zomato"
+  },
+  {
+   "title": "Entrepreneur India: Zomato Shares End Day 1 Trading at INR 126",
+   "url": "https://india.entrepreneur.com/news-and-trends/zomato-shares-end-day-1-trading-at-inr-126/378219"
+  },
+  {
+   "title": "ThePrint: Zomato shares tumble after it announces Blinkit acquisition",
+   "url": "https://theprint.in/economy/zomato-shares-tumble-after-it-announces-blinkit-acquisition/1014114"
+  },
+  {
+   "title": "Business Today: What's driving Zomato's Rs 4,447 cr acquisition of Blinkit?",
+   "url": "https://www.businesstoday.in/amp/latest/corporate/story/whats-driving-zomatos-rs-4447-cr-acquisition-of-blinkit-339181-2022-06-25"
+  },
+  {
+   "title": "Inc42: Zomato Q1 Highlights: Deferred Tax Helps Report First-Ever Profitable Quarter",
+   "url": "https://inc42.com/buzz/zomato-q1-highlights-deferred-tax-helps-report-first-ever-profitable-quarter/"
+  },
+  {
+   "title": "Inc42: Eternal's Triple-Engine Year",
+   "url": "https://inc42.com/?p=541878"
+  }
+ ]
+}

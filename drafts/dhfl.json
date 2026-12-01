@@ -1,0 +1,112 @@
+{
+  "id": "dhfl",
+  "kind": "failure",
+  "status": "Discontinued",
+  "brief": true,
+  "title": "DHFL: how a ₹1.27 lakh crore housing lender ran out of cash",
+  "industry": "Housing finance",
+  "topics": [
+    "Debt",
+    "Crisis",
+    "Funding"
+  ],
+  "summary": "DHFL funded long home loans with short-term borrowing. When lenders pulled back in 2018-19 it defaulted, RBI replaced its board, and Piramal took over in 2021.",
+  "keyNumbers": [
+    {
+      "label": "Assets under management, December 2018",
+      "value": "about ₹1.27 lakh crore"
+    },
+    {
+      "label": "Owed to lenders when it entered insolvency (Nov 2019)",
+      "value": "about ₹90,000 crore"
+    },
+    {
+      "label": "Piramal's approved offer (NCLT, June 2021)",
+      "value": "₹37,250 crore"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A fast-growing housing lender",
+      "paragraphs": [
+        "Rajesh Kumar Wadhawan founded DHFL in 1984 to finance middle-income home buyers. Business Today says it grew about 20% a year for many years, reached 570 branches, and managed assets of about ₹1.27 lakh crore by December 2018.",
+        "It lent for long periods, such as 20-year home loans. But it funded much of this with commercial papers of about six months, rolling them over when they fell due. A commercial paper is a short-term IOU that a company sells to investors. This works only while investors keep buying new ones."
+      ]
+    },
+    {
+      "heading": "2018-19: the rollovers stop",
+      "paragraphs": [
+        "IL&FS defaulted in September 2018, and money became tight for non-bank lenders. That month DSP Mutual Fund sold DHFL papers worth ₹300 crore at yields well above market rates. Business Today says management strongly denied any liquidity problem. DHFL lost its AAA rating on 2 February 2019. In June 2019 CRISIL downgraded it to D (default) after it delayed servicing some debentures. On 26 June it paid ₹150 crore of ₹375 crore of commercial paper due.",
+        "Mutual funds were exposed: as of 30 April 2019, 163 debt schemes from 22 fund houses held ₹5,582 crore of DHFL group debt. Over 1 lakh fixed deposit holders were affected too, many of them retirees. On 21 May 2019, DHFL stopped accepting new deposits and renewals and halted early withdrawals. A draft plan proposed paying depositors in phases with zero interest for 10 years. Total debt was ₹83,873 crore on 6 July 2019."
+      ]
+    },
+    {
+      "heading": "Allegations and RBI's step in",
+      "paragraphs": [
+        "On 20 November 2019, RBI replaced DHFL's board, citing governance concerns and defaults on payment obligations. It referred DHFL to the insolvency tribunal (NCLT) the same month, says the Free Press Journal. DHFL was then the third-largest pure-play mortgage lender in the country.",
+        "Allegations followed. ThePrint reports that the CBI alleges a wrongful loss of about ₹34,615 crore to a 17-bank group led by Union Bank of India, based on a bank complaint dated 11 February 2022. It also reports that a KPMG forensic audit of January 2021 allegedly found ₹29,100 crore of loans to 66 connected entities, according to a CBI officer. The Wadhawan brothers, DHFL's promoters, are named in the complaint. These are allegations. The ThePrint report cites no court finding, and the other sources we read report none either."
+      ]
+    },
+    {
+      "heading": "Piramal takes over",
+      "paragraphs": [
+        "In January 2021, creditors voted on Piramal's plan, and more than 94% backed it. RBI approved it on 18 February 2021 and the NCLT on 7 June 2021. The Free Press Journal reports the offer as ₹37,250 crore, made up of ₹12,700 crore upfront cash, ₹19,550 crore of debentures repayable over 10 years, ₹3,000 crore of interest income already on DHFL's books, and smaller amounts. Wikipedia gives the total as ₹34,250 crore, so figures differ.",
+        "DHFL owed lenders about ₹90,000 to ₹91,000 crore, depending on the source. By simple arithmetic, the offer is about 40% of dues on paper, and much of it was paid in 10-year debentures. Piramal's company was reverse-merged into DHFL from 30 September 2021 and renamed that November, so DHFL no longer exists under its own name. On 1 April 2025, the Supreme Court upheld the plan and sent the question of who gets recoveries from alleged fraudulent transactions back to the NCLT."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "You borrow for short periods but lend for very long ones, so you need lenders to say yes again and again just to stay afloat.",
+    "Lenders start asking higher returns, your credit rating slips, and payments are delayed by days or weeks.",
+    "Money flows to related companies in large amounts, and the answers to questions about it come as denials, not clear records."
+  ],
+  "lessons": [
+    "Match how long you borrow to how long you lend, or keep a large cash cushion.",
+    "A rating downgrade or a late payment is the loudest early warning, so act at once.",
+    "Clear records and open answers protect trust, and trust is what keeps lenders rolling over loans.",
+    "When a firm fails, small depositors and lenders can wait years and recover only part of their money."
+  ],
+  "tryThis": [
+    "Make a list of your loans and when each falls due, and check that no big repayment falls in a month when your sales are usually weak.",
+    "Keep three months of fixed costs in a separate account before you take on any new long-term spending.",
+    "Keep money for your business and money for family or related firms in separate accounts, and write down every transfer between them."
+  ],
+  "decision": {
+    "year": "2018",
+    "situation": "You run a fast-growing housing lender. A big infrastructure financier has just defaulted, lenders are nervous, and a mutual fund has sold some of your paper at high yields. Most of your funding is short-term and must be rolled over.",
+    "choices": [
+      "Tell lenders the full picture, cut lending sharply and reduce short-term borrowing at once.",
+      "Say there is no liquidity problem, trim some lending and keep rolling over short-term borrowing.",
+      "Lend even faster to grow your way out of the squeeze."
+    ],
+    "actual": 1,
+    "what": "Business Today reports that management strongly denied liquidity issues in September 2018 and DHFL cut some lending. It lost its AAA rating in February 2019, defaulted on commercial paper in June 2019, and RBI replaced its board in November 2019.",
+    "lesson": "When funding gets tight, speak plainly and cut risk early, because denial buys little time."
+  },
+  "sources": [
+    {
+      "title": "Business Today: House of trouble (DHFL liquidity crisis, July 2019)",
+      "url": "https://www.businesstoday.in/magazine/the-hub/story/house-of-trouble-210417-2019-07-08"
+    },
+    {
+      "title": "Business Today: Over 1 lakh fixed deposit holders' savings at risk due to DHFL crisis",
+      "url": "https://businesstoday.in/latest/corporate/story/dhfl-crisis-one-lakh-fixed-deposit-holders-at-risk-amid-alleged-fraud-and-fund-diversion-at-the-mortage-lender-234860-2019-10-31"
+    },
+    {
+      "title": "ThePrint: Sham loans, fabrication of books, the Rs 35,000 cr DHFL case",
+      "url": "https://theprint.in/india/sham-loans-fabrication-of-books-the-rs-35000-cr-dhfl-case-indias-biggest-bank-fraud/1007861"
+    },
+    {
+      "title": "Free Press Journal: NCLT gives approval to Piramal's resolution plan for DHFL",
+      "url": "https://www.freepressjournal.in/business/nclt-gives-approval-to-piramals-resolution-plan-for-dhfl"
+    },
+    {
+      "title": "LiveLaw: Supreme Court upholds Piramal's resolution plan for DHFL",
+      "url": "https://www.livelaw.in/amp/top-stories/supreme-court-upholds-piramals-resolution-plan-for-dhfl-sets-aside-nclat-order-288143"
+    },
+    {
+      "title": "Wikipedia: Piramal Finance",
+      "url": "https://en.wikipedia.org/wiki/Piramal_Finance"
+    }
+  ]
+}

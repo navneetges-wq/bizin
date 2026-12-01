@@ -1,0 +1,192 @@
+{
+  "id": "housingcom",
+  "kind": "failure",
+  "status": "Nearly died",
+  "title": "Housing.com 2015: ₹279 crore lost on ₹5 crore of sales",
+  "industry": "Online property",
+  "topics": [
+    "Growth",
+    "Leadership",
+    "Marketing",
+    "Funding"
+  ],
+  "summary": "Housing.com raised $90 million in December 2014 and expanded fast, yet its founder was removed seven months later after public fights with investors. The company shrank, merged with PropTiger in 2017, and still exists as a property portal.",
+  "keyNumbers": [
+    {
+      "label": "Round led by SoftBank, December 2014",
+      "value": "$90 million"
+    },
+    {
+      "label": "Loss in year to March 2015",
+      "value": "₹279 crore"
+    },
+    {
+      "label": "Operating revenue in the same year (The Ken)",
+      "value": "about ₹5.4 crore"
+    },
+    {
+      "label": "Reported spend on the Look Up campaign (OfficeChai)",
+      "value": "₹120 crore"
+    },
+    {
+      "label": "Jobs cut in August 2015",
+      "value": "about 600 of 2,600"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A house hunt that became a company",
+      "paragraphs": [
+        "Housing.com began as a personal problem. Rahul Yadav and his co-founder Advitiya Sharma, both from IIT Bombay, found it hard to find a flat to rent. They decided that finding a home should be easier. Business Today says twelve IIT Bombay graduates started the company in June 2012, and that Yadav left his final year of college to run it. Other accounts give a slightly different start date, so treat \"mid-2012\" as safe.",
+        "The product was a property search site built around maps. Instead of a long list of ads, a buyer or renter could look at a map and see homes, prices and nearby facilities. Over time the team added a price heat map, which shows where rates are high or low. In November 2014 it added \"Slice View\", a way to look at under-construction buildings from above. Business Today reported that a 40-engineer data science lab, about 500 people collecting property data across 55 cities, and a 100-point property rating system sat behind the site.",
+        "Yadav was 26 in 2015. He held about 4.5 per cent of the company, the largest stake among the founders. That is worth keeping in mind later. He was a founder with a very public voice, but not a majority owner."
+      ]
+    },
+    {
+      "heading": "Fast money, fast growth",
+      "paragraphs": [
+        "Investors liked the speed. The company raised about $2.5 million in June 2013 from Nexus Venture Partners. In April 2014 it raised about $19 million, led by Helion Venture Partners. Then, in December 2014, SoftBank led a $90 million round. TechCrunch said at the time that Housing had raised $121 million in total. For comparison, $90 million was roughly ₹550 crore in 2014 money, which is my own rough conversion.",
+        "How much was the company worth? Sources do not agree. Business Today said the SoftBank round valued Housing at $250 million. TechCrunch's report at the time said the valuation was not disclosed, though it did say SoftBank became the largest shareholder.",
+        "The plan for the money was huge. TechCrunch reported that Housing wanted to grow from 45 cities and more than 350,000 properties to 40 million listings in over 300 cities. It also said headcount, then about 1,500, would grow, mainly by hiring more people to collect and check listings by hand. The company even said it was unlikely to need fresh funding for a few years.",
+        "Business Today's figures show how quickly things moved. Sharma said daily new listings grew from 400 to 500 up to 4,000 to 5,000 in six months. By 13 May 2015, the company had 2,251 employees. Yadav also told staff in an April email that Housing had overtaken the older sites MagicBricks and 99acres. That was his claim, and the article did not test it.",
+        "There were early signs of real demand for one product. TechCrunch reported that Housing had signed four exclusive deals to sell new apartments in three cities. More than half the units sold within five days, for about $10 million of goods sold. Business Today said the site had sold around 700 homes online for builders such as Tata Value Homes. The company also planned to earn from online rental agreements and home-loan applications. These were real steps toward revenue, but they were small beside the cost of the organisation being built around them."
+      ]
+    },
+    {
+      "heading": "Three big bets",
+      "paragraphs": [
+        "First bet: grow people and cities before revenue. The company grew from about 1,500 staff in December 2014 to about 2,600 by August 2015, and set its sights on hundreds of cities. Yadav later told an interviewer, as reported by Analytics India Magazine, that the company scaled too fast and should have entered one market at a time. He also said that SoftBank had first backed a focus on supply, meaning more listings, and then shifted to demanding revenue and profit. That is his account. SoftBank's side is not in the sources I read.",
+        "Second bet: loud advertising. The \"Look Up\" billboard campaign was the biggest marketing push. OfficeChai, reporting from the company's filed accounts, said ₹120 crore went on marketing for that campaign in the year to March 2015. Business Today's unnamed source put the figure at about ₹100 crore and said it produced limited measurable return. Two outlets, two numbers. Both are huge next to what the company earned. Put another way, whichever figure is right, the company spent several times more on one ad campaign than it earned in total over the whole year.",
+        "Third bet: spend on dealmaking and many product lines. Business Today reported that Housing was close to buying a smaller rival for more than the deal seemed to justify, according to an unnamed source. Entering new lines also meant the company ran commercial property, land and short-stay businesses, which were later shut.",
+        "Fourth, and less talked about: Yadav's own choice to dilute. He said in a later interview that the company gave up about 80 per cent of its ownership over two and a half years in the name of growth, and he called that a stupid move. Raising money fast gave Housing cash, but each round also gave away more of the company."
+      ]
+    },
+    {
+      "heading": "What went wrong, step by step",
+      "paragraphs": [
+        "March 2015. Yadav emailed Shailendra Singh of Sequoia, one of India's biggest venture capital firms, accusing it of poaching Housing staff for an incubation centre. Business Today says Sequoia had interviewed about 100 people, including two from Housing. Singh answered publicly on Quora on 11 March. The fight was now out in the open.",
+        "30 April 2015. Yadav resigned as CEO with an email that questioned the intelligence of his investors. Within a week he withdrew the resignation and apologised. On 5 May the company said the board had been reconstituted and had reaffirmed its faith in his vision. Business Today added that SoftBank formed a five-member executive committee, led by Jonathan Bullock, to watch finances and operations. Yadav now needed its approval for key decisions.",
+        "May 2015. Yadav announced he would give his own shares to employees. Analytics India Magazine put their worth at ₹150 to ₹200 crore, while Business Today said estimates ranged from ₹70 crore to ₹200 crore. About 95 per cent of employees held no shares, so the gesture was striking. He also dared other famous founders to do the same. Their replies were jokes.",
+        "July 2015. The board removed him. Analytics India Magazine reports that it said his behaviour was not befitting of a CEO and was harming the company's future. Jason Kothari became head of Housing later in 2015, per TechCrunch, and the company turned inward to repair itself.",
+        "August 2015. The new team shut three lines of business, commercial properties, land and short stays, and said it would lay off 600 of about 2,600 staff over three months, according to domain-b. SoftBank owned roughly 32 per cent, and reports said it had agreed to put in $30 million more if operating targets were met. In November, OfficeChai reports another 200 people left.",
+        "January 2017. PropTiger, a rival, took over Housing in an all-stock deal. REA Group was to invest $50 million and SoftBank $5 million, TechCrunch reported."
+      ]
+    },
+    {
+      "heading": "The numbers behind the burn",
+      "paragraphs": [
+        "The most useful numbers come from Housing's accounts for the year to March 2015, as reported by The Ken and OfficeChai. Revenue from operations was about ₹5.4 crore, according to The Ken. Add other income and the total was about ₹12.6 crore. OfficeChai rounded this to ₹12 crore. Total expenses were about ₹291 crore, and the loss was ₹279 crore.",
+        "Put simply, the company lost about ₹52 for every ₹1 it earned from actual operations. That is my own arithmetic from The Ken's figures.",
+        "Where did the money go? OfficeChai said the biggest item was marketing at ₹120 crore, followed by employee costs at ₹85 crore. OfficeChai set this against a smaller rival, CommonFloor, which it said reported revenue of ₹45 crore.",
+        "The Ken said the figures for the year to March 2016 were not yet available when it wrote, so the full picture of the next year is missing from what I could verify.",
+        "Funding totals also differ. TechCrunch said $121 million had been raised by December 2014. In 2017, the same outlet cited Crunchbase figures of $160 million for Housing over its life. Do not treat either as final.",
+        "After the founder left, the company changed course. The Ken reports that marketing spending was frozen in 2016. In May 2016 Housing sought about $25 million, of which $17 million was for operating costs such as staff and marketing, according to its information memorandum."
+      ]
+    },
+    {
+      "heading": "Warning signs people could see at the time",
+      "paragraphs": [
+        "The clearest sign was the gap between spending and sales. A company that books ₹5 crore of revenue and spends ₹120 crore on one ad campaign is buying attention, not building a business. The Ken's numbers were not public until later, but the billboards were visible to everyone.",
+        "Second, the cash cushion looked thin. An unnamed source told Business Today in May 2015 that the company had only three to six months of cash left, and that raising more would be hard given the founder's reputation. Remember that this is one anonymous voice, but it was published before the firing.",
+        "Third, staff were leaving, and the company was running on promises of big future growth. Yadav told a town hall that Housing would become a $10 billion company, per Business Today.",
+        "Fourth, the board had already lost trust. After May, a committee had to approve key decisions, which tells you where control really sat.",
+        "Fifth, public fights. A founder emailing his own investors about intelligence, and then posting about it, tells every future funder how that founder handles disagreement. Investors do read these things."
+      ]
+    },
+    {
+      "heading": "What investors and critics said",
+      "paragraphs": [
+        "Tarun Davda of Matrix Partners India praised Yadav's technology and product vision in Business Today. He also criticised what he saw as Yadav's disregard for rules. Davda argued that Housing needed a strong business-builder alongside Yadav, and compared this to the pairs that ran Facebook and Google.",
+        "Shailendra Singh of Sequoia said in his public reply, per Business Today, that he was deeply hurt by the allegations. The board, in turn, framed its decision around conduct, not around the company's accounts.",
+        "Yadav himself later spoke more openly. Analytics India Magazine reports that a year after being fired he admitted a lack of emotional intelligence, and that in 2019 he said being the single point of authority made him act as if no rules applied. He also said it was a mistake to push buying and selling instead of renting, although TechCrunch later reported that the company dropped rentals under new management to chase home sales.",
+        "When PropTiger bought Housing in 2017, TechCrunch reported that Yadav predicted the brand would be shut down, and said talent had left and traffic had eroded. That was his prediction and his claim, not a verified fact."
+      ]
+    },
+    {
+      "heading": "What happened next, and what is still disputed",
+      "paragraphs": [
+        "Housing.com did not die. After the 2017 merger it became part of a group that REA Group later controlled, and it survived as a property portal. Business Today reported in July 2026 that Aurum PropTech's board had approved buying Locon Solutions, the company that owns Housing.com, from REA India. The all-stock deal is valued at ₹458.06 crore and was expected to close before 30 September 2026. I did not find a report confirming that it closed. For perspective, the $250 million valuation reported in 2014 was roughly ₹1,500 crore at the exchange rates of the time, my own conversion.",
+        "Locon's audited turnover was about ₹687 crore for the year to March 2025, Business Today said. That figure covers the whole company, not only Housing.com's website, and the article does not report profit. So Housing.com is a real business now, though a far smaller prize than the $250 million valuation of 2014.",
+        "Yadav built another company. Analytics India Magazine reports that Info Edge invested in his broker-network startup, putting in ₹9 crore in February 2021, ₹18 crore in December 2021 and ₹137.12 crore in March 2022.",
+        "Several things remain disputed. First, the exact marketing bill: ₹100 crore or ₹120 crore. Second, what the 2017 deal was worth. TechCrunch's source said about $75 million, while The Ken reported about $20 to $25 million in stock. Third, who is to blame. Yadav says the focus shifted from listings to revenue after the SoftBank round. The board says his conduct was the problem. Both can be partly right, and the sources I read do not settle it."
+      ]
+    },
+    {
+      "heading": "Practical lessons for a small Indian business",
+      "paragraphs": [
+        "You do not need a $90 million round to repeat these mistakes. A shop, a clinic or a small manufacturer can fall into the same patterns at a smaller scale.",
+        "Match spending to proof. Housing spent heavily on awareness before it knew what a customer was worth. Before any big campaign, run a small one and count what it brings in. If a ₹10,000 ad brings no buyers, a ₹10 lakh ad will not either.",
+        "Hire for the work you have. A team that triples every few months must be managed and paid. Housing cut about 600 people within months of its peak. Layoffs hurt the people, the culture and your reputation as an employer.",
+        "Keep disagreements private and use proper channels. Your bank manager, key supplier, landlord and partners are your \"investors\". Insulting them in public makes them less willing to help when you need flexibility.",
+        "Agree early who can decide what. If one person owns a minority share but acts as the final authority, write down limits, approvals and who can overrule whom. Surprises about control hurt most when cash is tight."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Your biggest cost line is advertising, while sales from real customers are tiny in comparison.",
+    "You have enough cash for only a few months, and you are hiring faster than you can manage people.",
+    "The owner argues with partners, lenders or key suppliers in public.",
+    "One person takes major decisions, and the others only find out afterwards.",
+    "Good staff are leaving while you keep promising bigger plans."
+  ],
+  "lessons": [
+    "Spend on growth only after you know what one customer is worth and what it costs to win them.",
+    "Cash runs out before ambition does, so know your months of cash every week.",
+    "Fast hiring creates fast firing. Add staff only when work already exists for them.",
+    "How you treat partners in public decides how they treat you in a crisis.",
+    "Write down who can decide what, especially when one person cannot be overruled.",
+    "A company can survive its mistakes yet be worth far less than at its peak."
+  ],
+  "tryThis": [
+    "Divide your last three months of advertising spend by the number of new paying customers it brought. Write down the result and set a limit you will not cross.",
+    "Calculate your months of cash: money in the bank divided by monthly costs. If it is under six, pause new hiring.",
+    "Make a one-page decision list: what you can approve alone, and what needs a partner or adviser.",
+    "Before your next argument with a supplier or partner, write the email, wait a day, and then decide whether to send it."
+  ],
+  "decision": {
+    "year": "2015",
+    "situation": "You sit on the board of a fast-growing startup. Its young CEO has just resigned with an email insulting investors, and then taken the resignation back within a week. Cash is being spent quickly.",
+    "choices": [
+      "Accept the resignation and promote someone else immediately.",
+      "Take him back, but form an investor committee that must approve key decisions and watches finances.",
+      "Take him back with no changes, because growth is strong."
+    ],
+    "actual": 1,
+    "what": "In May 2015 the board was reconstituted and SoftBank set up a five-member executive committee. Two months later, in July, the board removed him anyway.",
+    "lesson": "Oversight can add control but cannot repair broken trust, so decide early whether you still back the leader."
+  },
+  "sources": [
+    {
+      "title": "Business Today: Behind the cult, crazy ways of Housing.com CEO Rahul Yadav",
+      "url": "https://www.businesstoday.in/magazine/corporate/story/rahul-yadav-housingcom-ceo-behind-strategy-cult-following-49393-2015-05-20"
+    },
+    {
+      "title": "TechCrunch: SoftBank leads $90M round for India's Housing.com",
+      "url": "https://techcrunch.com/2014/12/15/softbank-housing-dot-com-india/"
+    },
+    {
+      "title": "Analytics India Magazine: The return of the prodigal son",
+      "url": "https://analyticsindiamag.com/the-return-of-the-prodigal-son/"
+    },
+    {
+      "title": "OfficeChai: Housing records a loss of Rs 279 crore in FY 2015",
+      "url": "https://officechai.com/news/housing-com-loss-2015/"
+    },
+    {
+      "title": "The Ken: Pop goes the Housing.com bubble",
+      "url": "https://the-ken.com/pop-goes-housing-com-bubble/"
+    },
+    {
+      "title": "domain-b: Housing.com to cut 600 jobs, restructure business",
+      "url": "https://www.domain-b.com/infotech/ebusiness/20150810_restructure.html"
+    },
+    {
+      "title": "TechCrunch: PropTiger buys up troubled rival Housing.com",
+      "url": "https://techcrunch.com/2017/01/10/proptiger-buys-up-troubled-rival-housing-com-in-consolidation-of-indias-top-real-estate-startups/"
+    },
+    {
+      "title": "Business Today: Aurum PropTech to acquire Housing.com for Rs 458 crore",
+      "url": "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16"
+    }
+  ]
+}

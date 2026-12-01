@@ -1,0 +1,176 @@
+{
+ "id": "echoupal",
+ "kind": "case",
+ "title": "ITC e-Choupal: A Cigarette Maker's Internet Network for Farmers",
+ "industry": "Agri-business and FMCG",
+ "topics": [
+  "Strategy",
+  "Operations",
+  "Customers",
+  "Growth"
+ ],
+ "summary": "In June 2000, ITC put an internet kiosk in a Madhya Pradesh village so that farmers could see prices and sell soybeans to the company directly, while keeping the old middlemen as paid helpers. The network grew to thousands of kiosks and about four million farmers, but much of the evidence on who gained comes from ITC itself, and the model has had clear limits.",
+ "keyNumbers": [
+  {
+   "label": "First e-Choupal launched (Misrod, Madhya Pradesh)",
+   "value": "June 2000"
+  },
+  {
+   "label": "Farmers reached (ITC 20-year figure)",
+   "value": "Over 4 million"
+  },
+  {
+   "label": "Kiosks and villages around 2020",
+   "value": "About 6,100 kiosks, 31,000+ villages"
+  },
+  {
+   "label": "Procurement transaction cost, old vs new (one study)",
+   "value": "8% down to 2%"
+  },
+  {
+   "label": "Saving on soybean per tonne (ITC, 2004)",
+   "value": "About ₹250"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "A cigarette company with a farm problem",
+   "paragraphs": [
+    "ITC was founded in 1910 and is one of India's oldest professionally run companies. Cigarettes made its name, but it also had a farm-trading business. ITC started its agri business in 1988, when India's economy was still protected. It bought farm goods from the local wholesale markets, called mandis, and exported them. When the economy opened up in the 1990s, new chances and new threats arrived. S Sivakumar, who later led ITC's agri and IT businesses, described the challenge as innovate or perish.",
+    "In spring 1999, ITC's chairman Yogi Deveshwar pushed the International Business Division, then headed by Sivakumar, to find a new way to source farm produce. He suggested an internet-based approach. Business Today framed the project as a hedge against falling cigarette demand, citing the risk of bans on cigarette advertising and sponsorship. Sivakumar said the model drew on 15 to 20 management ideas and on five businesses: Cargill, ITC's own tobacco division, Walmart, Capital One and eBay.",
+    "The division was already a large business. Business Today reported that in 2002-03 it contributed ₹1,040 crore of ITC's ₹11,024 crore revenue, which made ITC the second-largest agricultural exporter in India by the magazine's count. So e-Choupal was not a side experiment by a small team. It was an attempt to rebuild a core business.",
+    "The name joined two ideas. The 'e' came from e-business. Choupal is a Hindi word for the place in a village where people gather to talk. ITC was building a digital version of the village meeting spot."
+   ]
+  },
+  {
+   "heading": "How the old mandi chain worked",
+   "paragraphs": [
+    "To see why ITC wanted something new, look at how produce normally moved. In most states, farm trading is regulated by state laws, and farmers sell in government-regulated mandis. At an auction mandi, a commission agent or an official auctioneer runs the sale, weighs the produce and arranges payment. Traders bid in an open auction. Farmers bring their crop in small batches several times a year.",
+    "A 2012 research paper by Akshay Tewari and colleagues describes the problem as a long chain of middlemen. Each one adds a margin, so the farmer, at the bottom of the chain, gets the smallest slice. The authors write that middlemen are commonly perceived as using unfair and unscientific ways to judge quality. That is a perception reported in the paper, not something proven, but it points to a real issue: farmers had little information and little say.",
+    "India's wider farming picture added to the problem. WBCSD, a business group that wrote up the case in 2012, notes that over half of India's people work in agriculture, which produces about 14 per cent of the country's output. Farms are small and scattered, practices are often inefficient and infrastructure is poor, which raises costs and cuts quality.",
+    "ITC, as a buyer, had its own pain. Business Today's 2010 article says ITC counted the true cost of buying a crop as more than the price. It included quality variation, delays, warehousing, packing and shipping. The mandi system gave ITC little control over any of these."
+   ]
+  },
+  {
+   "heading": "Misrod, June 2000",
+   "paragraphs": [
+    "The first e-Choupal opened in June 2000 in Misrod, a village of about 3,000 people in Madhya Pradesh. A kiosk gave villagers access to the internet. Behind it ran a portal called soyachoupal.com, in Hindi and Marathi, which offered farm inputs, soybean farming advice, market prices, weather and a trading platform. ITC also ran portals for coffee in Karnataka, wheat in Uttar Pradesh and shrimp in Andhra Pradesh.",
+    "Putting computers in villages was hard. Outlook Business lists the early problems as unreliable electricity, weak phone connections and the need to teach first-time internet users. ITC's own page lists the fixes: battery backup charged by solar panels, satellite links, and local storage of static web pages so they load faster. It also lists a round-the-clock helpdesk.",
+    "Tewari and colleagues add that the screens were designed in the local language to suit first-time computer users, and that smart cards were used to identify each user and tailor the information to their preferences.",
+    "WBCSD gives the costs. Setting up one e-Choupal cost between 3,000 and 6,000 US dollars, with about 100 dollars a year to maintain. Farmers use it free. Each connection serves about ten villages within five kilometres, reaching about 600 farmers. The computer sits with a respected local farmer, who takes on the running costs in return for prestige and a commission."
+   ]
+  },
+  {
+   "heading": "How a sale actually worked",
+   "paragraphs": [
+    "A key design choice was to split information from goods. Business Today's 2004 article explains that middlemen had controlled both. In e-Choupal, the internet carried information, while the crop moved through a separate chain.",
+    "Two roles held the system together. The sanchalak is the local farmer who runs the kiosk and links the computer to neighbours. The role earned a 0.5 per cent commission on produce sold. The Tewari paper adds that some sanchalaks earned close to ₹1 lakh a year from kiosk work. The second role is the samyojak, a coordinator who gathers, stores and transports the crop. These were the old commission agents, now given a new name and a 1 per cent commission. In other words, ITC chose not to throw out the middlemen. It kept them for the one job they did well, moving goods.",
+    "Tewari and colleagues say the samyojak carries the transport risk from both the direct e-Choupal route and the mandi route. They argue ITC kept intermediaries so that they would not lose their jobs. The authors also point out that physical delivery, storage and the risk of non-payment are difficult tasks that middlemen handle at low cost in rural areas.",
+    "The kiosk also became a shop window. About 60 companies, including Monsanto, Eicher, BPCL, TVS Motor, Hero Cycles, LIC and ICICI Prudential, sold through the network in 2004. ITC earned commissions of 3 to 40 per cent, depending on the product. By 2010 Business Today counted 160 outside partners, with third-party access having begun between 2005 and 2007."
+   ]
+  },
+  {
+   "heading": "The numbers, and who reported them",
+   "paragraphs": [
+    "By 2004, ITC said it had about 3,000 e-Choupals connecting 18,000 villages in five states, and aimed for one lakh villages by 2010. Business Today reported that ITC had spent about ₹60 crore. It also reported that Sivakumar claimed farmers' incomes in Misrod were up 25 per cent, and that soybean buying costs were about ₹250 per tonne lower. The article relies heavily on management statements, so treat these as ITC's claims.",
+    "By 2010, Business Today counted about 6,500 centres, 4 million farmers and about 40,000 villages across 10 states. ITC reported a 40 per cent fall in procurement transaction costs, and buyers reportedly saw a 4 to 7 per cent fall in their true cost of a contract. The channel handled over ₹2,000 crore of sales for ITC and its partners. The 20-year figures from ITC are different again. Outlook Business reported about 6,100 kiosks, more than 31,000 villages and over 4 million farmers. ITC's own website says about 35,000 villages. These counts depend on the date and on what is counted.",
+    "The Tewari paper adds an earlier snapshot. It says transaction costs for buying farm produce fell from an industry norm of 8 per cent to 2 per cent. The farmer incurred 3 of the original 8 per cent, and saved all of it. ITC saved 3 per cent. The paper traces this to a lecture by the management scholar C K Prahalad. It also puts the cost of the initiative at about ₹5 crore, made up of ₹3.5 crore for hardware and servers and ₹1.5 crore for other costs. That is far below the ₹60 crore reported by Business Today, and the sources do not explain the gap. The paper says ITC bought 60,000 tonnes of soybean, and that its share of soybean processing rose from 8 to 12 per cent in a year, against 20 per cent for the market leader.",
+    "Compare these figures with the early ambition. In 2003, the World Resources Institute noted that ITC planned to reach more than 1,00,000 villages, about one-sixth of rural India, and over 10 million 'e-farmers' by 2010. It described ITC's stated aim as empowering, not eliminating, the independent small farmer. Twenty years after launch, ITC's own count was about 31,000 villages and 4 million farmers. That is a large network, but it is well short of that early target, and the sources do not explain why growth slowed.",
+    "There is one outside check. A World Bank working paper by economist Aparajita Goyal studied a private buyer's internet kiosks and warehouses for soy farmers in Madhya Pradesh, starting October 2000. The description matches e-Choupal, though the abstract does not name it. She found soy prices rose significantly after the kiosks arrived and that the area under soy rose. The summary I could read does not give the size of the price effect."
+   ]
+  },
+  {
+   "heading": "From buying to selling, and beyond",
+   "paragraphs": [
+    "Business Today's 2010 article lays out three versions. Version 1.0 was a channel for buying produce while bypassing the mandis. Version 2.0 turned the network into a way to distribute products for partners. Version 3.0 was a services platform, with crop advice tailored to each farmer. ITC claims this could double yields, which is a company projection.",
+    "The money logic matters here. Business Today's 2010 article says ITC charges partners for access to the platform, which helps it recover the cost of building and running the network. Villages were reached by satellite links even where there were no proper roads. So the kiosk was both a buying point and a paid marketplace, and the second role helped to pay for the first.",
+    "New formats grew around the kiosks. Choupal Saagars are larger centres that combine buying and retail. WBCSD says each serves about 40 e-Choupals, and farmers sell produce there and buy seeds, fertiliser and household goods. Choupal Haats are village fairs. Swasthya Choupal focuses on mother and child health. Choupal Pradarshan Khet are demonstration farms.",
+    "WBCSD also notes that banks were brought in to offer credit and insurance, and that farmers began asking for new products such as onions and potatoes, which made them partners in product ideas. Business Today's 2010 article even cites a consulting framework, Monitor's list of ten types of innovation, and says e-Choupal covers eight of them, against the three or four typical of breakthrough innovators. That is praise from a case write-up, not a measure of results. The plan for e-Choupal 4.0, according to Outlook Business, is to use data analytics and phones rather than physical kiosks, and to support farm start-ups."
+   ]
+  },
+  {
+   "heading": "Limits and criticisms",
+   "paragraphs": [
+    "The Tewari paper is both a source of facts and a source of caution. Its survey covered only 30 farmers and district managers chosen for convenience, and most of its data was secondary. The authors say the model has profited several farmers but that its success has not been fully realised. They claim popularity and membership were declining, but the paper gives no membership figures to show this.",
+    "They give concrete reasons. Under the system, farmers had to sell on a given day at the previous day's closing rate. Wheat prices can swing by nearly ₹500 per quintal in a day, so that rule could be a poor deal. Meanwhile, mobile text-message price services let farmers check prices elsewhere. According to the paper, some farmers went back to traders who offered slightly more than ITC's evening quote. That is a sign that information, once shared, helps everyone, not only ITC.",
+    "The paper also warns that middlemen were not removed. Samyojaks still control the logistics. It adds that sanchalaks might form a union and bargain for a larger share, because their role becomes more powerful as volumes grow.",
+    "Business Today's 2010 article lists the challenges ITC itself faced. These were building a channel distinct from those of unorganised traders and multinationals, competing with global buyers that source from many countries, and coping with high food prices and the government action that followed, which hit the core buying business."
+   ]
+  },
+  {
+   "heading": "What is still uncertain",
+   "paragraphs": [
+    "Most of the numbers on farmer gains come from ITC, its executives or case studies built from secondary sources. The one independent paper found in this research, by Goyal, supports higher soy prices, but its summary does not say how large the gain was or who gained most. No study following ordinary farmers over many years turned up.",
+    "Counts of kiosks and villages differ by source and date, from 6,100 to 6,500 kiosks and 31,000 to 40,000 villages. Which figure is right depends on what is counted as a village reached.",
+    "Business Today's 2004 article reported ITC chairman Deveshwar's expectation that e-Choupal revenues would exceed cigarette revenues by the end of the decade. None of the sources reviewed here show that this happened. Outlook Business reports that ITC asked an advertising agency to feature wheat farmers in its 20th-anniversary film, as wheat farmers have benefited most. That is ITC's view of its own results. And the plan to move to a mobile-first version, with outside start-ups, is only a plan in the sources reviewed here."
+   ]
+  },
+  {
+   "heading": "What a small business can borrow",
+   "paragraphs": [
+    "You do not need satellites to use the ideas here. ITC started with one village and learned from it. It also gave the people who might have blocked it, the commission agents, a paid role. Information was given free, and money was made on buying, selling and partner commissions.",
+    "The warning is just as clear. Once farmers had price information, some used it against the system that gave it. Any business that shares information with customers should expect them to use it, and should make sure the deal still beats the alternative."
+   ]
+  }
+ ],
+ "lessons": [
+  "Start with a pilot. ITC tested the idea in one village, Misrod, in June 2000 and learned about power, connectivity and training before it scaled.",
+  "Turn possible blockers into partners. The old commission agents became paid samyojaks, with a 1 per cent commission, so the network could use their transport skills.",
+  "Separate information from goods. The internet carried prices and advice, while the crop travelled through its own chain.",
+  "Pay local helpers through results. The sanchalak earned a commission on produce sold, which aligned his interest with the farmers and ITC.",
+  "Free information can be used against you. Tewari and colleagues report that some farmers took ITC's evening price to traders and sold where the offer beat it.",
+  "Check who is telling you the numbers. Many of e-Choupal's headline results come from ITC and its executives, so look for independent evidence."
+ ],
+ "tryThis": [
+  "Pick one village, market lane or customer group and run a one-month pilot of a new way of buying or selling before you invest in scaling it.",
+  "Name the middlemen or agents in your supply chain. For each one, write down what job they do well, and offer one a fixed commission for doing only that job.",
+  "Give customers a price sheet or message that you update daily. Then check weekly if buyers are using it to push your price down, and adjust your terms.",
+  "Choose a trusted person in each area you serve to act as a local agent, and pay them a small share of sales rather than a flat fee."
+ ],
+ "decision": {
+  "year": "2000",
+  "situation": "You lead ITC's international business division, and your chairman wants an internet-based way to buy farm produce directly. Commission agents now run most of the buying in the mandis and know every farmer in their area.",
+  "choices": [
+   "Cut out the commission agents completely and buy only through ITC's own staff.",
+   "Keep the commission agents but give them a new paid role handling collection, storage and transport.",
+   "Leave the mandi system alone and use the internet only for sharing price information."
+  ],
+  "actual": 1,
+  "what": "ITC renamed the agents samyojaks and paid them a 1 per cent commission to gather, store and transport the crop, while a local farmer ran the kiosk as a sanchalak for 0.5 per cent.",
+  "lesson": "When you cannot do a job better yourself, giving the old intermediary a smaller, clearer role can be cheaper than replacing them."
+ },
+ "sources": [
+  {
+   "title": "Business Today (2004): ITC's e-Choupal profile",
+   "url": "https://archives.digitaltoday.in/businesstoday/20040118/profile1.html"
+  },
+  {
+   "title": "Business Today: From mandi to market",
+   "url": "https://businesstoday.in/story/from-mandi-to-market/1/5599.html"
+  },
+  {
+   "title": "Tewari, Ghosh and Sangwan: Creating procurement efficiencies in agribusiness in India (Management and Production Engineering Review, 2012)",
+   "url": "https://journals.pan.pl//Content/89263/PDF/8-Tewari.pdf"
+  },
+  {
+   "title": "WBCSD: ITC's farmer empowerment program in India",
+   "url": "https://www.wbcsd.org/resources/itcs-farmer-empowerment-program-india/"
+  },
+  {
+   "title": "ITC: e-Choupal (company page)",
+   "url": "https://www.itcportal.com/businesses/agri-business/e-choupal.aspx"
+  },
+  {
+   "title": "Outlook Business: Virtual door to good fortune",
+   "url": "https://www.outlookbusiness.com/magazine/business/story/virtual-door-to-good-fortune-5923"
+  },
+  {
+   "title": "World Resources Institute: What Works, ITC's e-Choupal and profitable rural transformation",
+   "url": "https://www.wri.org/research/what-works-itcs-e-choupal-and-profitable-rural-transformation"
+  },
+  {
+   "title": "World Bank / Goyal: Information, direct access to farmers and rural market performance in central India (working paper)",
+   "url": "https://econpapers.repec.org/RePEc:wbk:wbrwps:5315"
+  }
+ ]
+}

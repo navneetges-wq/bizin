@@ -1,0 +1,160 @@
+1|Negotiation|Communication aimed at agreement when parties have both shared and conflicting interests.
+2|Bargaining|The offer-and-counteroffer part of negotiation, usually focused on terms or price.
+3|Distributive negotiation|Dividing a fixed resource; one side's gain generally reduces the other's.
+4|Integrative negotiation|Finding trades that satisfy differing priorities and create additional joint value.
+7|Interest-based negotiation|Solving for the needs, fears, and motives beneath stated positions.
+10|Hard bargaining|Competitive value claiming through firm demands, pressure, and guarded disclosure.
+11|Soft bargaining|Relationship-first bargaining characterized by accommodation and generous concessions.
+12|Adversarial negotiation|Treating the other party chiefly as an opponent to defeat.
+13|Collaborative negotiation|Treating the negotiation as a joint problem-solving exercise.
+14|Win-win outcome|A deal every party prefers to its best available alternative.
+15|Win-lose outcome|A framing in which one side's improvement is viewed as the other's loss.
+16|Zero-sum game|A setting where the total payoff is fixed and gains exactly offset losses.
+17|Positive-sum negotiation|A setting where cooperation can increase the total value available.
+19|Position|What a party publicly says it wants.
+20|Interest|The reason, concern, or objective underlying a position.
+21|Need|A fundamental requirement that a satisfactory agreement must address.
+22|Issue|A distinct subject or term that the parties must resolve.
+27|Target point|The concrete outcome you realistically plan to achieve.
+29|Reservation value|The quantified worth of your reservation point after comparing unlike outcomes.
+30|Walk-away point|The boundary beyond which no deal is better than the proposed deal.
+35|Bargaining range|The interval between the parties' reservation points.
+36|Positive bargaining zone|A range in which at least one mutually acceptable deal exists.
+37|Negative bargaining zone|A gap between reservation points, meaning no immediate deal is feasible.
+40|Priority|The relative importance assigned to an issue or outcome.
+42|Non-negotiable|A term constrained by law, policy, principle, or a genuine hard limit.
+46|Decision-maker|The person or body with actual power to authorize the agreement.
+47|Constituency|The group whose support or approval a negotiator must retain.
+49|Due diligence|Systematic verification of facts, risks, authority, alternatives, and counterpart claims.
+51|Value creation|Increasing total available value by adding issues, options, or complementary trades.
+52|Value claiming|Securing a favorable share of the value created.
+53|Joint gains|Improvements in the parties' combined outcomes relative to their alternatives.
+56|Expanding the pie|Adding resources or terms so more interests can be satisfied.
+59|Package deal|Offering several interdependent terms as a single proposal.
+61|Single-issue negotiation|Bargaining dominated by one dimension, commonly price.
+62|Multi-issue negotiation|Bargaining over several dimensions, enabling value-creating trades.
+63|Sequencing|Choosing the order in which issues, offers, or parties are addressed.
+66|Opening offer|The first concrete proposal placed on the table.
+70|Counteroffer|A new proposal that rejects and replaces part or all of an earlier offer.
+71|Concession|A movement from one's prior position toward the counterpart's interests.
+73|Reciprocal concession|Movement made in response to meaningful movement by the counterpart.
+76|Trading concessions|Exchanging movement instead of conceding unconditionally: “If I do X, can you do Y?”
+77|Splitting the difference|Settling at the midpoint; simple, but not necessarily fair or value-maximizing.
+81|If-then proposal|A conditional offer linking your action to a reciprocal action.
+85|Lowball|An intentionally very low opening offer designed to reset expectations downward.
+86|Highball|An intentionally very high opening demand designed to reset expectations upward.
+95|Red herring|Introducing a distracting issue that diverts attention from the real objective.
+96|Decoy issue|A deliberately emphasized issue intended to manipulate the eventual trade.
+98|Take-it-or-leave-it offer|A proposal presented as final, with no invited modification.
+99|Deadline pressure|Using a time limit to accelerate decisions or reduce scrutiny.
+105|Ultimatum|A demand paired with a stated consequence and little or no room to negotiate.
+106|Bluff|A strategic claim about intentions, limits, or alternatives that may not be true.
+108|Calculated delay|Slowing talks intentionally to gain information, leverage, or deadline advantage.
+109|False deadline|Inventing time pressure that does not actually constrain the deal.
+115|Foot-in-the-door technique|Securing a small commitment before asking for a larger related one.
+118|Personal attack|Targeting identity, competence, or status rather than addressing the proposal.
+119|Intimidation|Using fear, dominance, or hostile behavior to weaken independent judgment.
+120|Threat|Communicating an intended harmful consequence if a demand is rejected.
+123|Change the negotiator|Replacing a representative to reset tone, authority, or prior commitments.
+127|Paraphrasing|Restating the counterpart's meaning in your own words and checking accuracy.
+128|Summarizing|Integrating facts, interests, and emotions into a concise shared account.
+134|Open-ended question|A question that invites explanation rather than a one-word answer.
+135|Closed-ended question|A question designed to confirm a specific fact or choice.
+136|Diagnostic question|A question that uncovers interests, constraints, priorities, or decision processes.
+143|Gain framing|Presenting a proposal in terms of benefits the recipient can obtain.
+144|Loss framing|Presenting a proposal in terms of costs the recipient can avoid.
+146|Hypothetical question|Testing an option through an imagined scenario without committing to it.
+147|Clarifying question|Checking the precise meaning, scope, or assumption behind a statement.
+149|Rapport|A sense of connection and safety that supports candid, cooperative communication.
+152|Framing effect|Equivalent choices produce different decisions depending on how they are presented.
+153|Anchoring-and-adjustment bias|Overweighting an initial value and adjusting away from it too little.
+154|Loss aversion|Losses generally feel more consequential than equivalent gains.
+156|Status quo bias|Preferring the current arrangement even when a change may be better.
+157|Sunk-cost fallacy|Letting irrecoverable past investment distort the best current choice.
+159|Overconfidence bias|Being too certain about forecasts, facts, skill, or the likelihood of success.
+160|Optimism bias|Underestimating negative outcomes and overestimating favorable ones.
+161|Self-serving bias|Interpreting evidence and fairness in ways that favor one's own interests.
+163|Confirmation bias|Seeking or interpreting evidence that supports an existing belief.
+164|Availability heuristic|Judging likelihood by how easily examples come to mind.
+165|Vividness bias|Giving striking stories more influence than less memorable but stronger evidence.
+169|Fundamental attribution error|Overexplaining others' behavior by character and underweighting circumstances.
+176|Leverage|The ability to make agreement, refusal, or delay consequential to the other side.
+178|Negative leverage|An adverse consequence you can credibly cause or allow.
+180|Bargaining power|Relative capacity to influence choices, terms, and outcomes.
+181|Role power|Influence arising from title, office, formal position, or institutional status.
+182|Expert power|Influence arising from specialized knowledge or demonstrated competence.
+185|Legitimate power|Influence accepted because the holder is seen as properly authorized.
+186|Reward power|Influence based on the ability to confer benefits.
+187|Coercive power|Influence based on the ability to impose costs or sanctions.
+188|Psychological power|Confidence and perceived agency independent of formal resources.
+191|Credible promise|A promised benefit backed by incentives, capacity, and evidence of reliability.
+193|Trust|Willingness to accept vulnerability based on positive expectations of another's conduct.
+195|Relational trust|Trust grounded in repeated interaction, care, identity, and shared history.
+196|Reputation|Accumulated beliefs about a negotiator's competence, fairness, and reliability.
+201|Cross-cultural negotiation|Negotiation where differing cultural norms affect communication, trust, time, and authority.
+203|Low-context communication|Meaning is stated more directly, explicitly, and in the words themselves.
+204|Individualism|A cultural tendency to emphasize personal autonomy, rights, and individual achievement.
+205|Collectivism|A cultural tendency to emphasize group harmony, duty, and shared identity.
+207|Uncertainty avoidance|The degree to which ambiguity prompts rules, structure, and risk reduction.
+210|Dignity culture|A cultural pattern where worth is viewed as inherent and direct assertion is common.
+212|Honor culture|A cultural pattern emphasizing reputation, strength, and defense against disrespect.
+216|Multiparty negotiation|Negotiation involving more than two parties, with complex alignment and process needs.
+217|Multilateral negotiation|Formal negotiation among several states, institutions, or organized parties.
+220|Winning coalition|A grouping sufficient to approve or implement an outcome.
+222|Team negotiation|Bargaining conducted by coordinated representatives with complementary roles.
+223|Role assignment|Deliberately allocating lead, observer, technical, relational, and note-taking functions.
+226|Conflict|Perceived incompatibility of goals, interests, values, identities, or actions.
+227|Dispute|A conflict crystallized into specific opposing claims or demands.
+228|Escalation|Increasing intensity, hostility, commitment, scope, or cost of a conflict.
+229|De-escalation|Reducing threat and intensity so communication and problem solving can resume.
+231|Deadlock|A severe impasse in which current positions and procedures offer no path forward.
+235|Alternative dispute resolution (ADR)|Processes for resolving disputes outside a full court trial.
+236|Mediation|A neutral facilitates negotiation while the parties retain control over settlement.
+240|Arbitration|A neutral hears presentations and renders a decision, binding or nonbinding.
+241|Binding arbitration|Arbitration whose award the parties agree will be final and enforceable.
+242|Nonbinding arbitration|Arbitration producing an advisory result that may be rejected under applicable rules.
+246|Neutral fact-finding|An impartial expert investigates disputed facts and reports findings.
+247|Settlement conference|A structured meeting, often court-connected, focused on negotiated resolution.
+251|Game theory|Formal study of decisions whose payoffs depend on other decision-makers' choices.
+252|Strategic interaction|A situation where each actor must anticipate how others will respond.
+256|Cooperative game|A model allowing enforceable agreements, coalitions, or coordinated strategies.
+257|Noncooperative game|A model where each player chooses independently under specified rules.
+258|Dominant strategy|A strategy that yields the best payoff regardless of others' choices.
+259|Best response|The most rewarding strategy given the strategies selected by others.
+262|Dictator game|One player unilaterally allocates a resource, revealing preferences about fairness.
+265|Repeated game|A strategic interaction played multiple times, allowing reputation and retaliation.
+269|Alternating-offers bargaining|Parties take turns proposing until acceptance or breakdown.
+270|Discount factor|A measure of how much a player values delayed future payoffs.
+276|Bluffing|Strategically misrepresenting resolve, limits, or intentions; ethical and legal limits vary.
+278|Deception|Intentionally causing another to hold a false belief.
+279|Misrepresentation|A false assertion that induces another party's decision; legal consequences vary.
+280|Material fact|Information important enough to affect a reasonable party's decision.
+281|Nondisclosure|Failing to reveal information, which can become wrongful when a disclosure duty exists.
+282|Fraud|Actionable deception involving elements such as falsity, reliance, intent, and harm.
+283|Good faith|Honesty and fair dealing consistent with the purpose of an agreement.
+284|Bad faith|Dishonest, obstructive, or evasive conduct that defeats legitimate expectations.
+285|Coercion|Pressure that overcomes voluntary choice through threatened harm or compulsion.
+286|Duress|Improper pressure that may make an agreement voidable under applicable law.
+290|Confidentiality|An obligation or expectation that specified information will not be disclosed.
+293|Informed consent|Voluntary agreement based on adequate information and understanding.
+294|Neutrality|A third party's lack of stake in a particular substantive outcome.
+295|Impartiality|Fair, even-handed treatment free from bias toward any participant.
+296|Conflict checking|Screening relationships and interests for actual or potential conflicts.
+297|Transparency|Making relevant process, authority, incentives, and decision rules understandable.
+298|Duty to disclose|A legal or ethical obligation to reveal specified information.
+301|Memorandum of understanding (MOU)|A document recording shared intentions, which may or may not be binding.
+302|Letter of intent (LOI)|A preliminary document outlining contemplated deal terms and negotiation intentions.
+303|Term sheet|A concise summary of principal commercial and structural deal terms.
+305|Tentative agreement|A provisional deal subject to drafting, approval, ratification, or other conditions.
+308|Representation|A statement of fact made to induce or support an agreement.
+309|Warranty|A contractual assurance whose breach triggers specified remedies.
+310|Covenant|A contractual promise to take or refrain from a future action.
+312|Limitation of liability|A clause restricting the type or amount of recoverable liability.
+318|Noncompete|A restriction on competing activity; enforceability varies sharply by law and context.
+319|Nondisclosure agreement (NDA)|A contract governing use and disclosure of confidential information.
+320|Severability|A clause allowing the remainder of an agreement to survive an invalid provision.
+321|Governing law|The jurisdiction's law selected to interpret and regulate the agreement.
+322|Dispute-resolution clause|Agreed procedures and forum for handling later disagreements.
+323|Implementation plan|Assigned actions, milestones, resources, dependencies, and deadlines for performance.
+324|Enforcement and verification|Mechanisms for monitoring compliance and responding to breaches.
+126|Active listening|Listening to understand the complete message, then demonstrating that understanding.

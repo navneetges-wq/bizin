@@ -2,147 +2,89 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="BizIn">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
-  /* Reader (long article) */
+  /* Reader */
   .reader { line-height: 1.75; }
-  .reader h2 { font-size: 30px; line-height: 1.2; letter-spacing: -0.02em; margin: 14px 0 12px; }
-  .reader .lede { font-size: 19px; color: var(--muted); margin: 0 0 22px; line-height: 1.6; }
-  .reader h3.sec { font-size: 21px; margin: 38px 0 8px; line-height: 1.35; letter-spacing: -0.01em; }
-  .reader p { font-size: 17.5px; margin: 0 0 16px; color: #2a2a2a; }
-  .reader h4 { margin: 0 0 8px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-  .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .reader h2 { font-size: 28px; line-height: 1.2; letter-spacing: -0.025em; margin: 12px 0 10px; font-weight: 700; }
+  .reader .lede { font-size: 18px; color: var(--muted); margin: 0 0 20px; line-height: 1.55; }
+  .reader h3.sec { font-size: 20px; margin: 34px 0 8px; line-height: 1.35; letter-spacing: -0.015em; }
+  .reader p { font-size: 17px; margin: 0 0 15px; color: #e4e4ea; }
+  .reader h4 { margin: 0 0 8px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
   .topbtns .btn { font-size: 14px; }
-  .progressbar { position: sticky; top: 0; height: 2px; background: var(--line); margin: -40px -40px 28px; z-index: 2; }
-  .progressbar span { display: block; height: 100%; width: 0; background: var(--text); }
-  .numbers { display: flex; flex-wrap: wrap; gap: 20px 36px; margin: 8px 0 12px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .progressbar { position: sticky; top: 0; height: 3px; background: rgba(255,255,255,.1); margin: -34px -34px 24px; z-index: 2; }
+  .progressbar span { display: block; height: 100%; width: 0; background: #fff; }
+  .numbers { display: flex; flex-wrap: wrap; gap: 18px 34px; margin: 8px 0 12px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .numbers div { flex: 1 1 140px; }
-  .numbers b { display: block; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em; }
-  .numbers span { display: block; font-size: 13.5px; color: var(--muted); line-height: 1.4; margin-top: 3px; }
-  .box { margin: 40px 0 0; padding-left: 20px; border-left: 2px solid var(--line); }
+  .numbers b { display: block; font-size: 19px; line-height: 1.3; letter-spacing: -0.01em; }
+  .numbers span { display: block; font-size: 13px; color: var(--muted); line-height: 1.4; margin-top: 3px; }
+  .box { margin: 36px 0 0; padding-left: 18px; border-left: 2px solid var(--line); }
   .box ul { margin: 0; padding-left: 18px; }
-  .box li { margin-bottom: 8px; font-size: 17px; }
+  .box li { margin-bottom: 8px; font-size: 16.5px; color: #e4e4ea; }
   .box.warn { border-left-color: var(--warn); } .box.lesson { border-left-color: var(--accent); } .box.try { border-left-color: var(--good); }
-  .reader .sources, .reader .hint { font-size: 14px; color: var(--muted); line-height: 1.6; }
+  .reader .sources, .reader .hint { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
   .reader .sources li { margin-bottom: 4px; }
-
-  /* premortem block */
-  .pm { margin: 48px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
-  .pm .eyebrow { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-  .pm h4 { margin: 6px 0 4px !important; font-size: 21px !important; text-transform: none !important; letter-spacing: -0.01em !important; color: var(--text) !important; font-weight: 650; }
-  .pm > p { margin: 0 0 8px; font-size: 16px; color: var(--muted); }
-  .pm .co { padding: 16px 0; border-bottom: 1px solid var(--line); }
-  .pm .co b { font-size: 17px; }
-  .pm .co .when { font-size: 13.5px; color: var(--muted); margin-left: 8px; }
-  .pm .co p { margin: 4px 0 4px; font-size: 16px; line-height: 1.55; color: #3a3a3a; }
-  .pm .co .cause { font-size: 13.5px; color: var(--bad); margin-right: 12px; }
-  .pm .co a.src { font-size: 13.5px; color: var(--muted); }
-  .pm .go { display: block; margin-top: 18px; font-weight: 600; color: var(--accent); text-decoration: none; font-size: 16px; }
-  .pm .go:hover { text-decoration: underline; }
-  .pm .fine { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
-
-  /* Decisions game */
-  .game { max-width: 640px; }
-  .game .progress { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
-  .game .situation { font-size: 20px; line-height: 1.55; margin: 12px 0 22px; letter-spacing: -0.005em; }
-  .reveal { border-left: 2px solid var(--text); padding: 2px 0 2px 20px; margin: 22px 0 24px; }
-  .reveal h4 { margin: 0 0 4px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
-  .reveal h4:not(:first-child) { margin-top: 16px; }
+  .pm { margin: 44px 0 0; padding-top: 26px; border-top: 1px solid var(--line); }
+  .pm .eyebrow { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .pm h4 { margin: 6px 0 4px !important; font-size: 20px !important; text-transform: none !important; letter-spacing: -0.01em !important; color: var(--text) !important; font-weight: 650; }
+  .pm > p { margin: 0 0 8px; font-size: 15px; color: var(--muted); }
+  .pm .co { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .pm .co b { font-size: 16.5px; } .pm .co .when { font-size: 13px; color: var(--muted); margin-left: 8px; }
+  .pm .co p { margin: 4px 0; font-size: 15px; color: #cfcfd8; }
+  .pm .co .cause { font-size: 13px; color: var(--bad); margin-right: 12px; } .pm .co a.src { font-size: 13px; color: var(--muted); }
+  .pm .go { display: block; margin-top: 16px; font-weight: 600; text-decoration: none; }
+  .pm .fine { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+  /* Decisions */
+  .game { max-width: 680px; margin: 0 auto; }
+  .game .progress { display: flex; gap: 5px; margin: 4px 0 18px; }
+  .game .progress i { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.12); }
+  .game .progress i.on { background: #fff; }
+  .game .situation { font-size: 20px; line-height: 1.5; margin: 10px 0 22px; letter-spacing: -0.01em; }
+  .reveal { border-left: 2px solid #fff; padding: 2px 0 2px 18px; margin: 22px 0 24px; }
+  .reveal h4 { margin: 0 0 4px; font-size: 12.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .reveal h4:not(:first-child) { margin-top: 14px; }
   .reveal p { margin: 0; }
-  .endcard h2 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 12px; }
-  .endcard .btn.ghost { margin-left: 18px; }
-
-  /* Podcast episodes, news and effects */
-  .eps { display: grid; gap: 2px; margin: 6px 0 0; }
-  .eps .epsh { font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 2px; }
-  .eps a { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; line-height: 1.45; color: var(--text); text-decoration: none; padding: 6px 0; }
-  .eps a:hover span { text-decoration: underline; }
-  .eps a i { font-style: normal; color: var(--muted); font-size: 13px; white-space: nowrap; }
-  a.card.news { text-decoration: none; color: var(--text); }
-  a.card.news:hover h3 { text-decoration: underline; }
-  a.card.news .readon { font-size: 14px; color: var(--muted); }
-  .card .use { color: var(--text); font-size: 16px; }
-  .card .use b { font-weight: 600; }
-  .card h3 a { color: inherit; text-decoration: none; cursor: pointer; }
-  .card h3 a:hover { text-decoration: underline; }
-  .card .count { font-size: 14px; color: var(--bad); }
-  @media (max-width: 560px) {
-    .progressbar { margin: -26px -20px 24px; }
-    .reader h2 { font-size: 25px; }
-    .reader p { font-size: 16.5px; }
-    .game .situation { font-size: 18px; }
-  }
+  .endcard { text-align: center; padding: 30px 0; }
+  .endcard h2 { font-size: 40px; margin: 0 0 6px; letter-spacing: -0.03em; }
+  @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
+<script src="chrome.js" defer></script>
 </head>
 <body>
-<div class="topbar"><div class="wrap">
-  <a class="brand" href="index.html">Biz<span>In</span></a>
-  <nav class="mainnav">
-    <a href="index.html">Home</a>
-    <a href="learn.html" aria-current="page">Learn</a>
-    <a href="jargon.html">Jargon</a>
-    <a href="notes.html">Notes</a>
-  </nav>
-</div></div>
+<div id="chrome"></div>
 
 <div class="pagehead"><div class="wrap">
   <h1>Learn</h1>
-  <p class="sub">Real Indian business stories, decisions, news and podcasts. Every fact has a source.</p>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="reading" aria-selected="true">Stories</button>
     <button role="tab" data-tab="failures" aria-selected="false">Failures</button>
     <button role="tab" data-tab="game" aria-selected="false">Decisions</button>
     <button role="tab" data-tab="latest" aria-selected="false">News</button>
-    <button role="tab" data-tab="psychology" aria-selected="false">Psychology</button>
+    <button role="tab" data-tab="psychology" aria-selected="false">Mind</button>
     <button role="tab" data-tab="podcasts" aria-selected="false">Podcasts</button>
     <button role="tab" data-tab="saved" aria-selected="false">Saved</button>
   </nav>
 </div></div>
 
 <main class="wrap">
-  <section id="reading">
-    <div class="filters" id="readingFilters"></div>
-    <div class="grid" id="readingGrid"></div>
-  </section>
-
-  <section id="failures" hidden>
-    <p class="intro">Companies that fell, or nearly did, and the warning signs to spot in your own business.</p>
-    <div class="filters" id="failFilters"></div>
-    <div class="grid" id="failGrid"></div>
-  </section>
-
+  <section id="reading"><div class="filters" id="readingFilters"></div><div class="grid" id="readingGrid"></div></section>
+  <section id="failures" hidden><div class="filters" id="failFilters"></div><div class="grid" id="failGrid"></div></section>
   <section id="game" hidden><div class="game" id="gameBody"></div></section>
-
-  <section id="latest" hidden>
-    <p class="intro">Fresh Indian business headlines, updated every day.</p>
-    <div class="filters" id="newsFilters"></div>
-    <div id="newsList"></div>
-    <p class="note" id="newsNote"></p>
-  </section>
-
-  <section id="psychology" hidden>
-    <div class="filters" id="psychFilters"></div>
-    <div class="grid" id="psychGrid"></div>
-    <p class="note">These are general patterns from psychology and behavioural research. How strongly each works depends on your customers and team, so test small before changing everything.</p>
-  </section>
-
-  <section id="podcasts" hidden>
-    <div class="filters" id="podFilters"></div>
-    <div id="podList"></div>
-    <p class="note">Latest episodes update daily from each show's public YouTube feed. Shows without a list open a YouTube search instead.</p>
-  </section>
-
-  <section id="saved" hidden><div class="grid" id="savedGrid"></div></section>
+  <section id="latest" hidden><div class="filters" id="newsFilters"></div><div class="grid" id="newsList"></div></section>
+  <section id="psychology" hidden><div class="filters" id="psychFilters"></div><div class="grid" id="psychGrid"></div></section>
+  <section id="podcasts" hidden><div class="filters" id="podFilters"></div><div class="vgrid" id="podGrid"></div><div id="podMore" style="text-align:center;margin-top:18px"></div></section>
+  <section id="saved" hidden><div id="savedBody"></div></section>
 </main>
 
 <dialog id="reader" class="article"><div class="reader" id="readerBody"></div></dialog>
@@ -150,317 +92,183 @@
 <script src="articles.js"></script>
 <script src="shutdowns.js"></script>
 <script src="news.js"></script>
+<script src="shows.js"></script>
 <script src="podcasts.js"></script>
+<script src="effects.js"></script>
+<script src="effects_more.js"></script>
 <script>
-/* Articles come from articles.js (window.ARTICLES): long-form, researched, with sources. */
-const ARTICLES = window.ARTICLES || [];
-const PM = window.PREMORTEM || { app: "https://navneetges-wq.github.io/premortem/", byArticle: {} };
-const CASES = ARTICLES.filter(a => a.kind === "case");
-const FAILURES = ARTICLES.filter(a => a.kind === "failure");
-const SCENARIOS = ARTICLES.filter(a => a.decision).map(a => ({ ...a.decision, company: a.company || a.title.split(/[:—–-]/)[0].trim(), ref: a.id }));
-
-const words = a => [a.summary, ...a.sections.flatMap(s => [s.heading, ...s.paragraphs]), ...(a.lessons || []), ...(a.tryThis || []), ...(a.warningSigns || [])].join(" ").split(/\s+/).length;
-const mins = a => Math.max(1, Math.round(words(a) / 220));
-
-const EFFECTS = [
-  ["Charm pricing", "Pricing", "₹499 feels like 'four hundred something' because we read left to right.", "Use for everyday, low-cost items. Avoid it for premium services."],
-  ["Round prices signal quality", "Pricing", "₹2,000 feels confident and premium compared with ₹1,999.", "Use for bridal, spa, consulting and other emotional purchases."],
-  ["Anchoring", "Pricing", "The first price people see sets what feels normal.", "Show your most expensive package first on the menu."],
-  ["Decoy effect", "Pricing", "A slightly worse option makes the one you want look like the obvious choice.", "Price the middle combo close to the top combo."],
-  ["Centre-stage effect", "Pricing", "Given three options, most people pick the middle one.", "Put your best-margin package in the middle."],
-  ["Pain of paying", "Pricing", "Paying hurts less when it's less visible, like UPI or a single bundled bill.", "Show one package price instead of item-by-item charges."],
-  ["Loss aversion", "Pricing", "Losing ₹200 hurts more than gaining ₹200 feels good.", "Say 'Don't lose your ₹200 credit' rather than 'Get ₹200 off'."],
-  ["Small units", "Pricing", "'₹30 a day' feels smaller than '₹900 a month'.", "Use for gyms, tuition and subscriptions."],
-  ["Bundling", "Pricing", "Bundles hide individual prices and make comparing harder.", "Create festival and occasion combos."],
-  ["Price signals quality", "Pricing", "Very low prices make people suspect poor quality.", "Don't price far below your area, especially for health, beauty and education."],
-  ["Fairness", "Pricing", "Price rises are accepted when there's a visible reason.", "Explain any increase: new products, trained staff, rising costs."],
-  ["Mental accounting", "Pricing", "People spend from different 'buckets'. Festival and wedding buckets are bigger.", "Offer higher-value packages in Diwali and wedding season."],
-  ["Reference price", "Pricing", "Customers compare your price with what they paid at the last shop.", "Know the price range within 2–3 km of you."],
-  ["Discount fatigue", "Pricing", "Constant offers teach customers to wait for the next one.", "Keep offers rare and time-limited."],
-  ["Price per unit", "Pricing", "'₹1,200 for 4 sessions' gets more commitment than '₹300 a session'.", "Sell packs of sessions."],
-  ["Odd vs even endings", "Pricing", "Odd endings (₹349) suggest a deal; even ones (₹400) suggest quality.", "Match the ending to your positioning."],
-  ["Fewer digits feel cheaper", "Pricing", "'₹1200' reads as smaller than '₹1,200.00'.", "Drop paise and extra symbols on menus."],
-  ["Small font, lower price", "Pricing", "Prices printed smaller are judged as cheaper.", "Don't print prices bigger than the service name."],
-  ["Hiding the ₹ symbol", "Pricing", "Showing '450' instead of '₹450' can reduce the feeling of spending.", "Common on café menus. Test it on yours."],
-  ["Contrast effect", "Pricing", "After seeing something expensive, the next item feels cheap.", "Show premium options before mid-range ones."],
-  ["Too many options", "Selling", "With too many choices, people freeze and leave.", "Keep 3–5 packages."],
-  ["Default effect", "Selling", "Whatever is pre-selected usually wins.", "Pre-tick a popular add-on (and let people untick it)."],
-  ["The pull of 'free'", "Selling", "'Free hair wash' pulls more than '₹100 off' of the same value.", "Offer a free add-on instead of a discount."],
-  ["Scarcity", "Selling", "Limited availability creates urgency.", "'Only 3 bridal slots left in December' — only when true."],
-  ["Deadlines", "Selling", "Offers with an end date get acted on.", "'Offer ends Sunday' beats an open-ended offer."],
-  ["Social proof", "Selling", "'Most popular' makes an option feel safe.", "Label your best package 'Most chosen'."],
-  ["Endowment effect", "Customers", "People value things more once they 'own' them.", "Give loyalty cards with 2 stamps already filled."],
-  ["Sunk cost", "Customers", "Prepaid customers come back so they don't 'waste' money.", "Sell prepaid packs of 5 or 10 sessions."],
-  ["Peak-end rule", "Customers", "People remember the best moment and the last moment.", "Add a small free extra at billing time."],
-  ["Reciprocity", "Customers", "A small free gift makes people want to give back.", "Offer a free skin check or consultation first."],
-  ["Foot-in-the-door", "Selling", "People who say yes to a small request are more likely to say yes to a bigger one later.", "Offer a ₹99 trial or a free sample before the full package."],
-  ["Commitment and consistency", "Selling", "Once people commit to something, even in writing, they try to stay consistent with it.", "Ask customers to book their next visit before they leave."],
-  ["Authority", "Selling", "People trust advice from experts and recognised names.", "Show certificates, years of experience or a trained-by badge."],
-  ["Framing", "Selling", "The same fact feels different depending on how it's put.", "Say '9 out of 10 customers return' rather than '10% don't'."],
-  ["Liking", "Selling", "People buy more from people they like and feel similar to.", "Train staff to remember names and small details about regulars."],
-  ["Mere exposure", "Selling", "The more often people see something, the more they tend to like it.", "Post regularly in the same local WhatsApp and Instagram spaces."],
-  ["Anchoring in negotiation", "Selling", "The first number said in a negotiation pulls the final deal towards it.", "In B2B deals, open with your full-value price, then discuss."],
-  ["IKEA effect", "Customers", "People value things more when they helped make or customise them.", "Let customers choose toppings, colours or a custom combo."],
-  ["Zeigarnik effect", "Customers", "Unfinished tasks stick in the mind more than finished ones.", "Show '2 of 5 sessions done' so customers want to complete the pack."],
-  ["Goal-gradient effect", "Customers", "People try harder as they get closer to a reward.", "Loyalty cards that start with 2 stamps filled get completed faster."],
-  ["Status quo bias", "Customers", "People prefer to keep things as they are, even when a switch would help them.", "To win switchers, make moving to you effortless: free setup, data transfer."],
-  ["Halo effect", "Customers", "One good impression spreads to how people judge everything else.", "A clean entrance and a friendly greeting lift how the whole service is rated."],
-  ["Negativity bias", "Customers", "Bad experiences weigh more than good ones of the same size.", "Reply quickly and kindly to every bad review; it matters more than a good one."],
-  ["Habit", "Customers", "Repeated actions in the same situation become automatic.", "Tie your product to a routine: morning chai, Sunday haircut, month-end order."],
-  ["Confirmation bias", "Decisions", "We notice evidence that supports what we already believe and ignore the rest.", "Before a big decision, ask someone to argue the opposite."],
-  ["Survivorship bias", "Decisions", "We study the winners and forget the many who tried the same thing and failed.", "Read failure stories too — the Failure Wall exists for this."],
-  ["Planning fallacy", "Decisions", "Projects almost always take longer and cost more than planned.", "Add a buffer of time and money to every launch plan."],
-  ["Overconfidence", "Decisions", "People tend to rate their own knowledge and chances too highly.", "Check your sales forecast against what similar businesses actually did."],
-  ["Escalation of commitment", "Decisions", "We keep putting money into a failing plan because we've already spent so much.", "Decide in advance what result would make you stop."],
-  ["Availability heuristic", "Decisions", "Things that are easy to recall feel more common or likely than they are.", "Don't judge demand from one viral post; look at real numbers."],
-  ["Hindsight bias", "Decisions", "After something happens, it feels like we 'knew it all along'.", "Write down your reasons before a decision so you can learn honestly later."],
-  ["Optimism bias", "Decisions", "People expect good things to happen to them more than to others.", "Plan for what happens if sales are half of what you expect."],
-  ["Pygmalion effect", "Teams", "People often perform better when their leaders expect more of them.", "Tell staff what good looks like and that you believe they can do it."],
-  ["Social loafing", "Teams", "People tend to put in less effort in a group than alone.", "Give each person a clear task and owner, not just 'the team'."],
-  ["Groupthink", "Teams", "Groups that want harmony avoid disagreement and make worse decisions.", "Ask the quietest person for their view first."],
-  ["Parkinson's law", "Teams", "Work expands to fill the time available for it.", "Set short, clear deadlines for tasks."],
-  ["Curse of knowledge", "Teams", "Once you know something, it's hard to imagine not knowing it.", "Have a new staff member test your instructions and menu wording."],
-  ["Fundamental attribution error", "Teams", "We blame people's character for mistakes and overlook the situation.", "When staff slip, check the process and workload before blaming them."]
-];
-
-/* [region, show, host, language, topic, description, YouTube search] */
-const PODCASTS = [
-  ["India", "Figuring Out", "Raj Shamani", "Hindi / English", "Founders", "Long conversations with founders, investors and creators.", "Figuring Out Raj Shamani podcast"],
-  ["India", "WTF is…", "Nikhil Kamath", "English", "Industries", "Deep dives into one industry per episode, with people who run businesses in it.", "Nikhil Kamath WTF podcast"],
-  ["India", "The Barbershop", "Shantanu Deshpande", "English / Hindi", "Founders", "Honest talks on startups, money and life.", "The Barbershop with Shantanu podcast"],
-  ["India", "The Ranveer Show", "Ranveer Allahbadia", "Hindi / English", "Founders", "A general show with many business and founder episodes.", "The Ranveer Show business episode"],
-  ["India", "Think School", "Think School", "English", "Case studies", "Video case studies of Indian and global businesses. More video essay than podcast.", "Think School case study"],
-  ["India", "The Neon Show", "Siddhartha Ahluwalia", "English", "Founders", "Interviews with Indian startup founders and investors.", "The Neon Show Siddhartha Ahluwalia"],
-  ["India", "Paisa Vaisa", "Anupam Gupta", "English / Hindi", "Money", "Personal finance and markets, explained for Indians.", "Paisa Vaisa Anupam Gupta podcast"],
-  ["India", "Ankur Warikoo", "Ankur Warikoo", "Hindi / English", "Money", "Money, careers and startup lessons from a founder.", "Ankur Warikoo"],
-  ["Global", "My First Million", "Sam Parr & Shaan Puri", "English", "Ideas", "Business ideas, market gaps and how people made money.", "My First Million podcast"],
-  ["Global", "How I Built This", "Guy Raz", "English", "Founders", "Founders tell the story of building their companies.", "How I Built This Guy Raz"],
-  ["Global", "Acquired", "Ben Gilbert & David Rosenthal", "English", "Case studies", "Very long, detailed histories of famous companies.", "Acquired podcast"],
-  ["Global", "Founders", "David Senra", "English", "Case studies", "Each episode covers the biography of a great founder.", "Founders podcast David Senra"],
-  ["Global", "Business Wars", "Wondery", "English", "Case studies", "Dramatised stories of famous business rivalries.", "Business Wars podcast"],
-  ["Global", "Lenny's Podcast", "Lenny Rachitsky", "English", "Growth", "Product, growth and pricing advice from operators.", "Lenny's Podcast"],
-  ["Global", "Masters of Scale", "Reid Hoffman", "English", "Growth", "How companies grow from small to huge.", "Masters of Scale podcast"],
-  ["Global", "Invest Like the Best", "Patrick O'Shaughnessy", "English", "Money", "Investors and operators on how great businesses work.", "Invest Like the Best podcast"],
-  ["Global", "20VC", "Harry Stebbings", "English", "Startups", "Interviews with venture investors and founders.", "20VC Harry Stebbings"],
-  ["Global", "The Diary of a CEO", "Steven Bartlett", "English", "Founders", "Founders, experts and psychology.", "The Diary of a CEO"],
-  ["Global", "The Tim Ferriss Show", "Tim Ferriss", "English", "Founders", "Long interviews on habits and methods of top performers.", "The Tim Ferriss Show"],
-  ["Global", "Y Combinator", "Y Combinator", "English", "Startups", "Startup basics: ideas, customers, fundraising.", "Y Combinator startup school"]
-];
-
-/* ---------- Saved ---------- */
-const KEY = "learn.saved.v2";
-let saved = (() => { try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { return new Set(); } })();
-function persist() { try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {} }
-function toggleSave(id) { saved.has(id) ? saved.delete(id) : saved.add(id); persist(); renderAll(); }
-
-/* ---------- Helpers ---------- */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const uniq = arr => [...new Set(arr)];
-const saveBtn = id => `<button class="btn ghost" data-save="${id}" style="color:var(--muted);font-weight:500">${saved.has(id) ? "Saved ✓" : "Save"}</button>`;
-function chips(container, values, state, onChange) {
-  container.innerHTML = "";
-  ["All", ...values].forEach(v => {
-    const b = document.createElement("button");
-    b.className = "chip"; b.textContent = v; b.setAttribute("aria-pressed", v === state.value);
-    b.onclick = () => { state.value = v; container.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.textContent === v)); onChange(); };
-    container.appendChild(b);
+const uniq = a => [...new Set(a)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const MIN_CHIP = 20;   // a filter chip only appears when it has at least this many items
+
+const ARTICLES = window.ARTICLES || [];
+const PM = window.PREMORTEM || { app: "https://navneetges-wq.github.io/premortem/", byArticle: {} };
+const words = a => [a.summary, ...a.sections.flatMap(s => [s.heading, ...s.paragraphs]), ...(a.lessons || []), ...(a.tryThis || []), ...(a.warningSigns || [])].join(" ").split(/\s+/).length;
+const mins = a => Math.max(2, Math.round(words(a) / 220));
+const statusTone = s => /shut|liquid|insolv|collaps/i.test(s || "") ? "bad" : "warn";
+const CASES = shuffle(ARTICLES.filter(a => a.kind === "case"));
+const FAILS = shuffle(ARTICLES.filter(a => a.kind === "failure"));
+
+/* ---------- saved (this browser only) ---------- */
+const KEY = "learn.saved.v3";
+let saved = (() => { try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { return new Set(); } })();
+const persist = () => { try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {} };
+const BM = '<svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z"/></svg>';
+const saveBtn = id => `<button class="savebtn" data-save="${esc(id)}" aria-pressed="${saved.has(id)}" aria-label="Save">${BM}</button>`;
+
+/* ---------- filter chips (only groups with 20+ items) ---------- */
+function chips(box, items, keysOf, state, onChange) {
+  const counts = {};
+  items.forEach(it => keysOf(it).forEach(k => counts[k] = (counts[k] || 0) + 1));
+  const keys = Object.keys(counts).filter(k => counts[k] >= MIN_CHIP).sort();
+  if (!keys.length) { box.hidden = true; return; }
+  box.hidden = false; box.innerHTML = "";
+  ["All", ...keys].forEach(v => {
+    const b = document.createElement("button"); b.className = "chip"; b.setAttribute("aria-pressed", v === state.value);
+    b.innerHTML = esc(v) + (v === "All" ? "" : `<span class="n">${counts[v]}</span>`);
+    b.onclick = () => { state.value = v; box.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b)); onChange(); };
+    box.appendChild(b);
   });
 }
-const statusTone = s => /shut|liquid|insolv/i.test(s || "") ? "bad" : "warn";
 
-/* ---------- Article cards ---------- */
-const articleCard = a => `<article class="card">
-    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span>${a.auto ? `<span class="tag warn" title="Researched and written by AI from the listed sources, then checked automatically">AI-researched</span>` : ""}</div>
-    <h3><a data-read="${a.id}">${esc(a.title)}</a></h3>
-    <p>${esc(a.summary)}</p>
-    ${a.kind === "failure" && (PM.byArticle[a.id] || {}).total ? `<p class="count">+ ${PM.byArticle[a.id].total} similar shut-downs from premortem inside</p>` : ""}
-    <div class="actions"><button class="btn ghost" data-read="${a.id}">Read</button>${saveBtn("a:" + a.id)}</div>
+/* ---------- story cards ---------- */
+const articleCard = a => `<article class="card glass" data-read="${esc(a.id)}">
+    ${saveBtn("a:" + a.id)}
+    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "Failure")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span>${a.auto ? '<span class="tag warn">AI</span>' : ""}</div>
+    <h3>${esc(a.title)}</h3><p class="clamp">${esc(a.summary)}</p>
+    ${a.kind === "failure" && (PM.byArticle[a.id] || {}).total ? `<span class="count">+${PM.byArticle[a.id].total} similar shut-downs</span>` : ""}
   </article>`;
-
 const readState = { value: "All" }, failState = { value: "All" };
-function renderReading() {
-  const list = CASES.filter(a => readState.value === "All" || (a.topics || []).includes(readState.value));
-  $("#readingGrid").innerHTML = list.length ? list.map(articleCard).join("") : `<p class="empty">No stories in this topic yet.</p>`;
-}
-function renderFailures() {
-  const list = FAILURES.filter(a => failState.value === "All" || (a.topics || []).includes(failState.value));
-  $("#failGrid").innerHTML = list.length ? list.map(articleCard).join("") : `<p class="empty">No stories in this topic yet.</p>`;
-}
-chips($("#readingFilters"), uniq(CASES.flatMap(a => a.topics || [])).sort(), readState, renderReading);
-chips($("#failFilters"), uniq(FAILURES.flatMap(a => a.topics || [])).sort(), failState, renderFailures);
+const renderReading = () => { const l = CASES.filter(a => readState.value === "All" || (a.topics || []).includes(readState.value)); $("#readingGrid").innerHTML = l.map(articleCard).join("") || '<p class="empty">Nothing here yet.</p>'; };
+const renderFailures = () => { const l = FAILS.filter(a => failState.value === "All" || (a.topics || []).includes(failState.value)); $("#failGrid").innerHTML = l.map(articleCard).join("") || '<p class="empty">Nothing here yet.</p>'; };
+chips($("#readingFilters"), CASES, a => a.topics || [], readState, renderReading);
+chips($("#failFilters"), FAILS, a => a.topics || [], failState, renderFailures);
 
-/* ---------- premortem collab ---------- */
+/* ---------- premortem block ---------- */
 function premortemBlock(a) {
   const d = PM.byArticle[a.id] || { companies: [], links: [], total: 0, label: "" };
-  const go = d.links.length
-    ? d.links.map(l => `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">See every ${esc(l.niche)} business on premortem →</a>`).join("")
+  if (a.kind !== "failure" && !d.companies.length) return "";
+  const go = d.links.length ? d.links.map(l => `<a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">See every ${esc(l.niche)} business on premortem →</a>`).join("")
     : `<a class="go" href="${esc(PM.app)}" target="_blank" rel="noopener">Check your own idea on premortem →</a>`;
-  if (!d.companies.length) {
-    return `<div class="pm"><div class="eyebrow">From premortem</div>
-      <h4>Starting something similar?</h4>
-      <p>premortem searches the news for every company that tried your idea, and shows how the ones that shut down failed.</p>${go}</div>`;
-  }
+  if (!d.companies.length) return `<div class="pm"><div class="eyebrow">From premortem</div><h4>Starting something similar?</h4>${go}</div>`;
   const yrs = c => c.closed ? `${c.founded ? c.founded + "–" : "closed "}${c.closed}` : "";
   return `<div class="pm"><div class="eyebrow">From premortem · ${d.total} shut-downs found</div>
-    <h4>More ${a.kind === "failure" ? "shut-downs like this" : "businesses in this space that shut down"}</h4>
-    <p>Other businesses in ${esc(d.label)} that closed, with the reason reported in the news.</p>
-    <div class="cos">${d.companies.map(c => `<div class="co">
-      <b>${esc(c.name)}</b><span class="when">${esc([/not reported/i.test(c.country) ? "" : c.country, yrs(c), c.money ? "raised " + c.money : ""].filter(Boolean).join(" · "))}</span>
-      ${c.line ? `<p>${esc(c.line)}</p>` : ""}
-      ${c.causes.filter(x => x !== "reason not reported").map(x => `<span class="cause">${esc(x)}</span>`).join("")}
-      ${c.source ? `<div><a class="src" href="${esc(c.source)}" target="_blank" rel="noopener">Source</a></div>` : ""}
-    </div>`).join("")}</div>
-    ${go}
-    <p class="fine">Data from premortem's news research (updated ${esc(PM.exported || "")}). Reasons are as reported; some closures don't give one.</p>
-  </div>`;
+    <h4>More shut-downs like this</h4>
+    ${d.companies.map(c => `<div class="co"><b>${esc(c.name)}</b><span class="when">${esc([/not reported/i.test(c.country) ? "" : c.country, yrs(c), c.money ? "raised " + c.money : ""].filter(Boolean).join(" · "))}</span>
+      ${c.line ? `<p>${esc(c.line)}</p>` : ""}${c.causes.filter(x => x !== "reason not reported").map(x => `<span class="cause">${esc(x)}</span>`).join("")}
+      ${c.source ? `<div><a class="src" href="${esc(c.source)}" target="_blank" rel="noopener">Source</a></div>` : ""}</div>`).join("")}
+    ${go}<p class="fine">Data from premortem's news research (updated ${esc(PM.exported || "")}).</p></div>`;
 }
 
-/* ---------- Reader ---------- */
+/* ---------- reader ---------- */
 function openReader(id) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;
-  const list = (title, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${title}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
-  $("#readerBody").innerHTML = `
-    <div class="progressbar"><span id="readProg"></span></div>
-    <div class="topbtns">
-      <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status)}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min read</span></div>
-      <span>${saveBtn("a:" + a.id)} <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></span>
-    </div>
-    <h2>${esc(a.title)}</h2>
-    <p class="lede">${esc(a.summary)}</p>
+  const list = (t, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${t}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
+  $("#readerBody").innerHTML = `<div class="progressbar"><span id="readProg"></span></div>
+    <div class="topbtns"><div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span></div>
+      <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></div>
+    <h2>${esc(a.title)}</h2><p class="lede">${esc(a.summary)}</p>
     ${a.keyNumbers && a.keyNumbers.length ? `<div class="numbers">${a.keyNumbers.map(n => `<div><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("")}</div>` : ""}
     ${a.sections.map(s => `<h3 class="sec">${esc(s.heading)}</h3>${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
-    ${list("Warning signs to watch in your business", a.warningSigns, "warn")}
-    ${list("Lessons", a.lessons, "lesson")}
-    ${list("Try this in your business", a.tryThis, "try")}
+    ${list("Warning signs", a.warningSigns, "warn")}${list("Lessons", a.lessons, "lesson")}${list("Try this", a.tryThis, "try")}
     ${premortemBlock(a)}
-    <h4 style="margin-top:28px">Sources</h4>
-    <ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
-    ${a.auto ? `<p class="hint"><strong>AI-researched:</strong> this story was written by AI on ${esc(a.researched || "")} using only the sources above, and passed automatic checks (every key number appears in a source). It has not been checked by a person, so verify anything important.</p>` : ""}
-    <p class="hint">Figures are as reported by these sources, which sometimes differ slightly. This article is an original summary, not a copy of any source.</p>`;
+    <h4 style="margin-top:28px">Sources</h4><ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
+    ${a.auto ? `<p class="hint"><strong>AI-researched</strong> on ${esc(a.researched || "")} from the sources above and checked automatically; not reviewed by a person.</p>` : ""}
+    <p class="hint">Original summary of the sources above; figures are as they reported them.</p>`;
   $("#readerBody").dataset.article = a.id; $("#readerBody").dataset.kind = a.kind;
-  const d = $("#reader"); d.showModal();
+  $("#reader").showModal();
   const r = $("#readerBody"); r.scrollTop = 0;
-  r.onscroll = () => { const p = r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight); $("#readProg").style.width = (100 * p) + "%"; };
+  r.onscroll = () => { $("#readProg").style.width = (100 * r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight)) + "%"; };
 }
 $("#reader").addEventListener("click", e => { if (e.target.id === "reader") e.target.close(); });
 
-/* ---------- Decision game ---------- */
-let gi = 0, picks = [];
+/* ---------- decisions: a fresh round of 10 each time ---------- */
+const POOL = ARTICLES.filter(a => a.decision).map(a => ({ ...a.decision, company: a.company || a.title.split(/[:—–-]/)[0].trim(), ref: a.id }));
+const ROUND = 10;
+let round = [], gi = 0, picks = [];
+function newRound() { round = shuffle(POOL).slice(0, ROUND); gi = 0; picks = []; }
 function renderGame() {
-  if (!SCENARIOS.length) { $("#gameBody").innerHTML = `<p class="empty">Decisions are loading.</p>`; return; }
-  if (gi >= SCENARIOS.length) {
-    const same = picks.filter((p, i) => p === SCENARIOS[i].actual).length;
-    const failed = SCENARIOS.filter(s => (ARTICLES.find(a => a.id === s.ref) || {}).kind === "failure").length;
-    $("#gameBody").innerHTML = `<div class="endcard">
-      <h2 style="margin-top:0">You've played all ${SCENARIOS.length} decisions</h2>
-      <p>You made the same call as the real company in <strong>${same} of ${SCENARIOS.length}</strong>.</p>
-      <p style="color:var(--muted)">${failed} of these companies ran into serious trouble, so matching them isn't always the goal. What matters is spotting <em>why</em> a choice works for one business and fails for another.</p>
-      <button class="btn" id="replay">Play again</button> <button class="btn ghost" data-tabgo="failures">Read the Failure Wall</button>
-    </div>`;
-    $("#replay").onclick = () => { gi = 0; picks = []; renderGame(); };
-    return;
+  if (!round.length) { $("#gameBody").innerHTML = '<p class="empty">No decisions yet.</p>'; return; }
+  if (gi >= round.length) {
+    const same = picks.filter((p, i) => p === round[i].actual).length;
+    $("#gameBody").innerHTML = `<div class="endcard"><h2>${same}/${round.length}</h2><p class="sub" style="margin:0 0 22px">same call as the real company</p>
+      <button class="btn big" id="replay">New round</button></div>`;
+    $("#replay").onclick = () => { newRound(); renderGame(); }; return;
   }
-  const s = SCENARIOS[gi], picked = picks[gi], answered = picked !== undefined;
-  $("#gameBody").innerHTML = `
-    <div class="progress">Decision ${gi + 1} of ${SCENARIOS.length}</div>
-    <div class="meta" style="margin-bottom:8px"><span class="tag">${esc(s.company)}</span><span class="tag">${esc(s.year)}</span></div>
+  const s = round[gi], picked = picks[gi], done = picked !== undefined;
+  $("#gameBody").innerHTML = `<div class="progress">${round.map((_, i) => `<i class="${i <= gi ? "on" : ""}"></i>`).join("")}</div>
+    <div class="meta"><span class="tag">${esc(s.company)}</span><span class="tag">${esc(s.year)}</span></div>
     <p class="situation">${esc(s.situation)}</p>
-    ${s.choices.map((c, i) => `<button class="choice ${answered && i === picked ? "picked" : ""} ${answered && i === s.actual ? "actual" : ""}" data-pick="${i}" ${answered ? "disabled" : ""}>
-      <span class="letter">${"ABC"[i]}</span>${esc(c)}${answered && i === s.actual ? ` <span class="tag good" style="margin-left:6px">What they did</span>` : ""}</button>`).join("")}
-    ${answered ? `<div class="reveal">
-      <h4>${picked === s.actual ? "You made the same call" : `They chose ${"ABC"[s.actual]}`}</h4><p>${esc(s.what)}</p>
-      <h4>Lesson</h4><p>${esc(s.lesson)}</p>
-      <p style="margin-top:12px"><button class="btn ghost" data-read="${s.ref}">Read the full story</button></p>
-    </div>
-    <button class="btn big" id="nextQ">${gi + 1 < SCENARIOS.length ? "Next decision" : "See your result"}</button>` : ""}`;
-  if (answered) $("#nextQ").onclick = () => { gi++; renderGame(); window.scrollTo(0, 0); };
+    ${s.choices.map((c, i) => `<button class="choice ${done && i === picked ? "picked" : ""} ${done && i === s.actual ? "actual" : ""}" data-pick="${i}" ${done ? "disabled" : ""}><span class="letter">${"ABC"[i]}</span>${esc(c)}</button>`).join("")}
+    ${done ? `<div class="reveal"><h4>${picked === s.actual ? "Same call" : "They chose " + "ABC"[s.actual]}</h4><p>${esc(s.what)}</p><h4>Lesson</h4><p>${esc(s.lesson)}</p>
+      <p style="margin-top:12px"><button class="btn ghost" data-read="${esc(s.ref)}">Read the story</button></p></div>
+      <button class="btn big" id="nextQ">${gi + 1 < round.length ? "Next" : "Result"}</button>` : ""}`;
+  if (done) $("#nextQ").onclick = () => { gi++; renderGame(); window.scrollTo(0, 0); };
 }
 document.addEventListener("click", e => { const p = e.target.closest("[data-pick]"); if (p && !p.disabled) { picks[gi] = +p.dataset.pick; renderGame(); } });
 
-/* ---------- Psychology ---------- */
-const psychState = { value: "All" };
-const effectCard = (e, i) => `<div class="card">
-    <div class="meta"><span class="tag">${esc(e[1])}</span></div>
-    <h3>${esc(e[0])}</h3><p>${esc(e[2])}</p>
-    <p class="use"><b>Use it:</b> ${esc(e[3])}</p>
-    <div class="actions">${saveBtn("effect:" + i)}</div></div>`;
-function renderPsych() {
-  const list = EFFECTS.map((e, i) => [e, i]).filter(([e]) => psychState.value === "All" || e[1] === psychState.value);
-  $("#psychGrid").innerHTML = list.map(([e, i]) => effectCard(e, i)).join("");
-}
-chips($("#psychFilters"), uniq(EFFECTS.map(e => e[1])), psychState, renderPsych);
-
-/* ---------- Podcasts ---------- */
-const podState = { value: "All" };
-const epDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-const episodesHtml = show => {
-  const eps = (window.EPISODES || {})[show];
-  return eps && eps.length ? `<div class="eps"><span class="epsh">Latest episodes</span>${eps.map(e => `<a href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><span>${esc(e.title)}</span><i>${epDate(e.date)}</i></a>`).join("")}</div>` : "";
-};
-const podCard = (p, i) => `<article class="card">
-    <div class="meta"><span class="tag">${esc(p[4])}</span><span class="tag">${esc(p[3])}</span></div>
-    <h3>${esc(p[1])}</h3>
-    <p>${esc(p[2])} · ${esc(p[5])}</p>
-    ${episodesHtml(p[1])}
-    <div class="actions"><a class="btn ghost" href="https://www.youtube.com/results?search_query=${encodeURIComponent(p[6])}" target="_blank" rel="noopener">${(window.EPISODES || {})[p[1]] ? "All episodes ↗" : "Watch on YouTube ↗"}</a>${saveBtn("pod:" + i)}</div>
-  </article>`;
-function renderPods() {
-  const list = PODCASTS.map((p, i) => [p, i]).filter(([p]) => podState.value === "All" || p[4] === podState.value || p[0] === podState.value);
-  $("#podList").innerHTML = ["India", "Global"].map(g => {
-    const l = list.filter(([p]) => p[0] === g);
-    return l.length ? `<h2 class="section-head">${g === "India" ? "From India" : "Global"}</h2><div class="grid">${l.map(([p, i]) => podCard(p, i)).join("")}</div>` : "";
-  }).join("") || `<p class="empty">No podcasts match.</p>`;
-}
-chips($("#podFilters"), ["India", "Global", ...uniq(PODCASTS.map(p => p[4])).sort()], podState, renderPods);
-
-/* ---------- Latest news ---------- */
-const NEWS = window.NEWS || [];
-const newsState = { value: "All" };
+/* ---------- news ---------- */
+const NEWS = window.NEWS || [], newsState = { value: "All" };
+const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
 function renderNews() {
-  const list = NEWS.filter(n => newsState.value === "All" || n.topics.includes(newsState.value)).slice(0, 80);
-  const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-  $("#newsList").innerHTML = list.length ? `<div class="grid">${list.map(n => `<a class="card news" href="${esc(n.url)}" target="_blank" rel="noopener">
-      <div class="meta"><span class="tag">${esc(n.source)}</span><span class="tag">${fmt(n.date)}</span></div>
-      <h3>${esc(n.title)}</h3></a>`).join("")}</div>`
-    : `<p class="empty">No headlines in this topic right now. They update daily.</p>`;
-  $("#newsNote").textContent = window.NEWS_UPDATED ? `Updated ${fmt(window.NEWS_UPDATED)}. Headlines and links belong to their publishers.` : "";
+  const l = NEWS.filter(n => newsState.value === "All" || n.topics.includes(newsState.value)).slice(0, 60);
+  $("#newsList").innerHTML = l.map(n => `<a class="card glass" href="${esc(n.url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
+      <div class="meta"><span class="tag">${esc(n.source)}</span><span class="tag">${fmt(n.date)}</span></div><h3 style="font-size:16.5px;padding:0">${esc(n.title)}</h3></a>`).join("") || '<p class="empty">No headlines yet.</p>';
 }
-chips($("#newsFilters"), ["Shut-downs", "Funding", "Growth", "Pricing", "Debt", "Competition", "Marketing", "Leadership", "Small business", "Policy"].filter(t => NEWS.some(n => n.topics.includes(t))), newsState, renderNews);
+chips($("#newsFilters"), NEWS, n => n.topics, newsState, renderNews);
 
-/* ---------- Saved ---------- */
+/* ---------- mind (psychology) ---------- */
+const FX = shuffle((window.EFFECTS_BASE || []).concat(window.MORE_EFFECTS || [])), fxState = { value: "All" };
+const fxCard = e => `<article class="card glass" style="cursor:default">${saveBtn("e:" + e[0])}<div class="meta"><span class="tag">${esc(e[1])}</span></div>
+    <h3>${esc(e[0])}</h3><p>${esc(e[2])}</p><p style="color:var(--text)">${esc(e[3])}</p></article>`;
+const renderFx = () => { $("#psychGrid").innerHTML = FX.filter(e => fxState.value === "All" || e[1] === fxState.value).map(fxCard).join(""); };
+chips($("#psychFilters"), FX, e => [e[1]], fxState, renderFx);
+
+/* ---------- podcasts with thumbnails ---------- */
+const SHOWS = window.SHOWS || [], EPI = window.EPISODES || {};
+const EPS = shuffle(SHOWS.flatMap(s => (EPI[s[1]] || []).map(e => ({ ...e, show: s[1], region: s[0], topic: s[4] }))));
+const podState = { value: "All" }; let podLimit = 24;
+const vidCard = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener">
+    <div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}</small></a>`;
+function renderPods() {
+  const l = EPS.filter(e => podState.value === "All" || e.region === podState.value || e.topic === podState.value);
+  $("#podGrid").innerHTML = l.slice(0, podLimit).map(vidCard).join("") || '<p class="empty">Episodes load daily.</p>';
+  $("#podMore").innerHTML = l.length > podLimit ? '<button class="btn big" id="moreEps">More</button>' : "";
+}
+chips($("#podFilters"), EPS, e => [e.region, e.topic], podState, () => { podLimit = 24; renderPods(); });
+document.addEventListener("click", e => { if (e.target.id === "moreEps") { podLimit += 24; renderPods(); } });
+
+/* ---------- saved ---------- */
 function renderSaved() {
-  const items = [...saved].map(id => {
-    const [type, key] = id.split(":");
-    if (type === "a") { const a = ARTICLES.find(x => x.id === key); return a && articleCard(a); }
-    if (type === "effect") { const e = EFFECTS[+key]; return e && effectCard(e, +key); }
-    if (type === "pod") { const p = PODCASTS[+key]; return p && podCard(p, +key); }
-  }).filter(Boolean);
-  $("#savedGrid").innerHTML = items.length ? items.join("") : `<p class="empty">Nothing saved yet. Tap “Save” on any story, effect or podcast.</p>`;
+  const arts = [], fx = [];
+  [...saved].forEach(id => { const [t, ...r] = id.split(":"), k = r.join(":");
+    if (t === "a") { const a = ARTICLES.find(x => x.id === k); a && arts.push(a); }
+    if (t === "e") { const e = FX.find(x => x[0] === k); e && fx.push(e); } });
+  $("#savedBody").innerHTML = arts.length || fx.length
+    ? (arts.length ? `<div class="grid">${arts.map(articleCard).join("")}</div>` : "") + (fx.length ? `<h2 class="section-head">Mind</h2><div class="grid">${fx.map(fxCard).join("")}</div>` : "")
+    : '<p class="empty">Tap the bookmark on anything to keep it here.</p>';
 }
 
-/* ---------- Wiring ---------- */
-function renderAll() { renderReading(); renderFailures(); renderPsych(); renderPods(); renderNews(); renderSaved();
-  document.querySelectorAll("#readerBody [data-save]").forEach(b => b.textContent = saved.has(b.dataset.save) ? "Saved ✓" : "Save"); }
+/* ---------- wiring ---------- */
+function renderAll() { renderReading(); renderFailures(); renderNews(); renderFx(); renderPods(); renderSaved(); }
 document.addEventListener("click", e => {
-  const r = e.target.closest("[data-read]"); if (r) return openReader(r.dataset.read);
-  const s = e.target.closest("[data-save]"); if (s) return toggleSave(s.dataset.save);
-  const t = e.target.closest("[data-tabgo]"); if (t) return showTab(t.dataset.tabgo);
+  const sv = e.target.closest("[data-save]");
+  if (sv) { e.stopPropagation(); const id = sv.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); persist(); renderAll(); return; }
+  const rd = e.target.closest("[data-read]"); if (rd && !e.target.closest("a")) { openReader(rd.dataset.read); }
 });
 function showTab(tab) {
   if (!document.getElementById(tab)) tab = "reading";
   document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === tab));
   document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== tab);
-  try { history.replaceState(null, "", "#" + tab); } catch {}
+  try { history.replaceState(null, "", location.pathname + location.search + "#" + tab); } catch {}
 }
-document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
-renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => { showTab(b.dataset.tab); window.scrollTo(0, 0); });
+newRound(); renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
 const openId = new URLSearchParams(location.search).get("read"); if (openId) openReader(openId);
-</script>
-<script>
-/* Install support: lets the site work as an app and offline. Only runs on https or localhost. */
-if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
 <script src="highlights.js" defer></script>

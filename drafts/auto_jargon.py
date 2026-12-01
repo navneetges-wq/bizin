@@ -35,8 +35,8 @@ def gemini(prompt):
 
 
 def existing_terms():
-    base = (ROOT / "jargon.html").read_text()
-    names = set(n.lower() for n in re.findall(r'^\s*\["([^"]+)"', base, re.M))
+    bt = (ROOT / "terms_base.js").read_text(); bt = bt[bt.index("window.BASE_TERMS ="):]
+    names = {t[0].lower() for t in json.loads(bt[bt.index("["):bt.rindex("]") + 1])}
     more = ROOT / "terms_more.js"
     if more.exists():                      # also skip terms already in the big dictionary
         mt = more.read_text(); mt = mt[mt.index("window.MORE_TERMS ="):]

@@ -1,0 +1,94 @@
+{
+ "id": "tinyowl",
+ "kind": "failure",
+ "status": "Shut down",
+ "brief": true,
+ "title": "TinyOwl: too many cities, too fast, then layoffs and a pullback",
+ "industry": "Food delivery",
+ "topics": [
+  "Funding",
+  "Operations",
+  "Crisis"
+ ],
+ "summary": "TinyOwl raised over $27 million and spread to eleven cities. It laid off staff twice in 2015, then withdrew service everywhere except parts of Mumbai in May 2016.",
+ "keyNumbers": [
+  {
+   "label": "Money raised (TechCrunch)",
+   "value": "More than $27 million"
+  },
+  {
+   "label": "Cities served before the pullback",
+   "value": "11"
+  },
+  {
+   "label": "Staff fired in the November 2015 cuts",
+   "value": "About 112 (an employee email said 118)"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Money in, cities added",
+   "paragraphs": [
+    "TinyOwl was started by five IIT alumni, led as CEO by Harshvardhan Mandad. It was a food-ordering and delivery app. Inc42 lists its funding as $1 million in August 2014, $3 million in December 2014 and a $16 million Series B in February 2015. A further $7.6 million (about ₹50 crore) from Sequoia Capital and Matrix Partners was announced as a 12-month runway. TechCrunch put the total at more than $27 million. Inc42 notes that a February 2015 profile reportedly had Mandad saying raising money was fairly easy.",
+    "The app reached eleven cities: Mumbai, Delhi NCR, Hyderabad, Ahmedabad, Jaipur, Nagpur, Lucknow, Chandigarh, Bangalore, Pune and Chennai. Inc42 also reports a plan to add 50 more cities by 2016. Competition was heavy. TechCrunch, citing Bloomberg, says over 400 restaurant-delivery start-ups were founded in India in three years."
+   ]
+  },
+  {
+   "heading": "The cuts of 2015",
+   "paragraphs": [
+    "In September 2015, Inc42 reports, over 160 people were fired from Pune and Bangalore. In November, operations in Chennai, Pune, Hyderabad and Delhi were shut and about 112 more people lost their jobs. Some of those cities were young. Inc42 says Hyderabad had started in May, Chennai in July, and Delhi about a month before the shutdown.",
+    "The cuts turned ugly. A town hall was postponed without reason, and Inc42 says the founders then became unreachable. Laid-off staff in Pune demanded their final pay. Co-founder Gaurav Choudhary was held in the office for almost two days, per Medianama as reported by Inc42, and TechCrunch described him as detained over post-dated cheques. He said the company's burn rate, meaning its monthly spending, was higher than its funding. Staff alleged heavy spending on winning customers and poor communication. These are employee allegations, not findings.",
+    "Pay was a flashpoint. Inc42 reports that Chennai staff were offered one month's pay by post-dated cheque and wanted two. Delhi staff refused cheques dated 30 November and asked for three months. Headcount was expected to fall to about 500 by December, with only Mumbai and Bangalore running. TinyOwl was not alone: TechCrunch notes that rivals Zomato and Foodpanda also held mass layoffs in 2015."
+   ]
+  },
+  {
+   "heading": "The pullback of 2016",
+   "paragraphs": [
+    "In May 2016, users saw an app message saying service would end after 22 May. TechCrunch reports that the shutdown covered everywhere except some areas of Mumbai, where the firm was based. Inc42 says it also moved to a smaller Mumbai office.",
+    "In early May, reports said TinyOwl would merge with delivery firm Roadrunnr in an all-stock deal to form a service called Runnr. TechCrunch noted that neither company had confirmed it. It also noted a Mint report from April 2016 that Roadrunnr might leave e-commerce delivery after failing to raise more funding. We could not verify how the deal ended or what became of the Mumbai service, so the status here reflects the withdrawal from ten cities."
+   ]
+  }
+ ],
+ "warningSigns": [
+  "New branches opened faster than the older ones could pay for themselves. Chennai and Hyderabad were shut within months of opening.",
+  "Monthly spending ran ahead of the money available, which the co-founder himself said about burn rate.",
+  "Bad news reached staff late and badly: a postponed meeting, delayed pay and unreachable bosses."
+ ],
+ "lessons": [
+  "Prove that one location makes money before you copy it to ten more.",
+  "Raising money is not the same as earning it. Track monthly spending against cash in hand.",
+  "Big hiring ahead of orders is hard to undo. Layoffs twice in one year damage trust with staff and partners.",
+  "When you must cut, tell people early and pay what you owe, in writing."
+ ],
+ "tryThis": [
+  "Before opening a second shop, branch or delivery area, check that the first one covers its own costs for three months in a row.",
+  "Each month, divide your cash in hand by your monthly spending. If you have under six months of cash, slow down hiring and expansion.",
+  "Write a plain one-page plan for what you would do if sales fell 30%, including how and when you would tell your team."
+ ],
+ "decision": {
+  "year": "2015",
+  "situation": "You are a food-delivery start-up that has just raised a $16 million Series B. Hundreds of rivals are chasing the same restaurants and diners. You must decide how to use the money.",
+  "choices": [
+   "Go deep in two or three cities until each order makes money",
+   "Open many cities quickly and hire hundreds of people",
+   "Pause growth and build your own delivery fleet first"
+  ],
+  "actual": 1,
+  "what": "TinyOwl grew wide. It served eleven cities and planned 50 more, then fired over 160 people in September 2015 and about 112 in November, and withdrew from all cities except parts of Mumbai in May 2016.",
+  "lesson": "Fresh funding is a reason to learn faster, not a reason to copy an unproven model into many places at once."
+ },
+ "sources": [
+  {
+   "title": "Inc42: The TinyOwl Saga, layoffs, hostage crisis, absconding cofounder and jaded employees",
+   "url": "https://inc42.com/?p=31519"
+  },
+  {
+   "title": "Inc42: TinyOwl temporarily shuts its services in all cities except Mumbai",
+   "url": "https://inc42.com/flash-feed/tinyowl-shuts-services-except-mumbai"
+  },
+  {
+   "title": "TechCrunch: TinyOwl shuts down service in India outside Mumbai (22 May 2016)",
+   "url": "https://techcrunch.com/?p=1326053"
+  }
+ ]
+}

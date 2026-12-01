@@ -6,17 +6,44 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Stories", "url": "learn.html#reading" },
-    { "name": "Decisions", "url": "learn.html#game" },
-    { "name": "News", "url": "learn.html#latest" },
-    { "name": "Jargon", "url": "jargon.html" }
+    {
+      "name": "Stories",
+      "url": "learn.html#reading"
+    },
+    {
+      "name": "Decisions",
+      "url": "learn.html#game"
+    },
+    {
+      "name": "News",
+      "url": "learn.html#latest"
+    },
+    {
+      "name": "Jargon",
+      "url": "jargon.html"
+    }
   ]
 }

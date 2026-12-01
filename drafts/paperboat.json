@@ -1,0 +1,106 @@
+{
+ "id": "paperboat",
+ "kind": "case",
+ "brief": true,
+ "title": "Paper Boat: old Indian drinks in a new pouch",
+ "industry": "Packaged beverages",
+ "topics": [
+  "Branding",
+  "Pricing",
+  "Growth"
+ ],
+ "summary": "After two products that did not take off, Hector Beverages launched Paper Boat in 2013 with traditional drinks in pouches, priced well above cola. FY25 operating revenue reached about ₹668 crore.",
+ "keyNumbers": [
+  {
+   "label": "Price of a 250 ml pack (2017)",
+   "value": "₹30, over double a cola"
+  },
+  {
+   "label": "Outlets selling it (early 2017)",
+   "value": "About 120,000"
+  },
+  {
+   "label": "FY25 operating revenue",
+   "value": "₹668 crore, up 16%"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Two flops before the hit",
+   "paragraphs": [
+    "Hector Beverages was set up by former Coca-Cola people, led by Neeraj Kakkar, who spent seven years at the cola giant. Knowledge at Wharton dates the company to 2010. Its first two products did not do well. Frissia, a protein drink, was pulled after about six months. Tzinga, an energy drink, was taken off shelves in 2015 after a food-safety regulator's ruling, per Open magazine.",
+    "The idea for Paper Boat came from a small hunt for a drink. The team searched for ready-to-drink aam panna and found none. Open dates this search to September 2011, while Wharton says summer 2012, so the sources differ. Getting the raw materials right took time. Open reports 18 months to source aam panna inputs."
+   ]
+  },
+  {
+   "heading": "The product, the pouch and the story",
+   "paragraphs": [
+    "Paper Boat was test-marketed in February 2013 and launched nationally in August 2013, says Scroll. Reports differ on the launch flavours. Wharton names Aamras and Jaljeera, while Open and Scroll name Jaljeera and Aam Panna. The drinks have no preservatives, added colours or carbonation. Festive editions followed, such as Thandai for Holi and Panakam for Ram Navami.",
+    "The company chose 250 ml pouches rather than bottles or cartons. Scroll reports the company's view that pouches are about 50% cheaper to make than Tetra Pak. Larger Tetra Pak packs came later. Kakkar has said nostalgia was not the core idea at the start. Inc42 quotes him saying that childhood memories came later as a way to express it."
+   ]
+  },
+  {
+   "heading": "A premium price and slow reach",
+   "paragraphs": [
+    "Open reported a price of ₹35 for 250 ml in 2015. Wharton reported ₹30 in 2017, more than double a Pepsi or Coca-Cola pack. Kakkar told Open that lower overheads and lower margins than Coca-Cola made this possible. Capacity grew from 1 million packs a month in August 2013 to 8 million by early 2017. Outlets grew from 20,000 to 120,000, still only about 2.5% of roughly 5 million drink outlets in India.",
+    "Wharton lists the limits. The high price narrows the mass market, rivals copied the idea, and one analyst asked whether a nostalgia pitch would feel old to a young country. The company had raised $42 million by then from investors including Sequoia Capital."
+   ]
+  },
+  {
+   "heading": "Where the numbers stand",
+   "paragraphs": [
+    "Entrackr reports operating revenue of ₹574 crore in FY24 and ₹668 crore in FY25, up about 16%. Entrackr and Business Retail World both report that products made by third-party plants rose 45% and made up 66% of FY25 operating income, while in-house products fell 16%. For a sense of the climb, Open estimated Hector's 2014-15 sales at about ₹24 crore, though the company did not confirm a figure.",
+    "Reports disagree on profit. Entrackr says FY25 ended with a loss of ₹48 crore, after leaving out non-cash changes in the value of preference shares. Business Retail World, using other data, reports a profit of ₹46 crore. We cannot say which is right, so treat Paper Boat's profit as unclear."
+   ]
+  }
+ ],
+ "lessons": [
+  "Learn from your flops. Paper Boat came from a real gap the founders had noticed after two products did not work.",
+  "A clearly different product can carry a premium price, but a high price also limits how many shops and buyers you reach.",
+  "Packaging is a cost and brand decision, not only a design one; pouches helped keep costs down.",
+  "A story like nostalgia needs a product and a supply chain behind it, and copycats will arrive."
+ ],
+ "tryThis": [
+  "Spend a week trying to buy the product you plan to sell, as an ordinary customer. Write down what you could not find or what was bad.",
+  "Run a limited two-week festival edition of one product before you commit to a full range.",
+  "Get quotes for your product in two or three pack types and compare the cost per unit before you print any labels."
+ ],
+ "decision": {
+  "year": "2013",
+  "situation": "You have found a gap. No one sells ready-to-drink jaljeera or aam panna without preservatives. Your last two products flopped, so money is tight. You must decide how to pack and price it.",
+  "choices": [
+   "A cheap plastic bottle at roughly cola prices to win volume",
+   "Small single-serve 250 ml pouches at a premium price",
+   "Large family-size Tetra Pak cartons"
+  ],
+  "actual": 1,
+  "what": "Paper Boat launched in 250 ml pouches. The price was ₹35 in 2015 and ₹30 in 2017, over twice a cola. Larger Tetra Pak sizes came later.",
+  "lesson": "Pick a pack and price that fit the story and your costs, even if it narrows who can buy."
+ },
+ "sources": [
+  {
+   "title": "Scroll: Paper Boat, how a beverage brand was built mixing nostalgia with innovative packaging",
+   "url": "https://scroll.in/article/1052763/paper-boat-how-a-beverage-brand-was-built-mixing-nostalgia-with-innovative-packaging"
+  },
+  {
+   "title": "Knowledge at Wharton: Can an ethnic beverage brand challenge Coca-Cola and Pepsi?",
+   "url": "https://knowledge.wharton.upenn.edu/article/can-an-ethnic-beverage-brand-challenge-coca-cola-and-pepsi/"
+  },
+  {
+   "title": "Open Magazine: Neeraj Kakkar, Revenge of the Boatman",
+   "url": "https://openthemagazine.com/features/business/neeraj-kakkar-revenge-of-the-boatman"
+  },
+  {
+   "title": "Inc42: Paper Boat's Neeraj Kakkar discloses his playbook on scaling the nostalgia-inducing F&B brand",
+   "url": "https://inc42.com/buzz/paper-boats-neeraj-kakkar-discloses-his-playbook-on-scaling-the-nostalgia-inducing-fb-brand"
+  },
+  {
+   "title": "Entrackr: Paper Boat posts Rs 668 Cr revenue in FY25, narrows losses by 24%",
+   "url": "https://entrackr.com/fintrackr/paper-boat-posts-rs-668-cr-revenue-in-fy25-narrows-losses-by-24-10519587"
+  },
+  {
+   "title": "BW Retail World: Hector Beverages posts Rs 46 Cr profit in FY25",
+   "url": "https://bwretailworld.com/fmcg/hector-beverages-posts-rs-46-cr-profit-in-fy25"
+  }
+ ]
+}

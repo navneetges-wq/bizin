@@ -1,0 +1,180 @@
+{
+ "id": "upi",
+ "kind": "case",
+ "title": "UPI: How India built an open payments rail, and who pays for it",
+ "industry": "Payments and fintech",
+ "topics": [
+  "Strategy",
+  "Growth",
+  "Competition",
+  "Pricing"
+ ],
+ "summary": "India's Unified Payments Interface went from 1.78 crore transactions in 2016-17 to 24,162 crore in 2025-26 by running as an open, zero-fee rail on which any bank or app could compete. Now, with a merchant fee planned on larger payments and two apps handling most of the traffic, the question is who pays for it.",
+ "keyNumbers": [
+  {
+   "label": "UPI payments in 2025-26",
+   "value": "24,162 crore, worth about ₹314 lakh crore"
+  },
+  {
+   "label": "UPI payments in 2016-17",
+   "value": "1.78 crore, worth about ₹7,000 crore, across 44 banks"
+  },
+  {
+   "label": "UPI vs debit-card payments, 2024-25",
+   "value": "About 115 times as many (RBI data, calculated)"
+  },
+  {
+   "label": "Share of UPI handled by Google Pay and PhonePe",
+   "value": "More than 80%"
+  },
+  {
+   "label": "Planned merchant fee on payments above ₹2,000",
+   "value": "Up to 0.4%, capped at ₹300"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The problem India set out to fix",
+   "paragraphs": [
+    "Every payment needs a pipe that carries money from one bank to another. Think of it as a road. If each bank builds its own road, you can only travel between a few towns. India's central bank, the Reserve Bank of India (RBI), wanted something different. Storyboard18 describes its vision as a payment system that is secure, interoperable, easy to reach and open at all hours. Interoperable means that systems from different providers work with each other, the way any phone can call any other phone.",
+    "To build such a road, the banks needed a shared body. That body is the National Payments Corporation of India, or NPCI. Storyboard18 says its job was to connect banks through common digital infrastructure instead of letting each bank run alone. NPCI built the Unified Payments Interface, or UPI, and the RBI oversees it.",
+    "UPI was not built from zero. It sits on top of IMPS, the Immediate Payment Service, which already moved money between banks in real time, day and night. A. P. Hota, NPCI's founding chief, says UPI began as an effort to fix IMPS. In his telling, as reported by StartupFeed, IMPS was hard to use, especially for merchants. NPCI then set three goals. Make merchant payments simple. Let companies that are not banks take part. Cut the cost of e-commerce payments.",
+    "Who designed it? Accounts give credit to more than one person. StartupFeed says Nandan Nilekani and NPCI's technology architect Pramod Verma largely shaped the interoperable framework, and that Hota credits Verma with building the API-driven architecture. The sources used here do not spell out exactly how much each person did, so treat the credit as shared.",
+    "Cards were the main alternative for shops. A merchant who takes a card pays a fee on each sale. That fee is called the merchant discount rate, or MDR. Inc42 quotes a payments executive who puts the card MDR at about 1.8 per cent. On a ₹1,000 sale, that is about ₹18."
+   ]
+  },
+  {
+   "heading": "Decision one: an open layer, not a closed app",
+   "paragraphs": [
+    "The first big choice was who would be allowed in. NPCI could have built one app and told everyone to use it. It built a shared layer instead. Hota says the team chose open-source technology and open APIs. An API is a set of rules that lets one piece of software talk to another. With open rules, any bank or app can connect. Storyboard18 names PhonePe, Google Pay, Paytm and NPCI's own BHIM among the apps that run on the same rails.",
+    "The pilot began in April 2016 with 21 banks. NPCI later released BHIM on 30 December 2016, the same year. BHIM is a reference app, which means a model that shows banks and developers how an app can work. Storyboard18 says the rollout coincided with demonetisation in November 2016, when high-value notes were withdrawn, and that this boosted adoption.",
+    "Interoperability is the defining feature, says Storyboard18. One app can pay a customer of any participating bank. A shopkeeper does not need to ask which bank a customer uses or which app they prefer. The shop shows one QR code and every customer, on every app, can pay it.",
+    "There was a trade-off. By opening the rails, NPCI gave up the customer relationship. NPCI owns the pipe. The apps own the customer. That is part of why a few apps ended up carrying most of the traffic, and why the regulator is still wrestling with it today."
+   ]
+  },
+  {
+   "heading": "Decision two: names and QR codes, not account numbers",
+   "paragraphs": [
+    "The second choice was how to make paying feel easy. Storyboard18 describes the Virtual Payment Address, or UPI ID. People can pay using that ID, a QR code or a linked mobile number. They do not need an account number or an IFSC code, which is the bank-branch code that goes with an account number.",
+    "Underneath sits a third choice. Money moves directly between bank accounts. There is no separate wallet balance to top up. For a small shop, that means each sale lands in the shop's own bank account.",
+    "UPI first handled person-to-person transfers. It then spread to merchant payments, including QR-based acceptance at small merchants. Storyboard18 lists the later upgrades. UPI 2.0, in 2018, added one-time mandates, invoice checks, signed QR codes and overdraft accounts. UPI 123PAY, in 2022, lets feature-phone users pay through voice calls, missed calls or sound-based technology. UPI Lite handles small offline payments. AutoPay handles subscriptions and recurring bills."
+   ]
+  },
+  {
+   "heading": "Decision three: no fee on payments",
+   "paragraphs": [
+    "Most consumer UPI payments are free, says Storyboard18. For merchants, Outlook Business says UPI has carried no MDR since January 2020. Free for the user does not mean free to run. Banks and payment firms still have to process each payment. Al Jazeera reports that PhonePe, Google Pay and Paytm have said they earn little direct revenue from UPI volumes. They rely instead on selling other services such as loans and insurance.",
+    "The government filled part of the gap with incentives. Inc42 reports that the payout peaked at ₹3,631 crore in 2023-24. It then fell to ₹1,441 crore in 2024-25 and ₹437 crore in 2025-26, with the last figure revised up during the year after industry pushback. Outlook Business instead gives an approved outlay of ₹1,500 crore for 2024-25, so the two outlets differ on that year. Under the restructured scheme, small merchants received 0.15 per cent on payments of up to ₹2,000.",
+    "NPCI itself now admits the gap. In its November filing to the Supreme Court, reported by Outlook Money, it said the earlier zero-MDR system left a gap between UPI's running costs and its revenue. The costs it listed were infrastructure, cybersecurity, fraud prevention and customer service.",
+    "How much does the system really cost? Inc42 reports industry estimates that the true subsidy needed is ₹4,000 to ₹5,000 crore a year to cover merchant-payment costs. So the free rail was paid for by banks, by app companies and, in part, by taxpayers. That bill is now at the centre of the argument."
+   ]
+  },
+  {
+   "heading": "How it played out",
+   "paragraphs": [
+    "Growth started slowly. StartupFeed gives the figures for 2016-17, the first full year: 1.78 crore UPI transactions worth about ₹7,000 crore, with 44 banks live. Storyboard18 notes that 21 banks took part at launch, and that 44 were live in the first year.",
+    "Ten years later the picture is very different. For 2025-26, StartupFeed reports 24,162 crore transactions worth about ₹314 lakh crore, with 703 banks on the system, and says 741 were live by July 2026. Al Jazeera gives 241.6 billion transactions for the last financial year, which matches, and also names 741 banks. So the bank count depends on the date.",
+    "Records keep falling. StartupFeed reports a record of 2,366 crore transactions in July 2026, worth ₹29.88 lakh crore. Al Jazeera says August 2026 set a new record of 24.51 billion transactions, about 791 million a day, worth over $10 billion every day. Inc42 reports that annual volume rose from 172.2 billion in 2024 to 228.3 billion in 2025.",
+    "UPI has also gone abroad. Al Jazeera says it is live for merchant payments in 10 countries, including Singapore, the UAE, France, Sri Lanka and Qatar. StartupFeed counts 11. The difference probably comes from what is counted, because some links are for merchants and some for transfers. Al Jazeera also says UPI accounts for nearly half of the world's real-time digital payment transactions. StartupFeed cites the IMF for the figure of about 49 per cent in 2025."
+   ]
+  },
+  {
+   "heading": "The numbers",
+   "paragraphs": [
+    "From 2016-17 to 2025-26, yearly UPI volume grew from 1.78 crore to 24,162 crore transactions. That is about 13,500 times more. Yearly value grew from about ₹7,000 crore to ₹314 lakh crore, roughly 4,500 times. Both are calculated for this article. StartupFeed points out that some articles say value grew almost 13,000 times, which fits volume but not value.",
+    "The average payment is small. Dividing ₹314 lakh crore by 24,162 crore transactions gives about ₹1,300, calculated for this article. StartupFeed reports that merchant payments are 63 per cent of volume and that 86 per cent of merchant payments in 2025-26 were under ₹500. Inc42 puts the typical merchant payment at about ₹600 over the past 18 months. UPI is, above all, a system for small daily payments.",
+    "The RBI's payment system indicators show how lopsided the field has become. In 2024-25, UPI handled about 18,587 crore payments. Debit-card payments came to about 161 crore, and prepaid wallets to about 529 crore. By that arithmetic, UPI was around 115 times debit cards and 35 times wallets.",
+    "A look at one month shows the trend. In November 2025, UPI handled 20.47 billion payments. Debit-card payments were about 101 million, down from about 123 million a year earlier. Prepaid wallets were about 735 million, up from about 446 million. So wallets did not vanish. They kept growing, from a far smaller base. Al Jazeera adds that, according to the RBI, debit-card transactions fell 67 per cent between 2021 and 2025."
+   ]
+  },
+  {
+   "heading": "Rivals: apps, cards and wallets",
+   "paragraphs": [
+    "UPI's open design invited competition, but a few apps won. Al Jazeera says Google Pay and PhonePe, both US-owned, together handle more than 80 per cent of UPI transactions. TechCrunch put their combined share above 85 per cent in December 2024 and said PhonePe alone controls nearly half of India's digital payments market. The two outlets use different measures, so the exact share depends on the source.",
+    "NPCI's answer was a cap. TechCrunch reports that NPCI proposed limiting any single app to 30 per cent of UPI transactions. The idea first came up in 2020. The deadline was pushed back, and in late December 2024 NPCI moved it to 31 December 2026. TechCrunch says officials found no workable way to enforce the cap without disrupting service for hundreds of millions of daily users. An app that crosses the limit would have to stop signing up new customers. At the time of writing, in early December 2026, the sources used here report no further extension.",
+    "On the same day, India lifted limits on WhatsApp's payments service so that it could reach all its 500 million-plus users in the country, TechCrunch reports. An Indian parliamentary panel has also urged support for home-grown fintech firms as alternatives to the two big apps.",
+    "Card companies feel the pressure too. Al Jazeera says RuPay is the only credit card that can be linked to UPI, and that Visa and Mastercard have complained about this to the US Trade Representative."
+   ]
+  },
+  {
+   "heading": "Criticisms and the money debate",
+   "paragraphs": [
+    "The loudest argument is about who pays. In 2026, Parliament passed the Taxation and Other Laws (Amendment) Bill. Outlook Business says it changed Section 10A of the Payment and Settlement Systems Act so that the central government can designate payment methods that must stay free of fees. That set off talk of fees coming back.",
+    "Then came the rules. Al Jazeera reports that NPCI planned to charge a 0.4 per cent merchant fee on UPI payments to businesses above ₹2,000 from 15 October 2026, capped at ₹300. Outlook Money adds that the cap applies from payments of ₹75,000, that railways, telecom, insurance, fuel and farm inputs pay a flat ₹5, and that securities trades pay 0.02 per cent. Person-to-person transfers stay free, and so do small merchants who receive up to ₹1 lakh a month. On a ₹5,000 sale, 0.4 per cent is ₹20.",
+    "How many payments does this touch? Outlook Business reports that only about 4 per cent of merchant payments in 2025-26 were above ₹2,000, but that this 4 per cent made up roughly two-thirds of merchant payment value. It adds that the ₹2,000 line came from the government's incentive scheme, not from a study of costs. Al Jazeera quotes analysts who see an annual revenue pool of about ₹17,000 crore, split roughly 60 per cent to banks, 25 per cent to app providers and 15 per cent to payment aggregators.",
+    "Critics are blunt. Al Jazeera reports that the Retailers Association of India warned small merchants may rethink accepting UPI, and said acceptance should be rewarded, not taxed. The economist Santosh Mehrotra argued that banks and apps have profited from UPI, so passing costs to merchants is unfair. Congress accused the government of yielding to US pressure. The government calls this false. Al Jazeera also reports that one grocery owner in the Delhi region had started adding a flat ₹5 charge on payments above ₹1,000. That is the very thing the rules forbid.",
+    "Earlier reports had suggested something milder. Inc42 wrote about a fee of only 0.05 to 0.07 per cent on large merchants. The final plan reported by Al Jazeera and Outlook Money was far higher, at up to 0.4 per cent. The sources used here do not explain the jump."
+   ]
+  },
+  {
+   "heading": "What is still uncertain",
+   "paragraphs": [
+    "The start date is unclear. Outlook Money reports that the 15 October rollout was deferred until immediately after Diwali, with a new date to be announced. The sources used here give no new date. The petition against the fee is still before the Supreme Court. On 28 September, the court declined to stop the rules while it examined them, and it asked the Centre, the RBI and NPCI to respond, Outlook Money reports.",
+    "The ban on passing the fee to customers may be hard to enforce. NPCI told the court in a statement filed on 3 November that merchants cannot recover the fee from customers, and that apps cannot add platform fees. Outlook Money says breaking this could lead to action against banks and apps, including loss of UPI membership. The report does not say how a small shop's till-side charge would be policed.",
+    "Checking who is a large merchant is another problem. Inc42 calls verifying turnover the biggest execution risk, because there is no standard way to confirm a merchant's annual revenue in real time, and self-declared figures can be gamed.",
+    "Will small merchants stay? NPCI also proposed a dedicated fund to help merchants with annual turnover up to ₹20 lakh adopt UPI, Outlook Money reports. Whether the fund appears, and whether it is enough, is open.",
+    "Finally, will the two big apps be brought under the 30 per cent cap, or will the date slip again? It is hard to be sure, because it has slipped before."
+   ]
+  }
+ ],
+ "lessons": [
+  "Fix what people already use before you invent something new. UPI began as a repair to IMPS and kept what already worked.",
+  "Open rules let many firms compete. Banks and app makers all plug into the same rails, so a small player can reach every customer.",
+  "A free service still has a cost. For UPI the bill has been carried by banks, apps and taxpayers, and the argument over who should carry it is now public.",
+  "Design for small payments. With 86 per cent of merchant payments under ₹500, the system works only if each payment is cheap and quick.",
+  "Open does not mean equal. Two apps handle most payments, so a small business can end up depending on a few firms it does not control.",
+  "Plan for rules to change. Fees, caps and deadlines on UPI have moved several times, and they may move again."
+ ],
+ "tryThis": [
+  "Take your last month of UPI sales and list every payment above ₹2,000. At 0.4 per cent, a ₹5,000 sale would cost ₹20 and a ₹10,000 sale ₹40, capped at ₹300 from ₹75,000. Add it up to see what the fee could cost you if it starts.",
+  "Compare payment costs. At the 1.8 per cent card rate quoted by Inc42, a ₹10,000 card sale costs about ₹180. At 0.4 per cent on UPI it would cost ₹40. Use this when you decide how hard to push customers towards each method.",
+  "Do not add a surcharge at the till. NPCI has told the Supreme Court that merchants cannot pass the fee on. If your costs rise, change your prices or your margins, and ask your bank or app what rules apply to you.",
+  "Keep a second QR code from another bank or app, and keep the monthly statements from your app. One rail can fail on any day, and the statements are a ready record of your sales."
+ ],
+ "decision": {
+  "year": "2016",
+  "situation": "You lead the team at NPCI that is designing a new payments system. IMPS already moves money between banks, but it is awkward for shops. Banks want a shared system, and app makers want a way in.",
+  "choices": [
+   "Launch one NPCI-owned wallet app and ask every bank and shop to use it",
+   "Build an open layer on top of IMPS where any bank or app can plug in and money moves straight between bank accounts",
+   "Let each bank build its own closed system and link only the biggest banks"
+  ],
+  "actual": 1,
+  "what": "NPCI built UPI as open APIs on top of IMPS. The pilot began in April 2016 with 21 banks, and 44 were live in the first year.",
+  "lesson": "A shared, open rail lets many firms compete, but whoever owns the customer relationship can end up with the power."
+ },
+ "sources": [
+  {
+   "title": "Al Jazeera: India to impose controversial fee for UPI instant payments, who benefits?",
+   "url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+  },
+  {
+   "title": "StartupFeed: UPI at 10, how AP Hota's IMPS fix became a global rail",
+   "url": "https://startupfeed.in/upi-at-10-hota-imps-design-global-payments-rail/"
+  },
+  {
+   "title": "Storyboard18: The story of UPI, how India built the world's most successful real-time payments network",
+   "url": "https://www.storyboard18.com/how-it-works/explained-the-story-of-upi-how-india-built-the-worlds-most-successful-real-time-payments-network-102756.htm"
+  },
+  {
+   "title": "Inc42: UPI's monetisation moment, why MDR is back on the table",
+   "url": "https://inc42.com/features/upis-monetisation-moment-why-mdr-is-back-on-the-table/"
+  },
+  {
+   "title": "Outlook Business: Will UPI payments above Rs 2,000 cost more? What we know so far",
+   "url": "https://www.outlookbusiness.com/news/will-upi-payments-above-2000-cost-more-what-we-know-so-far"
+  },
+  {
+   "title": "Outlook Money: Merchants cannot recover UPI MDR charges from customers, NPCI assures Supreme Court",
+   "url": "https://www.outlookmoney.com/banking/merchants-cannot-recover-upi-mdr-charges-from-customers-npci-assures-supreme-court"
+  },
+  {
+   "title": "RBI: Payment System Indicators",
+   "url": "https://rbi.org.in/scripts/PSIUserView.aspx?Id=54"
+  },
+  {
+   "title": "TechCrunch: India again delays rules to break PhonePe, Google Pay duopoly",
+   "url": "https://techcrunch.com/2024/12/31/india-again-delays-rules-to-break-phonepe-google-pay-duopoly"
+  }
+ ]
+}

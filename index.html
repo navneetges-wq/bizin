@@ -2,97 +2,112 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BizIn — Learn Business</title>
-<link rel="stylesheet" href="style.css?v=4">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BizIn</title>
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="BizIn">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
-  .hero { padding: 64px 0 32px; }
-  .hero h1 { font-size: clamp(34px, 7vw, 52px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 800; max-width: 620px; margin-bottom: 16px; }
-  .hero p { font-size: 19px; color: var(--muted); max-width: 500px; margin: 0; }
-
-  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 8px; }
-  .tile {
-    aspect-ratio: 1 / 1; display: flex; flex-direction: column; justify-content: space-between;
-    padding: 18px; border-radius: 16px; background: var(--surface); color: var(--text); text-decoration: none;
-    transition: background .18s ease, color .18s ease, transform .18s ease;
-  }
-  .tile svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-  .tile h2 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.015em; line-height: 1.2; }
-  .tile p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.4; min-height: 2.8em; color: var(--muted); transition: color .18s ease; }
-  .tile:hover, .tile:focus-visible { background: var(--text); color: #fff; transform: translateY(-3px); outline: none; }
-  .tile:hover p, .tile:focus-visible p { color: rgba(255,255,255,.7); }
-
-  @media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, 1fr); } .tile h2 { font-size: 17px; } }
-  @media (max-width: 560px) { .hero { padding: 40px 0 24px; } .hero p { font-size: 17px; } .tile { padding: 16px; border-radius: 14px; } }
+  .hello { padding: 26px 0 6px; }
+  .hello h1 { font-size: clamp(30px, 6vw, 44px); margin: 0; }
+  .hello p { margin: 4px 0 0; color: var(--muted); }
+  .fy { min-height: 150px; padding: 18px; gap: 6px; text-decoration: none; color: var(--text); }
+  .fy .k { font-size: 12px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+  .fy h3 { font-size: 17px; padding-right: 0; }
+  .fy p { font-size: 14px; }
+  .row-title { display: flex; justify-content: space-between; align-items: baseline; margin: 26px 0 10px; }
+  .row-title h2 { margin: 0; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .row-title a { font-size: 13px; text-decoration: none; }
+  .tiles { margin-top: 22px; }
+  .news-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+  .news-row a { display: block; padding: 14px 16px; border-radius: 16px; text-decoration: none; color: var(--text); font-size: 14.5px; line-height: 1.4; background: rgba(255,255,255,.05); border: 1px solid var(--line); }
+  .news-row small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+  .again { margin: 22px 0 0; text-align: center; }
+  .again button { border: 1px solid var(--line); background: rgba(255,255,255,.06); color: var(--muted); padding: 9px 18px; border-radius: 999px; font: inherit; font-size: 14px; cursor: pointer; }
+  .again button:hover { color: var(--text); }
 </style>
+<script src="chrome.js" defer></script>
 </head>
 <body>
-<div class="topbar"><div class="wrap">
-  <a class="brand" href="index.html">Biz<span>In</span></a>
-  <nav class="mainnav">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="learn.html">Learn</a>
-    <a href="jargon.html">Jargon</a>
-    <a href="notes.html">Notes</a>
-  </nav>
-</div></div>
+<div id="chrome"></div>
+<main class="wrap">
+  <div class="hello"><h1 id="hi">Learn something new.</h1></div>
 
-<main class="wrap" style="padding-top:0">
-  <div class="hero">
-    <h1>Learn business from real Indian stories.</h1>
-    <p>Long reads on companies that won and lost, real decisions to test yourself on, and business words in plain English. Every fact has a source.</p>
-  </div>
+  <div class="row-title"><h2>For you</h2></div>
+  <div class="rail" id="forYou"></div>
 
   <div class="tiles">
-    <a class="tile" href="learn.html#reading">
-      <svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg>
-      <div><h2>Stories</h2><p>7 deep case studies</p></div>
-    </a>
-    <a class="tile" href="learn.html#failures">
-      <svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
-      <div><h2>Failures</h2><p>5 shut-down stories</p></div>
-    </a>
-    <a class="tile" href="learn.html#game">
-      <svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13L6 7"/><path d="M12 13l6-6"/><path d="M6 7V4m0 3H3m3 0h3"/><path d="M18 7V4m0 3h-3m3 0h3"/></svg>
-      <div><h2>Decisions</h2><p>12 real calls to make</p></div>
-    </a>
-    <a class="tile" href="learn.html#latest">
-      <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>
-      <div><h2>News</h2><p>Fresh headlines daily</p></div>
-    </a>
-    <a class="tile" href="jargon.html">
-      <svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg>
-      <div><h2>Jargon</h2><p>1,250+ words, explained</p></div>
-    </a>
-    <a class="tile" href="learn.html#psychology">
-      <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>
-      <div><h2>Psychology</h2><p>58 ways we decide</p></div>
-    </a>
-    <a class="tile" href="learn.html#podcasts">
-      <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg>
-      <div><h2>Podcasts</h2><p>20 shows, new episodes</p></div>
-    </a>
-    <a class="tile" href="notes.html">
-      <svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>
-      <div><h2>Notes</h2><p>Your highlights</p></div>
-    </a>
+    <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h2>Stories</h2></a>
+    <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg><h2>Failures</h2></a>
+    <a class="tile" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13L6 7"/><path d="M12 13l6-6"/><path d="M6 7V4m0 3H3m3 0h3"/><path d="M18 7V4m0 3h-3m3 0h3"/></svg><h2>Decisions</h2></a>
+    <a class="tile" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><h2>News</h2></a>
+    <a class="tile" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h2>Words</h2></a>
+    <a class="tile" href="learn.html#psychology"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h2>Mind</h2></a>
+    <a class="tile" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg><h2>Podcasts</h2></a>
+    <a class="tile" href="notes.html"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><h2>Notes</h2></a>
   </div>
-  <p class="note">No sign-up. Anything you save stays in your own browser.</p>
+
+  <div id="watchBox"><div class="row-title"><h2>Watch</h2><a href="learn.html#podcasts">All</a></div><div class="rail" id="watch"></div></div>
+  <div id="newsBox"><div class="row-title"><h2>Headlines</h2><a href="learn.html#latest">All</a></div><div class="news-row" id="news"></div></div>
+  <div class="again"><button id="shuffle">Show me something else</button></div>
 </main>
+
+<script src="catalog.js"></script>
+<script src="terms_base.js"></script>
+<script src="effects.js"></script>
+<script src="effects_more.js"></script>
+<script src="podcasts.js"></script>
+<script src="news.js"></script>
 <script>
-/* Install support: lets the site work as an app and offline. Only runs on https or localhost. */
-if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = (a, n) => shuffle(a).slice(0, n);
+
+const CAT = window.CATALOG || [], WORDS = window.BASE_TERMS || [], FX = (window.EFFECTS_BASE || []).concat(window.MORE_EFFECTS || []);
+const EPS = Object.entries(window.EPISODES || {}).flatMap(([show, list]) => list.map(e => ({ ...e, show })));
+const NEWS = window.NEWS || [];
+const hour = new Date().getHours();
+$("#hi").textContent = hour < 12 ? "Good morning." : hour < 18 ? "Good afternoon." : "Good evening.";
+
+function forYou() {
+  const cards = [
+    ...pick(CAT.filter(a => a.kind === "case"), 2).map(a => ({ k: `Story · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#reading` })),
+    ...pick(CAT.filter(a => a.kind === "failure"), 2).map(a => ({ k: `Failure · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#failures` })),
+    ...pick(WORDS, 2).map(w => ({ k: "Word", t: w[0], p: w[3], href: `jargon.html?q=${encodeURIComponent(w[0])}` })),
+    ...pick(FX, 1).map(e => ({ k: "Mind", t: e[0], p: e[2], href: "learn.html#psychology" })),
+    ...pick(NEWS, 1).map(n => ({ k: "News", t: n.title, p: n.source, href: n.url, ext: true }))
+  ];
+  $("#forYou").innerHTML = shuffle(cards).map(c => `<a class="card glass fy" href="${esc(c.href)}"${c.ext ? ' target="_blank" rel="noopener"' : ""}>
+      <span class="k">${esc(c.k)}</span><h3 class="clamp">${esc(c.t)}</h3><p class="clamp">${esc(c.p)}</p></a>`).join("");
+}
+function watch() {
+  const eps = pick(EPS, 6);
+  $("#watchBox").hidden = !eps.length;
+  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener">
+      <div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div>
+      <h4>${esc(e.title)}</h4><small>${esc(e.show)}</small></a>`).join("");
+}
+function headlines() {
+  const n = pick(NEWS.slice(0, 80), 4);
+  $("#newsBox").hidden = !n.length;
+  $("#news").innerHTML = n.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}<small>${esc(x.source)}</small></a>`).join("");
+}
+function all() { forYou(); watch(); headlines(); }
+$("#shuffle").onclick = () => { all(); $("#forYou").scrollTo({ left: 0 }); };
+all();
+</script>
+<script src="highlights.js" defer></script>
+<script>
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
-<script src="highlights.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,74 @@
+{
+  "id": "dream11",
+  "kind": "case",
+  "brief": true,
+  "title": "Dream11: from a free fantasy site to an $8 billion valuation",
+  "industry": "Fantasy sports",
+  "topics": ["Strategy", "Pricing", "Growth"],
+  "summary": "Dream11 began as a free, ad-funded fantasy cricket site that ran short of cash. Paid contests and a per-match format turned it into a very large business.",
+  "keyNumbers": [
+    {"label": "Average contest entry fee (CNBC, 2022)", "value": "₹40"},
+    {"label": "Valuation after the November 2021 round", "value": "$8 billion"},
+    {"label": "Revenue, FY2023 (Dream Sports)", "value": "₹6,384 crore"}
+  ],
+  "sections": [
+    {
+      "heading": "A free site that ran out of money",
+      "paragraphs": [
+        "Harsh Jain and Bhavit Sheth launched Dream11 in 2008, according to CNBC and Inc42. TechCrunch gives 2007 and another source gives 2009, so the exact year is unclear. CNBC says Jain found no fantasy cricket platform when he came back to India in 2007, so he decided to build one.",
+        "The first version was free to play and earned from advertising. Players picked one team for a whole season. The founders started with \"a couple of million dollars\" from family and friends, per CNBC. About two years later they were short of cash because advertisers did not yet understand fantasy sports. CNBC says they lost millions."
+      ]
+    },
+    {
+      "heading": "Charging a small fee, and making it per match",
+      "paragraphs": [
+        "To earn money meanwhile, the founders ran a digital agency, Red Digital. In 2013 they sold it for $800,000 and put the money into Dream11, says CNBC.",
+        "They then changed the product in two ways. First, they moved from ads to paid contests with prize pools, where the platform keeps a percentage of each entry fee. Wikipedia dates this freemium launch to 2012. Second, they changed the format from one team per season to one team per match. That cut the commitment from months to a single day. CNBC says the average entry fee is about ₹40 and that Dream Sports claims only 20% of users play for real money. It also says Dream11 has run without ads since the change."
+      ]
+    },
+    {
+      "heading": "Building for big match days",
+      "paragraphs": [
+        "Inc42 reports that Dream11 took about three years to reach its first million users, then added 3 million in under two months in 2016. Wikipedia instead dates the first million to 2014, so sources differ. By March 2019 it had about 50 million users, and growth in 2018 came largely from smaller cities such as Lucknow, Kanpur and Jaipur.",
+        "Traffic came in spikes during the IPL. Inc42 says the system handled about 1 million users at once in 2018 and expected 2 to 3 million in 2019. To cope, the team was splitting one \"black box\" system into separate services for team creation, scheduling and payments. That rewrite was about 80% complete in March 2019. It also moved payouts to instant bank transfers, which had earlier taken one to two days."
+      ]
+    },
+    {
+      "heading": "Funding and scale",
+      "paragraphs": [
+        "TechCrunch reported in April 2019 that Dream11's valuation passed $1 billion after Steadview Capital bought shares from existing investors. In November 2021, parent Dream Sports raised $840 million at an $8 billion valuation, per CNBC and Wikipedia. Dream11 has never confirmed the size of earlier rounds, notes TechCrunch.",
+        "Wikipedia's table shows revenue of ₹224.6 crore in FY2018 and a loss of ₹65.1 crore. By FY2023 revenue was ₹6,384 crore with a profit of ₹188 crore, a figure Storyboard18 also reports. Later, in August 2025, India's new online gaming law led Dream11 to pause all paid contests. Storyboard18 says more than 90% of Dream Sports' revenue had come from them. The company said user balances stayed available for withdrawal and pointed to other businesses such as FanCode."
+      ]
+    }
+  ],
+  "lessons": [
+    "If one revenue source is not working, test a different way to charge before you quit.",
+    "A smaller commitment, such as one match instead of a season, can bring far more users.",
+    "A side business can fund a risky main project until it finds its model.",
+    "Design your systems for your busiest day, not your average day."
+  ],
+  "tryThis": [
+    "Offer a smaller, cheaper version of your product, such as a single-day pass or one-time pack, and track how many more people try it.",
+    "Find your busiest day of the year, such as a festival or sale, and test your billing, stock and delivery systems for double that load.",
+    "Keep a side income, like a service or freelance work, that covers costs while a new product finds its price."
+  ],
+  "decision": {
+    "year": "2012",
+    "situation": "You run a free fantasy cricket site. Advertisers do not yet understand fantasy sports, ad income is low, and your cash is running short.",
+    "choices": [
+      "Stay free and chase more advertisers with a bigger user base.",
+      "Let players pay a small entry fee to join contests with prize pools, and keep a percentage.",
+      "Switch to a monthly subscription for expert tips."
+    ],
+    "actual": 1,
+    "what": "Dream11 moved to a freemium model with paid contests and, per CNBC, shifted to per-match play and dropped ads. It reached profit in 2020, say the founders, and an $8 billion valuation in 2021.",
+    "lesson": "When your first way of earning does not work, change how you charge, not only how much."
+  },
+  "sources": [
+    {"title": "CNBC: A sports tech startup lost millions, then made it big", "url": "https://www.cnbc.com/amp/2022/12/23/this-indian-sports-tech-startup-lost-millions-then-made-it-big.html"},
+    {"title": "Inc42: The decade-long struggle behind Dream11's overnight success", "url": "https://inc42.com/startups/interviews/from-rewriting-its-entire-code-to-catering-100-mn-users-2019-is-going-to-be-an-important-year-for-dream11/"},
+    {"title": "TechCrunch: Dream11 nets $1 billion valuation following new investment", "url": "https://techcrunch.com/?p=1809558"},
+    {"title": "Wikipedia: Dream11", "url": "https://en.wikipedia.org/wiki/Dream11"},
+    {"title": "Storyboard18: Dream11 pauses paid contests, Dream Sports shifts focus to FanCode, DreamSetGo", "url": "https://www.storyboard18.com/gaming-news/dream11-pauses-paid-contests-dream-sports-shifts-focus-to-fancode-dreamsetgo-79372.htm"}
+  ]
+}

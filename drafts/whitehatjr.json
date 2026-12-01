@@ -1,0 +1,193 @@
+{
+  "id": "whitehatjr",
+  "kind": "failure",
+  "status": "Crisis",
+  "title": "WhiteHat Jr: a $300 million sale, then a backlash",
+  "industry": "Education technology",
+  "topics": [
+    "Marketing",
+    "Customers",
+    "Crisis",
+    "Leadership"
+  ],
+  "summary": "WhiteHat Jr sold live coding classes to children and was bought by Byju's for $300 million in 2020. Ads, sales methods and legal action against critics then drew regulator and public criticism, its founder left in 2021, and Byju's later denied reports of a shutdown.",
+  "keyNumbers": [
+    {
+      "label": "Byju's purchase price, 2020",
+      "value": "$300 million (about ₹2,223 crore)"
+    },
+    {
+      "label": "Company's claimed annual revenue run rate at sale (not audited)",
+      "value": "about $150 million"
+    },
+    {
+      "label": "Raised before the sale",
+      "value": "about $11 million"
+    },
+    {
+      "label": "Monthly spend by Byju's until early 2023, per one source",
+      "value": "about $14 million"
+    },
+    {
+      "label": "Age of the company at sale",
+      "value": "about 18 months"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A coding class for six-year-olds",
+      "paragraphs": [
+        "WhiteHat Jr was started in 2018 by Karan Bajaj, a former Discovery Networks executive. The idea was simple. Children would learn to code in live, one-to-one online classes with a teacher, instead of watching recorded videos. Inc42 describes the classes as teaching young children ideas such as sequence, logic and algorithmic thinking.",
+        "Before it was sold, the company had raised only about $11 million, from Nexus Venture Partners, Omidyar Network India and Owl Ventures, Inc42 reported. Owl is also an investor in Byju's, which matters later. ThePrint noted that the website listed packages at roughly ₹700 per class. TechCrunch wrote in November 2020 that most WhiteHat Jr customers were in the United States, not India.",
+        "The business worked like a funnel. A parent saw an advertisement, booked a free trial class, and then a sales team called to sell a longer course. That funnel is why advertising and selling sit at the centre of every later argument about the company."
+      ]
+    },
+    {
+      "heading": "From start-up to a $300 million sale",
+      "paragraphs": [
+        "In August 2020, Byju's bought WhiteHat Jr for $300 million, about ₹2,223 crore, according to ThePrint. Inc42 called it the biggest deal in Indian edtech at that time. Both ThePrint and Inc42 say the company was only about 18 months old.",
+        "ThePrint reported that the deal was negotiated over six weeks, through WhatsApp messages and Zoom calls between Byju Raveendran and Bajaj. Schools had closed during the pandemic, and TechCrunch noted that scores of Indian edtech start-ups were reporting rapid growth. Scroll reported that WhiteHat Jr had been cash-flow positive for five months before the sale and claimed an annual revenue run rate of about $150 million. A run rate means taking one recent month or quarter and multiplying it to a full year. Inc42 called the $150 million a claim made at the time of acquisition, and I did not find an audited figure in the sources I read.",
+        "The headline price may also overstate what was paid. TechCrunch reported in 2023 that much of the payout depended on future growth targets, and that one source said Byju's ended up spending less than $235 million.",
+        "After the sale, growth was loud. Scroll said the company reached four million subscribers globally within a month, with 100,000 of them paying. TechCrunch reported the company said demand for its one-to-one classes had risen nearly 90 per cent that year. In January 2021, Careers360 cited company figures of 1.75 lakh current students, 11,000 women teachers, and trial classes for more than a million children."
+      ]
+    },
+    {
+      "heading": "The decisions that shaped it",
+      "paragraphs": [
+        "The first decision was to sell through big promises. The company's advertisements pushed the idea that a child could go from classroom to a high-paying job. The News Minute wrote that the ads promised children could become CEOs of firms like Google, SpaceX or Microsoft. The company's side of that description is not in the article.",
+        "The best known ad featured a character called Wolf Gupta. ThePrint described him as a child of between nine and thirteen who got a job at Google. His age and salary reportedly changed between ads. Careers360 said one ad claimed a nine-year-old earned ₹150 crore, while critics said the same face appeared elsewhere as a 12-year-old earning ₹1.2 crore. Later, in court, the company called him an imaginary child, ThePrint reported.",
+        "The second decision was to spend heavily after the sale. ThePrint cited media planners quoted by The Economic Times who estimated ₹10 to ₹15 crore of digital advertising in the weeks after the deal. Scroll reported about ₹15 crore. Both are estimates, not company figures.",
+        "The third decision was how to sell and reward. Parents quoted by Careers360 described offers such as a MacBook Pro for getting five children to enrol, and a salesperson pushing a ₹1.5 lakh one-year course. These were allegations from individual parents. The company said it capped calls at four per person, stopped them after 9 pm, and audited about 70 per cent of calls daily. Bajaj called one parent's case an exception.",
+        "The fourth decision came when critics appeared: to fight them in court and, by the company's own account to ThePrint, to send takedown notices to platforms."
+      ]
+    },
+    {
+      "heading": "What went wrong, step by step",
+      "paragraphs": [
+        "September to October 2020. Pradeep Poonia, a software engineer, began posting videos and tweets questioning the ads, the teachers and the course. He likened the company to a pyramid scheme and its business model to child abuse, ThePrint reported. Those are his allegations. At the same time, rival Tekie accused a WhiteHat Jr employee of pretending to be a six-year-old to join its class, Inc42 reported. In late October the Advertising Standards Council of India, the industry's self-regulator, asked WhiteHat Jr to pull ads. Scroll said the council had received 15 complaints about seven ads. Careers360 said the company withdrew five ads. The counts differ, and I could not read the council's own ruling.",
+        "November 2020. WhiteHat Jr sued Poonia for ₹20 crore and Malpani for ₹14 crore in the Delhi High Court. TechCrunch reported the suits alleged defamation, trademark and copyright infringement and, in Poonia's case, access to internal systems. On 23 November the court issued interim orders in the company's favour. These are temporary orders, not final findings. Poonia was told to remove several tweets and videos, and to stop using the name WhiteHat Sr for his channel. He denied hacking.",
+        "Takedowns. Poonia said 16 videos, two YouTube accounts and several other accounts had been removed or blocked after reports from the company and Byju's. He told ThePrint that all but his LinkedIn account were later reinstated. Bajaj said he did not control takedowns, per Careers360. ThePrint reported that the company said it had sent takedown notices, and that Poonia's videos were taken down by a firm called Aiplex, then by Byju's reputation team, then by WhiteHat Jr's team. Aiplex lists Byju's as a client.",
+        "January 2021. Careers360 published parent and teacher complaints. Former teacher Tavleen Duggal alleged that some teachers were underqualified. The company said it chose the top 1 per cent of teachers and re-checked classes rated below 4.6.",
+        "2021. WhiteHat Jr later dropped its suit against Poonia. Inc42 said in August 2021 that it had reportedly done so after a few months, while the case against Malpani was still pending. The reasons for the withdrawal were not given in the sources I read.",
+        "August 2021. Bajaj left, almost a year after the sale."
+      ]
+    },
+    {
+      "heading": "The numbers",
+      "paragraphs": [
+        "Start with the price and the claims. $300 million, or ₹2,223 crore, for a company about 18 months old, with a claimed $150 million run rate and $11 million raised. At the time, Scroll said the company was cash-flow positive.",
+        "Inside the legal fight, the company offered numbers too. ThePrint reported that WhiteHat Jr said its conversion rate, the share of trial users who sign up, fell from 12.8 per cent in August 2020 to 9.9 per cent by 15 November. It claimed this showed ₹35 crore of damage, about ₹21.6 crore of it blamed on Poonia. These are the company's claims in court papers. Poonia's lawyer called the case a SLAPP, a lawsuit meant to silence a critic.",
+        "After the sale the costs rose. TechCrunch reported in February 2023 that Byju's had been spending about $14 million a month on WhiteHat Jr until recently, and that sources said it was not independently profitable. A separate report by Global Financial Market Review said WhiteHat Jr at its peak had over 17,000 employees and teachers worldwide and accounted for 26.73 per cent of Byju's loss in financial year 2021. That is one report, and I could not trace it to a primary document. Reports give slightly different figures for Byju's overall FY21 loss.",
+        "On people, Global Financial Market Review said about 600 jobs were cut across WhiteHat Jr and Toppr in 2022, and that more than 800 WhiteHat Jr staff resigned within two months after being asked to return to the office. Treat these as reported figures, not confirmed ones."
+      ]
+    },
+    {
+      "heading": "Warning signs that were visible",
+      "paragraphs": [
+        "The first was the ads themselves. Within weeks of the sale, Poonia posted a video titled Who is Wolf Gupta, The News Minute reported. A fictional child used as proof of results is easy to challenge, and critics did exactly that.",
+        "The second was the regulator. Whatever the exact count, an advertising self-regulator asked for ads to be pulled in October 2020. That was a public signal that the claims were thin.",
+        "The third was where complaints came from. They came from parents, former teachers and a rival. Bajaj wrote on LinkedIn that the marketing had been poorly designed and had since changed, according to ThePrint, and that \"fact-based criticism is truly welcome\". That is a rare admission, but by then the lawsuits had been filed.",
+        "The fourth was the takedown pattern. TechCrunch said Poonia shared internal posts which, he said, showed copyright takedowns used against unflattering feedback. A 12-year-old's video mocking the ads was removed within an hour, per The News Minute, and YouTube later said it could be restored. Poonia reposted it on another channel, where it passed 30,000 views.",
+        "The fifth was the incentive. TechCrunch reported that much of the payout was tied to growth targets. That is my reading, not a reported finding, but a structure that rewards enrolments can push a team to sell hard."
+      ]
+    },
+    {
+      "heading": "What critics, investors and the company said",
+      "paragraphs": [
+        "Poonia and Malpani were the loudest critics. ThePrint reported that Malpani said the ads misled parents and that the work culture meant frequent hiring and firing. WhiteHat Jr argued in reply that he is an angel investor in other edtech ventures, so his comments were not at arm's length. TechCrunch noted those ventures did not appear to be direct rivals.",
+        "Dheeraj Sanghi, director of Punjab Engineering College, told Careers360 the ads could affect children's psychology and that certificates and business cards for children encourage the chase for credentials. A teacher on the platform, Sonal Barsaniya, said certificates lift creative children's morale. A parent introduced by the company praised his son's progress.",
+        "On teaching, the two sides described different classrooms. Careers360 said the company claimed its curriculum was designed with people who had built IIT and International Baccalaureate courses, and that teachers could use a learning system with more than 20,000 hours of content. Poonia's videos, however, showed a teacher giving wrong answers and one who would not answer a child's question unless the child enrolled, Careers360 reported. The company's suit, per TechCrunch, said he had recorded classes and posted them online to humiliate and harass teachers, all of whom it described as women. Neither side's picture was tested by a court in the sources I read.",
+        "Apar Gupta of the Internet Freedom Foundation, quoted by ThePrint, said platforms often remove content to avoid liability, and that users deserve notice and a chance to reply.",
+        "Bajaj's position, as Careers360 reported, was that the company was a victim of trolling and of a group of about 400 people. He called some of the attacks on women teachers misogynistic and said Poonia had illegally accessed internal chats. Poonia denied hacking.",
+        "Byju Raveendran, announcing Bajaj's exit in an email reported by Inc42, said Bajaj had exceeded the goals set for the first year, and had agreed at the time of the sale to move on. Later, Global Financial Market Review reported, he called WhiteHat Jr an under-performer relative to other acquisitions. These two statements are about different things, but they show how quickly the tone changed."
+      ]
+    },
+    {
+      "heading": "The wind-down, and what is still disputed",
+      "paragraphs": [
+        "In February 2023 TechCrunch reported, citing three investor sources, that Byju's had discussed shutting WhiteHat Jr, though no decision had been made and one source said it leaned towards keeping the business. Byju's said it had no plans to shut it down and was merely optimising it for organic and efficient growth.",
+        "TechCrunch also reported that, from January 2023, Byju's salespeople no longer visit children's homes, and that the company now checks whether a family can afford the service before enrolling a child. Those are the company's own statements. They address sales practices, which parents had complained about earlier.",
+        "I did not find, in the sources I could read, a formal announcement that WhiteHat Jr had closed. Layoffs and cost cuts are documented. A full shutdown is not, so I leave that question open.",
+        "Several things remain disputed. Was teaching quality poor, as some parents and one former teacher said, or strong, as the company and some parents said? Did the company or its parent order the takedowns? Bajaj said no, and Poonia said yes. Was the $150 million run rate real? The sources I read give only the claim. What did the court decide? The orders in 2020 were interim, and the main suit against Poonia was withdrawn without a reason given in the sources I read.",
+        "Allegations about work culture also remain just that. Poonia shared screenshots which, he said, showed a toxic culture, and Scroll reported that the company neither confirmed nor denied they were genuine."
+      ]
+    },
+    {
+      "heading": "Lessons for a small Indian business",
+      "paragraphs": [
+        "Your advertising is a promise. If you tell parents that their child will earn a big salary, expect them, and the rest of the internet, to check. Use real, typical results, and say what is typical.",
+        "Do not use a made-up person as proof. A named customer with a real story, shared with permission, is worth more than a fictional one.",
+        "Handle complaints at the source. Every angry customer is a chance to fix a refund, a class or a call. Once a critic goes public, you are fighting for trust in front of an audience.",
+        "Think twice before suing a critic. In WhiteHat Jr's case, TechCrunch noted that suing critics drew more backlash, and the company later withdrew a suit. For a small shop, a legal case costs more than the bad review ever will.",
+        "Make selling fair. Pressure to enrol, rewards for referrals, and loan-based payments can cause regret. Give a clear refund window, and test whether a family can pay before taking the money."
+      ]
+    }
+  ],
+  "warningSigns": [
+    "Your ads show results that you cannot back up with real, checkable customers.",
+    "A rule-making body, a rival or customers are already questioning your claims in public.",
+    "Your sales staff are paid mainly for sign-ups, and refund requests are rising.",
+    "Your first answer to criticism is a lawyer, not a fix.",
+    "Your growth depends on one sales funnel and one big promise."
+  ],
+  "lessons": [
+    "Advertise what typical customers get, not the best case you can find.",
+    "Never use an invented person to prove results.",
+    "Fix the complaint first, because suing the critic often spreads the criticism further.",
+    "Payment targets tied to growth can push a team to oversell, so balance them with quality checks.",
+    "Check that a family can afford your product before selling it, and give a clear refund window.",
+    "A big sale price does not mean the business is healthy, because costs can rise after the deal."
+  ],
+  "tryThis": [
+    "Read every claim in your latest advertisement aloud and write down the proof for each one. Remove any claim you cannot prove.",
+    "List your last ten refund requests. Note the reason for each and fix the top one this month.",
+    "Write a short reply plan for a public bad review: thank, ask for details, fix, follow up. Use it for the next one.",
+    "Ask three real customers if you can share their typical results with their permission, instead of using a stock story."
+  ],
+  "decision": {
+    "year": "2020",
+    "situation": "You founded a fast-growing online coding school and have just sold it. Two critics are posting videos that question your ads and teachers, and the videos are spreading.",
+    "choices": [
+      "Reply in public with data, fix the ads and invite parents to watch a class.",
+      "Sue the two loudest critics for defamation and ask platforms to remove their posts.",
+      "Ignore the critics and spend more on advertising to drown them out."
+    ],
+    "actual": 1,
+    "what": "In November 2020 WhiteHat Jr sued Pradeep Poonia and Aniruddha Malpani, and the Delhi High Court issued interim orders in its favour. TechCrunch later said the suits drew more backlash, and the Poonia case was withdrawn in 2021.",
+    "lesson": "A legal win does not repair trust, and a public fight can make a small criticism much bigger."
+  },
+  "sources": [
+    {
+      "title": "ThePrint: Boon for locked-down kids or marketing hype? Decoding WhiteHat Jr's legal brawls with critics",
+      "url": "https://theprint.in/india/boon-for-locked-down-kids-or-marketing-hype-decoding-whitehat-jrs-legal-brawls-with-critics/554008"
+    },
+    {
+      "title": "Scroll.in: WhiteHat Jr, the Byju's acquisition, its ads and its critics (Nov 2020)",
+      "url": "https://scroll.in/article/979338/scroll_in"
+    },
+    {
+      "title": "Inc42: WhiteHat Jr Founder Karan Bajaj Quits A Year After BYJU'S $300 Mn Acquisition",
+      "url": "https://inc42.com/?p=259189"
+    },
+    {
+      "title": "TechCrunch: WhiteHat Jr's founder files $2.6M defamation suit against critic",
+      "url": "https://techcrunch.com/2020/11/22/whitehat-jrs-founder-files-2-6m-defamation-suit-against-critic"
+    },
+    {
+      "title": "Careers360: Coding for kids, WhiteHat Jr muzzling its critics",
+      "url": "https://news.careers360.com/coding-for-kids-whitehat-jr-muzzling-its-critics"
+    },
+    {
+      "title": "The News Minute: WhiteHat Jr's online crackdown, how the edtech start-up went after its critics",
+      "url": "https://www.thenewsminute.com/amp/story/atom/whitehat-jr-s-online-crackdown-how-edtech-startup-went-after-its-critics-138601"
+    },
+    {
+      "title": "TechCrunch: Byju's has discussed shutting down WhiteHat Jr, but insists on continuity",
+      "url": "https://techcrunch.com/2023/02/22/byjus-has-discussed-shutting-down-coding-platform-whitehat-jr/"
+    },
+    {
+      "title": "Global Financial Market Review: No Plans To Shut Down WhiteHat Jr, Merely Optimising It: Byju's",
+      "url": "https://www.gfmreview.com/banking/no-plans-to-shut-down-whitehat-jr-merely-optimising-it-byju-s"
+    }
+  ]
+}

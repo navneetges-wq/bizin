@@ -1,0 +1,77 @@
+{
+  "id": "nykaa",
+  "kind": "case",
+  "brief": true,
+  "title": "Nykaa: a banker, a thin-margin market and a profit before IPO",
+  "industry": "Beauty retail",
+  "topics": ["Growth", "Funding", "Customers"],
+  "summary": "Falguni Nayar started Nykaa in 2012 after a banking career, raised only what she needed, and turned profitable before its 2021 stock market listing.",
+  "keyNumbers": [
+    {"label": "FY21 profit (first profitable year)", "value": "₹61.9 crore"},
+    {"label": "Listing day: issue price to close", "value": "₹1,125 to ₹2,207 (+96%)"},
+    {"label": "FY25 revenue", "value": "Nearly ₹8,000 crore, up 24%"}
+  ],
+  "sections": [
+    {
+      "heading": "A banker sees a gap",
+      "paragraphs": [
+        "Falguni Nayar started Nykaa in 2012, at the age of 50. Before that she was an investment banker at Kotak Mahindra Bank. There she guided entrepreneurs through the process of listing on the stock market.",
+        "Open magazine reports that she knew little about beauty and cosmetics. What she saw was a market that was underdeveloped, with no well-funded companies in it yet.",
+        "Nykaa sold beauty products online. An online shop can stock far more than a neighbourhood store, which usually keeps only the top sellers. Nykaa also taught shoppers how to use products, through tutorials from make-up artists and bloggers."
+      ]
+    },
+    {
+      "heading": "Raising only what was needed",
+      "paragraphs": [
+        "Open reports that Nayar raised less money than many of her peers. She also avoided the large fundraises that other start-ups used to buy customers.",
+        "In her own words, the company raised capital and diluted \"only what was needed at that point of time.\" Dilution means giving up a slice of ownership each time you take in new money. The founder keeps more of the company when she takes less."
+      ]
+    },
+    {
+      "heading": "What the numbers showed before the IPO",
+      "paragraphs": [
+        "Inc42 studied the draft listing papers Nykaa filed with the market regulator, SEBI. In the year ending March 2021 (FY21), revenue was ₹2,452.6 crore, up 38.1% from ₹1,777.8 crore.",
+        "Profit was ₹61.9 crore. Inc42 calls it the company's first profitable year, after losses of about ₹16 crore in FY20 and ₹24 crore in FY19. Marketing spend fell 19%.",
+        "GMV, the total value of goods sold on the platform, was ₹4,045.9 crore, up 50%. About 90% of revenue came from product sales and about 10% from marketing services sold to sellers on its marketplace. Inc42 notes that the company had not said how much its own private-label brands contributed.",
+        "Inc42 also flagged caveats. The average order value rose 35%, from ₹1,448 to ₹1,963. But the number of customers who bought in the year only moved from 5.3 million to 5.6 million, and orders grew by just 0.1 million. Gross margin slipped from 42% to 39%.",
+        "So most of the growth came from existing customers spending more per order. Inc42 said it was still to be seen whether that would last once the pandemic effect faded."
+      ]
+    },
+    {
+      "heading": "Listing day and the shop floor",
+      "paragraphs": [
+        "Nykaa's parent, FSN E-Commerce Ventures, listed on the stock exchanges in 2021. The issue price was ₹1,125. On the first day it closed at ₹2,207, up 96%, according to Open. Global Venturing reports opening prices 79% to 89% above the issue price, depending on the exchange. The two sources measure different moments of the day. Global Venturing put the stock market value at about $13.5 billion at listing.",
+        "Part of the money was meant to open more physical stores. By FY25, Entrepreneur India reports, Nykaa had over 250 stores in 82 cities in three formats: Nykaa Luxe, Nykaa On Trend and Nykaa Kiosk. It reported revenue of nearly ₹8,000 crore, up 24%, and GMV of ₹15,600 crore, up 25%."
+      ]
+    }
+  ],
+  "lessons": [
+    "A founder from outside an industry can win by spotting a market where nobody well-funded is yet competing.",
+    "Taking only the money you need keeps more of the company in your hands and forces discipline on spending.",
+    "Teaching customers how to use what you sell can build trust and larger baskets.",
+    "Look beneath headline growth: more spending by the same customers is not the same as winning new ones."
+  ],
+  "tryThis": [
+    "Work out your average order value and your count of repeat buyers for the last 12 months, and see which one drove your growth.",
+    "Record one short how-to video or leaflet for your best-selling product and track whether buyers of it come back sooner.",
+    "Before taking any outside money, write down what exactly you will spend it on and what share of the business you are giving up."
+  ],
+  "decision": {
+    "year": "2012",
+    "situation": "You are a banker turned founder starting an online beauty store. No well-funded rival exists yet, and investors would give you big cheques if you promised fast growth.",
+    "choices": [
+      "Raise as much as possible and buy customers with deep discounts.",
+      "Raise only what is needed at each stage and win customers with range and tutorials.",
+      "Skip outside funding entirely and sell only on a marketplace owned by others."
+    ],
+    "actual": 1,
+    "what": "Nayar says Nykaa raised and diluted only what was needed, and Open reports she avoided big customer-buying fundraises. Nykaa reported a profit in FY21, before its IPO.",
+    "lesson": "Slower, leaner funding can leave you stronger and more in control when the market finally rewards you."
+  },
+  "sources": [
+    {"title": "Inc42: IPO-bound Nykaa turns profitable as order value shoots up in FY21", "url": "https://inc42.com/?p=259328"},
+    {"title": "Open Magazine: Falguni Nayar: Beauty and the Boss", "url": "https://openthemagazine.com/feature/falguni-nayar-beauty-and-the-boss"},
+    {"title": "Global Venturing: Analysis: Nykaa floats in a $721m IPO", "url": "https://globalventuring.com/corporate/analysis-nykaa-floats-in-a-721m-ipo/?format=md"},
+    {"title": "Entrepreneur India: FY25 Has Been a Strong Year For Nykaa: Falguni Nayar", "url": "https://india.entrepreneur.com/news-and-trends/fy25-has-been-a-strong-year-for-nykaa-falguni-nayar/496352"}
+  ]
+}

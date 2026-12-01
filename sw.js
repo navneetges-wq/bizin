@@ -4,9 +4,10 @@
    - Icons: cache first.
    - Anything from other sites (news links, YouTube) is never touched.
    Bump VERSION only if you change this file's strategy. */
-const VERSION = "bizin-v4";
-const SHELL = ["./", "index.html", "learn.html", "jargon.html", "style.css?v=4", "notes.html", "highlights.js", "terms_more.js", "articles.js", "shutdowns.js", "news.js",
-  "podcasts.js", "terms_auto.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const VERSION = "bizin-v5";
+const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "style.css?v=5", "chrome.js", "highlights.js", "manifest.webmanifest",
+  "articles.js", "catalog.js", "shutdowns.js", "news.js", "podcasts.js", "shows.js", "effects.js", "effects_more.js", "terms_base.js", "terms_more.js",
+  "terms_auto.js", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
