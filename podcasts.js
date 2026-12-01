@@ -2,7 +2,7 @@
 window.EPISODES = {
 "Figuring Out": [
 {
-"title": "We Failed The Youth: Educated, Jobless & Angry Generation | Sandeep Das | FO595 Raj Shamani",
+"title": "Corporate Is Becoming The Villain For The Youth | Sandeep Das | FO595 Raj Shamani",
 "id": "R3a6Ds5fjbw",
 "date": "2026-12-01"
 },
@@ -202,6 +202,11 @@ window.EPISODES = {
 ],
 "The Neon Show": [
 {
+"title": "India’s Phone Industry Changed After This Policy Intervention",
+"id": "2XSzwnonGXM",
+"date": "2026-12-01"
+},
+{
 "title": "I Honestly Answered Everything In An Interview And Got The Job | Manav Garg",
 "id": "MLhkuVznBdU",
 "date": "2026-12-01"
@@ -230,11 +235,6 @@ window.EPISODES = {
 "title": "Most Important Aspect Of Company Building | Anshuman Singh, Arcfront & Scaler",
 "id": "Y4vGUN5bdOU",
 "date": "2026-11-25"
-},
-{
-"title": "The Market Is Creating A Level Playing Field | Mohandas Pai",
-"id": "K8lsh1m-dGM",
-"date": "2026-11-24"
 }
 ],
 "Ankur Warikoo": [
@@ -2600,6 +2600,11 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
+"title": "Reviewing Team LLA's Mutual Fund Portfolio",
+"id": "snMExVEnm5U",
+"date": "2026-12-01"
+},
+{
 "title": "Jail yaa 5 Star Hotel? | #LLAShorts 1709",
 "id": "xWS5ocUf1VY",
 "date": "2026-12-01"
@@ -2668,11 +2673,6 @@ window.EPISODES = {
 "title": "Telecom Companies pe Dhawa | #LLAShorts 1696",
 "id": "o0p5KnpiS68",
 "date": "2026-11-16"
-},
-{
-"title": "Introducing something truly unique this year NFC #LLAShorts1695",
-"id": "zRCLRIR8rGQ",
-"date": "2026-11-14"
 }
 ],
 "Dostcast": [
