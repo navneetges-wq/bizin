@@ -1,0 +1,1726 @@
+[
+ {
+  "term": "BANT",
+  "full": "Budget, Authority, Need, Timeline",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A quick checklist to judge whether a prospect is worth chasing: can they pay, can they decide, do they need it, and when will they buy.",
+  "example": "A salesperson drops a buyer who likes the product but has no budget this year and no authority to sign."
+ },
+ {
+  "term": "MEDDIC",
+  "full": "Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A detailed framework for qualifying big, complex deals by checking measurable gains, who holds the money, how the choice is made, and who supports you inside.",
+  "example": "Before pitching a ₹40 lakh software deal, the team confirms who signs the cheque and what result the client expects."
+ },
+ {
+  "term": "SPIN selling",
+  "full": "Situation, Problem, Implication, Need-payoff",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A questioning method: learn the buyer's situation, uncover problems, explore what those problems cost them, then let them voice the benefit of solving them.",
+  "example": "Instead of listing features, you ask how many late deliveries happen monthly and what each one costs the client."
+ },
+ {
+  "term": "Challenger sale",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A style where the seller teaches the buyer something new about their business and gently pushes back, instead of just building a friendly relationship.",
+  "example": "A packaging salesperson shows a bakery that its damaged-goods losses come from box design, then proposes a stronger box."
+ },
+ {
+  "term": "Sandler method",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A selling approach that treats buyer and seller as equals, qualifies early, and is willing to walk away from poor-fit prospects.",
+  "example": "You say upfront, 'If this isn't right for you, tell me and we part friends,' which lowers the buyer's guard."
+ },
+ {
+  "term": "Solution selling",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Selling by diagnosing the customer's problem and presenting your product as the fix, rather than by describing product features.",
+  "example": "A water-purifier dealer asks about stomach illnesses in the family first, then recommends a model that fits."
+ },
+ {
+  "term": "Consultative selling",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Acting like an adviser: asking many questions, listening, and recommending what truly fits, even if it is a cheaper option.",
+  "example": "A tile seller suggests a cheaper anti-skid tile for a bathroom instead of the premium one the buyer first asked about."
+ },
+ {
+  "term": "Cold calling",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Phoning or visiting people who have never heard of you to offer your product. Success rates are low, so scripts and volume matter.",
+  "example": "A new insurance agent calls fifty shop owners from a directory and books three meetings."
+ },
+ {
+  "term": "Warm lead",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A prospect who already knows you in some way, such as through a referral or a past enquiry, so they are easier to convert than a cold contact.",
+  "example": "A caterer's cousin refers a friend planning a wedding, who then takes the caterer's call willingly."
+ },
+ {
+  "term": "Sales pipeline",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A visual list of all potential deals arranged by stage, from first contact to closing, showing where each prospect stands.",
+  "example": "A shop's board shows 12 enquiries, 5 quotes sent, 2 awaiting payment, so the owner knows where to follow up."
+ },
+ {
+  "term": "Sales cycle",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The time between first contacting a prospect and getting the order. Long cycles tie up effort and delay cash.",
+  "example": "A mobile accessories wholesaler closes in two days, while a machinery seller may need six months."
+ },
+ {
+  "term": "Sales quota",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A target a salesperson must hit in a period, often used to decide bonuses.",
+  "example": "A rep is asked to sell ₹6 lakh of goods this month; reaching it unlocks an extra incentive."
+ },
+ {
+  "term": "Win rate",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The share of proposals or opportunities that actually end in a sale. It shows how well you qualify and pitch.",
+  "example": "If you send 20 quotations and 5 become orders, your win rate is 25 percent."
+ },
+ {
+  "term": "Objection handling",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Responding calmly to a buyer's doubts, such as price or timing, by understanding the real concern and answering it.",
+  "example": "When a buyer says 'too costly', the seller asks what they are comparing with, then explains lower running costs."
+ },
+ {
+  "term": "Anchoring",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A habit of the mind to lean heavily on the first number heard. Sellers show a high price first so later prices feel reasonable.",
+  "example": "A jeweller shows a ₹90,000 necklace first, making a ₹45,000 one feel like a bargain."
+ },
+ {
+  "term": "Foot-in-the-door",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A technique of getting a small yes first, which makes people more willing to agree to a bigger request later.",
+  "example": "A gym lets you try a free week, then pitches an annual membership."
+ },
+ {
+  "term": "Door-in-the-face",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Making a big request that will likely be refused, then a smaller request, which now feels more acceptable.",
+  "example": "A vendor asks for a ₹5 lakh advance order, is refused, and then gets a ₹1 lakh trial order easily."
+ },
+ {
+  "term": "Scarcity principle",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "People value things more when they seem limited in quantity or time, so sellers highlight limited stock or deadlines.",
+  "example": "A boutique says only ten pieces of a saree design are being woven, and they sell out fast."
+ },
+ {
+  "term": "Social proof",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Marketing"
+  ],
+  "meaning": "The tendency to copy what others are doing; showing that many people buy or approve of something makes new buyers more confident.",
+  "example": "A stall displays a board saying '500 families buy our pickles every month'."
+ },
+ {
+  "term": "Reciprocity",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "People feel a pull to return a favour, so a small free gift or help can make them more open to buying.",
+  "example": "A spice trader gives a free sample pack, and the buyer then orders a larger quantity."
+ },
+ {
+  "term": "FOMO selling",
+  "full": "Fear of missing out",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Pushing buyers to act now by suggesting they will lose out if they wait. Overuse can damage trust.",
+  "example": "A builder says only three flats remain at the launch offer, nudging undecided families to book."
+ },
+ {
+  "term": "Decoy effect",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Pricing"
+  ],
+  "meaning": "Adding a deliberately less attractive option so that another option looks like better value.",
+  "example": "A cinema sells small popcorn at ₹150, medium at ₹230 and large at ₹250, so the large feels like the smart pick."
+ },
+ {
+  "term": "Bundling",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Pricing"
+  ],
+  "meaning": "Selling several items together as one package, often at a lower combined price than buying each separately.",
+  "example": "A salon offers haircut, facial and head massage together for less than the three separate prices."
+ },
+ {
+  "term": "Sales enablement",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Giving the sales team the tools, training, scripts and materials they need to sell effectively.",
+  "example": "A paint company provides dealers a colour catalogue, a demo kit and a short training video."
+ },
+ {
+  "term": "Sales playbook",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A written guide showing how your team handles each stage of selling: whom to target, what to say, how to answer objections.",
+  "example": "New recruits read the playbook that lists the five standard questions to ask on any first visit."
+ },
+ {
+  "term": "Account-based selling",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Focusing effort on a short list of high-value target customers and tailoring everything to each, rather than chasing many small leads.",
+  "example": "A packaging firm picks eight large FMCG buyers and designs a custom proposal for each."
+ },
+ {
+  "term": "Key account",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A major customer who contributes a large share of your sales and gets special attention and service.",
+  "example": "A dairy's biggest supermarket chain gets a dedicated manager and a priority delivery slot."
+ },
+ {
+  "term": "Channel partner",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "An outside business, such as a reseller or agent, that sells your product to customers on your behalf.",
+  "example": "A software maker lets local IT shops sell and install its billing tool for a share of the price."
+ },
+ {
+  "term": "Prospecting",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The ongoing work of finding and identifying people or businesses who might buy from you.",
+  "example": "Every Monday, a distributor lists ten new shops in an unvisited neighbourhood to approach."
+ },
+ {
+  "term": "Discovery call",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "An early conversation where the seller mainly asks questions to understand the buyer's needs before pitching anything.",
+  "example": "Before quoting, a CCTV installer asks about the premises, past thefts and budget in a twenty-minute call."
+ },
+ {
+  "term": "Elevator pitch",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A very short, clear description of what you offer and why it matters, short enough to say in a lift ride.",
+  "example": "'We deliver fresh home-style tiffins to office workers in thirty minutes, at half the restaurant price.'"
+ },
+ {
+  "term": "Product demo",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Showing the product in action so the buyer can see how it solves their problem.",
+  "example": "A vacuum-cleaner seller cleans the buyer's own sofa to prove suction power."
+ },
+ {
+  "term": "Proof of concept",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A small, limited trial that shows the solution works in the buyer's setting before they commit to a larger purchase.",
+  "example": "A logistics app is tried on one route for a month before the client signs for all routes."
+ },
+ {
+  "term": "RFP",
+  "full": "Request for proposal",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A formal document in which a buyer invites several sellers to submit offers against detailed requirements.",
+  "example": "A school sends an RFP for uniforms, and five suppliers send priced proposals."
+ },
+ {
+  "term": "Tender",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A formal invitation, often from government or large firms, for suppliers to bid for a contract; the best qualifying bid usually wins.",
+  "example": "A municipality floats a tender for street lights, and contractors submit sealed price bids."
+ },
+ {
+  "term": "BATNA",
+  "full": "Best alternative to a negotiated agreement",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Your best fallback if talks fail. Knowing it tells you when to accept a deal and when to walk away.",
+  "example": "If another buyer will pay ₹3 lakh, you reject a ₹2 lakh offer calmly."
+ },
+ {
+  "term": "Walk-away point",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The least favourable terms you will accept in a negotiation. Beyond it, you decline the deal.",
+  "example": "A supplier decides he will not go below a 12 percent margin and politely exits at 9 percent."
+ },
+ {
+  "term": "Trial close",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A light question during a conversation to gauge how ready the buyer is, such as asking how something would fit their needs.",
+  "example": "'Does this delivery schedule suit your shop?' tests interest before the formal ask."
+ },
+ {
+  "term": "Assumptive close",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Closing by speaking as if the buyer has already decided, moving to practical details like delivery or payment.",
+  "example": "'Shall I deliver this Thursday or Friday?' is asked without first asking whether they will buy."
+ },
+ {
+  "term": "Alternative close",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Offering the buyer a choice between two options that both mean yes, instead of a yes-or-no question.",
+  "example": "'Would you like the 5-litre or the 10-litre pack?' replaces 'Do you want to buy?'"
+ },
+ {
+  "term": "Takeaway close",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Pulling back an offer or suggesting it may not suit the buyer, which prompts them to decide to keep it.",
+  "example": "The seller says 'Perhaps this model is more than you need' and the buyer insists on taking it."
+ },
+ {
+  "term": "Renewal",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Customers"
+  ],
+  "meaning": "When a customer continues a service or contract for another term. Renewals are cheaper to win than new customers.",
+  "example": "A gym member extends from a six-month to a twelve-month plan before the old one ends."
+ },
+ {
+  "term": "Referral selling",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Marketing"
+  ],
+  "meaning": "Winning new customers through recommendations from happy existing ones, often by asking for introductions or giving rewards.",
+  "example": "A tailor offers a free alteration to customers who bring a friend who orders a suit."
+ },
+ {
+  "term": "Follow-up cadence",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A planned schedule of when and how to contact a prospect after the first meeting, such as call, message, then visit.",
+  "example": "After a quote, the seller sends a message on day 2, calls on day 5 and visits on day 10."
+ },
+ {
+  "term": "Gatekeeper",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A person, like a receptionist or assistant, who controls access to the real decision maker.",
+  "example": "A salesperson wins over the front-desk manager, who then arranges a meeting with the owner."
+ },
+ {
+  "term": "Champion",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "An insider at the buyer's company who likes your product and helps push the deal internally.",
+  "example": "A factory's purchase officer argues for your machine in the management meeting."
+ },
+ {
+  "term": "Economic buyer",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The person who has final power to release the money for a purchase, who may not be the user of the product.",
+  "example": "The shop manager loves the billing software, but the owner approves the payment."
+ },
+ {
+  "term": "Buying committee",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The group of people at a company who jointly influence a major purchase, each with different concerns.",
+  "example": "For a hospital's equipment order, doctors, finance and administration each give input."
+ },
+ {
+  "term": "Pain point",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Customers"
+  ],
+  "meaning": "A specific, recurring problem that frustrates a customer and that your product can solve.",
+  "example": "A restaurant owner loses hours each night reconciling cash; a simple billing app targets that pain."
+ },
+ {
+  "term": "Value proposition",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Strategy"
+  ],
+  "meaning": "A clear statement of the benefit you give a customer and why it beats alternatives.",
+  "example": "'Fresh vegetables at your door by 7 am, with no minimum order.'"
+ },
+ {
+  "term": "Weighted pipeline",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A sales forecast that multiplies each deal's value by its chance of closing, giving a more realistic expected total.",
+  "example": "A ₹10 lakh deal with a 30 percent chance counts as ₹3 lakh in the forecast."
+ },
+ {
+  "term": "Sales velocity",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "How quickly deals move through your pipeline into revenue, based on number of deals, deal size, win rate and cycle length.",
+  "example": "Shortening the sales cycle from 30 to 20 days raises the money you earn each month."
+ },
+ {
+  "term": "Stalled deal",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "An opportunity that has stopped progressing, with the buyer not replying or deciding.",
+  "example": "A quote sent six weeks ago with no response is marked stalled and gets a final check-in."
+ },
+ {
+  "term": "Loss review",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Looking back at deals you lost to learn why, such as price, timing or a competitor, so you can improve.",
+  "example": "After losing three tenders, the team finds its delivery time was longer than rivals."
+ },
+ {
+  "term": "Sell-in and sell-out",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Sell-in is what a maker sells to distributors or shops; sell-out is what those shops sell on to final customers. A gap signals piling stock.",
+  "example": "A brand ships 1,000 cartons to shops, but customers buy only 400, so shops reorder less."
+ },
+ {
+  "term": "Primary and secondary sales",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Primary sales go from the company to its distributor; secondary sales go from the distributor to retailers.",
+  "example": "A biscuit maker bills a distributor, who then supplies the neighbourhood kirana stores."
+ },
+ {
+  "term": "Channel stuffing",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Pushing excess stock onto distributors or shops to show high sales, which later returns as unsold goods or discounts.",
+  "example": "A manufacturer pushes extra stock at quarter-end, and shops later demand returns."
+ },
+ {
+  "term": "Beat plan",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A planned route and schedule for a field sales rep to visit shops in a set order across days.",
+  "example": "A rep visits 25 shops each day on a fixed weekly route in one town."
+ },
+ {
+  "term": "Trade scheme",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Pricing"
+  ],
+  "meaning": "A discount, gift or bonus offered to distributors or retailers to encourage them to stock and push your product.",
+  "example": "A soap maker gives shops one free carton on every ten cartons bought this month."
+ },
+ {
+  "term": "Rebate",
+  "full": "",
+  "tags": [
+   "Sales",
+   "Pricing"
+  ],
+  "meaning": "A refund or discount given after purchase, often for hitting a volume target.",
+  "example": "A wholesaler returns 2 percent of the year's billing to a retailer who bought over ₹10 lakh."
+ },
+ {
+  "term": "Hunter and farmer",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Two sales roles: hunters win new customers, farmers nurture and grow business with existing ones.",
+  "example": "One person cold-calls new clinics; another keeps current clinics ordering regularly."
+ },
+ {
+  "term": "Inside and field sales",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "Inside sales is done remotely by phone or online; field sales means visiting customers in person.",
+  "example": "A small firm uses calls for reorders and sends a rep to visit larger clients."
+ },
+ {
+  "term": "Order book",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "The list of confirmed orders yet to be delivered, showing how much future work and revenue you have secured.",
+  "example": "A furniture workshop with orders worth ₹8 lakh pending knows it is busy for two months."
+ },
+ {
+  "term": "Spiff",
+  "full": "",
+  "tags": [
+   "Sales"
+  ],
+  "meaning": "A short-term cash or gift incentive given to salespeople for selling a particular product.",
+  "example": "A mobile shop pays staff ₹200 extra for every phone cover of a slow-selling brand sold this week."
+ },
+ {
+  "term": "NDR",
+  "full": "Non-delivery report",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A courier's alert that a delivery attempt failed, such as customer unavailable or address wrong, asking the seller to act before the parcel goes back.",
+  "example": "A courier flags NDR for an unreachable buyer; the seller calls and gets a new delivery slot."
+ },
+ {
+  "term": "Reverse logistics",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "The process of taking products back from customers for returns, exchanges or repairs and sorting what to do with them.",
+  "example": "A returned kurta is picked up, inspected, and resold if unworn."
+ },
+ {
+  "term": "Pincode serviceability",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Whether a courier can deliver to or pick up from a given postal pincode. Unserviceable areas cannot receive your orders.",
+  "example": "A buyer in a remote village cannot order because no courier covers that pincode."
+ },
+ {
+  "term": "AWB",
+  "full": "Air waybill number",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A unique tracking number printed on a parcel's shipping label, used by couriers and customers to follow the shipment.",
+  "example": "The seller shares the AWB so the buyer can track the parcel online."
+ },
+ {
+  "term": "Shipping aggregator",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A service that connects sellers to many couriers on one dashboard, so they can compare, book and track shipments easily.",
+  "example": "A small seller compares four couriers for a parcel and books the cheapest reliable one."
+ },
+ {
+  "term": "Last-mile delivery",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "The final leg of a parcel's journey, from the local hub to the customer's door; often the costliest and most error-prone.",
+  "example": "A delivery rider takes the parcel from the area hub to a third-floor flat."
+ },
+ {
+  "term": "First-mile pickup",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "The initial step where the courier collects goods from the seller's location before sending them on.",
+  "example": "A courier collects ten parcels from a home-based seller each evening."
+ },
+ {
+  "term": "Hyperlocal delivery",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Delivering goods within a small nearby area, often within hours, from local shops or small warehouses.",
+  "example": "A neighbourhood bakery delivers cakes within 5 km on the same day."
+ },
+ {
+  "term": "Cart abandonment",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "When shoppers add items to the basket but leave without paying. A key leak in online stores.",
+  "example": "A buyer fills a cart of ₹1,800 then leaves after seeing delivery charges."
+ },
+ {
+  "term": "Checkout friction",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Anything that makes paying harder, such as forced sign-ups, long forms or few payment options, causing buyers to quit.",
+  "example": "Removing a mandatory account creation step helps more shoppers finish their orders."
+ },
+ {
+  "term": "One-click checkout",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A feature letting returning shoppers buy instantly using saved address and payment details.",
+  "example": "A repeat customer taps once to reorder her usual tea packs."
+ },
+ {
+  "term": "Payment gateway",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Banking & Loans"
+  ],
+  "meaning": "A secure service that processes card, UPI and net banking payments between buyer and your online store.",
+  "example": "Your website uses a gateway so customers can pay by UPI or card."
+ },
+ {
+  "term": "Payment link",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A web link you send to a customer that opens a ready payment page for a set amount, useful for chat-based selling.",
+  "example": "A home baker sends a payment link on WhatsApp for a ₹1,200 cake order."
+ },
+ {
+  "term": "Chargeback",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Banking & Loans"
+  ],
+  "meaning": "When a buyer disputes a card payment with their bank and the money is pulled back from the seller, often after a claim of non-delivery or fraud.",
+  "example": "A buyer claims a parcel never arrived, and the bank reverses the ₹2,000 payment pending proof."
+ },
+ {
+  "term": "Settlement cycle",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Cash"
+  ],
+  "meaning": "The time gap between a customer paying and the money reaching the seller's bank account.",
+  "example": "A marketplace pays out a week after delivery, so cash is tied up meanwhile."
+ },
+ {
+  "term": "Buy Box",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "The prominent 'add to cart' spot on a marketplace listing where one seller's offer is shown by default; winning it brings most of the sales.",
+  "example": "Several sellers offer the same earphones, but the one with fast delivery and fair price wins the Buy Box."
+ },
+ {
+  "term": "Listing quality",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "How complete and appealing a product page is, with good title, images, description and details. Better listings convert and rank better.",
+  "example": "Adding clear photos and size charts lifts orders for the same product."
+ },
+ {
+  "term": "Catalogue",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "The set of product listings with details and images that a seller maintains on a store or marketplace.",
+  "example": "A seller uploads 300 products with images and sizes into her online catalogue."
+ },
+ {
+  "term": "Sponsored listing",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Marketing"
+  ],
+  "meaning": "A paid placement that makes your product appear higher or more often in marketplace search results.",
+  "example": "A seller pays per click so her lamp shows on the first page for 'table lamp'."
+ },
+ {
+  "term": "ROAS",
+  "full": "Return on ad spend",
+  "tags": [
+   "Online Selling",
+   "Marketing"
+  ],
+  "meaning": "Revenue earned for each rupee spent on advertising, used to judge whether ads are worth it.",
+  "example": "Spending ₹1,000 on ads and earning ₹4,000 in sales gives a ROAS of 4."
+ },
+ {
+  "term": "Social commerce",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Selling directly through social media apps, using posts, stories and chats to sell products.",
+  "example": "A saree seller shows designs on Instagram and takes orders through direct messages."
+ },
+ {
+  "term": "Live commerce",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Selling through live video where hosts demonstrate products and viewers can buy during the stream.",
+  "example": "A jewellery seller runs a weekly live show and takes orders from comments."
+ },
+ {
+  "term": "Quick commerce",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Ultra-fast delivery of groceries and small items, typically within minutes, from nearby small warehouses.",
+  "example": "A customer orders milk and bread and has them delivered within ten to fifteen minutes."
+ },
+ {
+  "term": "Multichannel selling",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Selling the same products across several places, such as your site, marketplaces and social media.",
+  "example": "A brand lists its soaps on its own website and two marketplaces."
+ },
+ {
+  "term": "Omnichannel",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Linking all your selling channels, offline and online, so customers get a smooth, connected experience.",
+  "example": "A shopper checks stock online, orders on the app and collects from the nearest store."
+ },
+ {
+  "term": "Inventory sync",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "Automatically updating stock counts across all your channels so each shows the true available quantity.",
+  "example": "When a shirt sells in the shop, the website count drops immediately."
+ },
+ {
+  "term": "Overselling",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Accepting orders for more units than you actually have, leading to cancellations and unhappy customers.",
+  "example": "Two channels each sell the last item, and one buyer must be refunded."
+ },
+ {
+  "term": "Stockout",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "When an item runs out, so you cannot fulfil demand and lose sales and search ranking.",
+  "example": "A best-selling serum sells out for ten days, and rivals take the customers."
+ },
+ {
+  "term": "Flash sale",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Marketing"
+  ],
+  "meaning": "A very short, steep discount event that creates urgency to buy quickly.",
+  "example": "A store runs a six-hour sale on kitchenware and clears old stock."
+ },
+ {
+  "term": "Free shipping threshold",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Pricing"
+  ],
+  "meaning": "A minimum order value above which delivery is free, which encourages shoppers to add more items.",
+  "example": "Offering free delivery above ₹799 nudges buyers to add a second item."
+ },
+ {
+  "term": "Volumetric weight",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "A weight couriers calculate from a parcel's size rather than its actual weight, and charge on whichever is higher.",
+  "example": "A large but light pillow box is billed for its bulky size, not its low weight."
+ },
+ {
+  "term": "Weight discrepancy",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "A mismatch between the weight a seller declared and what the courier measures, leading to extra charges.",
+  "example": "A courier measures a parcel as heavier than declared and bills the seller the difference."
+ },
+ {
+  "term": "Prepaid orders",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Orders paid for online at purchase, as opposed to cash on delivery. They usually have fewer cancellations and returns.",
+  "example": "A seller offers a small discount to steer buyers toward prepaid orders."
+ },
+ {
+  "term": "COD remittance",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Cash"
+  ],
+  "meaning": "The process in which a courier hands over to the seller the cash it collected from customers on delivery, usually after some days.",
+  "example": "A seller waits several days to receive the money collected on COD orders."
+ },
+ {
+  "term": "Product feed",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Marketing"
+  ],
+  "meaning": "A structured file of your product data that is sent to shopping platforms and ad channels to list products automatically.",
+  "example": "A store uploads a product feed so its items appear on a shopping comparison page."
+ },
+ {
+  "term": "Account health",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A marketplace's score of how well you follow its rules, covering things like late shipping, cancellations and complaints. A poor score can limit selling.",
+  "example": "A seller with many late dispatches sees a warning on her account health."
+ },
+ {
+  "term": "Storefront",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Your online shop page, either on your own website or inside a marketplace, where customers browse your products.",
+  "example": "A seller customises her marketplace storefront with her brand logo and collections."
+ },
+ {
+  "term": "Trust badges",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Customers"
+  ],
+  "meaning": "Small signs on a website, such as secure payment or return guarantee icons, that make buyers feel safer buying.",
+  "example": "Adding a 'secure payment' badge near the pay button reassures first-time buyers."
+ },
+ {
+  "term": "Pre-order",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Letting customers buy a product before it is in stock or released, often to gauge demand and raise cash.",
+  "example": "A craft brand takes pre-orders for a new lamp and then makes only that many."
+ },
+ {
+  "term": "Subscription box",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A package of products delivered regularly on a prepaid plan, creating steady repeat revenue.",
+  "example": "A tea brand ships a monthly box of three new blends."
+ },
+ {
+  "term": "Cross-border e-commerce",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Selling products online to customers in other countries, which involves shipping, customs and local rules.",
+  "example": "A handloom seller ships scarves to buyers abroad, handling export paperwork."
+ },
+ {
+  "term": "Private label",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Strategy"
+  ],
+  "meaning": "Products made by one company but sold under another business's own brand name.",
+  "example": "A retailer sells spices made by a factory under its own label."
+ },
+ {
+  "term": "White label",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A ready-made product from a maker that other businesses can rebrand and sell as their own.",
+  "example": "A seller adds her logo to ready-made skincare and sells it as her brand."
+ },
+ {
+  "term": "Wholesale selling",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Selling goods in large quantities at lower unit prices to businesses that resell them.",
+  "example": "A garment maker sells 500 pieces to a retailer at a bulk rate."
+ },
+ {
+  "term": "Dynamic pricing",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Pricing"
+  ],
+  "meaning": "Changing prices automatically based on demand, competition, stock or time.",
+  "example": "A seller's tool lowers a price when rivals cut theirs and raises it when stock is low."
+ },
+ {
+  "term": "Price parity",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Pricing"
+  ],
+  "meaning": "Keeping your price the same across channels so no channel looks unfairly costlier.",
+  "example": "A brand keeps the same price on its website and the marketplace."
+ },
+ {
+  "term": "Delivery TAT",
+  "full": "Turnaround time",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "The promised time from order to delivery; reliable, shorter times build trust.",
+  "example": "A store promises delivery within three days and meets it nearly every time."
+ },
+ {
+  "term": "Return window",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "The number of days a buyer can send back a product for a refund or exchange.",
+  "example": "A clothing store gives a seven-day return window for unused items."
+ },
+ {
+  "term": "Dark patterns",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Sneaky design tricks that push users into actions they did not intend, such as hidden fees or pre-ticked add-ons. They damage trust and may break rules.",
+  "example": "A checkout quietly adds paid insurance unless the buyer unticks a tiny box."
+ },
+ {
+  "term": "Attach rate",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "The share of buyers who add a related item to their main purchase.",
+  "example": "Out of 100 phone buyers, 30 also buy a case, so the attach rate is 30 percent."
+ },
+ {
+  "term": "Abandoned cart recovery",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Marketing"
+  ],
+  "meaning": "Reminding shoppers about items they left in their cart through messages or emails to win back the sale.",
+  "example": "A shopper gets a message the next morning saying her cart is still waiting."
+ },
+ {
+  "term": "ONDC",
+  "full": "Open Network for Digital Commerce",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "An Indian initiative that lets buyers and sellers on different apps find and trade with each other through an open network, rather than one closed marketplace.",
+  "example": "A small shop listed on one seller app can be found by buyers using another app."
+ },
+ {
+  "term": "Seller onboarding",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "The steps a business follows to start selling on a platform, such as registering, submitting documents and listing products.",
+  "example": "A new seller submits tax details and bank information to begin on a marketplace."
+ },
+ {
+  "term": "Return fraud",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "Dishonest returns, such as sending back a used item or an empty box, to claim refunds.",
+  "example": "A buyer returns a counterfeit watch in place of the genuine one received."
+ },
+ {
+  "term": "Category approval",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A rule on some platforms requiring sellers to get permission before selling certain product categories or brands.",
+  "example": "A seller must submit invoices before listing branded electronics."
+ },
+ {
+  "term": "Hyperlocal marketplace",
+  "full": "",
+  "tags": [
+   "Online Selling"
+  ],
+  "meaning": "A platform that connects customers to shops within their neighbourhood for quick delivery or pickup.",
+  "example": "A local app lists nearby kirana shops that deliver in an hour."
+ },
+ {
+  "term": "Pickup exception",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Operations"
+  ],
+  "meaning": "A failure of the courier to collect a parcel as scheduled, delaying the dispatch.",
+  "example": "The rider does not arrive on time, so the order misses the day's dispatch."
+ },
+ {
+  "term": "COD handling fee",
+  "full": "",
+  "tags": [
+   "Online Selling",
+   "Pricing"
+  ],
+  "meaning": "An extra charge often added to orders paid in cash at the door, covering the added handling and risk.",
+  "example": "A buyer sees a small COD handling charge at checkout."
+ },
+ {
+  "term": "Lean startup",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "An approach to building a business by testing ideas quickly with small experiments and learning from customers, rather than building everything first.",
+  "example": "Before building an app, a founder takes manual orders on WhatsApp to see if people want it."
+ },
+ {
+  "term": "Build-measure-learn",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A repeating loop: build something small, measure how customers respond, learn from it, and then decide what to change.",
+  "example": "A founder launches a simple version, checks sign-ups, and adjusts features accordingly."
+ },
+ {
+  "term": "Customer discovery",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "Talking to potential customers early to understand their real problems before building a product.",
+  "example": "A founder interviews thirty shopkeepers about billing troubles before writing any code."
+ },
+ {
+  "term": "Problem-solution fit",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "The point where you have confirmed that a real problem exists and that your proposed solution addresses it.",
+  "example": "Many tailors confirm that missed measurements cause trouble, and your measurement tool solves it."
+ },
+ {
+  "term": "Founder-market fit",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "How well a founder's background and insight match the market they are tackling.",
+  "example": "A former pharmacist building tools for chemists understands the pain deeply."
+ },
+ {
+  "term": "Co-founder",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Ownership"
+  ],
+  "meaning": "Someone who starts a company alongside you, sharing risk, work and ownership.",
+  "example": "Two friends with tech and sales skills start a firm together and split ownership."
+ },
+ {
+  "term": "Founder vesting",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Ownership"
+  ],
+  "meaning": "Earning your shares gradually over time, so a founder who leaves early does not keep a full stake.",
+  "example": "A founder earns her shares over four years instead of owning them from day one."
+ },
+ {
+  "term": "Cliff",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Ownership"
+  ],
+  "meaning": "An initial period, often a year, before any shares vest. Leave before it and you earn none.",
+  "example": "If a cofounder leaves in month eight with a one-year cliff, he gets no shares."
+ },
+ {
+  "term": "Founders' agreement",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Legal"
+  ],
+  "meaning": "A written agreement among founders setting out ownership, roles, decision rights and what happens if someone leaves.",
+  "example": "Three founders sign an agreement stating who holds what share and who is CEO."
+ },
+ {
+  "term": "Bridge round",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A small, short-term funding top-up to carry a startup until a larger round or a milestone.",
+  "example": "A startup raises a small bridge from existing investors to last until a bigger round."
+ },
+ {
+  "term": "SAFE",
+  "full": "Simple agreement for future equity",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "An agreement where an investor gives money now in exchange for the right to get shares later, usually at the next funding round.",
+  "example": "An investor puts in ₹50 lakh under a SAFE and receives shares when the next round happens."
+ },
+ {
+  "term": "Convertible note",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A loan from an investor that later turns into shares, instead of being repaid in cash.",
+  "example": "An angel lends ₹30 lakh that converts into equity at the next round, usually at a discount."
+ },
+ {
+  "term": "Pre-money and post-money valuation",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "Pre-money is a company's value before new investment; post-money adds the new money. The difference sets the share the investor gets.",
+  "example": "A ₹4 crore pre-money with ₹1 crore invested makes post-money ₹5 crore, so the investor owns 20 percent."
+ },
+ {
+  "term": "Down round",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A funding round where the company is valued lower than in its previous round, often hurting existing owners.",
+  "example": "A startup valued at ₹100 crore last year raises at ₹70 crore this year."
+ },
+ {
+  "term": "Anti-dilution protection",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A right that protects an investor's stake if the company later sells shares at a lower price than they paid.",
+  "example": "If new shares sell cheaper, an investor's protection adjusts their holding to soften the loss."
+ },
+ {
+  "term": "Liquidation preference",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A term that says investors get their money back first, before others, if the company is sold or closed.",
+  "example": "In a sale for ₹5 crore, an investor with a preference takes back their ₹2 crore first."
+ },
+ {
+  "term": "Pro-rata right",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "An investor's right to join future rounds to keep their same percentage of ownership.",
+  "example": "An investor holding 10 percent buys more shares in a new round to stay at 10 percent."
+ },
+ {
+  "term": "Drag-along right",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Legal"
+  ],
+  "meaning": "A clause that lets majority owners force minority owners to join a sale of the company on the same terms.",
+  "example": "Majority holders agree to a buyout, and small holders must sell too."
+ },
+ {
+  "term": "Tag-along right",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Legal"
+  ],
+  "meaning": "A clause that lets minority owners join if the majority sells their shares, on the same terms.",
+  "example": "If founders sell to a buyer, the small investor can sell at the same price."
+ },
+ {
+  "term": "Right of first refusal",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Legal"
+  ],
+  "meaning": "A right to buy shares before they are sold to an outsider, matching the outsider's offer.",
+  "example": "A founder wants to sell shares, but existing investors get the first chance to buy them."
+ },
+ {
+  "term": "Lead investor",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "The main investor in a funding round who sets the key terms and often brings other investors along.",
+  "example": "A fund puts in the biggest cheque and negotiates terms for everyone else."
+ },
+ {
+  "term": "Due diligence",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A careful check of a company's finances, legal papers and operations that investors or buyers do before committing.",
+  "example": "Before investing, a fund reviews contracts, tax filings and customer records."
+ },
+ {
+  "term": "Pitch deck",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A short slide presentation that explains your business to investors: problem, solution, market, traction, team and funding ask.",
+  "example": "A founder uses ten slides to show her business and request ₹2 crore."
+ },
+ {
+  "term": "Accelerator",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A short, intense programme that offers mentoring and often small funding to help startups grow fast, usually in exchange for shares.",
+  "example": "A startup joins a three-month programme and ends with a presentation to investors."
+ },
+ {
+  "term": "Incubator",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "An organisation that supports very early startups with space, guidance and networks, usually over a longer time than an accelerator.",
+  "example": "A college incubator gives a student team a workspace and mentors."
+ },
+ {
+  "term": "Traction",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Evidence that customers want your product, such as growing sales, users or repeat orders.",
+  "example": "A startup shows steady monthly growth in paying customers to convince investors."
+ },
+ {
+  "term": "Hockey-stick growth",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "A growth pattern that is flat for a time and then rises sharply, like the shape of a hockey stick.",
+  "example": "Sales stay tiny for a year and then jump after a hit product launch."
+ },
+ {
+  "term": "Product-led growth",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Growing mainly because the product itself attracts, converts and retains users, such as through free trials, rather than relying on sales staff.",
+  "example": "A tool lets users try it free, and many upgrade by themselves."
+ },
+ {
+  "term": "Growth hacking",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Marketing"
+  ],
+  "meaning": "Using quick, creative, low-cost experiments to grow users or sales fast.",
+  "example": "A startup tests ten small ideas in a week and keeps the one that doubles sign-ups."
+ },
+ {
+  "term": "Viral coefficient",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Marketing"
+  ],
+  "meaning": "The average number of new users each existing user brings in. Above one, growth feeds itself.",
+  "example": "Each user invites 1.2 friends who join, so the user base grows by itself."
+ },
+ {
+  "term": "North Star metric",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "The single number that best shows whether customers are getting value from your product, guiding the whole team.",
+  "example": "A tiffin service tracks weekly meals delivered as its North Star metric."
+ },
+ {
+  "term": "Vanity metrics",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "Numbers that look impressive but do not show real business health, such as total downloads without active use.",
+  "example": "A million downloads mean little if few people use the app."
+ },
+ {
+  "term": "AARRR metrics",
+  "full": "Acquisition, Activation, Retention, Referral, Revenue",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A five-stage view of a customer's journey: they find you, try you, stay, recommend you and pay.",
+  "example": "A startup finds many visit its site but few sign up, so it improves activation."
+ },
+ {
+  "term": "Product roadmap",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A plan showing which features or improvements a team intends to build and in what order.",
+  "example": "A team lists search, payments and reports as the next three releases."
+ },
+ {
+  "term": "Technical debt",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "The future cost created when quick, messy shortcuts are taken in software, making later changes slower and harder.",
+  "example": "A rushed app works now but needs expensive rewrites when new features are added."
+ },
+ {
+  "term": "Blitzscaling",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Growing as fast as possible, prioritising speed over efficiency, usually backed by heavy funding.",
+  "example": "A company spends heavily to enter many cities at once to beat rivals."
+ },
+ {
+  "term": "Decacorn",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A startup valued at more than ten billion dollars, far above a unicorn.",
+  "example": "A fast-growing firm whose value passes that mark is called a decacorn."
+ },
+ {
+  "term": "Zombie startup",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "A company that survives but does not grow or die, with just enough income to continue but too little to thrive.",
+  "example": "A firm with a handful of customers has years of flat revenue and no growth."
+ },
+ {
+  "term": "Acqui-hire",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "When a company buys a startup mainly to get its talented team rather than its product.",
+  "example": "A big firm buys a small AI team and shuts its product."
+ },
+ {
+  "term": "Stealth mode",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Working on a startup quietly without public announcement until it is ready to launch.",
+  "example": "A founder builds the product privately for a year before announcing it."
+ },
+ {
+  "term": "Lean canvas",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A one-page plan that lays out a business idea's problem, solution, customers, revenue, costs and key numbers.",
+  "example": "A founder fills the canvas in an afternoon to see if the idea holds together."
+ },
+ {
+  "term": "Business model canvas",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A one-page map of how a business creates, delivers and earns value, covering customers, channels, partners and costs.",
+  "example": "A bakery maps its customers, supplier partners and revenue sources on a single page."
+ },
+ {
+  "term": "Jobs to be done",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "A way of thinking that asks what task a customer is 'hiring' your product to do.",
+  "example": "People buy a milkshake for a boring commute, not just to drink; the job is to keep them occupied."
+ },
+ {
+  "term": "Concierge test",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Delivering your service manually, by hand, to a few customers to test demand before building any technology.",
+  "example": "A founder personally plans trips for ten customers before building a travel app."
+ },
+ {
+  "term": "Wizard of Oz test",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Making a product look automated to customers while humans secretly do the work behind the scenes.",
+  "example": "An app appears to give instant quotes, but the founder calculates them by hand."
+ },
+ {
+  "term": "Smoke test",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "Testing demand by advertising a product that does not exist yet and counting interest, such as sign-ups.",
+  "example": "A founder runs a simple page for a gadget and counts how many join the waiting list."
+ },
+ {
+  "term": "Beachhead market",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Strategy"
+  ],
+  "meaning": "A small, specific market segment you aim to dominate first, before expanding to bigger ones.",
+  "example": "A delivery startup focuses on one college area before expanding to the whole city."
+ },
+ {
+  "term": "Crossing the chasm",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "The difficult leap from selling to enthusiastic early users to winning the wider, more cautious mainstream market.",
+  "example": "A product loved by tech fans struggles to win ordinary shop owners."
+ },
+ {
+  "term": "Early adopters",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "The first customers willing to try a new product despite flaws, giving valuable feedback.",
+  "example": "A handful of cafes try a new ordering tool and tell the founder what to fix."
+ },
+ {
+  "term": "Design partner",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "An early customer who works closely with a startup to shape a product to their needs, often in return for special terms.",
+  "example": "A large retailer helps shape a stock tool and gets it at a lower price."
+ },
+ {
+  "term": "Pre-seed",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "The earliest funding stage, often from founders, friends or angels, used to build the first version of a product.",
+  "example": "Founders raise a small amount from friends to build a prototype."
+ },
+ {
+  "term": "Cohort analysis",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "Grouping customers by when they joined and comparing how each group behaves over time, such as how many stay.",
+  "example": "Customers who joined in January are compared with those from March to see which stay longer."
+ },
+ {
+  "term": "Rule of 40",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "A rule of thumb for software businesses saying that growth rate plus profit margin should add to at least forty percent.",
+  "example": "A firm growing 30 percent with a 15 percent margin scores 45, passing the rule."
+ },
+ {
+  "term": "ARR and MRR",
+  "full": "Annual and monthly recurring revenue",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "The yearly or monthly income a business can expect from ongoing subscriptions, ignoring one-time sales.",
+  "example": "A tool with 100 clients paying ₹2,000 monthly has an MRR of ₹2 lakh."
+ },
+ {
+  "term": "Net revenue retention",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Customers"
+  ],
+  "meaning": "How much revenue you keep from existing customers over time, counting upgrades and losses. Above 100 percent means existing customers spend more.",
+  "example": "Customers paid ₹10 lakh last year and ₹11 lakh this year, so retention is 110 percent."
+ },
+ {
+  "term": "DPIIT recognition",
+  "full": "Department for Promotion of Industry and Internal Trade",
+  "tags": [
+   "Startups",
+   "Legal"
+  ],
+  "meaning": "An official recognition for qualifying Indian startups that can unlock certain benefits. Conditions change, so check current norms.",
+  "example": "A new company applies for recognition to access startup schemes, subject to current rules."
+ },
+ {
+  "term": "Bus factor",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "The number of people who, if they suddenly left, would stall the business; a low number means risky dependence on one or two people.",
+  "example": "If only one engineer knows how the system works, the bus factor is one."
+ },
+ {
+  "term": "Dogfooding",
+  "full": "",
+  "tags": [
+   "Startups"
+  ],
+  "meaning": "A company using its own product internally, which exposes problems before customers find them.",
+  "example": "A billing software team handles its own invoices using its tool."
+ },
+ {
+  "term": "Venture debt",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "A loan for venture-backed startups that does not take much ownership but must be repaid with interest.",
+  "example": "A funded startup borrows to buy equipment without giving more equity."
+ },
+ {
+  "term": "Revenue-based financing",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Funding"
+  ],
+  "meaning": "Funding repaid as a share of monthly revenue until a set amount is paid back, with no ownership given away.",
+  "example": "A seller repays 5 percent of monthly sales until the loan and fee are cleared."
+ },
+ {
+  "term": "Option pool",
+  "full": "",
+  "tags": [
+   "Startups",
+   "Ownership"
+  ],
+  "meaning": "A block of shares set aside to give to future employees as stock options.",
+  "example": "Founders reserve a slice of shares to offer to key hires."
+ }
+]

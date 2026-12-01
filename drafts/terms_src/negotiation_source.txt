@@ -1,0 +1,165 @@
+5|Mixed-motive negotiation|A setting requiring cooperation to make a deal and competition to divide its value.
+6|Positional bargaining|Defending stated demands and moving through concessions from those positions.
+8|Principled negotiation|Focus on interests, options, objective standards, and separating people from problems.
+9|Mutual-gains approach|A process designed to produce legitimate, implementable gains for every party.
+18|Negotiator's dilemma|Sharing information can create value but also exposes a party to exploitation.
+23|Bargaining mix|The full set of issues available for negotiation and trade.
+24|Objective criteria|Independent benchmarks such as market data, precedent, law, or expert standards.
+25|Interdependence|The condition in which each party's result depends partly on the other's choices.
+26|Aspiration point|An ambitious but supportable outcome that guides how high you aim.
+28|Reservation point|The least favorable deal you would accept before choosing your alternative.
+31|BATNA|Best Alternative To a Negotiated Agreement; your strongest course if talks fail.
+32|WATNA|Worst Alternative To a Negotiated Agreement; the downside scenario if no deal occurs.
+33|MLATNA|Most Likely Alternative To a Negotiated Agreement; the probable no-deal outcome.
+34|ZOPA|Zone Of Possible Agreement; the overlap between parties' acceptable outcomes.
+38|Outside option|An opportunity available without the current counterpart; often a component of BATNA.
+39|Negotiation surplus|The value created by agreement beyond the parties' no-deal alternatives.
+41|Tradeable|Something low-cost to you but potentially valuable to the other side.
+43|Negotiation mandate|The scope, objectives, and discretion given to a representative.
+44|Authority limit|The maximum commitment a negotiator may make without further approval.
+45|Stakeholder mapping|Identifying affected people, their interests, influence, and likely positions.
+48|Principal-agent problem|Misalignment between a represented party and the agent negotiating for it.
+50|Weighted scoring model|Assigning weights and points so different deal packages can be compared consistently.
+54|Pareto efficiency|A result where no party can improve without making another worse off.
+55|Pareto frontier|The set of all Pareto-efficient outcomes available to the parties.
+57|Logrolling|Trading across issues because the parties rank those issues differently.
+58|Issue linkage|Connecting separate issues so movement on one supports movement on another.
+60|Trade-off matrix|A table comparing each side's priorities, costs, and possible exchanges.
+64|Agenda control|Shaping what is discussed, in what order, and under which rules.
+65|Process design|Deliberately structuring participants, timing, venue, rules, and decision procedures.
+67|First-offer advantage|The tendency for the first credible offer to pull outcomes toward it.
+68|Anchoring|Establishing an initial reference point that shapes subsequent judgments and offers.
+69|Counter-anchor|A justified alternative reference point used to neutralize an extreme anchor.
+72|Conditional concession|Giving only if the other side provides a specified return.
+74|Diminishing concessions|Progressively smaller moves signaling that a limit is approaching.
+75|Concession pattern|The size, timing, and sequence of concessions, which communicate expectations.
+78|Bracketing|Using successive ranges or midpoints to guide bargaining toward a target.
+79|MESO|Multiple Equivalent Simultaneous Offers: differently structured packages of equal value to you.
+80|Contingent agreement|A deal whose terms depend on which uncertain future event occurs.
+82|Post-settlement settlement|Reopening a completed deal only to seek changes beneficial to everyone.
+83|Trial balloon|A tentative idea floated to test reactions without making a commitment.
+84|Ackerman model|A planned concession ladder toward a target, commonly 65–85–95–100 percent.
+87|Flinch|A visible or verbal reaction conveying that an offer is surprisingly unacceptable.
+88|Vise|Pressure without a counteroffer, often expressed as “You'll have to do better.”
+89|Good cop/bad cop|Two negotiators alternate harshness and sympathy to steer concessions.
+90|Higher authority|Deferring approval to an absent superior, genuinely or as a pressure tactic.
+91|Limited authority|Claiming restricted decision power to resist concessions or reopen settled points.
+92|Nibble|Requesting a small extra benefit when the main deal is nearly complete.
+93|Bogey|Pretending a low-priority issue matters greatly so it can later be traded.
+94|Snow job|Overloading the other side with information to obscure what matters.
+97|Salami slicing|Gaining a large cumulative advantage through many individually small requests.
+100|Exploding offer|An attractive proposal that expires quickly, limiting comparison and deliberation.
+101|Boulwarism|Making one supposedly fair final offer at the outset and refusing further movement.
+102|Mother Hubbard|Claiming there is simply nothing left to give, whether true or not.
+103|Fait accompli|Acting first and presenting the changed situation as irreversible.
+104|Brinkmanship|Pushing toward breakdown to make the other side yield first.
+107|Stonewalling|Refusing to engage, answer, explain, or move in order to exhaust the other side.
+110|False scarcity|Exaggerating limited availability to trigger urgency and competition.
+111|Phantom offer|Referring to a nonexistent competing bid or option to create pressure.
+112|Bait and switch|Attracting agreement with one proposition, then substituting worse terms.
+113|Cherry-picking|Selecting only the most favorable components from several package offers.
+114|Door-in-the-face technique|Starting with an excessive request so the smaller real request feels reasonable.
+116|Crunch|Declaring terms insufficient without specifying what improvement would secure agreement.
+117|Black swan|A hidden, highly consequential fact that can transform perceived leverage or options.
+121|Retrade|Reopening agreed economics late in the process to demand more favorable terms.
+122|Last-minute add-on|Introducing a new demand when delay or sunk costs make refusal difficult.
+124|BAFO|Best And Final Offer; a formally designated last proposal, common in procurement.
+125|Negotiauction|A hybrid process combining direct negotiation with competitive auction dynamics.
+129|Reflection or mirroring|Repeating key words or phrases to invite elaboration and slow the exchange.
+130|Emotion labeling|Naming a perceived feeling without insisting your interpretation is correct.
+131|Minimal encourager|A brief response such as “go on” that signals attentive listening.
+132|Effective pause or strategic silence|Deliberate quiet used for thought, regulation, emphasis, or disclosure.
+133|I-message|Describing your feeling and its cause without accusing the other person.
+137|Calibrated question|A “what” or “how” question that encourages the counterpart to solve a problem.
+138|No-oriented question|A question designed to let the counterpart safely answer “no” and retain control.
+139|Accusation audit|Stating likely negative perceptions upfront so they lose some emotional force.
+140|Tactical empathy|Demonstrating accurate understanding of another's perspective without necessarily agreeing.
+141|Perspective-taking|Deliberately reasoning from the counterpart's informational and motivational viewpoint.
+142|Reframing|Changing how an issue is described so different solutions become visible.
+145|Funnel questioning|Moving systematically from broad exploration to narrow verification.
+148|Metacommunication|Talking explicitly about how the conversation or negotiation process is functioning.
+150|Golden bridge|A face-saving path that makes it easier for the other side to say yes.
+151|Fixed-pie bias|Assuming interests are directly opposed even when mutually beneficial trades exist.
+155|Endowment effect|Valuing something more highly merely because you own or control it.
+158|Escalation of commitment|Investing further in a failing course because of prior commitment.
+162|Egocentric fairness bias|Sincerely viewing the allocation best for oneself as the fairest allocation.
+166|Reactive devaluation|Discounting a proposal because it came from an adversary.
+167|Winner's curse|Winning by paying too much or asking too little, often under information asymmetry.
+168|Contrast effect|Evaluating an offer relative to another option rather than on its own merits.
+170|Naive realism|Believing you see reality objectively while dissenters are biased or uninformed.
+171|False consensus effect|Overestimating how widely other people share your beliefs and preferences.
+172|Projection bias|Assuming others' preferences, motives, or future states resemble your own.
+173|Ambiguity aversion|Preferring a known risk to an option with unclear probabilities.
+174|Temporal discounting|Preferring a smaller immediate benefit over a larger delayed benefit.
+175|Hot-cold empathy gap|Misjudging how strongly emotional states will affect choices and behavior.
+177|Positive leverage|Something desirable you can provide or help the counterpart obtain.
+179|Normative leverage|Standards, identity, fairness, or consistency pressures supporting your request.
+183|Informational power|Influence arising from valuable facts, analysis, or privileged access.
+184|Referent power|Influence arising from admiration, identification, or a valued relationship.
+189|Dependence asymmetry|Power created when one party needs the relationship more than the other.
+190|Credible threat|A threatened action the issuer can and rationally would carry out.
+192|Commitment device|A step that limits future choice and makes a stated position more believable.
+194|Calculus-based trust|Trust grounded in incentives, monitoring, and the cost of betrayal.
+197|Reciprocity norm|Social pressure to return benefits, concessions, or harmful treatment in kind.
+198|Procedural fairness|Perceived fairness of the process, voice, consistency, and treatment.
+199|Social capital|Useful resources embedded in relationships, networks, and mutual obligations.
+200|Relational contract|A long-term arrangement sustained partly by norms and trust beyond written terms.
+202|High-context communication|Meaning relies heavily on relationships, situation, implication, and nonverbal cues.
+206|Power distance|The degree to which unequal authority is expected and accepted.
+208|Monochronic time|Treating time as linear, scheduled, and oriented toward one task at a time.
+209|Polychronic time|Treating time flexibly while managing relationships and several activities together.
+211|Face culture|A cultural pattern emphasizing harmony, hierarchy, and protection of social standing.
+213|Face-saving|Preserving dignity and public standing while enabling movement or concession.
+214|Guanxi|Relationship networks and reciprocal obligations important in many Chinese business settings.
+215|Nemawashi|Informal Japanese consensus-building conducted before a formal decision meeting.
+218|Coalition|A temporary alliance formed to increase influence or advance shared interests.
+219|Blocking coalition|A grouping large or powerful enough to prevent a proposed outcome.
+221|Coalition instability|The tendency of alliances to shift as issues, payoffs, and alternatives change.
+224|Back-table negotiation|Internal bargaining with one's own organization or constituents during external talks.
+225|Internal alignment|Securing a shared mandate, priorities, messages, and approval path within a team.
+230|Impasse|A point where talks stop producing movement, though a later breakthrough may remain possible.
+232|Ripeness|A condition in which parties are sufficiently motivated and able to pursue resolution.
+233|Mutually hurting stalemate|A costly deadlock neither side can win at an acceptable price.
+234|Cooling-off period|A planned pause allowing emotion, pressure, or conflict intensity to subside.
+237|Facilitative mediation|A mediator improves communication and option generation without judging merits.
+238|Evaluative mediation|A mediator also assesses strengths, risks, or likely adjudicated outcomes.
+239|Transformative mediation|A process emphasizing party empowerment and mutual recognition.
+243|Med-arb|Mediation followed by arbitration if unresolved issues remain.
+244|Conciliation|A neutral assists settlement, often taking a more active proposal-making role.
+245|Early neutral evaluation|An expert neutral gives an early, nonbinding assessment of a dispute.
+248|Caucus|A private meeting between a neutral and one party or negotiating team.
+249|Shuttle diplomacy|A neutral carries information and proposals between parties meeting separately.
+250|Reality testing|Examining assumptions, risks, and alternatives to assess whether a position is realistic.
+253|Nash equilibrium|A strategy profile where no player benefits by changing strategy alone.
+254|Nash bargaining solution|An efficient division maximizing the product of gains over disagreement payoffs.
+255|Kalai-Smorodinsky solution|A bargaining solution preserving proportional gains toward each party's ideal payoff.
+260|Prisoner's dilemma|Individual incentives produce mutual defection even though cooperation is jointly better.
+261|Ultimatum game|One player proposes a split; the other accepts it or both receive nothing.
+263|Chicken game|Each side prefers the other to yield, but mutual non-yielding is disastrous.
+264|Stag hunt|Cooperation pays most, but is risky unless each side trusts the other to cooperate.
+266|Shadow of the future|Future interaction increases the present value of cooperation and reputation.
+267|Backward induction|Solving a sequential game from its final decisions back to the beginning.
+268|Subgame-perfect equilibrium|Strategies forming a Nash equilibrium after every possible history.
+271|Signaling|Taking an observable action intended to reveal otherwise private information.
+272|Screening|Designing choices that induce differently informed counterparts to reveal their type.
+273|Cheap talk|Costless, nonbinding communication whose credibility depends on aligned incentives.
+274|Asymmetric information|One party possesses relevant information that another lacks.
+275|Focal point|A salient outcome parties coordinate on when several equilibria are possible.
+277|Puffery|Exaggerated promotional opinion usually distinguished from a concrete factual representation.
+287|Undue influence|Excessive persuasion exploiting vulnerability, trust, dependency, or authority.
+288|Unconscionability|Extreme procedural or substantive unfairness that can defeat enforcement.
+289|Conflict of interest|Competing duties or personal interests that impair loyal, independent judgment.
+291|Without prejudice|A label sometimes protecting genuine settlement communications; effect is jurisdiction-specific.
+292|Settlement privilege|Evidentiary protection that can limit use or disclosure of settlement communications.
+299|Ethical fading|Failing to notice the moral dimension of a decision framed as merely commercial.
+300|Moral disengagement|Rationalizing harmful conduct so ordinary ethical self-restraint is bypassed.
+304|Heads of terms|A preliminary outline of agreed deal points, common in some jurisdictions.
+306|Ratification|Formal approval by the person or body whose consent makes a deal final.
+307|Condition precedent|An event that must occur before a contractual duty becomes effective.
+311|Indemnity|A promise to compensate another party for defined losses or claims.
+313|Liquidated damages|A pre-agreed amount or formula for loss from a defined breach.
+314|Force majeure|A clause allocating consequences of extraordinary events beyond reasonable control.
+315|Material adverse change (MAC)|A clause addressing major negative changes before closing or performance.
+316|Most-favored-nation clause|A promise that another party will receive terms no worse than specified comparators.
+317|Exclusivity|A commitment not to negotiate or transact with others for a defined scope or period.
+325|Renegotiation clause|A provision requiring or permitting talks after defined changes or trigger events.

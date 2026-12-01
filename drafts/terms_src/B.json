@@ -1,0 +1,1906 @@
+[
+ {
+  "term": "Price anchoring",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "The first number a buyer sees becomes a mental reference that makes later prices feel cheap or dear.",
+  "example": "A tailor shows a ₹8,000 suit first; the ₹3,500 suit that follows feels like a bargain."
+ },
+ {
+  "term": "Decoy effect",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "Adding a deliberately unattractive third option nudges buyers toward the option you actually want to sell.",
+  "example": "A cafe sells small at ₹80, large at ₹160 and medium at ₹150; most people pick large."
+ },
+ {
+  "term": "Charm pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Ending prices in 9 or 99 so they look lower than they are.",
+  "example": "A bag priced ₹499 sells better than the same bag at ₹500."
+ },
+ {
+  "term": "Left-digit effect",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "People read prices from the left, so ₹399 feels much closer to ₹300 than to ₹400.",
+  "example": "A shop moves a shirt from ₹400 to ₹399 and notices a jump in sales."
+ },
+ {
+  "term": "Price elasticity of demand",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A measure of how much sales fall or rise when you change the price. Elastic means buyers are sensitive; inelastic means they hardly react.",
+  "example": "Raising tea from ₹10 to ₹12 barely changes sales, so demand is inelastic."
+ },
+ {
+  "term": "Penetration pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Launching at a low price to win customers quickly, then raising it once you have a base.",
+  "example": "A new grocery app charges ₹0 delivery for three months to build habit."
+ },
+ {
+  "term": "Price skimming",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Launching at a high price for eager buyers, then lowering it step by step to reach more price-sensitive ones.",
+  "example": "A new gadget starts at ₹30,000 and drops to ₹22,000 after six months."
+ },
+ {
+  "term": "Dynamic pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "Changing prices frequently based on demand, time, stock or competitor prices, often by software.",
+  "example": "A cab fare or hotel room costs more on a festival weekend than on a quiet Tuesday."
+ },
+ {
+  "term": "Surge pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "A form of dynamic pricing where prices jump temporarily when demand outstrips supply.",
+  "example": "A ride costs 1.8 times normal during heavy rain because few drivers are available."
+ },
+ {
+  "term": "Price discrimination",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Charging different customers different prices for the same thing, based on what each is willing to pay.",
+  "example": "A cinema charges less for matinee shows and student tickets than evening shows."
+ },
+ {
+  "term": "Yield management",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Operations"
+  ],
+  "meaning": "Adjusting prices and availability to earn the most from a fixed, perishable stock such as seats or rooms.",
+  "example": "A small hotel raises rates as rooms fill and cuts them when many remain empty close to the date."
+ },
+ {
+  "term": "Willingness to pay",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "The highest price a particular customer would accept for something before walking away.",
+  "example": "One customer would pay ₹700 for a haircut, another only ₹300."
+ },
+ {
+  "term": "Reservation price",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "A buyer's personal ceiling price or a seller's personal floor price, beyond which no deal is made.",
+  "example": "A seller will not go below ₹9,000 for a used scooter, however much the buyer haggles."
+ },
+ {
+  "term": "Consumer surplus",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "The gap between what a customer was willing to pay and what they actually paid.",
+  "example": "You would pay ₹500 for a book but get it for ₹350; your surplus is ₹150."
+ },
+ {
+  "term": "Van Westendorp",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A survey method asking buyers four questions on price (too cheap, cheap, expensive, too expensive) to find an acceptable price range.",
+  "example": "A bakery surveys 100 customers and finds most accept ₹40 to ₹70 for a loaf."
+ },
+ {
+  "term": "Gabor-Granger",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A survey method that asks if people would buy at a series of prices to estimate demand at each one.",
+  "example": "Ask 50 people if they would buy a tiffin box at ₹250, then ₹300, then ₹350."
+ },
+ {
+  "term": "Conjoint analysis",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A research method that shows buyers bundles of features and prices to learn which features they value and how much they will pay.",
+  "example": "A phone maker tests battery, camera and price combinations to see which trade-offs customers prefer."
+ },
+ {
+  "term": "Price lining",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Offering products at a few fixed price points so each step signals a clear quality level.",
+  "example": "A shoe shop sells only at ₹799, ₹1,499 and ₹2,499."
+ },
+ {
+  "term": "Good-better-best",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "A three-tier offer where most buyers pick the middle option, which is often the one that earns the seller most.",
+  "example": "Basic, standard and premium service plans at ₹500, ₹900 and ₹1,500 a month."
+ },
+ {
+  "term": "Tiered pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Sales"
+  ],
+  "meaning": "Prices that step up with plan level or volume, each tier giving more features or units.",
+  "example": "A tuition app has Free, Plus and Pro plans with more mock tests in each."
+ },
+ {
+  "term": "Bundling",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Sales"
+  ],
+  "meaning": "Selling several items together at one price, usually less than buying them separately.",
+  "example": "A salon offers haircut, facial and head massage together for ₹999."
+ },
+ {
+  "term": "Unbundling",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Splitting a package into separately priced parts so customers pay only for what they use.",
+  "example": "A hostel charges rent, food and laundry separately instead of one fixed fee."
+ },
+ {
+  "term": "Razor-and-blade model",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Selling the main product cheaply, or giving it away, and earning profit on the refills or consumables bought repeatedly.",
+  "example": "A water-purifier firm sells units near cost and earns on yearly filter replacements."
+ },
+ {
+  "term": "Captive pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Charging high prices for add-ons or refills that only work with a product the customer is already locked into.",
+  "example": "A printer is cheap, but its branded ink cartridges cost a lot."
+ },
+ {
+  "term": "Two-part tariff",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A price made of a fixed fee plus a usage charge.",
+  "example": "A gym charges a ₹3,000 joining fee plus ₹500 per month; a taxi has base fare plus per-km charge."
+ },
+ {
+  "term": "Per-seat pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "Software pricing charged per user who logs in.",
+  "example": "A project tool costs ₹400 per user per month, so a team of ten pays ₹4,000."
+ },
+ {
+  "term": "Usage-based pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "Charging customers according to how much they actually use, like units, minutes or messages.",
+  "example": "A messaging service charges ₹0.20 for each SMS sent."
+ },
+ {
+  "term": "Pay what you want",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Letting customers choose their own price, sometimes with a suggested minimum.",
+  "example": "A workshop lets attendees pay ₹200 to ₹1,000 as they feel it was worth."
+ },
+ {
+  "term": "Prestige pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Setting a high price deliberately so the product signals quality or status.",
+  "example": "A handmade perfume is priced at ₹6,000 so it feels premium."
+ },
+ {
+  "term": "Veblen good",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A luxury item whose demand rises as its price rises, because the high price itself is the appeal.",
+  "example": "A designer watch becomes more desirable when its price is raised."
+ },
+ {
+  "term": "Giffen good",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A rare basic necessity for very poor buyers where demand rises when price rises, because they cannot afford better substitutes. It is mostly a textbook idea.",
+  "example": "If staple rice gets pricier, a poor family skips costlier food and buys more rice."
+ },
+ {
+  "term": "Reference price",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "The price a customer remembers or expects for a product, against which any new price is judged.",
+  "example": "Buyers expect milk near ₹60; ₹70 feels expensive even if costs rose."
+ },
+ {
+  "term": "Price war",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Rival sellers keep cutting prices to beat each other, squeezing everyone's margins.",
+  "example": "Two nearby sweet shops keep lowering laddoo prices until neither earns much."
+ },
+ {
+  "term": "Price floor",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "The lowest price you will allow, whether set by yourself, a contract or the government.",
+  "example": "A brand tells dealers never to sell below ₹1,200 so the product keeps its image."
+ },
+ {
+  "term": "Price ceiling",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "The highest price allowed or sensible in a market, set by regulation or by what buyers will bear.",
+  "example": "The government caps the retail price of an essential medicine."
+ },
+ {
+  "term": "Going-rate pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Pricing mainly by copying what competitors charge in the market.",
+  "example": "A new laundry shop charges ₹15 per shirt because others in the lane do."
+ },
+ {
+  "term": "Promotional pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Temporary price cuts used to bring attention or clear stock, such as festival offers.",
+  "example": "A bookshop runs a Diwali week with 20 per cent off."
+ },
+ {
+  "term": "Everyday low price",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "A policy of steady low prices all year instead of occasional big sales.",
+  "example": "A wholesaler keeps pulses cheap daily and never runs special sales."
+ },
+ {
+  "term": "Hi-lo pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Charging regular prices that are fairly high, with frequent deep sales that bring prices down temporarily.",
+  "example": "A clothing store sells at full price for weeks, then holds an end-of-season sale."
+ },
+ {
+  "term": "Drip pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "Showing a low headline price, then adding extra charges step by step during checkout.",
+  "example": "A ticket looks like ₹899 but reaches ₹1,150 after fees and convenience charges."
+ },
+ {
+  "term": "Bait and switch",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Legal"
+  ],
+  "meaning": "Advertising a cheap item to attract buyers, then pushing a costlier one; in many places this is an unfair trade practice.",
+  "example": "A shop advertises a ₹5,000 TV, says it is out of stock and offers a ₹9,000 one."
+ },
+ {
+  "term": "Zero-price effect",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "People react to free much more strongly than a small discount would justify.",
+  "example": "Shoppers queue for a free sample but hesitate at a ₹2 item."
+ },
+ {
+  "term": "Pain of paying",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "The emotional discomfort of handing over money, which payment methods and pricing formats can raise or lower.",
+  "example": "Customers spend more with UPI or cards than with cash, since paying feels less painful."
+ },
+ {
+  "term": "Mental accounting",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "People treat money differently depending on mental labels, such as bonus money or holiday money, even though it is all the same.",
+  "example": "A person spends a ₹5,000 bonus on a fancy dinner but would never spend ₹5,000 of salary that way."
+ },
+ {
+  "term": "Sticker shock",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "A sudden surprise at a price much higher than expected.",
+  "example": "A buyer expecting ₹30,000 for a sofa gasps at ₹55,000."
+ },
+ {
+  "term": "Rule of 100",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "A guideline that percentage discounts feel bigger for items under ₹100 and flat rupee discounts feel bigger above it.",
+  "example": "Offer 20 per cent off a ₹50 item, but ₹300 off a ₹1,500 item."
+ },
+ {
+  "term": "Volume discount",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Sales"
+  ],
+  "meaning": "A lower unit price for buying larger quantities.",
+  "example": "A stationery supplier charges ₹10 per notebook for 100, ₹8 for 1,000."
+ },
+ {
+  "term": "Early-bird pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "A lower price for those who buy early, encouraging quick commitments.",
+  "example": "Workshop tickets cost ₹500 until the 10th, ₹800 afterwards."
+ },
+ {
+  "term": "Grandfathering",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "Letting existing customers keep an old price or plan while new customers pay the new one.",
+  "example": "A software firm raises monthly fees but keeps old subscribers at the earlier rate."
+ },
+ {
+  "term": "Price fencing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Strategy"
+  ],
+  "meaning": "Rules that stop customers from using a cheaper price meant for another group.",
+  "example": "Student fares require a valid ID, so others cannot use them."
+ },
+ {
+  "term": "Rate card",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "A published list of prices for services such as advertising slots or freelance work.",
+  "example": "A local radio station sends advertisers a rate card listing each time slot's cost."
+ },
+ {
+  "term": "Price parity",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "Keeping your price the same across all places you sell, so no channel undercuts another.",
+  "example": "A brand sells at ₹1,000 on its site and all marketplaces."
+ },
+ {
+  "term": "Price match guarantee",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Customers"
+  ],
+  "meaning": "A promise to match any lower price a customer finds elsewhere.",
+  "example": "An electronics store matches the lower price on a rival's website for the same model."
+ },
+ {
+  "term": "Landed cost",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Operations"
+  ],
+  "meaning": "The total cost to get a product to your door, including purchase, freight, duty, insurance and handling; a base for setting price.",
+  "example": "Imported tiles cost ₹80 each, but freight and duty make them ₹110 landed."
+ },
+ {
+  "term": "L1 pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Sales"
+  ],
+  "meaning": "In government and large tenders, the lowest bidder (L1) usually wins, making price the main competitive weapon.",
+  "example": "Three firms bid for a supply contract; the one quoting the lowest rate is L1."
+ },
+ {
+  "term": "Target costing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Operations"
+  ],
+  "meaning": "Starting with the price customers will accept, then working backwards to design a product that fits the cost that leaves a profit.",
+  "example": "A snack maker knows buyers pay ₹10 per pack, so designs ingredients to cost ₹6."
+ },
+ {
+  "term": "Flash sale",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "A short, urgent sale at a deep discount that drives quick purchases.",
+  "example": "A seller offers 40 per cent off for four hours on a weekday."
+ },
+ {
+  "term": "Odd-even pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Marketing"
+  ],
+  "meaning": "Using odd-looking prices like ₹97 to suggest a bargain, and round prices like ₹100 to suggest quality.",
+  "example": "A budget store prices at ₹197, while a boutique prices at ₹2,000."
+ },
+ {
+  "term": "Subscription pricing",
+  "full": "",
+  "tags": [
+   "Pricing",
+   "Online Selling"
+  ],
+  "meaning": "Charging a regular fee for ongoing access instead of one-time purchases.",
+  "example": "A tiffin service sells monthly meal plans for ₹3,000."
+ },
+ {
+  "term": "Jobs to be done",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "A way of seeing customers as hiring a product to get a specific job done in their life, not just buying features.",
+  "example": "People buy a milkshake for a boring commute, not just for taste."
+ },
+ {
+  "term": "Customer journey",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "The full path a person takes from first hearing about you to buying and beyond.",
+  "example": "A customer sees a reel, visits the shop, buys, then returns after a month."
+ },
+ {
+  "term": "Touchpoint",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Any moment where a customer meets your business, such as an ad, call, invoice or packaging.",
+  "example": "A delivery box, a WhatsApp message and a bill are all touchpoints."
+ },
+ {
+  "term": "Moment of truth",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A key moment when a customer forms an opinion about your brand, often at the shelf or at first use.",
+  "example": "A shopper compares your pack with a rival's on the shop shelf."
+ },
+ {
+  "term": "Customer persona",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A made-up but realistic profile of a typical customer, built from research, to guide decisions.",
+  "example": "Meera, 34, a working mother in Pune, shops online late at night for kids' clothes."
+ },
+ {
+  "term": "Anti-persona",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A profile of the customer you do not want to serve, because they cost more than they are worth.",
+  "example": "Heavy-bargaining buyers who return half their orders may be your anti-persona."
+ },
+ {
+  "term": "Customer segmentation",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Dividing customers into groups with similar needs or behaviour so you can serve each better.",
+  "example": "A gym groups members as early-morning workers, students and retirees."
+ },
+ {
+  "term": "Early adopters",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "The first customers willing to try something new and imperfect, often giving valuable feedback.",
+  "example": "The first 50 users of a new app who report bugs and suggest features."
+ },
+ {
+  "term": "Crossing the chasm",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "The difficult gap between enthusiastic early adopters and the cautious mainstream majority, who want proven products.",
+  "example": "A tool loved by tech fans struggles to win ordinary shopkeepers."
+ },
+ {
+  "term": "Diffusion of innovation",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "A theory describing how new ideas spread through groups: innovators, early adopters, early majority, late majority and laggards.",
+  "example": "UPI spread first among tech-savvy users, later to small vendors and finally to wary elders."
+ },
+ {
+  "term": "Pareto principle",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "The 80/20 rule: roughly 80 per cent of results often come from 20 per cent of causes, such as customers.",
+  "example": "A shop finds a fifth of its customers bring most of its sales."
+ },
+ {
+  "term": "Whale customer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "A very large customer who accounts for a big share of your income.",
+  "example": "One hotel buying ₹4 lakh of produce monthly makes up half of a vegetable supplier's sales."
+ },
+ {
+  "term": "Customer concentration",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "The risk when a few customers make up most of your revenue, so losing one hurts badly.",
+  "example": "A garment maker selling 70 per cent to one buyer is in a risky position."
+ },
+ {
+  "term": "Anchor customer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "A first, credible customer whose business or name encourages others to buy.",
+  "example": "A school that adopts your attendance app helps convince other schools."
+ },
+ {
+  "term": "Pilot customer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "A customer who tests your product on a small scale, often at a discount, before a full rollout.",
+  "example": "A factory trials your machine-monitoring tool on one assembly line for two months."
+ },
+ {
+  "term": "Design partner",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "A customer who works closely with you while the product is built, shaping what it becomes.",
+  "example": "A clinic gives weekly feedback to a startup building appointment software."
+ },
+ {
+  "term": "Customer discovery",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "Talking to potential customers early, before building, to learn whether a real problem exists.",
+  "example": "A founder interviews 30 kirana owners about stock problems before writing any code."
+ },
+ {
+  "term": "The Mom Test",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Startups"
+  ],
+  "meaning": "A set of rules for customer interviews: ask about their life and past behaviour, not whether they like your idea, to get honest answers.",
+  "example": "Instead of 'Would you use my app?', ask 'How did you order stock last time?'"
+ },
+ {
+  "term": "Beachhead market",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "A small, specific customer group you conquer first before expanding to larger markets.",
+  "example": "A bike-rental startup focuses on one college town before other cities."
+ },
+ {
+  "term": "Lead user",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "An advanced customer whose needs today foreshadow what everyone will need later, and who often invents their own solutions.",
+  "example": "A chef who modifies kitchen equipment shows what other restaurants will soon want."
+ },
+ {
+  "term": "Power user",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Online Selling"
+  ],
+  "meaning": "A customer who uses your product much more deeply or frequently than average.",
+  "example": "A user who creates many reports a day in your accounting tool."
+ },
+ {
+  "term": "Net Promoter Score",
+  "full": "NPS",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A score from asking customers how likely they are to recommend you, subtracting the share of unhappy ones from happy ones.",
+  "example": "Asked on a 0-10 scale, 60 per cent promoters and 10 per cent detractors gives NPS of 50."
+ },
+ {
+  "term": "Promoter",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "In NPS surveys, a customer who scores nine or ten and is likely to recommend you actively.",
+  "example": "A diner who tells friends about your restaurant unprompted."
+ },
+ {
+  "term": "Detractor",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "In NPS surveys, a customer scoring zero to six who is unhappy and may speak badly of you.",
+  "example": "A customer who got late delivery and rates you 3."
+ },
+ {
+  "term": "Customer satisfaction score",
+  "full": "CSAT",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A simple survey rating how satisfied a customer is with a specific purchase or interaction.",
+  "example": "After a support call, you ask 'How satisfied were you, 1 to 5?'"
+ },
+ {
+  "term": "Customer effort score",
+  "full": "CES",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "A measure of how easy it was for a customer to get something done with you; low effort breeds loyalty.",
+  "example": "Customers rate how easy it was to return a product."
+ },
+ {
+  "term": "Voice of customer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Gathering and using customers' own words, feedback and complaints to guide decisions.",
+  "example": "A restaurant reads online reviews weekly and fixes the most-mentioned issues."
+ },
+ {
+  "term": "Customer success",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "A team or approach that helps customers get real value from your product so they stay and grow.",
+  "example": "A software firm calls new clients to help set up and train staff."
+ },
+ {
+  "term": "Onboarding",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "The steps that help a new customer start using your product successfully.",
+  "example": "A gym gives each new member a free trainer session and a plan."
+ },
+ {
+  "term": "Time to value",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Online Selling"
+  ],
+  "meaning": "How quickly a new customer experiences the benefit they bought for.",
+  "example": "A user sees their first useful invoice report within five minutes of signing up."
+ },
+ {
+  "term": "Aha moment",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Online Selling"
+  ],
+  "meaning": "The point when a new user first truly understands the value of your product.",
+  "example": "A user sees the app auto-sort their expenses and says 'wow'."
+ },
+ {
+  "term": "Stickiness",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Online Selling"
+  ],
+  "meaning": "How strongly a product keeps customers coming back or staying.",
+  "example": "A habit-tracking app people open daily is very sticky."
+ },
+ {
+  "term": "Switching cost",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "The time, money or effort a customer must spend to move to a competitor, which keeps them loyal.",
+  "example": "Moving years of billing data to a new software is painful, so clients stay."
+ },
+ {
+  "term": "Lock-in",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "A situation where customers are so tied to your product that leaving is hard or costly.",
+  "example": "A business whose staff, records and invoices live on one platform cannot easily leave."
+ },
+ {
+  "term": "Customer advocacy",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "When satisfied customers actively recommend you and defend your brand.",
+  "example": "A happy client writes a testimonial and refers two other shops."
+ },
+ {
+  "term": "Cohort analysis",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Accounting"
+  ],
+  "meaning": "Grouping customers by when they joined or what they did, and tracking each group over time to spot patterns.",
+  "example": "Compare how many January sign-ups still buy in June against March sign-ups."
+ },
+ {
+  "term": "RFM analysis",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Scoring customers on Recency, Frequency and Monetary value of purchases to find your best ones.",
+  "example": "A customer who bought last week, often, and spent ₹10,000 scores high."
+ },
+ {
+  "term": "Customer health score",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "A combined indicator of how likely an account is to stay, based on usage, support issues and payments.",
+  "example": "A client who stopped logging in and paid late is flagged as at risk."
+ },
+ {
+  "term": "Win-back campaign",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "An effort to bring lapsed customers back with an offer or reminder.",
+  "example": "A salon messages clients unseen for six months with a free hair spa."
+ },
+ {
+  "term": "Dormant customer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "A customer who used to buy but has not for a long time.",
+  "example": "A shopper who last ordered nine months ago."
+ },
+ {
+  "term": "Share of wallet",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "The portion of a customer's total spending in your category that goes to you.",
+  "example": "A family spends ₹6,000 monthly on groceries; ₹1,500 at your store means 25 per cent."
+ },
+ {
+  "term": "Customer delight",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Exceeding expectations in a small unexpected way that creates strong goodwill.",
+  "example": "A baker adds a free cookie to a birthday order."
+ },
+ {
+  "term": "Kano model",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Strategy"
+  ],
+  "meaning": "A framework sorting features into basics customers expect, performance features they weigh, and delighters they did not expect.",
+  "example": "Clean rooms are a basic; fast wifi a performance feature; a welcome sweet is a delighter."
+ },
+ {
+  "term": "Service recovery paradox",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "Customers whose problem was fixed excellently can become more loyal than customers who never had a problem.",
+  "example": "A restaurant replaces a wrong order instantly with an apology and a dessert."
+ },
+ {
+  "term": "SLA",
+  "full": "Service Level Agreement",
+  "tags": [
+   "Customers",
+   "Legal"
+  ],
+  "meaning": "A written promise on service quality, such as response time or uptime, between you and a customer.",
+  "example": "A support SLA promises replies within four working hours."
+ },
+ {
+  "term": "Economic buyer",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "The person with budget authority who finally approves a purchase, often different from the daily user.",
+  "example": "The factory owner approves; the supervisor will use the machine."
+ },
+ {
+  "term": "Decision-making unit",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "The group of people who together influence a business purchase, including users, influencers and approvers.",
+  "example": "In a school purchase, the principal, accounts head and teachers all influence the choice."
+ },
+ {
+  "term": "Champion",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "An insider at a customer's company who supports your product and pushes the purchase internally.",
+  "example": "A manager who loves your tool convinces her boss to buy it."
+ },
+ {
+  "term": "Gatekeeper",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Sales"
+  ],
+  "meaning": "A person who controls access to the decision-maker, such as a receptionist or assistant.",
+  "example": "An office secretary decides who gets a meeting with the director."
+ },
+ {
+  "term": "Paradox of choice",
+  "full": "",
+  "tags": [
+   "Customers"
+  ],
+  "meaning": "Too many options can overwhelm buyers and make them less likely to buy or less happy afterwards.",
+  "example": "A shop cuts its jam range from 24 to 8 and sales rise."
+ },
+ {
+  "term": "Khata",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Banking & Loans"
+  ],
+  "meaning": "An Indian shopkeeper's credit account where regular customers buy now and pay later, tracked in a ledger or app.",
+  "example": "A kirana lets a trusted neighbour buy groceries on khata and settle at month-end."
+ },
+ {
+  "term": "Single customer view",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Operations"
+  ],
+  "meaning": "A combined record of everything about one customer, drawn from all your sales channels and systems.",
+  "example": "Shop, website and WhatsApp orders from one person appear in one profile."
+ },
+ {
+  "term": "1,000 true fans",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "The idea that a creator or small business can thrive with a few devoted fans who buy nearly everything they offer.",
+  "example": "A potter earns a living from a few hundred loyal buyers."
+ },
+ {
+  "term": "Exit survey",
+  "full": "",
+  "tags": [
+   "Customers"
+  ],
+  "meaning": "A short questionnaire asking departing customers why they left.",
+  "example": "A gym asks cancelling members to pick their reason."
+ },
+ {
+  "term": "Buyer's remorse",
+  "full": "",
+  "tags": [
+   "Customers"
+  ],
+  "meaning": "The regret a buyer feels after a purchase, which can lead to returns or complaints.",
+  "example": "A customer who splurged on an expensive phone wonders if it was worth it."
+ },
+ {
+  "term": "Customer education",
+  "full": "",
+  "tags": [
+   "Customers",
+   "Marketing"
+  ],
+  "meaning": "Teaching customers about your product or category so they can buy and use it with confidence.",
+  "example": "A solar installer runs free sessions explaining how rooftop panels save money."
+ },
+ {
+  "term": "AIDA",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Sales"
+  ],
+  "meaning": "A classic model of how persuasion works: grab Attention, build Interest, create Desire, prompt Action.",
+  "example": "An ad opens with a striking photo, explains benefits, shows a happy customer, then says 'Order today'."
+ },
+ {
+  "term": "4Ps",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The marketing mix of Product, Price, Place and Promotion, the four levers a business controls.",
+  "example": "A juice stall decides its flavours, price, location and signboard offers."
+ },
+ {
+  "term": "7Ps",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The 4Ps plus People, Process and Physical evidence, used mainly for service businesses.",
+  "example": "A clinic cares about staff behaviour, booking process and how the waiting room looks."
+ },
+ {
+  "term": "STP",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Segmentation, Targeting, Positioning: choose which customer groups to serve and how to be seen by them.",
+  "example": "A tuition centre picks Class 10 students and positions itself as the exam-score specialist."
+ },
+ {
+  "term": "Marketing mix",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The combination of choices on product, price, place and promotion that shapes how you reach customers.",
+  "example": "A bakery tweaks its menu, prices and offers to suit office workers nearby."
+ },
+ {
+  "term": "Brand equity",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The extra value a brand name adds beyond the product itself, because people trust or prefer it.",
+  "example": "Customers pay more for the same cotton shirt carrying a trusted label."
+ },
+ {
+  "term": "Brand architecture",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "How a company organises its brands and sub-brands, such as one umbrella name or many separate brands.",
+  "example": "A food firm sells biscuits and sauces under one name, but a premium range under a new brand."
+ },
+ {
+  "term": "Brand extension",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Using an established brand name to launch products in a new category.",
+  "example": "A well-loved soap brand launches a shampoo."
+ },
+ {
+  "term": "Brand dilution",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Weakening a brand's meaning by stretching it too far or too thin.",
+  "example": "A premium sweet shop selling cheap snacks everywhere loses its upscale image."
+ },
+ {
+  "term": "Rebranding",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Changing a brand's name, look or message to reposition it.",
+  "example": "A traditional jeweller adopts a modern logo to attract younger buyers."
+ },
+ {
+  "term": "Tagline",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A short memorable phrase that sums up what a brand stands for.",
+  "example": "A sweet shop says 'Made fresh, every morning'."
+ },
+ {
+  "term": "Brand voice",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "The consistent personality and tone in which a brand speaks in all its communication.",
+  "example": "A friendly, humorous voice on posts, packaging and replies."
+ },
+ {
+  "term": "Top of mind",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "The brand people name first when thinking of a category.",
+  "example": "Asked about instant noodles, most people name one brand instantly."
+ },
+ {
+  "term": "Share of voice",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Your brand's portion of total advertising or conversation in a category compared with rivals.",
+  "example": "If rivals post ten times more than you, your share of voice is small."
+ },
+ {
+  "term": "Above the line",
+  "full": "ATL",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Mass-media advertising aimed at wide audiences, such as TV, radio, newspapers and hoardings.",
+  "example": "A newspaper ad announcing a new store."
+ },
+ {
+  "term": "Below the line",
+  "full": "BTL",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Targeted, direct promotion such as sampling, events, leaflets and in-store displays.",
+  "example": "Handing out free biscuit samples outside a school."
+ },
+ {
+  "term": "Guerrilla marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Low-cost, creative, often surprising promotion that grabs attention without a big budget.",
+  "example": "A gym paints giant footprints leading from a bus stop to its door."
+ },
+ {
+  "term": "Content marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Creating useful articles, videos or guides that attract customers instead of directly advertising.",
+  "example": "A plumber's YouTube channel on fixing leaks brings in local clients."
+ },
+ {
+  "term": "Inbound marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Attracting people who are already searching for answers, with helpful content and search visibility.",
+  "example": "A tax consultant's blog on filing returns draws people who then call."
+ },
+ {
+  "term": "Outbound marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Reaching out to potential customers first, through ads, calls or mailers.",
+  "example": "Cold calling shop owners to pitch a billing app."
+ },
+ {
+  "term": "Lead magnet",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A free item, like a checklist or sample, offered in exchange for contact details.",
+  "example": "A free recipe e-book in return for a customer's email."
+ },
+ {
+  "term": "Call to action",
+  "full": "CTA",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "The line or button that tells people exactly what to do next.",
+  "example": "A poster ends with 'WhatsApp us to book your slot'."
+ },
+ {
+  "term": "A/B testing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Showing two versions of something to different groups to see which performs better.",
+  "example": "Two ad headlines are tested; the one with more clicks is used."
+ },
+ {
+  "term": "Landing page",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "A web page built for one purpose, such as getting sign-ups, where visitors arrive from an ad.",
+  "example": "An ad for yoga classes leads to a single page with a booking form."
+ },
+ {
+  "term": "Lookalike audience",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "An ad audience made of people resembling your existing best customers.",
+  "example": "Upload your buyers' list and the ad platform finds similar people."
+ },
+ {
+  "term": "UTM parameters",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Small tags added to web links so you can see which campaign or source brought each visitor.",
+  "example": "Links in your newsletter and Instagram bio are tagged separately to compare traffic."
+ },
+ {
+  "term": "Marketing attribution",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Working out which marketing activities deserve credit for a sale.",
+  "example": "A buyer saw a reel, then a Google ad, then bought; attribution splits credit."
+ },
+ {
+  "term": "Last-click attribution",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Giving all credit for a sale to the final thing the customer clicked before buying.",
+  "example": "The ad clicked just before purchase gets full credit, even if earlier posts helped."
+ },
+ {
+  "term": "ROAS",
+  "full": "Return on Ad Spend",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Revenue earned for every rupee spent on advertising.",
+  "example": "₹10,000 of ads bringing ₹40,000 in sales gives a ROAS of 4."
+ },
+ {
+  "term": "Reach vs frequency",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Reach counts how many different people see your ad; frequency counts how often each one sees it.",
+  "example": "An ad reaching 20,000 people an average of three times each."
+ },
+ {
+  "term": "Frequency capping",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Limiting how many times the same person sees your ad to avoid annoying them.",
+  "example": "Setting an ad to show to each user at most five times a week."
+ },
+ {
+  "term": "Viral coefficient",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "The average number of new users each existing user brings in; above one means self-sustaining growth.",
+  "example": "If each user invites 1.3 friends who join, growth feeds itself."
+ },
+ {
+  "term": "Growth hacking",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Startups"
+  ],
+  "meaning": "Running many fast, cheap experiments across marketing and product to find quick ways to grow.",
+  "example": "A startup tests five referral offers in one month to see what works."
+ },
+ {
+  "term": "Flywheel",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "A model where happy customers drive referrals and repeat sales, adding momentum to your growth.",
+  "example": "Better service brings reviews, which bring new buyers, which fund better service."
+ },
+ {
+  "term": "Product-led growth",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Startups"
+  ],
+  "meaning": "Growing by letting the product itself attract, convert and retain users, often via free trials.",
+  "example": "Users try a free invoicing tool and upgrade when they need more features."
+ },
+ {
+  "term": "Cause marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Linking a brand with a social cause so a share of sales supports it.",
+  "example": "A shoe brand donates ₹20 per pair to a school fund."
+ },
+ {
+  "term": "Experiential marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Letting people experience a brand directly through events, pop-ups or demos.",
+  "example": "A coffee brand sets up a tasting stall at a college fest."
+ },
+ {
+  "term": "Ambush marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Piggybacking on a big event's attention without being an official sponsor.",
+  "example": "A snack brand runs cricket-themed ads during a match season without sponsoring the tournament."
+ },
+ {
+  "term": "Co-branding",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Two brands joining forces on a product or campaign to share audiences.",
+  "example": "A tea company and a biscuit maker launch a combo pack."
+ },
+ {
+  "term": "Brand ambassador",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A person who represents and promotes a brand, often over a long period.",
+  "example": "A local fitness coach wears and promotes a sportswear label."
+ },
+ {
+  "term": "Mere exposure effect",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "People tend to like things more simply because they have seen them repeatedly.",
+  "example": "A shop sign seen daily on a commute starts to feel trustworthy."
+ },
+ {
+  "term": "Social proof",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "People copy what others are doing, so reviews and crowds make products seem safer to buy.",
+  "example": "A restaurant with a long queue looks like the better choice."
+ },
+ {
+  "term": "Scarcity principle",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "Things seem more valuable when limited in quantity or time.",
+  "example": "'Only 5 left' prompts customers to buy sooner."
+ },
+ {
+  "term": "FOMO",
+  "full": "Fear of missing out",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "The urge to act quickly for fear of missing a chance others will enjoy.",
+  "example": "A limited-time festive sale makes shoppers rush."
+ },
+ {
+  "term": "Reciprocity",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "People feel obliged to return a favour, so small free gifts can encourage purchases.",
+  "example": "A shopkeeper offers free chai and the customer feels obliged to buy something."
+ },
+ {
+  "term": "Halo effect",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "A positive impression in one area spills over to other areas of a brand.",
+  "example": "People assume a neat, well-designed shop also sells good quality."
+ },
+ {
+  "term": "Bandwagon effect",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Customers"
+  ],
+  "meaning": "People adopt something because many others have.",
+  "example": "A new snack trends and everyone in class wants it."
+ },
+ {
+  "term": "Foot-in-the-door",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Sales"
+  ],
+  "meaning": "Getting a small yes first makes people more likely to agree to a bigger request later.",
+  "example": "A free 10-minute trial leads to a monthly membership."
+ },
+ {
+  "term": "Hook model",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "A four-step habit loop of trigger, action, variable reward and investment that keeps users returning.",
+  "example": "A notification, opening the app, seeing new content and posting something yourself."
+ },
+ {
+  "term": "Product life cycle",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The stages a product passes through: introduction, growth, maturity and decline, each needing a different strategy.",
+  "example": "A new flavour thrills at launch, peaks, then fades, so the firm plans a refresh."
+ },
+ {
+  "term": "BCG matrix",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "A grid classing products as stars, cash cows, question marks or dogs by market growth and share, to decide where to invest.",
+  "example": "A firm backs its fast-growing star product and milks the steady cash cow."
+ },
+ {
+  "term": "Ansoff matrix",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "A grid showing four growth paths: sell more of the same, find new markets, develop new products, or diversify.",
+  "example": "A bakery adds cakes (new product) or opens in a nearby town (new market)."
+ },
+ {
+  "term": "Purple cow",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "The idea that a truly remarkable product stands out and gets talked about, unlike ordinary ones that blend in.",
+  "example": "A uniquely themed cafe gets noticed without advertising."
+ },
+ {
+  "term": "Category creation",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Defining an entirely new product category instead of competing in an existing one.",
+  "example": "A founder pioneers 'pet-friendly co-working' and defines the label."
+ },
+ {
+  "term": "Newsjacking",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Tying your marketing to a trending news story while it is fresh.",
+  "example": "A bakery posts a themed cake the day a major sports win happens."
+ },
+ {
+  "term": "Evergreen content",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Content that stays useful and relevant long after it is published.",
+  "example": "A guide on 'how to register a small business' keeps attracting readers."
+ },
+ {
+  "term": "Long-tail keyword",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "A longer, more specific search phrase that fewer people use but which shows clear buying intent.",
+  "example": "'Cotton kurta for office wear under 1500' rather than just 'kurta'."
+ },
+ {
+  "term": "Backlink",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "A link from another website to yours, which search engines treat as a sign of trust.",
+  "example": "A local newspaper article mentions and links to your bakery site."
+ },
+ {
+  "term": "Local SEO",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Improving visibility in searches tied to a place, such as 'dentist near me'.",
+  "example": "A clinic keeps its address and hours up to date so it shows up on maps."
+ },
+ {
+  "term": "Google Business Profile",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "A free listing showing your business on Google Search and Maps with hours, photos and reviews.",
+  "example": "A salon adds its photos and phone number and gets calls from nearby searchers."
+ },
+ {
+  "term": "Programmatic advertising",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Software that automatically buys and places ads in real time based on who is viewing.",
+  "example": "An ad for running shoes appears for readers interested in fitness."
+ },
+ {
+  "term": "Native advertising",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Paid content designed to look like the surrounding editorial content of a site or app.",
+  "example": "A sponsored article on a cooking site about a spice brand."
+ },
+ {
+  "term": "Advertorial",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A paid advertisement written to look like a news or feature article.",
+  "example": "A newspaper page with a story on a hospital, paid for by the hospital."
+ },
+ {
+  "term": "Cost per lead",
+  "full": "CPL",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "How much you spend on average to get one enquiry or sign-up.",
+  "example": "₹6,000 of ads bringing 30 enquiries gives a CPL of ₹200."
+ },
+ {
+  "term": "Bounce rate",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "The share of visitors who leave a website after viewing only one page.",
+  "example": "If 60 of 100 visitors leave at once, bounce rate is 60 per cent."
+ },
+ {
+  "term": "Open rate",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "The share of emails that recipients actually open.",
+  "example": "If 200 of 1,000 emails are opened, the rate is 20 per cent."
+ },
+ {
+  "term": "Drip campaign",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A series of messages sent automatically over time, based on what the recipient has done.",
+  "example": "A new subscriber gets a welcome message, then a tip, then an offer over two weeks."
+ },
+ {
+  "term": "Click-to-WhatsApp ads",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Online Selling"
+  ],
+  "meaning": "Ads whose button opens a WhatsApp chat with your business, popular for local and small sellers.",
+  "example": "A boutique's Instagram ad opens a chat with its stylist."
+ },
+ {
+  "term": "Vernacular marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Marketing in regional languages to connect better with local customers.",
+  "example": "A hardware brand makes its tutorials in Tamil and Telugu."
+ },
+ {
+  "term": "Hyperlocal marketing",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Targeting customers in a very small area, such as a few streets or a neighbourhood.",
+  "example": "A tiffin service leaflets only the three apartment blocks beside its kitchen."
+ },
+ {
+  "term": "Wall painting",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "An Indian outdoor advertising method of painting brand messages on walls, widely used in towns and villages.",
+  "example": "A seed company paints its logo on village walls ahead of sowing season."
+ },
+ {
+  "term": "Point of purchase display",
+  "full": "POP",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Displays near the checkout or on shelves designed to trigger last-minute buying.",
+  "example": "A rack of chewing gum and chocolates placed beside the billing counter."
+ },
+ {
+  "term": "Merchandising",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Operations"
+  ],
+  "meaning": "Arranging and presenting products in a store to make them attractive and easy to buy.",
+  "example": "A shop puts popular snacks at eye level."
+ },
+ {
+  "term": "Product sampling",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "Giving small free trials of a product so people try it before buying.",
+  "example": "A tea brand hands out cups outside a market."
+ },
+ {
+  "term": "Trade promotion",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Sales"
+  ],
+  "meaning": "Incentives given to retailers and distributors to stock and push your product.",
+  "example": "A free carton for every ten cartons a shop orders."
+ },
+ {
+  "term": "Push vs pull strategy",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "Push gets products into the channel through traders; pull creates customer demand so that shoppers ask for the product.",
+  "example": "Offering retailers margin is push; advertising to the public is pull."
+ },
+ {
+  "term": "Brand guidelines",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A document setting rules for logo, colours, fonts and tone, to keep a brand consistent.",
+  "example": "A guide says the logo must always appear in maroon on a white background."
+ },
+ {
+  "term": "Cannibalisation",
+  "full": "",
+  "tags": [
+   "Marketing",
+   "Strategy"
+  ],
+  "meaning": "When a new product or offer takes sales away from your own existing products.",
+  "example": "A new cheap model reduces sales of your own mid-range model."
+ },
+ {
+  "term": "Anchor content",
+  "full": "",
+  "tags": [
+   "Marketing"
+  ],
+  "meaning": "A comprehensive piece of content that other content links to and builds around.",
+  "example": "A complete guide on starting a bakery, with posts on licences, pricing and equipment linked to it."
+ }
+]

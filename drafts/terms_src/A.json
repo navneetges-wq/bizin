@@ -1,0 +1,1700 @@
+[
+ {
+  "term": "Opportunity cost",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "What you give up by choosing one option over the next best one. The true cost of a decision includes the alternative you skipped.",
+  "example": "Spending ₹5 lakh on a new signboard means not spending it on online ads that might have brought more customers."
+ },
+ {
+  "term": "Fungibility",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The quality of something being interchangeable with another unit of the same kind, like one ₹100 note for another. Fungible items need no individual identification.",
+  "example": "A kilo of standard wheat from one farmer is fungible with another's; a hand-painted portrait is not."
+ },
+ {
+  "term": "Marginal revenue",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "The extra income from selling one more unit. It tells you whether producing or selling a bit more is worthwhile.",
+  "example": "A bakery sells 100 loaves for ₹5,000 and 101 for ₹5,040; marginal revenue of the 101st loaf is ₹40."
+ },
+ {
+  "term": "Marginal cost",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The extra cost of producing one more unit. Once it rises above what that unit earns, expanding output loses money.",
+  "example": "Printing 1,001 brochures instead of 1,000 costs only ₹3 more for paper and ink, so ₹3 is the marginal cost."
+ },
+ {
+  "term": "Pareto principle",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "The observation that a small share of causes, often around 20%, produce most results, often around 80%. Used to focus effort on the vital few.",
+  "example": "A shop finds a handful of its products bring most of its sales, so it stocks those more carefully."
+ },
+ {
+  "term": "Sunk cost fallacy",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Continuing something because of money or time already spent, even when it no longer makes sense. Past spending that cannot be recovered should not drive future choices.",
+  "example": "An owner keeps funding a failing outlet because ₹10 lakh is already invested, instead of judging only future prospects."
+ },
+ {
+  "term": "Diminishing returns",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Operations"
+  ],
+  "meaning": "Beyond a point, each extra unit of effort or spending adds less benefit than the one before it.",
+  "example": "Adding a fifth cook to a small kitchen speeds up orders far less than adding the second did."
+ },
+ {
+  "term": "Comparative advantage",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "Being better at something relative to your other options, not necessarily better than everyone. It guides what to do yourself and what to hand to others.",
+  "example": "A founder who is good at sales and at accounts still hires an accountant, so time goes to selling."
+ },
+ {
+  "term": "Price elasticity",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "A measure of how much demand changes when price changes. Elastic goods lose many buyers on a price rise; inelastic ones lose few.",
+  "example": "Raising salt prices barely changes sales, but raising a restaurant's prices may send diners elsewhere."
+ },
+ {
+  "term": "Externality",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A cost or benefit that falls on people who are not part of a transaction. The buyer and seller do not pay or get paid for it.",
+  "example": "A factory's smoke affects neighbours who never bought anything from it."
+ },
+ {
+  "term": "Moral hazard",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "When people take more risk because someone else bears the cost of failure. Insurance and guarantees can quietly change behaviour.",
+  "example": "A contractor guaranteed full payment regardless of quality may cut corners on finishing."
+ },
+ {
+  "term": "Adverse selection",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "When the people most likely to cause a loss are the ones most eager to take a deal, because one side knows more. It skews who joins.",
+  "example": "A health plan with no checks attracts mostly people already expecting high medical bills."
+ },
+ {
+  "term": "Information asymmetry",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A situation where one party in a deal knows much more than the other. It can lead to mistrust or unfair deals.",
+  "example": "A used-bike seller knows its repair history, while the buyer can only guess."
+ },
+ {
+  "term": "Principal-agent problem",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Hiring & Team"
+  ],
+  "meaning": "The conflict that arises when someone acting for you has interests different from yours. Incentives and monitoring help align them.",
+  "example": "A commission-paid salesperson pushes big discounts to close deals, even though the owner wants healthy prices."
+ },
+ {
+  "term": "Goodhart's law",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "When a measure becomes a target, people start gaming it and it stops being a good measure.",
+  "example": "If call-centre staff are rewarded for short calls, they hang up quickly and customers stay unhappy."
+ },
+ {
+  "term": "Parkinson's law",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Operations"
+  ],
+  "meaning": "Work expands to fill the time available for it. Tighter deadlines can keep tasks lean.",
+  "example": "A report given two weeks takes two weeks, though it could be done in three days."
+ },
+ {
+  "term": "Peter principle",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Hiring & Team"
+  ],
+  "meaning": "The idea that people get promoted for doing well until they reach a role they are not good at. Then they stay there.",
+  "example": "A top salesperson promoted to manager struggles to coach others and the team slips."
+ },
+ {
+  "term": "Zero-sum game",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A situation where one side's gain is exactly the other's loss. The total pie stays the same.",
+  "example": "Two stalls fighting for the same fixed pool of lunch-hour customers on one lane."
+ },
+ {
+  "term": "Positive-sum game",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A situation where cooperation creates extra value so everyone can come out ahead. The pie itself grows.",
+  "example": "Several small sellers sharing one delivery partner cut costs and all earn more."
+ },
+ {
+  "term": "Nash equilibrium",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A situation where no player can do better by changing their own move alone, given what others are doing. Often explains stable outcomes like price levels.",
+  "example": "Two nearby petrol pumps settle at similar prices because neither gains by moving first."
+ },
+ {
+  "term": "Prisoner's dilemma",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A scenario where two sides each do better by acting selfishly, yet both end worse off than if they had cooperated.",
+  "example": "Two rival shops start a price war; both lose margin, though holding prices would have kept both healthy."
+ },
+ {
+  "term": "Tragedy of the commons",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "When people overuse a shared resource because each gains personally while the cost is spread out, eventually ruining it.",
+  "example": "Many vendors dumping waste in a shared market lane until the whole lane becomes unusable."
+ },
+ {
+  "term": "Free rider problem",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "When people benefit from something without paying for it, leaving others to bear the cost. It can make shared services underfunded.",
+  "example": "Only some shops pay for a market association's security guard, though all enjoy the safety."
+ },
+ {
+  "term": "Public good",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A good that anyone can use and that is not used up by others using it, so it is hard to charge for. Street lighting is a classic case.",
+  "example": "A free public park benefits everyone nearby, whether or not they paid taxes."
+ },
+ {
+  "term": "Substitute good",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "A product that buyers can switch to when another becomes costlier or unavailable.",
+  "example": "If tea prices jump, some drinkers move to coffee."
+ },
+ {
+  "term": "Complementary good",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "A product that is used together with another, so demand for one rises with the other.",
+  "example": "Sales of printers lift sales of ink cartridges."
+ },
+ {
+  "term": "Giffen good",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "A rare item whose demand rises when its price rises, because poor buyers cut other food and rely on it more. Mostly a textbook curiosity.",
+  "example": "In an economics class, a staple grain is said to become more bought as its price climbs for very poor households."
+ },
+ {
+  "term": "Veblen good",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "A luxury item whose appeal grows with a higher price because it signals status. Cutting the price can reduce demand.",
+  "example": "A designer watch loses allure if it is suddenly sold at a steep discount."
+ },
+ {
+  "term": "Inferior good",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A product people buy less of as their income rises, switching to better options. The word describes demand, not quality.",
+  "example": "As a household earns more, it moves from loose tea to premium packaged tea."
+ },
+ {
+  "term": "Law of one price",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The idea that identical goods should cost the same everywhere once transport and fees are counted. Gaps invite traders to profit.",
+  "example": "If onions are far cheaper in one mandi, traders buy there and sell elsewhere until prices narrow."
+ },
+ {
+  "term": "Arbitrage",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Buying something where it is cheap and selling where it is dear to pocket the difference, with little risk.",
+  "example": "A trader buys a product at a wholesale market in one city and sells it for more in another."
+ },
+ {
+  "term": "Barriers to entry",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "Obstacles that make it hard for new competitors to start in a market, like high costs, licences or loyal customers.",
+  "example": "A cement plant needs huge capital and approvals, so few newcomers can enter."
+ },
+ {
+  "term": "Oligopoly",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A market dominated by a few large sellers who watch each other closely. Prices often move together.",
+  "example": "Only three big carriers sell most phone connections in a region."
+ },
+ {
+  "term": "Monopsony",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A market with only one big buyer and many sellers, giving the buyer power over prices.",
+  "example": "Dozens of small farmers sell milk to the one dairy cooperative that serves their district."
+ },
+ {
+  "term": "Perfect competition",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A theoretical market with many sellers of identical goods where no one can set price. It is a benchmark rather than a real market.",
+  "example": "Hundreds of vendors sell identical loose potatoes, so all follow the going rate."
+ },
+ {
+  "term": "Commodity",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A basic product where one supplier's version is much like another's, so buyers mostly compare on price.",
+  "example": "Plain white sugar from any mill is treated as the same."
+ },
+ {
+  "term": "Transaction cost",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Operations"
+  ],
+  "meaning": "The hidden effort and expense of making a deal, such as searching, negotiating and enforcing agreements, beyond the price itself.",
+  "example": "Hours spent comparing suppliers and chasing paperwork add cost beyond the quoted rate."
+ },
+ {
+  "term": "Time value of money",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A rupee today is worth more than a rupee later, because today's money can be invested and earn something.",
+  "example": "₹1 lakh received now is better than ₹1 lakh a year from now, since you could earn interest on it."
+ },
+ {
+  "term": "Compounding",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Earning returns on your earlier returns as well as your original money, so growth speeds up over time.",
+  "example": "₹1,00,000 growing at 10% a year becomes ₹1,10,000, then ₹1,21,000, rather than adding a flat ₹10,000 each year."
+ },
+ {
+  "term": "Rule of 72",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "A quick shortcut: divide 72 by the yearly growth rate to estimate years to double. It is approximate.",
+  "example": "At 8% a year, money doubles in about 72 ÷ 8 = 9 years."
+ },
+ {
+  "term": "Hedging",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Taking a protective position to reduce the damage if prices or rates move against you. It limits risk, often by giving up some upside.",
+  "example": "An exporter agrees today the rate at which she will exchange foreign money later, so a currency swing cannot hurt her."
+ },
+ {
+  "term": "Leverage",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Banking & Loans"
+  ],
+  "meaning": "Using borrowed money to do more than your own funds allow. It magnifies both gains and losses.",
+  "example": "Buying stock with a loan lets a business grow faster in good times but makes a bad month painful."
+ },
+ {
+  "term": "Risk-return tradeoff",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The principle that higher possible rewards usually come with higher risk of loss. Safer choices tend to pay less.",
+  "example": "A fixed deposit earns less than a new venture, but the venture could also lose everything."
+ },
+ {
+  "term": "Diversification",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "Spreading money or effort across different things so one failure does not sink you.",
+  "example": "A shop sells both snacks and stationery so a slow season in one does not hurt income."
+ },
+ {
+  "term": "Margin of safety",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A buffer between what you expect and the point where things go wrong, so mistakes do not become disasters.",
+  "example": "Planning for sales of ₹3 lakh while costs break even at ₹2 lakh leaves room for a bad month."
+ },
+ {
+  "term": "Black swan",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A rare, surprising event with huge impact that people only explain after it happens.",
+  "example": "A sudden lockdown that shuts every shop for weeks, with no business plan prepared for it."
+ },
+ {
+  "term": "Lindy effect",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The idea that the longer something non-perishable has survived, the longer it is likely to last. Old ideas often outlive new fads.",
+  "example": "A family sweet shop running for seventy years is likelier to run another ten than a one-year-old fad cafe."
+ },
+ {
+  "term": "Survivorship bias",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Judging by the winners you can see while ignoring the many failures that vanished. It makes success look easier than it is.",
+  "example": "Studying only famous founders who dropped out ignores the many dropouts whose ventures failed."
+ },
+ {
+  "term": "Anchoring",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Pricing"
+  ],
+  "meaning": "Relying too heavily on the first number you hear when making a judgment. Sellers use it by showing a high price first.",
+  "example": "A tag showing ₹5,000 crossed out to ₹3,000 makes ₹3,000 seem a bargain."
+ },
+ {
+  "term": "Satisficing",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "Choosing the first option that is good enough rather than hunting for the perfect one. It saves time when stakes are modest.",
+  "example": "Picking the first supplier who meets quality and price needs instead of comparing twenty."
+ },
+ {
+  "term": "Bounded rationality",
+  "full": "",
+  "tags": [
+   "Basics"
+  ],
+  "meaning": "The idea that people decide with limited information, time and brainpower, so choices are only reasonably good, not perfect.",
+  "example": "A busy owner picks a software tool after a quick demo rather than testing every option."
+ },
+ {
+  "term": "Second-order thinking",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "Thinking about the consequences of consequences, not just the first effect of a choice.",
+  "example": "A big discount boosts sales now, but also trains customers to wait for the next sale."
+ },
+ {
+  "term": "Flywheel effect",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "A loop where each success makes the next one easier, so momentum builds over time with steady pushes.",
+  "example": "Better service wins reviews, reviews bring customers, and more customers fund even better service."
+ },
+ {
+  "term": "Switching cost",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Customers"
+  ],
+  "meaning": "The effort, time or money it takes a customer to move to a rival. High costs keep customers from leaving.",
+  "example": "Moving a shop's whole billing history to a new software is a hassle, so owners stay put."
+ },
+ {
+  "term": "Cannibalisation",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "When a new product takes sales away from your own existing product rather than from competitors.",
+  "example": "A cheaper new phone model attracts buyers who would have bought the pricier model."
+ },
+ {
+  "term": "Long tail",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "The idea that many niche items, each selling a little, can together match the sales of a few bestsellers, especially online.",
+  "example": "An online bookshop earns plenty from thousands of rarely bought titles."
+ },
+ {
+  "term": "Theory of constraints",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Operations"
+  ],
+  "meaning": "The view that any process is limited by its weakest step, so improving that bottleneck gives the biggest gain.",
+  "example": "If packing is the slowest step in an order line, speeding up cooking changes nothing."
+ },
+ {
+  "term": "Kaizen",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Operations"
+  ],
+  "meaning": "A Japanese approach of making steady, small improvements by everyone, all the time, rather than occasional big changes.",
+  "example": "Workers suggest a tiny change to shelf layout each week, and picking time drops over months."
+ },
+ {
+  "term": "Jugaad",
+  "full": "",
+  "tags": [
+   "Basics",
+   "Strategy"
+  ],
+  "meaning": "An Indian term for a quick, low-cost, improvised fix that gets the job done with whatever is at hand.",
+  "example": "Using a motorbike engine to power a small flour mill when no proper equipment is available."
+ },
+ {
+  "term": "Operating margin",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Operating profit as a share of sales, showing how much remains from each rupee of sales after paying running costs, before interest and tax.",
+  "example": "Sales of ₹10 lakh with ₹1 lakh left after running costs gives a 10% operating margin."
+ },
+ {
+  "term": "EBIT",
+  "full": "Earnings Before Interest and Tax",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Profit from the business itself before paying lenders' interest and the government's tax. It lets you compare firms with different debt levels.",
+  "example": "A cafe earning ₹6 lakh before interest on its loan and tax reports an EBIT of ₹6 lakh."
+ },
+ {
+  "term": "PBT",
+  "full": "Profit Before Tax",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The profit left after all costs including interest but before income tax is deducted.",
+  "example": "If a shop's profit is ₹4 lakh before tax, that figure is its PBT."
+ },
+ {
+  "term": "PAT",
+  "full": "Profit After Tax",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The profit left after all costs, interest and tax. It is the amount belonging to the owners.",
+  "example": "PBT of ₹4 lakh with ₹1 lakh tax gives a PAT of ₹3 lakh."
+ },
+ {
+  "term": "Operating leverage",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "How much a business's profit swings when sales change, because of its fixed costs. High fixed costs mean small sales shifts cause big profit shifts.",
+  "example": "A gym with fixed rent earns sharply more when a few extra members join, but loses fast when they leave."
+ },
+ {
+  "term": "Cost-volume-profit analysis",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "A way to see how changes in costs, price and units sold affect profit. It helps plan targets and prices.",
+  "example": "An owner tests how many extra units she must sell if she cuts price by ₹5."
+ },
+ {
+  "term": "Sales mix",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The proportion of different products making up total sales. Shifting the mix changes overall profit even if total sales stay the same.",
+  "example": "Selling more high-margin accessories and fewer low-margin handsets lifts profit on the same turnover."
+ },
+ {
+  "term": "Blended margin",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The overall margin across products that each have their own margin, weighted by how much of each is sold.",
+  "example": "A shop earning 40% on cakes and 10% on bread may average 25% overall."
+ },
+ {
+  "term": "Landed cost",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Operations"
+  ],
+  "meaning": "The full cost of getting an item to your door, including price, freight, duties, insurance and handling.",
+  "example": "A ₹500 imported item costs ₹640 once shipping and duty are added, so ₹640 is its landed cost."
+ },
+ {
+  "term": "Trade margin",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Sales"
+  ],
+  "meaning": "The gap between what an intermediary pays for goods and the price at which it sells them onward.",
+  "example": "A wholesaler buys at ₹80 and sells to a retailer at ₹90, keeping a ₹10 trade margin."
+ },
+ {
+  "term": "Dealer margin",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Sales"
+  ],
+  "meaning": "The share of a product's price kept by a dealer or retailer who sells it. Brands set it to motivate sellers.",
+  "example": "A brand lets dealers keep ₹150 on each ₹1,000 appliance sold."
+ },
+ {
+  "term": "Slotting fee",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Sales"
+  ],
+  "meaning": "A payment a supplier makes to a retailer for shelf space or placement of its product. It cuts the supplier's margin.",
+  "example": "A new snack maker pays a store to get its packets at eye level."
+ },
+ {
+  "term": "Return on equity",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Profit earned for every rupee the owners have put in. It shows how well their money is being used.",
+  "example": "A firm making ₹2 lakh profit on ₹10 lakh of owner funds has a 20% return on equity."
+ },
+ {
+  "term": "Return on capital employed",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Operating profit compared with the total money tied up in the business, from owners and lenders. It shows how effectively all funds are used.",
+  "example": "A factory using ₹50 lakh of funds to earn ₹10 lakh operating profit has a 20% return."
+ },
+ {
+  "term": "Return on assets",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Profit made for each rupee of assets the business owns. It shows how efficiently assets are put to work.",
+  "example": "A shop with ₹20 lakh of assets earning ₹2 lakh gets a 10% return on assets."
+ },
+ {
+  "term": "DuPont analysis",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "A way of breaking return on equity into margin, asset use and debt, showing where returns truly come from.",
+  "example": "Two shops earn the same return, but one gets it through high margins and the other through fast stock turns."
+ },
+ {
+  "term": "GMV",
+  "full": "Gross Merchandise Value",
+  "tags": [
+   "Profit & Margins",
+   "Online Selling"
+  ],
+  "meaning": "The total value of goods sold through a platform before subtracting returns, discounts or the platform's own cut. It is not the platform's income.",
+  "example": "Sellers on a site sell ₹10 crore of goods in a month; ₹10 crore is GMV, though the platform keeps only a small part."
+ },
+ {
+  "term": "Take rate",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Online Selling"
+  ],
+  "meaning": "The percentage of each transaction's value that a platform or marketplace keeps as its own earnings.",
+  "example": "A platform keeps ₹12 from each ₹100 sale, so its take rate is 12%."
+ },
+ {
+  "term": "Net revenue",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Sales income after subtracting returns, discounts and allowances. It reflects what the business truly keeps from sales.",
+  "example": "₹5 lakh of sales with ₹40,000 in returns and discounts leaves ₹4.6 lakh net revenue."
+ },
+ {
+  "term": "Price realisation",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "The actual average price received per unit after discounts and deductions, compared with the listed price.",
+  "example": "A product listed at ₹100 sells on average at ₹88 after offers; price realisation is 88%."
+ },
+ {
+  "term": "Price variance",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "The difference between the price you planned to pay or charge and the price actually paid or received. It explains part of a profit gap.",
+  "example": "Steel budgeted at ₹60 a kilo costs ₹66, giving an unfavourable price variance of ₹6 a kilo."
+ },
+ {
+  "term": "Volume variance",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "The profit difference caused by selling more or fewer units than planned, apart from price changes.",
+  "example": "Selling 800 units instead of the planned 1,000 creates a negative volume variance."
+ },
+ {
+  "term": "Mix variance",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "The profit change caused by selling a different blend of products than planned.",
+  "example": "Selling more low-margin goods than planned cuts profit even if total units match the plan."
+ },
+ {
+  "term": "Absorption costing",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "A method that spreads both direct costs and a share of fixed factory costs onto each unit made, so every unit carries its part of overhead.",
+  "example": "A factory divides ₹1 lakh rent over 10,000 units, adding ₹10 of rent to every unit's cost."
+ },
+ {
+  "term": "Marginal costing",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "A method that counts only variable costs in each unit's cost, treating fixed costs as period expenses. Handy for quick pricing decisions.",
+  "example": "A bakery decides on a special order using only flour, labour and gas costs, ignoring rent."
+ },
+ {
+  "term": "Activity-based costing",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "A method that assigns overhead to products by the activities they actually use, giving fairer cost figures than flat spreading.",
+  "example": "A custom order using many machine setups is charged more overhead than a standard run."
+ },
+ {
+  "term": "Standard costing",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Setting expected costs for each unit in advance, then comparing with actual costs to spot where money is lost.",
+  "example": "A tailor budgets ₹200 of cloth per shirt and investigates when actual use is higher."
+ },
+ {
+  "term": "Target costing",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "Starting from the price customers will pay and the profit you want, then working out the maximum cost allowed.",
+  "example": "A brand wants to sell a bag at ₹800 with 30% margin, so costs must stay under ₹560."
+ },
+ {
+  "term": "Overhead absorption",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Allocating shared indirect costs, like rent and electricity, onto the products or jobs so each carries a fair share.",
+  "example": "A print shop adds ₹4 of shared costs to each printed page."
+ },
+ {
+  "term": "Cost centre",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "A part of the business, such as HR or maintenance, that spends money but does not directly earn income. It is tracked for costs.",
+  "example": "A shop's delivery team is a cost centre tracked for fuel and wages."
+ },
+ {
+  "term": "Profit centre",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "A unit of the business tracked for both income and costs, so its own profit can be seen.",
+  "example": "A restaurant's catering wing, with its own sales and expenses, is run as a profit centre."
+ },
+ {
+  "term": "Shrinkage",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Operations"
+  ],
+  "meaning": "Stock lost between purchase and sale through theft, damage, spoilage or errors, quietly eating into margin.",
+  "example": "A grocer receives 100 kg of vegetables but sells only 92 kg because some rots or is stolen."
+ },
+ {
+  "term": "Yield loss",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Operations"
+  ],
+  "meaning": "The portion of raw material that does not become saleable output because of waste, trimming or defects.",
+  "example": "A tailor loses cloth to offcuts on every garment, which raises effective cost."
+ },
+ {
+  "term": "Trade discount",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "A reduction from the list price given to businesses buying for resale, separate from discounts for early payment.",
+  "example": "A distributor gets 20% off list price because it will resell the goods."
+ },
+ {
+  "term": "Gross-to-net",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "The journey from the listed price to the price you actually keep after discounts, rebates, returns and fees.",
+  "example": "A ₹100 list price becomes ₹78 after trade discounts, scheme payouts and returns."
+ },
+ {
+  "term": "Economic profit",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Strategy"
+  ],
+  "meaning": "Profit after subtracting not just visible costs but also what your own money and time could have earned elsewhere.",
+  "example": "A shop making ₹5 lakh a year, while the owner could earn ₹6 lakh in a job, has negative economic profit."
+ },
+ {
+  "term": "Normal profit",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The minimum profit needed to keep a business owner in the business, matching what their time and money could earn elsewhere.",
+  "example": "An owner stays in a shop that earns about what a comparable salary would."
+ },
+ {
+  "term": "Supernormal profit",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "Profit above what is needed to keep the business going, often a sign of an advantage or weak competition. It attracts rivals.",
+  "example": "A bakery with no nearby rivals earns far above normal returns until new ones arrive."
+ },
+ {
+  "term": "Windfall profit",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "An unexpected, large gain not caused by your own effort, often from sudden price shifts or luck.",
+  "example": "A stockist gains heavily when the price of the goods he stored suddenly jumps."
+ },
+ {
+  "term": "Retained earnings",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Profits kept in the business instead of being paid out to owners. They fund growth and cushion losses.",
+  "example": "A firm earns ₹10 lakh, pays out ₹3 lakh, and keeps ₹7 lakh as retained earnings."
+ },
+ {
+  "term": "Dividend payout ratio",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "The share of profit a company hands to its owners as dividends rather than keeping. A higher ratio leaves less for growth.",
+  "example": "Paying ₹3 lakh from ₹10 lakh profit means a 30% payout ratio."
+ },
+ {
+  "term": "Earnings quality",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "How reliable and repeatable reported profit is. Profit backed by real cash and steady sales is higher quality than one-off or paper gains.",
+  "example": "A profit made by selling an old building is lower quality than profit from regular sales."
+ },
+ {
+  "term": "Exceptional item",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "An unusual, one-time gain or loss reported separately so it does not distort the view of normal performance.",
+  "example": "A lawsuit settlement is shown as an exceptional item, not part of everyday profit."
+ },
+ {
+  "term": "Run rate",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Strategy"
+  ],
+  "meaning": "A projection of future performance by extending a recent period's figures across a full year. Useful but can mislead if sales are seasonal.",
+  "example": "A shop earning ₹2 lakh this month has an annual run rate of ₹24 lakh."
+ },
+ {
+  "term": "Margin compression",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "A fall in profit margin when costs rise faster than prices, or prices are pushed down.",
+  "example": "Raw material costs rise but a retailer will not allow price increases, so the margin shrinks."
+ },
+ {
+  "term": "Margin expansion",
+  "full": "",
+  "tags": [
+   "Profit & Margins"
+  ],
+  "meaning": "A rise in profit margin from higher prices, lower costs or a better product mix.",
+  "example": "Buying in bulk lowers costs, and the same selling price now leaves a bigger margin."
+ },
+ {
+  "term": "Basis point",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Banking & Loans"
+  ],
+  "meaning": "One hundredth of a percentage point. Used to describe small changes in rates and margins precisely.",
+  "example": "A margin moving from 12.00% to 12.25% rose by 25 basis points."
+ },
+ {
+  "term": "Rule of 40",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Startups"
+  ],
+  "meaning": "A rule of thumb for software firms: growth rate plus profit margin, in percent, should add up to at least 40.",
+  "example": "A firm growing 30% with a 15% margin scores 45 and passes."
+ },
+ {
+  "term": "Cost of capital",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Funding"
+  ],
+  "meaning": "The return that investors and lenders expect for providing money to a business. Projects should earn more than this.",
+  "example": "If loans cost 12%, a new machine should earn comfortably above 12% a year."
+ },
+ {
+  "term": "Hurdle rate",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Strategy"
+  ],
+  "meaning": "The minimum return a project must promise before it is worth doing. It is often set above the cost of money.",
+  "example": "An owner demands at least a 15% return before opening a new outlet."
+ },
+ {
+  "term": "Price-cost squeeze",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "A situation where input costs rise but selling prices cannot, so margins get pinched between the two.",
+  "example": "A snack seller pays more for oil but cannot lift the ₹10 price point."
+ },
+ {
+  "term": "Operating ratio",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Operating costs as a percentage of sales. A lower ratio means a more efficient business.",
+  "example": "Costs of ₹85 on every ₹100 of sales give an operating ratio of 85%."
+ },
+ {
+  "term": "PV ratio",
+  "full": "Profit-Volume ratio",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "Contribution as a percentage of sales, showing how much of each rupee of sales is left to cover fixed costs and profit.",
+  "example": "If sales are ₹100 and variable costs ₹60, the PV ratio is 40%."
+ },
+ {
+  "term": "Margin of safety ratio",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "meaning": "The gap between current sales and break-even sales, shown as a percentage of current sales. It shows how far sales can fall before losses begin.",
+  "example": "Sales of ₹10 lakh against ₹7 lakh break-even gives a 30% margin of safety."
+ },
+ {
+  "term": "Pass-through",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "Passing a cost increase on to customers through higher prices instead of absorbing it.",
+  "example": "A cafe raises coffee prices slightly to pass on a rise in milk costs."
+ },
+ {
+  "term": "Product-line profitability",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Strategy"
+  ],
+  "meaning": "Judging each product or product group by its own profit rather than by sales alone, to decide what to push or drop.",
+  "example": "An owner finds her fast-selling item loses money after packing costs and stops promoting it."
+ },
+ {
+  "term": "Rebate",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Pricing"
+  ],
+  "meaning": "A partial refund or reward given after purchase, often for reaching volume targets. It lowers the real price paid.",
+  "example": "A supplier returns 2% of the year's billing to a dealer who bought more than ₹20 lakh."
+ },
+ {
+  "term": "Customer profitability",
+  "full": "",
+  "tags": [
+   "Profit & Margins",
+   "Customers"
+  ],
+  "meaning": "How much profit a particular customer brings after counting discounts, service and support costs. Big buyers are not always the most profitable.",
+  "example": "A large client demanding constant free changes may earn less than a smaller, easy one."
+ },
+ {
+  "term": "Cash conversion cycle",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Operations"
+  ],
+  "meaning": "The number of days between paying for stock and collecting cash from selling it. A shorter cycle means less cash tied up.",
+  "example": "You pay suppliers on day 10, sell stock on day 40, and get paid on day 55: the cycle is 45 days."
+ },
+ {
+  "term": "DSO",
+  "full": "Days Sales Outstanding",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "The average number of days customers take to pay after a sale. A rising figure signals slow collection.",
+  "example": "If customers pay on average 45 days after invoicing, DSO is 45."
+ },
+ {
+  "term": "DPO",
+  "full": "Days Payable Outstanding",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "The average number of days a business takes to pay its suppliers. Longer days preserve cash but can strain supplier relations.",
+  "example": "Paying suppliers about 30 days after receiving bills gives a DPO of 30."
+ },
+ {
+  "term": "DIO",
+  "full": "Days Inventory Outstanding",
+  "tags": [
+   "Cash",
+   "Operations"
+  ],
+  "meaning": "The average number of days stock sits before being sold. Fewer days means cash is not stuck on shelves.",
+  "example": "A shop that takes about 60 days to sell its stock has a DIO of 60."
+ },
+ {
+  "term": "Float",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Money that is in transit or temporarily available, such as cash received but not yet paid out. Businesses with float can use it briefly.",
+  "example": "A courier company collects cash on delivery daily but pays sellers weekly, so it holds money in between."
+ },
+ {
+  "term": "Free cash flow",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Cash left after running the business and spending on assets needed to keep it going. It is what could be paid to owners or used for growth.",
+  "example": "A firm generates ₹10 lakh from operations and spends ₹4 lakh on equipment, leaving ₹6 lakh free cash flow."
+ },
+ {
+  "term": "Operating cash flow",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Cash generated by the day-to-day business, ignoring investing and financing. It shows whether core operations produce real cash.",
+  "example": "A shop's sales minus supplier payments and wages gives its operating cash flow."
+ },
+ {
+  "term": "Cash cow",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Strategy"
+  ],
+  "meaning": "A mature, steady business or product that earns more cash than it needs, funding newer ventures.",
+  "example": "A long-running spice line pays for the launch of a new snack brand."
+ },
+ {
+  "term": "Cash budget",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A plan of expected cash coming in and going out over coming weeks or months, to spot shortfalls early.",
+  "example": "An owner lists expected receipts and rent, salary and supplier payments for the next three months."
+ },
+ {
+  "term": "13-week cash forecast",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "A rolling weekly projection of cash for the next quarter, widely used for tight cash management. It is updated every week.",
+  "example": "A small manufacturer updates a table each Monday showing expected cash for the next thirteen weeks."
+ },
+ {
+  "term": "Cash gap",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "The period when you have paid out cash but not yet received sales cash. It must be financed from savings or borrowing.",
+  "example": "Paying a supplier on day 5 but getting customer payment on day 50 leaves a 45-day cash gap."
+ },
+ {
+  "term": "Cash crunch",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "A short-term shortage of cash even when the business may be profitable on paper.",
+  "example": "A profitable trader cannot pay salaries because customers have not yet cleared their bills."
+ },
+ {
+  "term": "Contingency fund",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Money set aside for unexpected shocks, such as a sudden loss of sales or a big repair.",
+  "example": "A shop keeps three months of rent and wages in a separate account."
+ },
+ {
+  "term": "Sinking fund",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Money set aside regularly in advance to pay a known future expense, like replacing equipment.",
+  "example": "A school saves ₹10,000 a month to replace its bus in five years."
+ },
+ {
+  "term": "Cash reserve",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Cash deliberately held back as a safety cushion rather than spent or invested.",
+  "example": "A founder keeps six months of costs in the bank before expanding."
+ },
+ {
+  "term": "Factoring",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "Selling your unpaid customer invoices to a finance company at a discount to get cash now, instead of waiting for customers to pay.",
+  "example": "A supplier sells a ₹5 lakh invoice due in 60 days for about ₹4.8 lakh today."
+ },
+ {
+  "term": "Reverse factoring",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A scheme where a large buyer arranges financing so its suppliers can get paid early at the buyer's lower borrowing cost.",
+  "example": "A big retailer's small suppliers get early payment through a bank based on the retailer's approved bills."
+ },
+ {
+  "term": "Supply chain finance",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "Financing arrangements that help suppliers and buyers manage cash along the supply chain, often by paying suppliers early.",
+  "example": "A bank pays a supplier today and collects from the buyer later."
+ },
+ {
+  "term": "Letter of credit",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A bank's written promise to pay a seller once agreed documents are presented. It reduces the risk of non-payment in trade, especially across borders.",
+  "example": "An exporter ships goods only after a buyer's bank issues a letter of credit."
+ },
+ {
+  "term": "Bank guarantee",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A bank's promise to pay a third party if you fail to meet an obligation. It gives the other side confidence to deal with you.",
+  "example": "A contractor gives a bank guarantee to show he will complete a project."
+ },
+ {
+  "term": "Post-dated cheque",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A cheque written with a future date, that cannot be cashed until then. Often used for rent or instalments.",
+  "example": "A tenant hands over twelve cheques, each dated for a coming month's rent."
+ },
+ {
+  "term": "Petty cash",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A small amount of cash kept on hand for minor everyday expenses like tea, stamps or courier fees.",
+  "example": "An office keeps ₹5,000 in a drawer for small purchases and records each one."
+ },
+ {
+  "term": "Imprest system",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A petty cash method where a fixed float is topped up to the same amount when spent, so records always reconcile.",
+  "example": "A cashier gets ₹5,000 monthly; after spending ₹3,200 she is given ₹3,200 to restore the float."
+ },
+ {
+  "term": "Bank reconciliation",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Comparing your own cash records with the bank statement to catch errors, missing entries or uncleared cheques.",
+  "example": "An owner finds a ₹2,000 cheque issued but not yet cleared explains the difference."
+ },
+ {
+  "term": "Escrow",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Legal"
+  ],
+  "meaning": "Money held by a neutral third party until agreed conditions are met, protecting both buyer and seller.",
+  "example": "A buyer's payment sits with a platform until the goods are delivered and accepted."
+ },
+ {
+  "term": "Milestone payment",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "A payment released when a defined stage of a project is completed, instead of all at once.",
+  "example": "A web designer is paid 30% on design approval, 40% on build and 30% on launch."
+ },
+ {
+  "term": "Retainer",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "A regular fee paid in advance to keep a professional or agency available for ongoing work.",
+  "example": "A company pays a consultant ₹50,000 a month to stay on call."
+ },
+ {
+  "term": "Security deposit",
+  "full": "",
+  "tags": [
+   "Cash"
+  ],
+  "meaning": "Money held by another party as a guarantee against damage or default, usually returned at the end if all is well.",
+  "example": "A shop owner pays a refundable deposit when renting premises."
+ },
+ {
+  "term": "Earnest money",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Legal"
+  ],
+  "meaning": "A deposit paid to show serious intent to complete a deal. It may be lost if the buyer backs out without good reason.",
+  "example": "A buyer pays ₹1 lakh to hold a shop premises while paperwork is arranged."
+ },
+ {
+  "term": "Retention money",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Legal"
+  ],
+  "meaning": "A part of a contractor's payment held back until the work passes a quality check or a defect period ends.",
+  "example": "A builder is paid 95% of the bill and 5% only after a few months without defects."
+ },
+ {
+  "term": "Mobilisation advance",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Legal"
+  ],
+  "meaning": "An advance given to a contractor to start a project, covering early costs like materials and labour.",
+  "example": "A client pays a contractor 10% upfront to set up the site."
+ },
+ {
+  "term": "Deferred revenue",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Cash received for something not yet delivered. It counts as income only once the service or product is provided.",
+  "example": "A gym collects a yearly fee in January but earns it month by month."
+ },
+ {
+  "term": "Accrual accounting",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Recording income and expenses when they are earned or incurred, not when cash moves. It gives a truer picture of performance over time.",
+  "example": "A sale made in March is booked in March even though the customer pays in April."
+ },
+ {
+  "term": "Cash basis accounting",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Recording income and costs only when cash actually changes hands. Simple, but can hide what is owed or due.",
+  "example": "A small shop notes a sale only on the day money is received."
+ },
+ {
+  "term": "Bad debt",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Money owed by a customer that will never be paid and must be written off as a loss.",
+  "example": "A trader writes off ₹40,000 owed by a customer who has shut his shop and vanished."
+ },
+ {
+  "term": "Provision for doubtful debts",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Setting aside part of profit in the books in anticipation that some customers may not pay.",
+  "example": "A business expects a few percent of its receivables may be lost and records a provision."
+ },
+ {
+  "term": "Ageing report",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A list of customer dues grouped by how long they have been unpaid, to focus collection efforts.",
+  "example": "A report shows ₹2 lakh is over 90 days late, prompting calls to those customers."
+ },
+ {
+  "term": "Dunning",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "The process of sending polite but firm reminders to customers for overdue payments, often in escalating steps.",
+  "example": "A firm emails a friendly reminder at 7 days late and a firmer one at 30."
+ },
+ {
+  "term": "Credit note",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A document a seller issues to reduce what a buyer owes, usually for returns or billing errors.",
+  "example": "A shop issues a ₹500 credit note when a customer returns damaged goods."
+ },
+ {
+  "term": "Debit note",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A document a buyer sends to a supplier to claim a reduction in the amount payable, or a seller sends to raise an extra charge.",
+  "example": "A buyer sends a debit note for ₹2,000 for goods returned as defective."
+ },
+ {
+  "term": "Proforma invoice",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "A preliminary bill sent before the sale is final, stating what the customer will be charged. It is not a demand for payment.",
+  "example": "A supplier sends a proforma invoice so a client can arrange funds before dispatch."
+ },
+ {
+  "term": "Payment terms",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "The agreed conditions of when and how a customer must pay, such as 30 days after invoice.",
+  "example": "An invoice says net 30, meaning payment is due within thirty days."
+ },
+ {
+  "term": "Early payment discount",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Pricing"
+  ],
+  "meaning": "A small reduction in the bill for customers who pay sooner than the due date. It speeds up cash inflow.",
+  "example": "A supplier offers 2% off if the customer pays within ten days instead of thirty."
+ },
+ {
+  "term": "Late payment fee",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Sales"
+  ],
+  "meaning": "A charge added when a customer pays after the due date, to encourage prompt payment. It must be agreed beforehand.",
+  "example": "The contract states ₹500 will be added for every week of delay."
+ },
+ {
+  "term": "Bridge loan",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A short-term loan that covers a gap until longer-term money or a payment arrives.",
+  "example": "A builder borrows for a month until a client payment is released."
+ },
+ {
+  "term": "Revolving credit",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A credit facility where you can borrow, repay and borrow again up to a set limit, paying interest only on what is used.",
+  "example": "A firm draws on its limit for stock, repays after sales, and draws again next month."
+ },
+ {
+  "term": "Current ratio",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Short-term assets divided by short-term liabilities. It shows whether a business can cover bills due within a year.",
+  "example": "₹6 lakh of current assets against ₹4 lakh of current liabilities gives a ratio of 1.5."
+ },
+ {
+  "term": "Quick ratio",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "A stricter liquidity test that leaves out stock, comparing quickly available assets with short-term liabilities. Also called the acid test.",
+  "example": "A business with ₹3 lakh in cash and receivables against ₹4 lakh of near-term bills has a ratio of 0.75."
+ },
+ {
+  "term": "Cash ratio",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Cash and bank balances divided by short-term liabilities, showing whether bills could be paid from cash alone.",
+  "example": "₹1 lakh cash against ₹4 lakh due soon gives a ratio of 0.25."
+ },
+ {
+  "term": "Stress test",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Strategy"
+  ],
+  "meaning": "Checking how a business would cope if things went badly, such as sales falling sharply or customers paying late.",
+  "example": "An owner calculates how long cash lasts if sales fall by a third for three months."
+ },
+ {
+  "term": "Chargeback",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Online Selling"
+  ],
+  "meaning": "When a customer disputes a card payment with their bank and the money is pulled back from the seller.",
+  "example": "A buyer claims she never received an item, and the bank reverses ₹2,000 from the seller."
+ },
+ {
+  "term": "Settlement cycle",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Online Selling"
+  ],
+  "meaning": "The time a payment platform takes to transfer collected sales money into your bank account.",
+  "example": "A seller gets online order money two days after the sale rather than instantly."
+ },
+ {
+  "term": "Rolling reserve",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Online Selling"
+  ],
+  "meaning": "A share of a seller's payments held back by a payment provider for a period as protection against refunds and disputes.",
+  "example": "A provider holds back 5% of each day's takings for 90 days."
+ },
+ {
+  "term": "Treasury management",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Strategy"
+  ],
+  "meaning": "Managing a business's cash, bank accounts, short-term investments and payments to keep money available and working.",
+  "example": "A growing firm assigns someone to move idle cash into a safe short-term deposit."
+ },
+ {
+  "term": "Negative working capital",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Operations"
+  ],
+  "meaning": "A situation where a business collects cash from customers before it has to pay suppliers, so day-to-day operations are funded by others.",
+  "example": "A grocer sells stock for cash while paying suppliers a month later."
+ },
+ {
+  "term": "Direct vs indirect method",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Accounting"
+  ],
+  "meaning": "Two ways to prepare a cash flow report: the direct method lists actual cash received and paid; the indirect starts with profit and adjusts it.",
+  "example": "A small firm lists cash from customers and to suppliers, while another starts with profit and adjusts for changes."
+ },
+ {
+  "term": "Zero-balance account",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Banking & Loans"
+  ],
+  "meaning": "A bank account kept at nil, drawing funds automatically from a main account as payments are made.",
+  "example": "A firm funds its payroll account only on salary day from its main account."
+ },
+ {
+  "term": "Cash injection",
+  "full": "",
+  "tags": [
+   "Cash",
+   "Funding"
+  ],
+  "meaning": "Fresh money put into a business, from owners or investors, to cover shortfalls or fund growth.",
+  "example": "Founders add ₹5 lakh of their own savings to pay for a busy season's stock."
+ }
+]

@@ -1,0 +1,1676 @@
+[
+ {
+  "term": "Accrual accounting",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Records income and expenses when they are earned or incurred, not when cash moves.",
+  "example": "A shop delivers goods in March and gets paid in April. Under accrual accounting, the ₹50,000 sale counts in March."
+ },
+ {
+  "term": "Cash basis accounting",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Records income and expenses only when money actually comes in or goes out.",
+  "example": "A freelancer finishes a job in March but is paid in April, so the ₹20,000 shows up as April income."
+ },
+ {
+  "term": "Double-entry bookkeeping",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Every transaction is recorded twice, as a debit in one account and an equal credit in another, so the books stay in balance.",
+  "example": "Buying a ₹30,000 machine with cash adds ₹30,000 to machinery and reduces cash by ₹30,000."
+ },
+ {
+  "term": "Trial balance",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A list of all ledger account balances used to check that total debits equal total credits.",
+  "example": "Before preparing yearly statements, the accountant lists every balance. If the two sides differ by ₹500, there is an entry error to find."
+ },
+ {
+  "term": "General ledger",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The master record that holds every account of a business, such as sales, rent and cash, built up from individual entries.",
+  "example": "To see all rent paid this year, the owner opens the rent account in the general ledger."
+ },
+ {
+  "term": "Journal entry",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The first record of a transaction, showing which accounts are debited and credited, with a date and short narration.",
+  "example": "Paying ₹12,000 office rent is entered as debit rent expense, credit bank, dated the day of payment."
+ },
+ {
+  "term": "Chart of accounts",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A structured list of every account a business uses to record transactions, grouped into assets, liabilities, income and expenses.",
+  "example": "A bakery's chart includes accounts like flour purchases, oven equipment, delivery charges and loan from bank."
+ },
+ {
+  "term": "Contra account",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "An account that carries the opposite balance to a related account and reduces its value.",
+  "example": "Accumulated depreciation sits against machinery, so a ₹1,00,000 machine with ₹20,000 accumulated depreciation shows a net ₹80,000."
+ },
+ {
+  "term": "Prepaid expense",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A cost paid in advance for something to be used later, treated as an asset until the benefit is used.",
+  "example": "Paying ₹24,000 for a year of insurance in April means about ₹2,000 is used up each month."
+ },
+ {
+  "term": "Accrued expense",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A cost already incurred but not yet paid, recorded as a liability.",
+  "example": "Staff worked in March but salaries are paid on 5 April. The March salary is still booked as an expense in March."
+ },
+ {
+  "term": "Deferred revenue",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Money received for goods or services not yet delivered, held as a liability until the work is done.",
+  "example": "A coaching class takes ₹60,000 for a 6-month course upfront. Each month, ₹10,000 moves into earned revenue."
+ },
+ {
+  "term": "Goodwill",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The extra amount paid for a business over the value of its identifiable assets, reflecting brand, customers and reputation.",
+  "example": "A buyer pays ₹50 lakh for a café whose assets are worth ₹35 lakh. The ₹15 lakh difference is goodwill."
+ },
+ {
+  "term": "Amortisation",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Spreading the cost of an intangible asset, like a software licence, over the years it is expected to be useful.",
+  "example": "A ₹3,00,000 software licence used for three years is written off at ₹1,00,000 per year."
+ },
+ {
+  "term": "Impairment",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A write-down of an asset when its recoverable value falls below what is shown in the books.",
+  "example": "A factory machine is idle after a product is discontinued, so its book value is reduced to what it could now fetch."
+ },
+ {
+  "term": "Provision",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "An amount set aside in the books for a likely future cost whose exact size or timing is uncertain.",
+  "example": "A firm sets aside ₹2 lakh for expected product warranty repairs next year."
+ },
+ {
+  "term": "Contingent liability",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A possible obligation that depends on a future uncertain event, usually disclosed in notes rather than booked.",
+  "example": "A customer has sued a company for ₹10 lakh. If the outcome is unclear, it is disclosed as a contingent liability."
+ },
+ {
+  "term": "Going concern",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The assumption that a business will keep operating for the foreseeable future, which underlies how accounts are prepared.",
+  "example": "A firm values its machines for continued use, not at fire-sale prices, because it assumes it will keep running."
+ },
+ {
+  "term": "Materiality",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The idea that only information large enough to influence a reader's decisions needs to be reported or corrected precisely.",
+  "example": "A ₹50 rounding error in a ₹5 crore business is immaterial, but a ₹20 lakh misstatement is not."
+ },
+ {
+  "term": "Conservatism principle",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "When uncertain, record possible losses early but gains only when they are certain.",
+  "example": "A firm expects a customer may not pay and records the likely loss now, but waits for the sale to complete before booking a gain."
+ },
+ {
+  "term": "Matching principle",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Expenses should be recorded in the same period as the revenue they helped produce.",
+  "example": "Commission paid on a December sale is booked in December, even if paid in January."
+ },
+ {
+  "term": "Revenue recognition",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The rules on when a sale can be counted as income in the books, usually when control of goods or services passes to the customer.",
+  "example": "An annual maintenance contract of ₹12,000 is counted as income gradually over twelve months, not at signing."
+ },
+ {
+  "term": "Bad debt",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Money owed by a customer that is unlikely ever to be collected, treated as a loss.",
+  "example": "A trader's customer closes down owing ₹40,000. The trader records it as a bad debt."
+ },
+ {
+  "term": "Write-off",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Removing an asset or balance from the books because it has no further value or cannot be recovered.",
+  "example": "Damaged stock worth ₹15,000 is written off, reducing both inventory and profit."
+ },
+ {
+  "term": "Bank reconciliation",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Comparing the business's cash book with the bank statement and explaining any differences.",
+  "example": "The books show ₹1,00,000 but the bank shows ₹95,000 because a cheque of ₹5,000 has not yet cleared."
+ },
+ {
+  "term": "Petty cash",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A small amount of cash kept in the office for minor everyday expenses, tracked with vouchers.",
+  "example": "An office keeps ₹5,000 for tea, courier stamps and small repairs, and the accountant tops it up when spent."
+ },
+ {
+  "term": "Retained earnings",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The profit a company has kept in the business over the years instead of paying out to owners.",
+  "example": "After earning ₹10 lakh and paying out ₹2 lakh as dividend, ₹8 lakh is added to retained earnings."
+ },
+ {
+  "term": "Reserves and surplus",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Accumulated profits and other amounts a company keeps in the business, shown under shareholders' funds.",
+  "example": "A company's accumulated profits of ₹3 crore appear under reserves and surplus on its balance sheet."
+ },
+ {
+  "term": "Securities premium",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The extra amount a company receives when it issues shares above their face value, kept in a separate reserve.",
+  "example": "A share of face value ₹10 is sold at ₹110. The ₹100 extra goes to securities premium."
+ },
+ {
+  "term": "Cash conversion cycle",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The number of days it takes for money spent on stock to come back as cash from customers, after allowing for supplier credit.",
+  "example": "A trader holds stock 40 days, collects in 30 days and pays suppliers in 20 days, giving a 50-day cycle."
+ },
+ {
+  "term": "FIFO",
+  "full": "First In, First Out",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A stock valuation method that assumes the oldest items bought are the first ones sold.",
+  "example": "A shop bought rice at ₹40 then ₹44 per kg. Under FIFO, the first kilos sold are costed at ₹40."
+ },
+ {
+  "term": "Weighted average cost",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A stock valuation method that costs each item at the average price of all units available.",
+  "example": "50 units bought at ₹100 and 50 at ₹120 give an average cost of ₹110 per unit."
+ },
+ {
+  "term": "Net realisable value",
+  "full": "NRV",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The estimated selling price of stock minus the costs needed to finish and sell it, used to avoid overstating inventory.",
+  "example": "Unsold garments cost ₹800 each but can only sell for ₹600 after ₹50 selling cost, so they are valued at ₹550."
+ },
+ {
+  "term": "Salvage value",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The estimated amount an asset can be sold for at the end of its useful life.",
+  "example": "A delivery van bought for ₹8 lakh is expected to sell for ₹2 lakh after eight years."
+ },
+ {
+  "term": "Written down value",
+  "full": "WDV",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A depreciation method that charges a fixed percentage on the asset's reducing balance each year, so charges fall over time.",
+  "example": "A ₹1,00,000 machine at 10 percent WDV is depreciated ₹10,000 in year one and ₹9,000 in year two."
+ },
+ {
+  "term": "Straight-line method",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A depreciation method that writes off the same amount each year over an asset's life.",
+  "example": "A ₹5 lakh machine with no salvage value over five years loses ₹1 lakh each year."
+ },
+ {
+  "term": "Book value",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The value of an asset or business as shown in its accounts, equal to cost minus accumulated depreciation, or assets minus liabilities.",
+  "example": "A machine bought for ₹2 lakh with ₹60,000 depreciation has a book value of ₹1.4 lakh."
+ },
+ {
+  "term": "Fair value",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The price at which an asset could be exchanged between informed, willing parties in an ordinary deal.",
+  "example": "Land bought long ago for ₹10 lakh might have a fair value of ₹80 lakh based on nearby sales."
+ },
+ {
+  "term": "Historical cost",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Recording assets at the price originally paid, rather than at their current market value.",
+  "example": "A shop bought in 2005 for ₹20 lakh stays in the books at ₹20 lakh, even if it is worth far more today."
+ },
+ {
+  "term": "Ind AS",
+  "full": "Indian Accounting Standards",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Accounting standards in India that closely follow international standards and apply to specified companies, as notified by the government.",
+  "example": "A large listed company prepares accounts under Ind AS, while a small private firm may follow simpler standards."
+ },
+ {
+  "term": "Related party transaction",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A deal between a company and someone connected to it, like a director or a group company, which must be disclosed because terms may not be arm's length.",
+  "example": "A firm rents its office from the director's wife. The rent is disclosed as a related party transaction."
+ },
+ {
+  "term": "Consolidated financial statements",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Combined accounts of a parent company and its subsidiaries, shown as if they were a single entity.",
+  "example": "A group with three subsidiaries presents one set of accounts that adds all their results, after removing dealings between them."
+ },
+ {
+  "term": "Statutory audit",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A legally required examination of a company's accounts by an independent auditor, who gives an opinion on whether they are fair.",
+  "example": "A private limited company appoints a chartered accountant each year to audit its accounts and report to shareholders."
+ },
+ {
+  "term": "Internal audit",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A check carried out for the management on whether a company's processes, controls and records are working properly.",
+  "example": "A retailer's internal auditor visits shops to verify stock counts and cash handling."
+ },
+ {
+  "term": "Audit trail",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A step-by-step record that lets anyone trace a transaction from its start to the final entry, including who changed what.",
+  "example": "Accounting software logs who edited an invoice and when, so a changed amount can be traced."
+ },
+ {
+  "term": "Qualified opinion",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "An auditor's report saying the accounts are fair except for specific stated problems.",
+  "example": "The auditor says accounts are fair except that stock of ₹5 lakh could not be verified."
+ },
+ {
+  "term": "Current ratio",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Current assets divided by current liabilities, showing whether short-term resources can cover short-term bills.",
+  "example": "With ₹6 lakh of current assets and ₹3 lakh of current liabilities, the ratio is 2."
+ },
+ {
+  "term": "Quick ratio",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Like the current ratio but leaves out stock, to test whether bills can be paid from more liquid assets.",
+  "example": "A firm with ₹2 lakh cash and receivables against ₹2 lakh bills has a ratio of 1, even if its stock is slow."
+ },
+ {
+  "term": "Debt-equity ratio",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Total borrowings compared with owners' funds, showing how much a business relies on debt.",
+  "example": "A business with ₹20 lakh loans and ₹10 lakh owner capital has a ratio of 2."
+ },
+ {
+  "term": "Interest coverage ratio",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Operating profit divided by interest cost, showing how comfortably a business can pay interest.",
+  "example": "Operating profit of ₹12 lakh against ₹3 lakh interest gives coverage of 4 times."
+ },
+ {
+  "term": "Return on equity",
+  "full": "ROE",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Net profit as a percentage of owners' funds, showing how well the owners' money is being used.",
+  "example": "A profit of ₹5 lakh on owners' funds of ₹25 lakh is a 20 percent return on equity."
+ },
+ {
+  "term": "Inventory turnover",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "How many times a business sells and replaces its stock in a period, found by dividing cost of goods sold by average inventory.",
+  "example": "A grocer with average stock of ₹2 lakh and yearly cost of sales of ₹24 lakh turns stock 12 times."
+ },
+ {
+  "term": "Debtor days",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The average number of days customers take to pay, showing how fast receivables turn into cash.",
+  "example": "If sales are ₹1 lakh per day and ₹45 lakh is owed by customers, debtor days are 45."
+ },
+ {
+  "term": "Operating leverage",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "How much profit swings when sales change, because of fixed costs that do not move with sales.",
+  "example": "A firm with high fixed rent sees profit jump sharply once sales rise past its break-even level."
+ },
+ {
+  "term": "Margin of safety",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "How far sales can fall below current levels before the business starts making a loss.",
+  "example": "With sales of ₹10 lakh and a break-even of ₹7 lakh, the margin of safety is ₹3 lakh."
+ },
+ {
+  "term": "Standard costing",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Setting expected costs for materials and labour in advance, then comparing them with actual costs to spot differences.",
+  "example": "A tailor expects 2.5 metres of cloth per shirt. Using 2.8 metres shows up as a material variance."
+ },
+ {
+  "term": "Budget variance",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The difference between what was planned in a budget and what actually happened.",
+  "example": "Marketing was budgeted at ₹1 lakh but ₹1.3 lakh was spent, a ₹30,000 unfavourable variance."
+ },
+ {
+  "term": "Zero-based budgeting",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Building a budget from scratch each period, where every expense must be justified rather than copied from last year.",
+  "example": "A manager asks each team to justify every rupee of next year's spend instead of adding 10 percent to last year's."
+ },
+ {
+  "term": "Cost centre",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A part of a business, like HR or the canteen, whose costs are tracked separately although it earns no direct revenue.",
+  "example": "A factory tracks the maintenance department's expenses as a cost centre."
+ },
+ {
+  "term": "Absorption costing",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A costing method that includes both direct costs and a share of fixed factory overheads in each product's cost.",
+  "example": "A chair costs ₹300 in wood and labour plus ₹50 as its share of factory rent and power."
+ },
+ {
+  "term": "Opportunity cost",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "The value of the next best alternative you give up when you choose one option.",
+  "example": "Using your own shop for storage gives up the ₹30,000 monthly rent you could have earned by letting it out."
+ },
+ {
+  "term": "Sunk cost",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "Money already spent that cannot be recovered and should not affect future decisions.",
+  "example": "Having spent ₹5 lakh on a failing app does not justify spending more if the future returns look poor."
+ },
+ {
+  "term": "Suspense account",
+  "full": "",
+  "tags": [
+   "Accounting"
+  ],
+  "meaning": "A temporary account that holds amounts that cannot yet be placed in the right account, to be cleared once identified.",
+  "example": "An unidentified bank deposit of ₹7,000 is parked in suspense until the customer is traced."
+ },
+ {
+  "term": "Reverse charge",
+  "full": "Reverse Charge Mechanism",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A GST rule where the buyer, not the seller, pays the tax to the government on certain purchases.",
+  "example": "A registered business buys a specified service from an unregistered supplier and pays the GST itself. Rules change, check current law."
+ },
+ {
+  "term": "Place of supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The rule that decides where a sale is treated as happening, which decides whether central and state tax or integrated tax applies.",
+  "example": "A Chennai firm sells to a Bengaluru buyer. Place of supply decides if it charges state and central tax or integrated tax."
+ },
+ {
+  "term": "Time of supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The point at which GST becomes payable on a sale, which may be earlier than when money is received.",
+  "example": "A seller issues an invoice on 28 March and is paid in April. Tax liability may arise in March. Check current law."
+ },
+ {
+  "term": "Composite supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A bundle of goods or services naturally sold together, taxed as the main item in the bundle.",
+  "example": "A hotel room with breakfast included is taxed as accommodation, the main element."
+ },
+ {
+  "term": "Mixed supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Two or more separate items sold together for one price, where they are not naturally bundled.",
+  "example": "A gift hamper with chocolates, a bag and a toy sold at one price is a mixed supply."
+ },
+ {
+  "term": "Zero-rated supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A supply, mainly exports, on which tax is charged at nil yet the supplier can still claim credit for taxes paid on inputs.",
+  "example": "An exporter ships goods abroad without charging GST and can claim a refund of tax paid on materials."
+ },
+ {
+  "term": "Exempt supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Goods or services on which no GST is charged by law, and which usually do not give credit for input taxes.",
+  "example": "A seller of an exempt item charges no tax, but cannot normally claim credit on its purchases."
+ },
+ {
+  "term": "Nil-rated supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A supply taxed at a rate of zero percent, so no GST is collected from the buyer.",
+  "example": "Certain basic food items may be nil-rated, so the shopkeeper adds no GST to the bill."
+ },
+ {
+  "term": "Inverted duty structure",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A situation where tax on inputs is higher than tax on the final product, leaving unused credit piling up.",
+  "example": "A maker pays higher tax on raw materials than on its finished goods, building up credit it cannot use. Refund rules change."
+ },
+ {
+  "term": "Credit note",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A document a seller issues to reduce an earlier invoice, for example after returns or a price cut.",
+  "example": "A customer returns goods worth ₹10,000, so the seller issues a credit note for that amount."
+ },
+ {
+  "term": "Debit note",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A document raised to increase the amount on an earlier invoice or to claim money from the other party.",
+  "example": "A supplier undercharged by ₹2,000 and sends a debit note to correct it."
+ },
+ {
+  "term": "Bill of supply",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A document used instead of a tax invoice by sellers who do not charge GST, such as exempt sellers.",
+  "example": "A trader selling only exempt goods issues a bill of supply, with no tax amount shown."
+ },
+ {
+  "term": "GSTR-1",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The periodic GST return in which a seller reports its outward sales.",
+  "example": "A trader lists all sales invoices of the month in GSTR-1, which feeds buyers' credit claims."
+ },
+ {
+  "term": "GSTR-3B",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A summary GST return in which a business declares its overall sales, credit claimed and tax paid.",
+  "example": "At month-end, a firm files GSTR-3B showing tax collected, credit used and the cash paid."
+ },
+ {
+  "term": "Input tax credit reconciliation",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Matching the credit shown in your books with what suppliers have reported so you claim only valid credit.",
+  "example": "An accountant compares purchase bills with the supplier-reported list and chases a vendor who forgot to file."
+ },
+ {
+  "term": "E-invoicing",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A system where specified businesses register each invoice on a government portal to get a unique reference number.",
+  "example": "A manufacturer uploads invoice details to the portal and receives a reference number to print on the bill."
+ },
+ {
+  "term": "Aggregate turnover",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The total value of sales across all your registrations under one PAN, used for several GST rules.",
+  "example": "A person with two shops under the same PAN adds both shops' sales together. Rules change, check current law."
+ },
+ {
+  "term": "Casual taxable person",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Someone who occasionally supplies goods or services in a state where they have no fixed place of business.",
+  "example": "A trader sets up a stall at a two-week trade fair in another state and registers for that period."
+ },
+ {
+  "term": "Anti-profiteering",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The idea that if tax cuts reduce a business's costs, the benefit should be passed on to customers through lower prices.",
+  "example": "If a tax cut lowers a product's tax, the seller is expected to lower the price accordingly."
+ },
+ {
+  "term": "Advance ruling",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A binding opinion from a tax authority on how a rule applies to a planned transaction, obtained before doing it.",
+  "example": "A business unsure how a new service is taxed applies for a ruling before launching."
+ },
+ {
+  "term": "Self-assessment tax",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Tax a taxpayer calculates and pays on their own before filing a return, for any amount still due after advance tax and TDS.",
+  "example": "After totalling income, a freelancer finds ₹8,000 still due and pays it before filing."
+ },
+ {
+  "term": "Assessment year",
+  "full": "AY",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The year in which income earned in the previous year is assessed and taxed.",
+  "example": "Income earned in the 2025-26 financial year is assessed in the following assessment year."
+ },
+ {
+  "term": "Previous year",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The financial year whose income is being taxed in the next assessment year.",
+  "example": "Salary earned from April to March is the previous year's income for the coming return."
+ },
+ {
+  "term": "Belated return",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "An income tax return filed after the normal due date but within the extended time allowed.",
+  "example": "A freelancer misses the due date and files later. A fee or interest may apply. Check current law."
+ },
+ {
+  "term": "Revised return",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A corrected return filed to fix mistakes or omissions in a return already filed.",
+  "example": "A taxpayer forgets interest income, then files a revised return including it."
+ },
+ {
+  "term": "Scrutiny assessment",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A detailed examination by the tax department of a return picked for closer checking.",
+  "example": "A return is selected for scrutiny and the officer asks for bills and bank statements."
+ },
+ {
+  "term": "Tax audit",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A review of accounts by a chartered accountant required when a business crosses limits set in the law.",
+  "example": "A business whose sales cross the legal limit has its books examined and certified. Limits change, check current law."
+ },
+ {
+  "term": "Transfer pricing",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The rules ensuring that prices charged between related companies, especially across countries, match what independent parties would pay.",
+  "example": "An Indian firm selling to its overseas sister company must charge a price similar to a normal market price."
+ },
+ {
+  "term": "Equalisation levy",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A tax on payments to certain foreign digital service providers that have no physical presence in India.",
+  "example": "A foreign online advertising firm earns from Indian advertisers, and the levy applies on payments. Rules change."
+ },
+ {
+  "term": "Surcharge",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "An extra percentage added to income tax for people or firms whose income crosses certain levels.",
+  "example": "A high earner's tax bill is increased by a surcharge on top of the basic tax. Rates change, check current law."
+ },
+ {
+  "term": "Cess",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A special-purpose tax added on top of another tax, for a stated cause such as education or health.",
+  "example": "A cess is added to the income tax bill and used for earmarked government programmes."
+ },
+ {
+  "term": "Minimum Alternate Tax",
+  "full": "MAT",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A tax designed to ensure companies with large book profits but little taxable income still pay something.",
+  "example": "A company shows big profits in its books but low taxable income because of deductions, and still pays MAT. Rules change."
+ },
+ {
+  "term": "Loss carry forward",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The right to bring a business loss forward and reduce taxable profit in later years, within time limits.",
+  "example": "A business loses ₹2 lakh this year and uses it to reduce next year's profit. Conditions apply."
+ },
+ {
+  "term": "Set-off of losses",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Using a loss from one source of income to reduce the profit from another in the same year, where allowed.",
+  "example": "A loss in one business is used to offset profit in another business of the same owner."
+ },
+ {
+  "term": "Block of assets",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A group of assets of the same kind treated together for tax depreciation, rather than item by item.",
+  "example": "All computers of a firm are grouped in one block and depreciated together."
+ },
+ {
+  "term": "Slump sale",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Selling a whole business or undertaking for one lump sum, without assigning values to individual assets.",
+  "example": "A owner sells an entire factory with all its machines, staff and contracts for a single price."
+ },
+ {
+  "term": "Capital gains",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The profit earned from selling a capital asset like property or shares, taxed differently from regular income.",
+  "example": "A plot bought for ₹10 lakh and sold for ₹16 lakh gives a ₹6 lakh capital gain."
+ },
+ {
+  "term": "Indexation",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Adjusting the purchase cost of an asset for inflation so that tax is paid only on the real gain.",
+  "example": "Cost of a house bought long ago is raised by an inflation index before calculating the gain. Rules change."
+ },
+ {
+  "term": "Presumptive taxation",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A simplified scheme where profit is assumed to be a set share of turnover, saving small businesses from detailed bookkeeping.",
+  "example": "A small trader declares a fixed percentage of turnover as profit instead of keeping full accounts. Rules change."
+ },
+ {
+  "term": "Old and new tax regime",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Two ways an individual can choose to compute income tax: one with many deductions and one with lower rates but fewer deductions.",
+  "example": "A salaried person compares both calculations and picks whichever gives lower tax. Rules change."
+ },
+ {
+  "term": "Standard deduction",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A flat amount that salaried people can subtract from salary income without needing proof of expenses.",
+  "example": "A salaried employee deducts a fixed amount from salary before tax, with no bills to submit. Check current law."
+ },
+ {
+  "term": "HRA exemption",
+  "full": "House Rent Allowance exemption",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A partial tax exemption on the rent allowance part of salary for employees paying rent, subject to conditions.",
+  "example": "An employee in a metro paying rent claims HRA exemption with rent receipts. Rules change."
+ },
+ {
+  "term": "Form 16",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A certificate from an employer showing salary paid and tax deducted at source for the year.",
+  "example": "An employee uses Form 16 while filing the yearly return to confirm taxes already paid."
+ },
+ {
+  "term": "Form 26AS",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A statement showing taxes deducted or paid against your PAN, such as TDS and advance tax.",
+  "example": "Before filing, a freelancer checks that every client's deduction appears in Form 26AS."
+ },
+ {
+  "term": "PAN",
+  "full": "Permanent Account Number",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A ten-character identity number issued by the income tax department to track a person's or firm's taxes.",
+  "example": "A business needs a PAN to open a current account and file returns."
+ },
+ {
+  "term": "TAN",
+  "full": "Tax Deduction and Collection Account Number",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A number that businesses who deduct tax at source must quote in their TDS filings.",
+  "example": "A firm that deducts tax from contractor payments obtains a TAN before filing its deduction statements."
+ },
+ {
+  "term": "TCS",
+  "full": "Tax Collected at Source",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Tax that a seller collects from a buyer at the time of sale for specified goods and deposits with the government.",
+  "example": "A seller of a specified item adds a small percentage as TCS to the bill and deposits it. Rates change."
+ },
+ {
+  "term": "Securities Transaction Tax",
+  "full": "STT",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A tax charged on buying and selling listed shares and similar securities through exchanges.",
+  "example": "When a person sells shares on a stock exchange, a small tax is deducted along with brokerage."
+ },
+ {
+  "term": "Stamp duty",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A state-levied tax paid on certain legal documents, such as property sale deeds, to make them valid evidence.",
+  "example": "A buyer registering a flat pays stamp duty before the sale deed is registered. Rates vary by state."
+ },
+ {
+  "term": "Customs duty",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A tax charged on goods imported into or exported out of India.",
+  "example": "An importer pays customs duty on a machine arriving at the port, before it is released."
+ },
+ {
+  "term": "Duty drawback",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A refund of customs or excise duty paid on inputs when the finished goods are exported.",
+  "example": "An exporter of garments claims back duty paid on imported buttons used in shipped clothes. Rules change."
+ },
+ {
+  "term": "Special Economic Zone",
+  "full": "SEZ",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A designated area with special tax and customs benefits meant to boost exports and investment.",
+  "example": "A manufacturer sets up in an SEZ to export goods and enjoys specified concessions. Benefits change."
+ },
+ {
+  "term": "Tax avoidance",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Legally arranging affairs to reduce tax within the law, as opposed to illegally hiding income.",
+  "example": "Investing in an eligible deduction scheme to lower tax is tax avoidance, not evasion."
+ },
+ {
+  "term": "Tax evasion",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Illegally hiding income or giving false information to pay less tax.",
+  "example": "Not recording cash sales in the books to reduce tax is evasion and is an offence."
+ },
+ {
+  "term": "GAAR",
+  "full": "General Anti-Avoidance Rule",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A rule letting tax authorities deny tax benefits from arrangements whose main purpose is avoiding tax with no real business reason.",
+  "example": "A structure created only to dodge tax, with no commercial purpose, may be disregarded under GAAR."
+ },
+ {
+  "term": "Tax holiday",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A period during which a business is exempted from or pays reduced tax, to encourage investment.",
+  "example": "A new unit in a notified area gets a few years of tax relief. Schemes change, check current law."
+ },
+ {
+  "term": "Professional tax",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A small tax levied by some state governments on people earning from jobs, trades or professions.",
+  "example": "Employers in certain states deduct professional tax from monthly salaries. Rules vary by state."
+ },
+ {
+  "term": "Double taxation avoidance agreement",
+  "full": "DTAA",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A treaty between two countries to prevent the same income being taxed in both.",
+  "example": "An Indian freelancer taxed abroad on a project fee can claim relief in India under the treaty."
+ },
+ {
+  "term": "Tax residency",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "The status that decides whether a person is taxed on income earned worldwide or only on income earned in India.",
+  "example": "A person who spends enough days in India during the year may be a resident for tax. Rules change."
+ },
+ {
+  "term": "Angel tax",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A tax once applied to money raised by unlisted companies when shares were issued above fair value, long debated among startups.",
+  "example": "A startup issuing shares at a high price once risked the premium being taxed as income. Rules have changed."
+ },
+ {
+  "term": "Dividend distribution",
+  "full": "",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "Paying out part of a company's profit to shareholders, taxed in the hands of the recipient under current rules.",
+  "example": "A company pays ₹5 per share as dividend, and the shareholder adds it to income for tax. Rules change."
+ },
+ {
+  "term": "Input service distributor",
+  "full": "ISD",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A head office that receives tax invoices for services used by branches and passes on the tax credit to them.",
+  "example": "A company's head office pays for a shared audit service and distributes the credit to its branches in different states."
+ },
+ {
+  "term": "Letter of undertaking",
+  "full": "LUT",
+  "tags": [
+   "Tax & GST"
+  ],
+  "meaning": "A declaration exporters give so they can export without paying integrated GST upfront, then claim the benefit later.",
+  "example": "An exporter files a letter of undertaking each year to ship services abroad without paying tax first. Rules change."
+ },
+ {
+  "term": "Force majeure",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A contract clause that excuses parties from their duties when an unforeseeable event outside their control, like a flood, makes performance impossible.",
+  "example": "A caterer cancels an event because a cyclone closes the city, relying on the force majeure clause."
+ },
+ {
+  "term": "Indemnity",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A promise to compensate someone for a loss or damage they suffer, often caused by the other party.",
+  "example": "A software vendor agrees to cover the client's losses if its code infringes someone else's copyright."
+ },
+ {
+  "term": "Liquidated damages",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A sum fixed in advance in the contract as compensation for a specific breach, such as delay.",
+  "example": "A builder agrees to pay ₹10,000 for each day of delay in handing over a shop."
+ },
+ {
+  "term": "Arbitration",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Settling a dispute privately by a neutral person or panel whose decision is generally binding, instead of going to court.",
+  "example": "A supplier and buyer agree that any quarrel goes to an arbitrator in Mumbai."
+ },
+ {
+  "term": "Mediation",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A voluntary process in which a neutral person helps the parties reach a settlement, without imposing a decision.",
+  "example": "Two partners meet a mediator who helps them agree on how to divide the clients."
+ },
+ {
+  "term": "Jurisdiction clause",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A contract term naming which courts or place can hear disputes between the parties.",
+  "example": "A contract says any dispute will be heard by courts in Chennai."
+ },
+ {
+  "term": "Non-compete clause",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A contract term that restricts someone from working in a competing business for a set period or area. Enforceability varies and rules change.",
+  "example": "A founder who sells their firm agrees not to start a rival one for two years."
+ },
+ {
+  "term": "Non-solicitation clause",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A term preventing a person from luring away the other party's customers or employees for a period.",
+  "example": "A consultant agrees not to approach the client's staff for hire for one year."
+ },
+ {
+  "term": "Consideration",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Something of value that each party gives in a contract, which makes the promise legally binding.",
+  "example": "In a sale agreement, the goods are the seller's consideration and the price is the buyer's."
+ },
+ {
+  "term": "Offer and acceptance",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The two steps by which a contract forms: one party proposes terms and the other agrees to them unchanged.",
+  "example": "A shop quotes ₹500 for an item and the customer says yes, creating an agreement."
+ },
+ {
+  "term": "Void and voidable",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A void contract has no legal effect from the start, while a voidable one is valid until the wronged party chooses to cancel it.",
+  "example": "A contract signed under pressure is voidable at the option of the pressured party."
+ },
+ {
+  "term": "Breach of contract",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Failing to do what a contract requires, which can entitle the other party to a remedy such as damages.",
+  "example": "A supplier fails to deliver on the agreed date, breaching the delivery term."
+ },
+ {
+  "term": "Specific performance",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A court order requiring a party to actually carry out the contract, instead of just paying money, used when damages are not enough.",
+  "example": "A court orders a seller to complete the sale of a unique plot as agreed."
+ },
+ {
+  "term": "Injunction",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A court order telling a person to do or stop doing something.",
+  "example": "A court restrains a former partner from using the company's brand name."
+ },
+ {
+  "term": "Limitation period",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The time limit within which a legal claim must be filed, after which the claim usually cannot be pursued.",
+  "example": "A creditor who waits too long to sue may lose the right to recover the money. Check current law."
+ },
+ {
+  "term": "Power of attorney",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A legal document authorising another person to act on your behalf in specified matters.",
+  "example": "An owner abroad gives a relative power of attorney to sign property papers."
+ },
+ {
+  "term": "Affidavit",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A written statement of facts that the person swears or affirms to be true, usually before an authorised official.",
+  "example": "A person submits an affidavit stating that they lost their original certificate."
+ },
+ {
+  "term": "Memorandum of Association",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A founding company document stating its name, objects and basic details, defining what the company can do.",
+  "example": "A company's memorandum says it will operate in food processing and nothing else."
+ },
+ {
+  "term": "Articles of Association",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A company's internal rulebook setting out how it is run, such as meetings, directors and share transfers.",
+  "example": "The articles say how many directors must approve a transfer of shares."
+ },
+ {
+  "term": "Board resolution",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A formal decision passed by a company's directors, recorded in writing, authorising an action.",
+  "example": "Directors pass a board resolution authorising the opening of a new bank account."
+ },
+ {
+  "term": "Director Identification Number",
+  "full": "DIN",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A unique number allotted to individuals who are or wish to become company directors.",
+  "example": "Before being appointed to a company's board, a person must obtain a DIN."
+ },
+ {
+  "term": "Registrar of Companies",
+  "full": "ROC",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The government office where companies are registered and where they file their annual documents.",
+  "example": "A startup files its annual returns and accounts with the ROC."
+ },
+ {
+  "term": "Annual general meeting",
+  "full": "AGM",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A yearly meeting where a company's shareholders review accounts, elect directors and vote on key matters.",
+  "example": "Shareholders approve the accounts and appoint the auditor at the AGM."
+ },
+ {
+  "term": "Quorum",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The minimum number of people who must be present for a meeting's decisions to be valid.",
+  "example": "A board meeting needs a set number of directors present before it can pass resolutions."
+ },
+ {
+  "term": "Shareholders' agreement",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A private contract among a company's shareholders setting their rights, duties and how key decisions are made.",
+  "example": "Founders and an investor sign a shareholders' agreement on voting rights and share sales."
+ },
+ {
+  "term": "Pari passu",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A Latin phrase meaning on equal footing, used when claims or rights rank equally.",
+  "example": "Two lenders share recovery pari passu, each in proportion to what is owed."
+ },
+ {
+  "term": "Tag-along right",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A right that lets minority shareholders join a sale by a larger shareholder on the same terms.",
+  "example": "If the majority owner sells to a buyer, a minority holder can sell their shares too at the same price."
+ },
+ {
+  "term": "Drag-along right",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A right that lets majority shareholders force minority holders to join the sale of the company.",
+  "example": "A buyer wants 100 percent of a startup, so the majority can drag small holders into the deal."
+ },
+ {
+  "term": "Right of first refusal",
+  "full": "ROFR",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A right to buy something before it is offered to anyone else, on the same terms offered to outsiders.",
+  "example": "A co-founder wants to sell shares, and other founders can buy them first at the offered price."
+ },
+ {
+  "term": "Anti-dilution protection",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A term protecting an investor's stake if the company later issues shares at a lower price.",
+  "example": "An investor gets extra shares if a later round values the company lower than before."
+ },
+ {
+  "term": "Vesting",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Earning ownership of promised shares or options gradually over time, often subject to staying with the company.",
+  "example": "A founder's shares vest over four years, so leaving early means losing the unvested portion."
+ },
+ {
+  "term": "Cliff",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "An initial period before any shares or options vest, after which a large portion vests at once.",
+  "example": "An employee with a one-year cliff gets nothing if they leave before twelve months."
+ },
+ {
+  "term": "Copyright",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The legal right of the creator of an original work, such as writing, music or software, to control its copying and use.",
+  "example": "A designer's logo artwork cannot be copied by a rival without permission."
+ },
+ {
+  "term": "Patent",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A government-granted exclusive right to an invention for a limited period, in return for disclosing how it works.",
+  "example": "An inventor of a new water filter applies for a patent to stop others copying it."
+ },
+ {
+  "term": "Trade secret",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Confidential business information with commercial value, such as a recipe, that is protected by keeping it secret.",
+  "example": "A sweet shop keeps its signature recipe secret and has staff sign confidentiality terms."
+ },
+ {
+  "term": "Geographical indication",
+  "full": "GI",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A tag identifying a product with qualities tied to its place of origin.",
+  "example": "A traditional handloom from a particular town is registered with a GI so others cannot misuse its name."
+ },
+ {
+  "term": "Licence agreement",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A contract in which the owner of something, like a brand or software, allows another to use it on set terms.",
+  "example": "A brand owner lets a manufacturer make products using its logo for a royalty."
+ },
+ {
+  "term": "Assignment",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Transferring your rights or benefits under a contract or property to another person.",
+  "example": "A designer assigns the copyright of the artwork to the client on payment."
+ },
+ {
+  "term": "Due diligence",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A careful check of a business's documents, finances and legal position before a deal such as an investment or purchase.",
+  "example": "Before buying a company, the buyer checks its contracts, tax records and pending cases."
+ },
+ {
+  "term": "Letter of intent",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A document stating the parties' serious intention to do a deal and outlining main terms, usually not fully binding.",
+  "example": "An investor sends a letter of intent proposing the amount and basic terms of an investment."
+ },
+ {
+  "term": "Representations and warranties",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Statements of fact a party gives in a contract that the other side relies on, with remedies if they are false.",
+  "example": "A seller states that the business has no pending lawsuits, and compensates the buyer if that is untrue."
+ },
+ {
+  "term": "Escrow",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Holding money or documents with a neutral third party until agreed conditions are met.",
+  "example": "A buyer's payment sits with an escrow agent until the seller delivers the shares."
+ },
+ {
+  "term": "Novation",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Replacing an existing contract or party with a new one, with everyone's consent, so the old obligations end.",
+  "example": "A supplier is replaced by a new company that takes over its contract, with the client's agreement."
+ },
+ {
+  "term": "Waiver",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Voluntarily giving up a known right.",
+  "example": "A landlord accepts late rent without objection once, but writes that this is not a waiver of the due date."
+ },
+ {
+  "term": "Estoppel",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A principle preventing a person from going back on a statement or conduct that another relied upon to their harm.",
+  "example": "A landlord allows a tenant to improve the shop, so cannot later say the tenant had no right to be there."
+ },
+ {
+  "term": "Vicarious liability",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Responsibility of one person, such as an employer, for the wrongful acts of another, like an employee, done in the course of work.",
+  "example": "A delivery rider injures a pedestrian while on duty, and the employer may be held liable."
+ },
+ {
+  "term": "Limited liability",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The principle that owners of a company are only at risk of losing what they invested, not their personal assets.",
+  "example": "If a limited company fails owing ₹50 lakh, shareholders generally lose only their invested capital."
+ },
+ {
+  "term": "Lifting the corporate veil",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "When a court ignores the separate legal identity of a company to hold the people behind it responsible, usually in cases of fraud.",
+  "example": "Owners who used a company just to dodge debts may be held personally liable."
+ },
+ {
+  "term": "Ultra vires",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Latin for beyond powers: an act a company or authority does outside the powers it legally has.",
+  "example": "A company with a stated object of textiles signs a deal to run a hotel, which may be beyond its powers."
+ },
+ {
+  "term": "Fiduciary duty",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A duty to act honestly and in the best interest of another, such as a director toward the company.",
+  "example": "A director must not secretly profit from a deal at the company's expense."
+ },
+ {
+  "term": "Whistleblower mechanism",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A system allowing employees to report wrongdoing safely, with protection from retaliation.",
+  "example": "An accounts employee reports suspected fraud through the confidential company hotline."
+ },
+ {
+  "term": "Legal notice",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A formal written communication sent before starting legal action, stating a claim and giving time to respond.",
+  "example": "A supplier sends a legal notice demanding unpaid dues within a stated number of days."
+ },
+ {
+  "term": "Cheque dishonour",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The failure of a cheque to be paid by the bank, for example for lack of funds, which can lead to legal consequences under negotiable instruments law.",
+  "example": "A customer's cheque of ₹1 lakh bounces and the seller sends a demand notice. Procedures and time limits apply."
+ },
+ {
+  "term": "Caveat emptor",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Latin for let the buyer beware, the idea that buyers should check goods before buying; modern consumer law limits it.",
+  "example": "A buyer of a second-hand machine is expected to inspect it, though hidden defects may still give rights."
+ },
+ {
+  "term": "Data fiduciary",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Under data protection law, an organisation that decides why and how personal data is processed and carries duties to protect it.",
+  "example": "An online shop that decides to collect customers' phone numbers must handle them lawfully. Check current law."
+ },
+ {
+  "term": "Moratorium",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A legally imposed pause on certain actions, like debt recovery, for a set time.",
+  "example": "During a restructuring, creditors cannot demand repayment while the pause is in force."
+ },
+ {
+  "term": "Winding up",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The legal process of closing a company, selling its assets, paying creditors and distributing what remains.",
+  "example": "A company that cannot continue is wound up, and its assets are sold to repay lenders."
+ },
+ {
+  "term": "Statutory compliance",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "Meeting the requirements of laws and rules that apply to a business, such as filings, licences and records.",
+  "example": "A firm tracks due dates for annual filings and licence renewals to remain compliant."
+ },
+ {
+  "term": "Counterparty",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The other party in a contract or transaction.",
+  "example": "In a loan agreement, the borrower is the lender's counterparty."
+ },
+ {
+  "term": "Execution of a decree",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "The process of enforcing a court's judgment, for example by recovering money or property.",
+  "example": "After winning a recovery suit, the creditor applies to the court to enforce the order."
+ },
+ {
+  "term": "Undertaking",
+  "full": "",
+  "tags": [
+   "Legal"
+  ],
+  "meaning": "A formal promise given in writing, to a court or another party, to do or not do something.",
+  "example": "A defendant gives an undertaking to the court not to sell the disputed shop pending the case."
+ }
+]

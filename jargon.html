@@ -34,6 +34,9 @@
   .term .meta .tag { cursor: pointer; }
   .term .meta .tag:hover { color: var(--text); text-decoration: underline; }
   .term .actions { padding-top: 4px; }
+  .subtags { margin: -6px 0 16px; padding-left: 14px; border-left: 2px solid var(--line); }
+  .subtags .chip { font-size: 14px; }
+  .negnote { font-size: 13.5px; color: var(--muted); margin: -4px 0 16px; max-width: 600px; }
   .quiz { max-width: 640px; }
   .quiz .q { font-size: 20px; line-height: 1.5; margin: 0 0 20px; }
   .quizbar { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin-bottom: 14px; }
@@ -65,12 +68,16 @@
     <div class="today" id="today"></div>
     <p class="pick">Topics</p>
     <div class="tags" id="tags"></div>
+    <div class="tags subtags" id="subtags" hidden></div>
+    <p class="negnote" id="negnote" hidden>Hardball tactics are listed so you can recognise and defend against them. They are not recommendations. Legal clauses vary by country, so check the law that applies to you.</p>
     <div class="searchrow">
       <input type="search" id="search" placeholder="Search a word, e.g. margin, GST, runway" aria-label="Search terms">
       <button class="btn ghost" id="clear" hidden>Clear</button>
     </div>
     <p class="count" id="count"></p>
     <div class="grid" id="terms"></div>
+    <div id="more" style="margin-top:14px"></div>
+    <p class="note">These are plain-language explanations for learning, not legal, tax or financial advice. Rules and limits change, so check current norms before acting.</p>
   </section>
 
   <section id="quiz" hidden>
@@ -85,6 +92,7 @@
 </main>
 
 <script src="terms_auto.js"></script>
+<script src="terms_more.js"></script>
 <script>
 /* [term, full form, [tags], plain meaning, example] */
 const BASE_TERMS = [
@@ -255,19 +263,22 @@ const BASE_TERMS = [
   ["Lakh / Crore", "", ["Basics"], "Indian number units. 1 lakh = 1,00,000. 1 crore = 100 lakh (10 million).", "₹2.5 crore = ₹25 million."]
 ];
 /* terms added automatically each week (see drafts/auto_jargon.py), each with a source */
-const TERMS = BASE_TERMS.concat((window.AUTO_TERMS || []).map(t => t.slice(0, 5)));
+const TERMS = BASE_TERMS.concat(window.MORE_TERMS || [], (window.AUTO_TERMS || []).map(t => t.slice(0, 5)));
 const AUTO_SRC = Object.fromEntries((window.AUTO_TERMS || []).map(t => [t[0], t[5]]));
-const TAG_ORDER = ["Basics", "Profit & Margins", "Cash", "Pricing", "Customers", "Marketing", "Sales", "Online Selling", "Startups", "Funding", "Ownership", "Banking & Loans", "Accounting", "Tax & GST", "Legal", "Hiring & Team", "Operations", "Strategy"];
+const TAG_ORDER = ["Basics", "Profit & Margins", "Cash", "Pricing", "Customers", "Marketing", "Sales", "Online Selling", "Startups", "Funding", "Ownership", "Banking & Loans", "Accounting", "Tax & GST", "Legal", "Hiring & Team", "Operations", "Strategy", "Negotiation"];
 
 /* ---------- State ---------- */
 const KEY = "jargon.saved.v2";
-let saved = (() => { try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { return new Set(); } })();
+let saved = (() => { try { return new Set(JSON.parse(localStorage.getItem(KEY) || "[]").map(v => typeof v === "number" ? (BASE_TERMS[v] || [])[0] : v).filter(Boolean)); } catch { return new Set(); } })();
 const persist = () => { try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {} };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sorted = TERMS.map((t, i) => ({ t, i })).sort((a, b) => a.t[0].localeCompare(b.t[0]));
 const countFor = tag => TERMS.filter(t => t[2].includes(tag)).length;
 let picked = new Set();
+const NEG = "Negotiation", NEG_PREFIX = "Negotiation › ";
+const NEG_SUB = ["Foundations", "Preparation", "Offers & value", "Deal tactics", "Hardball", "Listening & questions", "Biases", "Power & trust", "Culture & teams", "Disputes & ADR", "Game theory", "Ethics & law", "Contracts"];
+let pickedSub = new Set(), limit = 60; const PAGE = 60;
 
 /* ---------- Word of the day ---------- */
 (() => {
@@ -280,42 +291,54 @@ let picked = new Set();
 function renderTags() {
   $("#tags").innerHTML = TAG_ORDER.map(tag =>
     `<button class="chip" data-tag="${esc(tag)}" aria-pressed="${picked.has(tag)}">${esc(tag)} <span class="n">${countFor(tag)}</span></button>`).join("");
+  const showSub = picked.has(NEG);
+  $("#subtags").hidden = !showSub; $("#negnote").hidden = !showSub;
+  if (showSub) $("#subtags").innerHTML = NEG_SUB.map(x => `<button class="chip" data-sub="${esc(x)}" aria-pressed="${pickedSub.has(x)}">${esc(x)} <span class="n">${TERMS.filter(t => t[2].includes(NEG_PREFIX + x)).length}</span></button>`).join("");
   $("#clear").hidden = !picked.size;
 }
-function toggleTag(tag) { picked.has(tag) ? picked.delete(tag) : picked.add(tag); renderTags(); render(); }
-$("#clear").onclick = () => { picked.clear(); renderTags(); render(); };
-$("#search").oninput = render;
+function toggleTag(tag) { picked.has(tag) ? picked.delete(tag) : picked.add(tag); if (!picked.has(NEG)) pickedSub.clear(); limit = PAGE; renderTags(); render(); }
+$("#clear").onclick = () => { picked.clear(); pickedSub.clear(); limit = PAGE; renderTags(); render(); };
+$("#search").oninput = () => { limit = PAGE; render(); };
 
 const card = ({ t, i }) => `<div class="term">
-    <div class="meta">${t[2].map(g => `<span class="tag" data-tag="${esc(g)}" title="Show all ${esc(g)} terms">${esc(g)}</span>`).join("")}</div>
+    <div class="meta">${t[2].map(g => `<span class="tag" data-tag="${esc(g)}" title="Show all ${esc(g.replace(NEG_PREFIX, ""))} terms">${esc(g.replace(NEG_PREFIX, ""))}</span>`).join("")}</div>
     <h3>${esc(t[0])}${t[1] ? `<div class="full">${esc(t[1])}</div>` : ""}</h3>
     <p>${esc(t[3])}</p>
     <p class="eg"><strong>e.g.</strong> ${esc(t[4])}</p>
     ${AUTO_SRC[t[0]] ? `<p class="eg" style="font-size:12px">Added automatically by AI · <a href="${esc(AUTO_SRC[t[0]])}" target="_blank" rel="noopener">source</a></p>` : ""}
-    <div class="actions"><button class="btn ghost" data-save="${i}" style="color:var(--muted);font-weight:500">${saved.has(i) ? "Saved ✓" : "Save"}</button></div>
+    <div class="actions"><button class="btn ghost" data-save="${i}" style="color:var(--muted);font-weight:500">${saved.has(t[0]) ? "Saved ✓" : "Save"}</button></div>
   </div>`;
 
 function render() {
   const q = $("#search").value.trim().toLowerCase();
   const list = sorted.filter(({ t }) =>
     (!picked.size || t[2].some(g => picked.has(g))) &&
+    (!pickedSub.size || t[2].some(g => g.startsWith(NEG_PREFIX) && pickedSub.has(g.slice(NEG_PREFIX.length)))) &&
     (!q || [t[0], t[1], t[3], t[4], ...t[2]].join(" ").toLowerCase().includes(q)));
   $("#count").textContent = picked.size || q
-    ? `${list.length} term${list.length === 1 ? "" : "s"}${picked.size ? " in " + [...picked].join(", ") : ""}`
+    ? `${list.length} term${list.length === 1 ? "" : "s"}${picked.size ? " in " + [...picked].join(", ") : ""}${pickedSub.size ? " › " + [...pickedSub].join(", ") : ""}`
     : `All ${list.length} terms. Pick a topic above to narrow it down.`;
-  $("#terms").innerHTML = list.map(card).join("") || `<p class="empty">No terms match. Try another word or topic.</p>`;
-  const s = sorted.filter(x => saved.has(x.i));
+  $("#terms").innerHTML = list.slice(0, limit).map(card).join("") || `<p class="empty">No terms match. Try another word or topic.</p>`;
+  $("#more").innerHTML = list.length > limit ? `<button class="btn big ghost" id="moreBtn" style="padding-left:0">Show ${Math.min(PAGE, list.length - limit)} more · ${list.length - limit} left</button>` : "";
+  const s = sorted.filter(x => saved.has(x.t[0]));
   $("#savedTerms").innerHTML = s.length ? s.map(card).join("") : `<p class="empty">Nothing saved yet. Tap “Save” on any term to build your own list.</p>`;
 }
 document.addEventListener("click", e => {
+  if (e.target.closest("#moreBtn")) { limit += PAGE; render(); return; }
+  const sb = e.target.closest("[data-sub]");
+  if (sb) { const x = sb.dataset.sub; pickedSub.has(x) ? pickedSub.delete(x) : pickedSub.add(x); limit = PAGE; renderTags(); render(); return; }
   const tg = e.target.closest("[data-tag]");
   if (tg && !tg.closest("#quizTags")) {
-    if (tg.closest(".term")) { picked = new Set([tg.dataset.tag]); showTab("list"); renderTags(); render(); window.scrollTo({ top: $("#tags").offsetTop - 20, behavior: "smooth" }); }
-    else toggleTag(tg.dataset.tag);
+    if (tg.closest(".term")) {
+      const g = tg.dataset.tag; limit = PAGE; pickedSub.clear();
+      if (g.startsWith(NEG_PREFIX)) { picked = new Set([NEG]); pickedSub = new Set([g.slice(NEG_PREFIX.length)]); } else picked = new Set([g]);
+      showTab("list"); renderTags(); render(); window.scrollTo({ top: $("#tags").offsetTop - 20, behavior: "smooth" });
+    } else toggleTag(tg.dataset.tag);
     return;
   }
   const b = e.target.closest("[data-save]"); if (!b) return;
-  const i = +b.dataset.save; saved.has(i) ? saved.delete(i) : saved.add(i); persist(); render();
+  const name = (TERMS[+b.dataset.save] || [])[0]; if (!name) return;
+  saved.has(name) ? saved.delete(name) : saved.add(name); persist(); render();
 });
 
 /* ---------- Quiz ---------- */

@@ -1,0 +1,1727 @@
+[
+ {
+  "term": "Pre-money valuation",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Valuation"
+  ],
+  "meaning": "What a company is considered worth just before new investment comes in. It sets the price per share for the incoming investor.",
+  "example": "Investors value a startup at ₹8 crore pre-money, then put in ₹2 crore."
+ },
+ {
+  "term": "Post-money valuation",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Valuation"
+  ],
+  "meaning": "The company's worth immediately after the new money is added: pre-money value plus the investment.",
+  "example": "₹8 crore pre-money plus ₹2 crore investment gives ₹10 crore post-money; the investor owns 20%."
+ },
+ {
+  "term": "Convertible note",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A short-term loan to a startup that later turns into shares instead of being repaid in cash, usually at the next funding round.",
+  "example": "An investor lends ₹50 lakh as a note; at the next round it converts into shares at a small discount."
+ },
+ {
+  "term": "SAFE",
+  "full": "Simple Agreement for Future Equity",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A contract where an investor pays now and receives shares later, at a future round. It is not a loan and has no interest or repayment date.",
+  "example": "A founder takes ₹30 lakh via a SAFE; the investor gets shares when the company next raises a priced round."
+ },
+ {
+  "term": "Valuation cap",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A ceiling on the price at which a note or SAFE converts into shares, protecting early investors if the company's value soars.",
+  "example": "With a ₹10 crore cap, early money converts as if the company were worth at most ₹10 crore, even if the next round values it higher."
+ },
+ {
+  "term": "Conversion discount",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A reduction on the share price that early note or SAFE holders get at conversion, rewarding them for backing the company early.",
+  "example": "A 20% discount means shares priced ₹100 in the next round cost the note holder ₹80."
+ },
+ {
+  "term": "Pro-rata rights",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "An investor's right to put in more money in later rounds to keep their percentage ownership from shrinking.",
+  "example": "An investor with 10% joins the next round to buy enough new shares to stay at 10%."
+ },
+ {
+  "term": "Liquidation preference",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A term saying certain investors get their money back first, before others, if the company is sold or wound up.",
+  "example": "Investors put in ₹5 crore with a 1x preference; in a ₹6 crore sale they take ₹5 crore first."
+ },
+ {
+  "term": "Participating preferred",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Shares that first return the investor's money and then also share in the remaining proceeds alongside everyone else, a so-called double dip.",
+  "example": "After taking back ₹5 crore, the investor also takes their 20% of whatever is left."
+ },
+ {
+  "term": "Anti-dilution protection",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A clause that adjusts an investor's share price or count if the company later sells shares at a lower price, softening the loss.",
+  "example": "The company raises at a lower price; earlier investors receive extra shares so their loss is reduced."
+ },
+ {
+  "term": "Down round",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A funding round at a lower company valuation than the previous one. It usually hurts morale and dilutes existing owners more.",
+  "example": "A startup valued at ₹50 crore last year raises new money at a ₹35 crore valuation."
+ },
+ {
+  "term": "Flat round",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A funding round priced at about the same valuation as the previous one, showing growth has stalled or markets have cooled.",
+  "example": "A company raises again at ₹40 crore, the same as 18 months earlier."
+ },
+ {
+  "term": "Bridge round",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A small, quick funding meant to keep the company alive until the next full round or a milestone.",
+  "example": "With four months of cash left, a startup raises ₹1 crore from existing investors to bridge to its Series A."
+ },
+ {
+  "term": "Pre-seed",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "The earliest outside funding, often small, used to build a first prototype or test an idea before a formal seed round.",
+  "example": "Two founders raise ₹25 lakh from friends and an angel group to build a working prototype."
+ },
+ {
+  "term": "Lead investor",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The main investor in a round who negotiates terms and whose backing often convinces others to join.",
+  "example": "A fund commits ₹3 crore and sets the terms; two smaller investors then follow with ₹50 lakh each."
+ },
+ {
+  "term": "Syndicate",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A group of investors who pool money to invest together in one deal, often organised by one person who does the legwork.",
+  "example": "An angel network gathers 20 members who each put in ₹5 lakh to back one startup."
+ },
+ {
+  "term": "Due diligence",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Legal"
+  ],
+  "meaning": "The investigation an investor does before investing: checking financials, contracts, legal standing and claims made by founders.",
+  "example": "Before wiring funds, the investor asks for tax filings, customer contracts and proof of incorporation."
+ },
+ {
+  "term": "Data room",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A secure folder, usually online, holding all documents an investor needs to review during due diligence.",
+  "example": "A founder uploads incorporation papers, bank statements and key contracts into an organised shared folder."
+ },
+ {
+  "term": "Pitch deck",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A short slide presentation that tells investors the problem, solution, market, traction, team and funding ask.",
+  "example": "A founder presents ten slides in 15 minutes and ends with the amount being raised and its use."
+ },
+ {
+  "term": "Warm intro",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Being introduced to an investor by someone they trust, which gets far more attention than a cold email.",
+  "example": "A mentor emails an investor saying 'you should meet this founder', and a call is booked."
+ },
+ {
+  "term": "Demo day",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "An event at the end of an accelerator programme where startups pitch to a room of investors.",
+  "example": "After a three-month programme, ten startups each get five minutes to pitch to invited investors."
+ },
+ {
+  "term": "Accelerator",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "A fixed-term programme that gives startups mentoring, connections and often small funding in return for a little equity.",
+  "example": "A startup joins a four-month programme, gets ₹20 lakh and mentors, and gives up a small ownership share."
+ },
+ {
+  "term": "Incubator",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "An organisation that nurtures very early ideas with space, guidance and resources, usually over a longer, looser timeline than an accelerator.",
+  "example": "A college incubator gives a student team free desk space and mentors while they build a prototype."
+ },
+ {
+  "term": "Family office",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A private firm managing a wealthy family's money, which sometimes invests directly in startups and small businesses.",
+  "example": "A business family's office puts ₹2 crore into a promising food-tech company."
+ },
+ {
+  "term": "Corporate venture capital",
+  "full": "CVC",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Investment in startups by a large company's own fund, often to gain access to new technology or markets alongside returns.",
+  "example": "A big manufacturer's fund invests in a robotics startup whose product could help its factories."
+ },
+ {
+  "term": "Venture debt",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Loan-type financing for startups that already have venture backing, used to extend runway with less dilution than raising equity.",
+  "example": "A funded startup borrows ₹3 crore to buy equipment instead of selling more shares."
+ },
+ {
+  "term": "Revenue-based financing",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Cash"
+  ],
+  "meaning": "Money advanced against future sales, repaid as a fixed percentage of monthly revenue until a set total is returned.",
+  "example": "A seller takes ₹20 lakh and repays 8% of each month's sales until ₹24 lakh is paid back."
+ },
+ {
+  "term": "Crowdfunding",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Raising small amounts from many people, usually online, to fund a product or project.",
+  "example": "A board-game maker collects ₹10 lakh from 800 backers before printing the first batch."
+ },
+ {
+  "term": "Reward crowdfunding",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Marketing"
+  ],
+  "meaning": "Raising money from supporters who get the product or a perk in return, not shares or interest.",
+  "example": "Backers pay ₹1,500 each for a gadget that will be delivered once production starts."
+ },
+ {
+  "term": "Grant",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Money given for a purpose, often by government or foundations, that does not have to be repaid and takes no ownership.",
+  "example": "A research-based startup wins a grant to build a prototype and keeps all its equity."
+ },
+ {
+  "term": "Limited partner",
+  "full": "LP",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "An investor who puts money into a venture fund but does not pick the deals. Pension funds and wealthy individuals are typical examples.",
+  "example": "A family invests ₹10 crore as an LP in a fund run by professional managers."
+ },
+ {
+  "term": "General partner",
+  "full": "GP",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The firm or people who run a venture fund, choose investments and earn fees plus a share of profits.",
+  "example": "The partners of a fund screen hundreds of startups and invest the LPs' money in twelve."
+ },
+ {
+  "term": "Fund of funds",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A fund that invests in other funds, not directly in companies, spreading support across many startups indirectly.",
+  "example": "A government-backed pool commits money to several venture funds, which then back startups."
+ },
+ {
+  "term": "Management fee",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The yearly charge a fund takes from investors' money to cover running costs, regardless of how investments perform.",
+  "example": "A ₹100 crore fund charges a small percentage each year to pay salaries and offices."
+ },
+ {
+  "term": "Carried interest",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The share of a fund's profits that managers earn once investors have got their money back. It is the managers' performance reward.",
+  "example": "After returning investors' capital, the fund managers keep a slice of the extra profit."
+ },
+ {
+  "term": "Dry powder",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Cash that a fund or investor has raised but not yet invested, ready to be deployed.",
+  "example": "A fund with ₹200 crore uncommitted is said to have lots of dry powder."
+ },
+ {
+  "term": "Follow-on investment",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Additional money an existing investor puts into a company in a later round after the first cheque.",
+  "example": "An early backer adds ₹1 crore in the next round because the startup hit its targets."
+ },
+ {
+  "term": "Secondary sale",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Ownership"
+  ],
+  "meaning": "When existing shareholders sell some of their shares to a new buyer, instead of the company issuing new shares. The company gets no money.",
+  "example": "A founder sells a small portion of her shares to a new investor for personal liquidity."
+ },
+ {
+  "term": "Strategic investor",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "An investor, often a company, who backs a business for strategic benefits such as supply, distribution or technology, not just financial return.",
+  "example": "A packaging firm invests in a snack brand to secure it as a long-term customer."
+ },
+ {
+  "term": "Smart money",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Investment that brings useful advice, contacts and credibility along with the cash.",
+  "example": "An investor who ran a retail chain opens supplier doors for the founder, beyond just the funding."
+ },
+ {
+  "term": "Cheque size",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The typical amount an investor puts into a single company. Founders check it to target the right investors.",
+  "example": "An angel group writes cheques of ₹25 to ₹50 lakh, so a ₹5 crore ask does not suit them."
+ },
+ {
+  "term": "Hockey stick",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A growth chart that stays flat for a while and then shoots up sharply. Founders often project it; investors treat it sceptically.",
+  "example": "A forecast shows sales flat at ₹5 lakh a month, then jumping to ₹50 lakh within a year."
+ },
+ {
+  "term": "Traction",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "Evidence that people want your product, such as growing sales, users or repeat orders.",
+  "example": "A startup shows monthly orders doubling for six months to convince an investor."
+ },
+ {
+  "term": "No-shop clause",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Legal"
+  ],
+  "meaning": "A term where a company agrees not to seek other investors for a set period while negotiating with one investor.",
+  "example": "After signing the term sheet, the founder cannot talk to other funds for 45 days."
+ },
+ {
+  "term": "Information rights",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "An investor's right to receive regular financial reports and updates from the company.",
+  "example": "The company sends investors quarterly accounts and an annual budget as the agreement requires."
+ },
+ {
+  "term": "Board seat",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Ownership"
+  ],
+  "meaning": "A place on the company's board of directors, often negotiated by larger investors to take part in major decisions.",
+  "example": "An investor putting in a large cheque asks for one seat on a five-member board."
+ },
+ {
+  "term": "Tranche",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "One instalment of a larger investment, released in parts as the company meets agreed conditions.",
+  "example": "An investor commits ₹4 crore, paying ₹2 crore now and ₹2 crore after targets are met."
+ },
+ {
+  "term": "Milestone-based funding",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Money released only when the business achieves set goals, which reduces the investor's risk.",
+  "example": "Funds are released when the startup completes its factory and reaches a set sales level."
+ },
+ {
+  "term": "Fully diluted basis",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Ownership"
+  ],
+  "meaning": "Counting ownership as if all options, warrants and convertible instruments had already turned into shares.",
+  "example": "Ownership of 20% on a fully diluted basis already includes shares reserved for employee options."
+ },
+ {
+  "term": "Option pool shuffle",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "When investors insist the employee option pool be created before their money comes in, so existing owners bear the dilution.",
+  "example": "The pre-money valuation is effectively lowered because the new option pool counts against it."
+ },
+ {
+  "term": "Acqui-hire",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Buying a company mainly to hire its team, often shutting down its product.",
+  "example": "A larger firm buys a small startup to bring its five engineers on board."
+ },
+ {
+  "term": "Zombie startup",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "A company that survives on little revenue but is not growing enough to attract new funding or to be sold.",
+  "example": "A firm earns just enough to pay salaries but cannot raise money or scale up."
+ },
+ {
+  "term": "Mezzanine financing",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "Funding that sits between debt and equity, usually repaid with higher interest and sometimes with a right to convert into shares.",
+  "example": "A growing company raises ₹10 crore of mezzanine money to fund an acquisition."
+ },
+ {
+  "term": "Oversubscribed round",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A funding round where investors offered more money than the company wanted to raise.",
+  "example": "A startup aims for ₹5 crore and receives commitments worth ₹8 crore."
+ },
+ {
+  "term": "Soft circle",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A non-binding verbal or written indication that an investor may put money into a round.",
+  "example": "Three investors soft-circle ₹1 crore each, but no money is committed until papers are signed."
+ },
+ {
+  "term": "Cash-out round",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A funding round where part of the money goes to founders or early holders instead of into the company.",
+  "example": "Part of a ₹10 crore round buys out an early investor's shares."
+ },
+ {
+  "term": "Round size",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "The total amount a company aims to raise in one funding round.",
+  "example": "The founders set a round size of ₹3 crore to last about 18 months."
+ },
+ {
+  "term": "Investor update",
+  "full": "",
+  "tags": [
+   "Funding",
+   "Startups"
+  ],
+  "meaning": "A regular short report from founders to investors on progress, numbers, problems and requests for help.",
+  "example": "Each month, a founder emails investors sales, cash balance and one thing she needs help with."
+ },
+ {
+  "term": "Bridge to profitability",
+  "full": "",
+  "tags": [
+   "Funding"
+  ],
+  "meaning": "A funding approach aiming to reach profit with the raised money so the company need not raise again.",
+  "example": "The founders raise just enough to turn cash-flow positive within two years."
+ },
+ {
+  "term": "Shareholders' agreement",
+  "full": "SHA",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A private contract among a company's owners that sets out how decisions are made and what happens when shares are sold.",
+  "example": "Three co-owners sign an SHA stating who can sell shares and when."
+ },
+ {
+  "term": "Articles of association",
+  "full": "AoA",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A company's internal rulebook describing how it is run, how directors are chosen and how shares move.",
+  "example": "The AoA says new shares must be offered to current owners first."
+ },
+ {
+  "term": "Memorandum of association",
+  "full": "MoA",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A foundational company document stating its name, objects and the share capital it begins with.",
+  "example": "The MoA of a bakery company lists baking and selling food products as its objects."
+ },
+ {
+  "term": "Authorised share capital",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The maximum value of shares a company is allowed to issue under its constitution, which can be increased with proper approvals.",
+  "example": "A company authorised for ₹10 lakh of shares can issue shares up to that limit."
+ },
+ {
+  "term": "Paid-up capital",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The part of share value that shareholders have actually paid into the company.",
+  "example": "A company has issued shares worth ₹5 lakh and owners have paid in all ₹5 lakh."
+ },
+ {
+  "term": "Face value",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The nominal value printed on a share, used for accounting and which is often different from its market price.",
+  "example": "A share with ₹10 face value may be sold to an investor at ₹500."
+ },
+ {
+  "term": "Share premium",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The extra amount paid over a share's face value when it is issued.",
+  "example": "A ₹10 share issued at ₹110 carries a ₹100 premium."
+ },
+ {
+  "term": "Preference shares",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Shares that give holders priority over ordinary shareholders for dividends or return of money, usually with limited voting rights.",
+  "example": "An investor holds preference shares and is paid before founders if the company is wound up."
+ },
+ {
+  "term": "CCPS",
+  "full": "Compulsory Convertible Preference Shares",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Preference shares that must convert into ordinary shares after a set time or event. Common in Indian startup investments.",
+  "example": "An investor subscribes to CCPS that convert to ordinary shares in five years."
+ },
+ {
+  "term": "Rights issue",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Offering new shares first to existing shareholders in proportion to their holdings, so they can maintain their ownership share.",
+  "example": "Owners are offered one new share for every four they hold at a set price."
+ },
+ {
+  "term": "Bonus shares",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Free additional shares given to existing shareholders out of the company's reserves, in proportion to their holding.",
+  "example": "Each shareholder receives one free share for every two held."
+ },
+ {
+  "term": "Sweat equity",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Shares given to founders or key people as reward for effort or know-how, rather than for cash.",
+  "example": "A designer who built the product gets 5% of the company for her work."
+ },
+ {
+  "term": "Vesting",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Hiring & Team"
+  ],
+  "meaning": "Earning ownership gradually over time, so shares or options become yours only if you stay.",
+  "example": "A co-founder's shares vest over four years, so leaving early means keeping only part."
+ },
+ {
+  "term": "Cliff",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Hiring & Team"
+  ],
+  "meaning": "A minimum waiting period before any vesting happens. If you leave before it, you get nothing.",
+  "example": "With a one-year cliff, a co-founder leaving in month eight receives no shares."
+ },
+ {
+  "term": "Reverse vesting",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A setup where founders own their shares upfront, but the company can buy back unvested shares if they leave early.",
+  "example": "A founder holds shares from day one, but unvested ones return if she quits in year two."
+ },
+ {
+  "term": "Good leaver / Bad leaver",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Terms deciding what a departing owner keeps: a good leaver, such as for illness, keeps more; a bad leaver, such as for misconduct, loses more.",
+  "example": "A founder dismissed for fraud is a bad leaver and must sell shares back at a low price."
+ },
+ {
+  "term": "Promoter",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A person who controls or started a company and is legally responsible for its direction. The term is used for founders and controlling owners.",
+  "example": "The founding family is described as the promoter of the company."
+ },
+ {
+  "term": "Promoter holding",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The share of a company owned by its promoters, which shows how much control the founders keep.",
+  "example": "Promoters holding a large majority signals that outside investors have little influence."
+ },
+ {
+  "term": "Minority shareholder",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "An owner with less than half the voting shares who therefore cannot decide matters alone.",
+  "example": "An investor with 15% cannot approve a policy but can vote against it."
+ },
+ {
+  "term": "Controlling stake",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Enough ownership to decide key matters, usually a majority of voting power.",
+  "example": "The buyer acquires 51% of the shares and controls who sits on the board."
+ },
+ {
+  "term": "Beneficial owner",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "The real person who ultimately owns or controls a company or shares, even when shares are held through others.",
+  "example": "Shares are registered in a trust's name, but the family behind it is the beneficial owner."
+ },
+ {
+  "term": "Nominee shareholder",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A person who holds shares on behalf of the real owner. Rules on disclosure apply, so check current norms.",
+  "example": "A friend holds shares in the registers for the actual investor under a written declaration."
+ },
+ {
+  "term": "Quorum",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The minimum number of members or directors that must be present for a meeting's decisions to be valid.",
+  "example": "With a quorum of two directors, a meeting with only one present cannot pass resolutions."
+ },
+ {
+  "term": "Reserved matters",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Important decisions, such as selling the company or raising new shares, that need an investor's consent regardless of majority.",
+  "example": "The company cannot issue new shares without approval from its main investor."
+ },
+ {
+  "term": "Independent director",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A board member with no financial or family ties to the company, brought in to give unbiased oversight.",
+  "example": "A retired banker with no stake joins the board to review related-party deals."
+ },
+ {
+  "term": "Nominee director",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A director appointed by an investor or lender to represent their interests on the board.",
+  "example": "A lender's nominee sits on the board to watch how the loan is used."
+ },
+ {
+  "term": "DIN",
+  "full": "Director Identification Number",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A unique ID number given to every person who is or wants to be a company director in India.",
+  "example": "Before being appointed to the board, an entrepreneur obtains a DIN."
+ },
+ {
+  "term": "Company secretary",
+  "full": "CS",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A professional who ensures the company follows corporate-law rules such as meetings, records and filings.",
+  "example": "The CS prepares board minutes and files annual returns with the registrar."
+ },
+ {
+  "term": "Registrar of Companies",
+  "full": "ROC",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "The government office where companies register and file their statutory documents, such as annual returns.",
+  "example": "A new private company files its incorporation papers with the ROC."
+ },
+ {
+  "term": "Lock-in period",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A period during which shareholders may not sell their shares, to keep the team committed or protect new investors.",
+  "example": "Founders agree not to sell any shares for three years after the investment."
+ },
+ {
+  "term": "Share buyback",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "When a company repurchases its own shares from shareholders, reducing the number in circulation. Rules and limits apply.",
+  "example": "A profitable company buys back shares from an early investor who wants to leave."
+ },
+ {
+  "term": "Tag-along rights",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A minority investor's right to join a sale and sell on the same terms when majority owners sell their shares.",
+  "example": "If founders sell to a buyer, the investor can sell her shares at the same price."
+ },
+ {
+  "term": "Drag-along rights",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A majority's right to force minority shareholders to join a sale of the company, so a buyer can acquire 100%.",
+  "example": "A buyer wants the whole company; holders of most shares can require everyone to sell."
+ },
+ {
+  "term": "Right of first refusal",
+  "full": "ROFR",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A right to buy shares before they are offered to an outsider, matching the outsider's price and terms.",
+  "example": "A founder wants to sell shares; co-owners get the first chance to buy them."
+ },
+ {
+  "term": "Pre-emptive right",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "The right of existing shareholders to subscribe to new shares first, protecting them from dilution.",
+  "example": "Before outsiders can invest, current owners may buy new shares in proportion to their holding."
+ },
+ {
+  "term": "Deadlock",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A situation where owners with equal power cannot agree and the company cannot take decisions.",
+  "example": "Two 50% partners disagree on a major expansion and neither will give way."
+ },
+ {
+  "term": "Shotgun clause",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A deadlock-breaking term where one owner names a price, and the other must either buy or sell at that price.",
+  "example": "Partner A offers ₹1 crore per 50% stake; Partner B must buy A out or sell to A at that price."
+ },
+ {
+  "term": "Put option",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A right to force another party to buy your shares at an agreed price or formula, often used as an exit.",
+  "example": "An investor has the right to require the founders to buy back shares after five years."
+ },
+ {
+  "term": "Call option",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A right to buy shares from another owner at a set price or formula within an agreed time.",
+  "example": "Founders can buy an investor's stake at an agreed price if targets are missed."
+ },
+ {
+  "term": "Co-founder equity split",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Startups"
+  ],
+  "meaning": "How founders divide ownership among themselves, usually based on roles, effort, risk and time committed.",
+  "example": "Two founders split 60:40, giving the full-time founder the larger share."
+ },
+ {
+  "term": "Dead equity",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Startups"
+  ],
+  "meaning": "Shares held by someone who no longer contributes to the business, such as an early founder who left without vesting.",
+  "example": "A co-founder left after three months but still holds 25%, blocking new investors."
+ },
+ {
+  "term": "Joint venture",
+  "full": "JV",
+  "tags": [
+   "Ownership",
+   "Strategy"
+  ],
+  "meaning": "A business set up and owned together by two or more parties who share its profits, risks and control.",
+  "example": "A Chennai textile maker and a foreign brand form a JV to sell clothes in India."
+ },
+ {
+  "term": "Holding company",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A company that owns shares in other companies and controls them without necessarily doing business itself.",
+  "example": "A family firm owns shares in three trading companies through one holding company."
+ },
+ {
+  "term": "Subsidiary",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A company controlled by another company, usually because the parent owns more than half the shares.",
+  "example": "The retailer sets up a subsidiary to run its online store."
+ },
+ {
+  "term": "Wholly owned subsidiary",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A subsidiary in which the parent holds all the shares.",
+  "example": "A company creates a wholly owned subsidiary to run its export business."
+ },
+ {
+  "term": "Related-party transaction",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Accounting"
+  ],
+  "meaning": "A deal between the company and someone connected to it, such as a director or a relative. Such deals are scrutinised for fairness.",
+  "example": "A company rents its office from a director's family; the rent must be at fair market level."
+ },
+ {
+  "term": "Shell company",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A company that exists on paper with little or no real business, sometimes used legitimately and sometimes for misuse.",
+  "example": "A company with no staff, no revenue and no operations raises regulators' suspicion."
+ },
+ {
+  "term": "HUF",
+  "full": "Hindu Undivided Family",
+  "tags": [
+   "Ownership",
+   "Tax & GST"
+  ],
+  "meaning": "A legal unit made up of a Hindu family, which can own property and run a business as one entity.",
+  "example": "A family business is run under the HUF with the eldest member as manager."
+ },
+ {
+  "term": "One Person Company",
+  "full": "OPC",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "A company with a single owner who gets limited liability while keeping full control.",
+  "example": "A solo consultant forms an OPC to separate personal and business liabilities."
+ },
+ {
+  "term": "Limited liability",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A shield limiting owners' loss to the amount they invested, so personal assets are generally safe from business debts.",
+  "example": "If the company fails, a shareholder loses only the money put in, not her house."
+ },
+ {
+  "term": "Corporate veil",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "The legal separation between a company and its owners, so the company's debts are not the owners' personal debts.",
+  "example": "The company is sued for an unpaid bill, not its owner personally."
+ },
+ {
+  "term": "Piercing the veil",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "When a court ignores the company's separate status and holds owners personally responsible, usually in cases of fraud or misuse.",
+  "example": "A court makes a director pay personally after finding the company was used to dodge debts."
+ },
+ {
+  "term": "Succession planning",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Strategy"
+  ],
+  "meaning": "Deciding in advance who will own and run the business when the current owner steps back or passes away.",
+  "example": "A father trains his daughter and sets out in writing how shares will pass to her."
+ },
+ {
+  "term": "Buy-sell agreement",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Legal"
+  ],
+  "meaning": "A contract fixing how an owner's share will be bought by the others if she leaves, dies or becomes disabled.",
+  "example": "Partners agree the surviving partner can buy a deceased partner's stake at a formula price."
+ },
+ {
+  "term": "Earn-out",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Part of the sale price paid later and only if the business meets agreed targets after the sale.",
+  "example": "A buyer pays ₹3 crore now and ₹1 crore more if sales hit a target next year."
+ },
+ {
+  "term": "Phantom stock",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Hiring & Team"
+  ],
+  "meaning": "A bonus plan paying employees as if they owned shares, without actually giving them shares.",
+  "example": "Staff receive cash equal to the rise in the company's value, with no shares issued."
+ },
+ {
+  "term": "Stock appreciation rights",
+  "full": "SARs",
+  "tags": [
+   "Ownership",
+   "Hiring & Team"
+  ],
+  "meaning": "A right to receive cash or shares equal to the rise in share value over a period, without buying the shares.",
+  "example": "An employee gets a payout based on how much the share price rises in four years."
+ },
+ {
+  "term": "Golden handcuffs",
+  "full": "",
+  "tags": [
+   "Ownership",
+   "Hiring & Team"
+  ],
+  "meaning": "Financial benefits, such as unvested shares, that make it costly for key people to leave.",
+  "example": "A manager stays because her unvested options are worth a lot."
+ },
+ {
+  "term": "Dual-class shares",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "Share classes with different voting power, letting founders keep control while selling a lot of shares. Rules vary; check current norms.",
+  "example": "Founders hold shares with extra votes, so they control decisions despite owning less than half."
+ },
+ {
+  "term": "Cross-holding",
+  "full": "",
+  "tags": [
+   "Ownership"
+  ],
+  "meaning": "When companies in a group own shares in each other, which can tie control together or hide real ownership.",
+  "example": "Companies A and B each hold shares in the other within one family group."
+ },
+ {
+  "term": "MCLR",
+  "full": "Marginal Cost of Funds based Lending Rate",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "An internal benchmark rate banks used to set loan interest, based on their cost of raising money. Loans often add a spread above it.",
+  "example": "A loan priced at MCLR plus 1% changes when the bank revises its MCLR."
+ },
+ {
+  "term": "Repo rate",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The rate at which the central bank lends short-term money to banks. It influences other interest rates in the economy.",
+  "example": "When the repo rate falls, banks may pass on lower rates to borrowers."
+ },
+ {
+  "term": "Repo-linked lending rate",
+  "full": "RLLR",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan rate directly tied to the central bank's repo rate, so borrowers see changes more quickly.",
+  "example": "A business loan priced at repo rate plus a spread resets when the repo rate moves."
+ },
+ {
+  "term": "External benchmark lending rate",
+  "full": "EBLR",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan rate linked to a rate outside the bank, such as the repo rate, plus a spread.",
+  "example": "A bank links a floating loan to an external benchmark and adds its own margin."
+ },
+ {
+  "term": "Spread",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The fixed margin a bank adds above a benchmark rate to arrive at your loan rate. It reflects your risk profile and bank costs.",
+  "example": "The benchmark is 6.5% and your spread is 3%, so you pay 9.5%."
+ },
+ {
+  "term": "Floating rate",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "An interest rate that moves up or down with a benchmark, so your EMI or tenure can change.",
+  "example": "Your loan rate rises after the benchmark increases."
+ },
+ {
+  "term": "Fixed rate",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "An interest rate that stays the same for an agreed period, giving predictable payments.",
+  "example": "You lock in a loan rate for three years and know your payments in advance."
+ },
+ {
+  "term": "Reducing balance method",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Charging interest only on the part of the loan still unpaid, so interest falls as you repay.",
+  "example": "After paying part of the loan, next month's interest is calculated on a smaller amount."
+ },
+ {
+  "term": "Flat rate interest",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Interest calculated on the full original loan amount for the whole period, making the real cost higher than it appears.",
+  "example": "A 10% flat rate costs more than a 10% reducing-balance rate on the same loan."
+ },
+ {
+  "term": "Annual percentage rate",
+  "full": "APR",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The true yearly cost of a loan, including interest and many fees, which helps compare different offers.",
+  "example": "Two loans quote the same interest rate, but the one with higher fees has a higher APR."
+ },
+ {
+  "term": "Processing fee",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A one-time charge by the lender for handling your loan application.",
+  "example": "The bank deducts a small percentage of the loan amount as a processing fee at disbursal."
+ },
+ {
+  "term": "Foreclosure charge",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A fee some lenders charge when you repay a loan fully ahead of schedule. Rules differ by loan type; check current norms.",
+  "example": "A business closes its term loan early and pays a foreclosure charge stated in the agreement."
+ },
+ {
+  "term": "Moratorium",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A period at the start of a loan when you pay no principal, or pay less, while the business gets going.",
+  "example": "A factory loan has a six-month moratorium while machines are installed."
+ },
+ {
+  "term": "Bullet repayment",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Repaying the whole principal in one lump sum at the end, usually paying only interest in between.",
+  "example": "A trader pays interest monthly and returns the full amount at the loan's end."
+ },
+ {
+  "term": "Balloon payment",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A large final instalment after a series of smaller payments.",
+  "example": "A vehicle loan has small monthly payments and one big payment in the last month."
+ },
+ {
+  "term": "Tenure",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The length of time over which a loan is to be repaid.",
+  "example": "A five-year tenure means repaying in 60 monthly instalments."
+ },
+ {
+  "term": "Sanction letter",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The lender's formal approval stating the loan amount, rate, tenure and conditions before money is released.",
+  "example": "The bank sends a sanction letter listing the limit and documents still needed."
+ },
+ {
+  "term": "Disbursement",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The actual release of loan money to the borrower or supplier, after conditions are met.",
+  "example": "The loan is sanctioned in January but disbursed in February after paperwork is complete."
+ },
+ {
+  "term": "Margin money",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The part of a project's cost the borrower must fund from their own pocket, with the bank financing the rest.",
+  "example": "The bank lends 75% of the machinery cost; the owner brings the remaining margin money."
+ },
+ {
+  "term": "Drawing power",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Cash"
+  ],
+  "meaning": "The amount a borrower may actually withdraw from a working capital limit, based on the value of stock and receivables.",
+  "example": "The limit is ₹20 lakh, but stock supports only ₹15 lakh of drawing power."
+ },
+ {
+  "term": "Hypothecation",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "Pledging assets such as stock or machinery as security for a loan while keeping them in your possession and use.",
+  "example": "A shop hypothecates its inventory to the bank but continues to sell it."
+ },
+ {
+  "term": "Equitable mortgage",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "Creating security over property by depositing its title documents with the lender, without a full registered transfer.",
+  "example": "A business owner deposits the title deeds of her shop with the bank as security."
+ },
+ {
+  "term": "Lien",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "A lender's right to hold your asset or deposit until a debt is repaid.",
+  "example": "The bank places a lien on a fixed deposit while an overdraft is outstanding."
+ },
+ {
+  "term": "Pledge",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Handing over an asset, such as gold or shares, to a lender as security, with the lender holding it until repayment.",
+  "example": "A borrower pledges gold jewellery and gets it back after clearing the loan."
+ },
+ {
+  "term": "Guarantor",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A person who promises to repay the loan if the borrower fails to do so.",
+  "example": "A relative signs as guarantor for the loan of a young entrepreneur."
+ },
+ {
+  "term": "Personal guarantee",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "A promise by an owner to repay a company's loan from personal assets if the business cannot.",
+  "example": "A director gives a personal guarantee, making her liable if the company defaults."
+ },
+ {
+  "term": "Co-applicant",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A second person who applies jointly for a loan and shares responsibility for repaying it.",
+  "example": "A spouse becomes co-applicant, raising the loan amount the bank will approve."
+ },
+ {
+  "term": "Credit guarantee scheme",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A scheme where a guarantee fund covers part of a lender's loss, encouraging loans to small borrowers without collateral. Terms change, so check current norms.",
+  "example": "A bank gives a collateral-free loan to a small unit backed by a credit guarantee."
+ },
+ {
+  "term": "Priority sector lending",
+  "full": "PSL",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A requirement for banks to direct a share of their lending to areas such as agriculture and small businesses. Rules change; check current norms.",
+  "example": "A small manufacturer finds loans easier as banks must lend to the priority sector."
+ },
+ {
+  "term": "Term loan",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan repaid in fixed instalments over a set period, usually to buy equipment or expand.",
+  "example": "A bakery takes a five-year term loan to buy a new oven."
+ },
+ {
+  "term": "Bank guarantee",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A bank's promise to pay a third party if the customer fails to meet an obligation, often used in tenders and contracts.",
+  "example": "A contractor gets a bank guarantee to show she will honour a government contract."
+ },
+ {
+  "term": "Letter of credit",
+  "full": "LC",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A bank's promise to pay a seller once documents prove the goods were shipped, commonly used in trade between strangers.",
+  "example": "An importer's bank issues an LC, so the foreign seller ships knowing payment is secure."
+ },
+ {
+  "term": "Bill discounting",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Cash"
+  ],
+  "meaning": "Getting money from a bank today against a trade bill that falls due later, in return for a small discount.",
+  "example": "A supplier gets ₹9.8 lakh now against a ₹10 lakh bill due in 60 days."
+ },
+ {
+  "term": "Factoring",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Cash"
+  ],
+  "meaning": "Selling your unpaid invoices to a finance company, which pays you quickly and then collects from your customers.",
+  "example": "A firm sells its invoices to a factor and receives most of the money within days."
+ },
+ {
+  "term": "Cheque bounce",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "When a cheque is returned unpaid, often for insufficient funds, and can lead to penalties and legal action.",
+  "example": "A buyer's cheque bounces and the seller sends a legal notice."
+ },
+ {
+  "term": "Credit utilisation",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The share of your available credit limit that you are currently using, which affects how lenders see you.",
+  "example": "Using ₹90,000 of a ₹1 lakh limit means very high utilisation."
+ },
+ {
+  "term": "Credit information company",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A licensed firm that collects borrowers' repayment histories from lenders and produces credit reports and scores.",
+  "example": "A bank checks a credit information company's report before approving your loan."
+ },
+ {
+  "term": "Credit appraisal",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The lender's assessment of whether a borrower can and will repay, looking at cash flow, history and security.",
+  "example": "The bank studies three years of accounts before sanctioning the loan."
+ },
+ {
+  "term": "DSCR",
+  "full": "Debt Service Coverage Ratio",
+  "tags": [
+   "Banking & Loans",
+   "Accounting"
+  ],
+  "meaning": "A ratio showing whether business earnings cover loan instalments and interest. Higher means a safer borrower.",
+  "example": "If yearly earnings are ₹12 lakh and loan payments ₹8 lakh, DSCR is 1.5."
+ },
+ {
+  "term": "Debt-to-equity ratio",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Accounting"
+  ],
+  "meaning": "Compares what a business owes with what owners have put in, showing how heavily it relies on borrowing.",
+  "example": "A firm with ₹20 lakh debt and ₹10 lakh equity has a ratio of 2."
+ },
+ {
+  "term": "Interest coverage ratio",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Accounting"
+  ],
+  "meaning": "How many times a business's operating profit covers its interest payments.",
+  "example": "Profit of ₹6 lakh against interest of ₹2 lakh gives a coverage of 3 times."
+ },
+ {
+  "term": "Stressed asset",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan on which the borrower is struggling to pay, which may become a bad loan if it is not resolved.",
+  "example": "A lender labels a delayed-payment account as stressed and starts restructuring talks."
+ },
+ {
+  "term": "Loan restructuring",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Changing the terms of a loan, such as tenure or instalments, so a struggling borrower can keep repaying.",
+  "example": "A bank extends the tenure so the monthly payment becomes manageable."
+ },
+ {
+  "term": "One-time settlement",
+  "full": "OTS",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "An agreement where a lender accepts a lump sum smaller than the full dues to close a troubled loan.",
+  "example": "A borrower pays a negotiated lump sum and the lender closes the account."
+ },
+ {
+  "term": "SARFAESI",
+  "full": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "An Indian law letting banks take over and sell pledged assets of defaulting borrowers without going through court first, subject to conditions.",
+  "example": "After repeated defaults, a bank issues notices to recover dues from the secured property."
+ },
+ {
+  "term": "Debt Recovery Tribunal",
+  "full": "DRT",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "A special tribunal in India that handles banks' cases for recovering large unpaid loans.",
+  "example": "A bank files a case at the DRT to recover a large defaulted loan."
+ },
+ {
+  "term": "Wilful defaulter",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A borrower who has the means to repay but deliberately does not, or diverts the money, and faces stricter consequences.",
+  "example": "A company diverts the loan money elsewhere despite having funds to repay."
+ },
+ {
+  "term": "Special mention account",
+  "full": "SMA",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan flagged as showing early signs of stress, such as overdue payments, before it becomes a bad loan.",
+  "example": "A loan with payments overdue for a few weeks is tagged SMA by the bank."
+ },
+ {
+  "term": "Provisioning",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Accounting"
+  ],
+  "meaning": "Money a bank sets aside from its profits to cover expected loan losses.",
+  "example": "The bank sets aside funds for a loan likely to turn bad."
+ },
+ {
+  "term": "Capital adequacy",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A rule requiring banks to hold enough own capital against the risks they take, so that they can absorb losses.",
+  "example": "A bank must keep a minimum cushion of capital relative to its loans."
+ },
+ {
+  "term": "CRR",
+  "full": "Cash Reserve Ratio",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The share of a bank's deposits that must be kept with the central bank in cash, which cannot be lent out.",
+  "example": "Part of every deposit goes to the central bank instead of being lent."
+ },
+ {
+  "term": "SLR",
+  "full": "Statutory Liquidity Ratio",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The portion of deposits a bank must hold in cash, gold or approved securities, not lend out.",
+  "example": "A bank keeps part of its deposits in government securities as required."
+ },
+ {
+  "term": "NBFC",
+  "full": "Non-Banking Financial Company",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A lender that gives loans but does not hold a full banking licence, so it cannot take ordinary demand deposits.",
+  "example": "A small trader gets a quick loan from an NBFC after a bank declines."
+ },
+ {
+  "term": "Microfinance",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Small loans to low-income borrowers and tiny businesses who lack access to regular bank credit.",
+  "example": "A woman vendor takes a ₹20,000 microfinance loan to buy stock."
+ },
+ {
+  "term": "Self-help group",
+  "full": "SHG",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A small group of people, often women, who save together and borrow from the pool or from banks as a group.",
+  "example": "Ten women pool weekly savings and take a bank loan as a self-help group."
+ },
+ {
+  "term": "Joint liability group",
+  "full": "JLG",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A small group of borrowers who borrow without collateral and collectively guarantee each other's repayment.",
+  "example": "Five farmers form a JLG to borrow together and stand guarantee for each other."
+ },
+ {
+  "term": "Account aggregator",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A regulated service that lets you share your financial data securely with lenders, with your consent, to get loans faster.",
+  "example": "A seller consents to share bank statements with a lender through an account aggregator."
+ },
+ {
+  "term": "NACH mandate",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "An instruction that lets a lender automatically collect loan instalments from your bank account on due dates.",
+  "example": "You sign a NACH mandate and the EMI is debited automatically each month."
+ },
+ {
+  "term": "Escrow account",
+  "full": "",
+  "tags": [
+   "Banking & Loans",
+   "Legal"
+  ],
+  "meaning": "A neutral account holding money until agreed conditions are met, protecting both buyer and seller.",
+  "example": "A buyer's payment sits in escrow until the goods are delivered."
+ },
+ {
+  "term": "Collateral-free loan",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan given without pledging any asset, based on credit history and cash flow, often with a guarantee scheme behind it.",
+  "example": "A small unit gets a loan without pledging property, backed by a guarantee scheme."
+ },
+ {
+  "term": "Interest subvention",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A subsidy where the government or a seller pays part of a borrower's interest, lowering their cost. Terms change; check current norms.",
+  "example": "A scheme pays part of the interest on loans to eligible small borrowers."
+ },
+ {
+  "term": "Revolving credit",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A credit line you can borrow from, repay and borrow again up to a limit, paying interest only on what you use.",
+  "example": "A business draws ₹2 lakh, repays it, then draws again within the same limit."
+ },
+ {
+  "term": "Bridge loan",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "Short-term borrowing to cover a gap until longer-term money arrives.",
+  "example": "A builder borrows for three months until a sale payment is received."
+ },
+ {
+  "term": "Loan against property",
+  "full": "LAP",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A loan taken by pledging property you own, usually with lower interest than unsecured loans.",
+  "example": "An owner pledges her shop to raise money for business expansion."
+ },
+ {
+  "term": "Amortisation schedule",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A table showing each instalment split into interest and principal over the life of a loan.",
+  "example": "The schedule shows early EMIs mostly pay interest, later ones mostly principal."
+ },
+ {
+  "term": "KYC",
+  "full": "Know Your Customer",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "The process by which banks verify your identity and address before opening accounts or giving loans.",
+  "example": "You submit ID and address proof to the bank to complete KYC."
+ },
+ {
+  "term": "Teaser rate",
+  "full": "",
+  "tags": [
+   "Banking & Loans"
+  ],
+  "meaning": "A low introductory interest rate that later rises, so the long-term cost is higher than it first appears.",
+  "example": "A loan starts at a low rate for one year and then resets higher."
+ }
+]

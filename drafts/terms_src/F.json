@@ -1,0 +1,1583 @@
+[
+ {
+  "term": "Onboarding",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Helping a new hire settle in during the first weeks: introductions, tools, training and clear expectations, so they become productive faster and are less likely to quit early.",
+  "example": "A bakery gives each new cashier a buddy, a checklist and a week of shadowing before they handle the counter alone."
+ },
+ {
+  "term": "Offboarding",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The planned process of an employee leaving: handing over work, returning equipment, removing system access and holding an exit conversation.",
+  "example": "When a designer resigns, the founder collects the laptop, transfers file ownership and revokes shared-drive access on the last day."
+ },
+ {
+  "term": "Probation period",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "An initial stretch after joining, often a few months, when both sides test the fit and the employer can confirm or end the job more easily.",
+  "example": "A new sales executive is on a three-month probation; the manager reviews targets at month three before confirming the role."
+ },
+ {
+  "term": "Notice period",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The time an employee or employer must give before ending a job, so work can be handed over and a replacement found.",
+  "example": "An engineer resigns with a 60-day notice period, so the startup has two months to find a replacement and transfer knowledge."
+ },
+ {
+  "term": "Bus factor",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The number of people who would have to disappear, as if hit by a bus, before a project stalls. A bus factor of one means dangerous dependence on one person.",
+  "example": "Only Ravi knows how the billing script works, so the company's bus factor for billing is one."
+ },
+ {
+  "term": "Key person risk",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The danger that a business suffers badly if one critical person leaves, falls ill or becomes unavailable.",
+  "example": "A jewellery shop's top karigar holds every design technique; if he left, orders would stop. Documenting his skills reduces the risk."
+ },
+ {
+  "term": "Succession planning",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Preparing in advance who will take over important roles, including the owner's, so the business continues smoothly when someone leaves or retires.",
+  "example": "A family-run textile unit trains the founder's daughter and a senior manager for five years before the founder steps back."
+ },
+ {
+  "term": "Org chart",
+  "full": "Organisation chart",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A diagram showing who reports to whom and how roles are grouped in a company.",
+  "example": "A 20-person agency draws an org chart showing three team leads reporting to the founder and designers reporting to leads."
+ },
+ {
+  "term": "Span of control",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The number of people a single manager directly supervises. A wide span means many reports; a narrow span means few.",
+  "example": "A kitchen head with twelve cooks has a wide span; the owner splits them into two teams under sous-chefs to narrow it."
+ },
+ {
+  "term": "Matrix organisation",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A structure where employees report to two bosses at once, usually a functional head and a project or product head.",
+  "example": "A developer reports to the engineering head for skills and to the product manager for the app she is building this quarter."
+ },
+ {
+  "term": "Flat organisation",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A company with few or no layers of middle management, so staff work closely with leaders and decisions travel quickly.",
+  "example": "A ten-person startup where every member talks directly to the founder has a flat structure."
+ },
+ {
+  "term": "Dotted-line reporting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A secondary, informal reporting relationship in which someone takes guidance from a second manager while formally reporting to another.",
+  "example": "The regional marketer reports to the city head but has a dotted line to the national marketing head for campaigns."
+ },
+ {
+  "term": "KRA",
+  "full": "Key Result Areas",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The few main outcomes a role is responsible for, used to set goals and judge performance.",
+  "example": "For a store manager, KRAs might be monthly sales, stock accuracy and staff scheduling."
+ },
+ {
+  "term": "OKR",
+  "full": "Objectives and Key Results",
+  "tags": [
+   "Hiring & Team",
+   "Strategy"
+  ],
+  "meaning": "A goal-setting method where an inspiring objective is paired with a few measurable results that show whether it was achieved.",
+  "example": "Objective: become the top choice for local tiffin delivery. Key results: 500 repeat customers and 95% on-time deliveries this quarter."
+ },
+ {
+  "term": "360-degree feedback",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A review method collecting opinions about a person from managers, peers, juniors and sometimes customers, not just the boss.",
+  "example": "Before appraisals, a team lead receives anonymous feedback from her manager, five teammates and two clients."
+ },
+ {
+  "term": "Performance improvement plan",
+  "full": "PIP",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A written plan giving an underperforming employee clear targets and a timeline to improve, with support and checkpoints.",
+  "example": "A support agent missing response targets gets a 60-day plan with weekly goals and coaching sessions with his manager."
+ },
+ {
+  "term": "Bell curve rating",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A review approach that forces ratings into a fixed spread, with a few top performers, most in the middle and a few at the bottom.",
+  "example": "The company rates only 10% of staff as outstanding, 70% as good and 20% as needing improvement, whatever the actual results."
+ },
+ {
+  "term": "Quiet quitting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Doing only what the job strictly requires, with no extra effort or enthusiasm, while not formally resigning.",
+  "example": "An analyst stops staying late or joining optional projects and delivers exactly the assigned tasks, nothing more."
+ },
+ {
+  "term": "Talent pool",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A ready list of promising candidates, from past applicants, referrals or contacts, whom a company can approach when a role opens.",
+  "example": "A cafe keeps contacts of good baristas who interviewed earlier, and calls them first when a new outlet opens."
+ },
+ {
+  "term": "Employer branding",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Marketing"
+  ],
+  "meaning": "How a company is seen as a place to work, which affects whether good people apply and stay.",
+  "example": "A small firm shares staff stories and fair-pay practices online, so strong candidates apply even without big-company salaries."
+ },
+ {
+  "term": "Employee value proposition",
+  "full": "EVP",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The total package of reasons someone would join and stay: pay, learning, culture, flexibility, purpose and growth.",
+  "example": "A startup cannot match big salaries, so its EVP stresses ownership of projects, fast learning and direct access to founders."
+ },
+ {
+  "term": "Referral bonus",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A reward paid to an employee who recommends someone who is hired and stays for a set period.",
+  "example": "The firm pays ₹10,000 to any staff member whose referred candidate completes six months."
+ },
+ {
+  "term": "Campus hiring",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Recruiting fresh graduates directly from colleges, often through placement drives, to train them for entry-level roles.",
+  "example": "A logistics startup visits two local colleges each year to hire and train ten management trainees."
+ },
+ {
+  "term": "Lateral hiring",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Hiring an experienced person from another company into a similar-level role, rather than promoting from within or hiring freshers.",
+  "example": "The agency recruits a senior copywriter from a rival firm so she can start producing client work immediately."
+ },
+ {
+  "term": "Headhunting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Actively approaching skilled people who are not job-hunting, usually for senior or scarce roles, often through a specialist recruiter.",
+  "example": "A growing chain hires a search firm to approach a supply-chain head currently employed at a larger retailer."
+ },
+ {
+  "term": "Walk-in interview",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A hiring event where candidates arrive on a stated day without appointments and are interviewed on the spot.",
+  "example": "A factory announces a Saturday walk-in drive for machine operators and interviews forty people between nine and one."
+ },
+ {
+  "term": "Behavioural interview",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "An interview asking candidates to describe real past situations, on the idea that past behaviour predicts future behaviour.",
+  "example": "Instead of asking if she handles pressure, the manager asks: tell me about a time you met a deadline when things went wrong."
+ },
+ {
+  "term": "Case interview",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A hiring test where the candidate solves a realistic business problem aloud, showing how they think.",
+  "example": "A candidate for an operations role is asked how she would cut delivery delays for a tiffin service from 45 to 30 minutes."
+ },
+ {
+  "term": "Cultural fit",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "How well a candidate's values and working style match the way the company operates.",
+  "example": "A fast-moving startup rejects a brilliant candidate who needs rigid processes and long approval chains."
+ },
+ {
+  "term": "Cultural add",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The idea of hiring people who bring new perspectives and strengths to the culture rather than copying the existing team.",
+  "example": "The all-engineer team hires a customer-support lead who brings a fresh, customer-first outlook."
+ },
+ {
+  "term": "Cost of a bad hire",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Profit & Margins"
+  ],
+  "meaning": "The total loss from hiring the wrong person, including salary, training time, mistakes, lost sales and the cost of rehiring.",
+  "example": "A salesperson paid ₹30,000 a month for six months, with no deals and a damaged client, costs far more than the salary."
+ },
+ {
+  "term": "Time to hire",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The number of days from opening a job to the candidate accepting the offer.",
+  "example": "If posting a role on 1 March leads to an accepted offer on 5 April, the time to hire is 35 days."
+ },
+ {
+  "term": "Candidate ghosting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "When an applicant stops responding or fails to show up after an offer or interview, without any explanation.",
+  "example": "A candidate accepts an offer, then never turns up on joining day and stops answering calls."
+ },
+ {
+  "term": "Counter offer",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A better package offered by an employer to persuade a resigning employee to stay.",
+  "example": "When an accountant resigns for a ₹15,000 raise elsewhere, her manager counters with ₹12,000 more and a new title."
+ },
+ {
+  "term": "Variable pay",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Sales"
+  ],
+  "meaning": "The part of salary that depends on performance, such as incentives or bonuses, rather than being fixed each month.",
+  "example": "A sales executive gets ₹25,000 fixed plus variable pay of 2% on every sale above target."
+ },
+ {
+  "term": "Joining bonus",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A one-time payment to a new employee for accepting the job, often with a clause to repay it if they leave quickly.",
+  "example": "A firm gives a ₹30,000 joining bonus, refundable if the employee quits within a year."
+ },
+ {
+  "term": "Retention bonus",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Extra money promised to a valuable employee if they stay through a specified period or milestone.",
+  "example": "The founder offers the lead developer ₹1 lakh if she stays until the new app launches in eight months."
+ },
+ {
+  "term": "Vesting",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Ownership"
+  ],
+  "meaning": "Earning ownership of promised shares or options gradually over time rather than receiving them all at once.",
+  "example": "An employee granted 1,000 options vesting over four years earns 250 options each year she stays."
+ },
+ {
+  "term": "Vesting cliff",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Ownership"
+  ],
+  "meaning": "A minimum waiting period at the start of vesting during which nothing is earned; if you leave before it ends, you get nothing.",
+  "example": "With a one-year cliff, an employee who leaves at month ten gets no options; staying to month twelve unlocks the first batch."
+ },
+ {
+  "term": "Garden leave",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Legal"
+  ],
+  "meaning": "A period where a resigning employee is paid but told not to work or join rivals, protecting sensitive information.",
+  "example": "After resigning as sales head, she is placed on garden leave for 30 days, paid but kept away from client accounts."
+ },
+ {
+  "term": "Non-compete clause",
+  "full": "",
+  "tags": [
+   "Hiring & Team",
+   "Legal"
+  ],
+  "meaning": "A contract term that restricts an employee from working for a competitor, or starting a rival business, after leaving.",
+  "example": "The agreement says a designer cannot join a competing studio in the same city for six months after leaving."
+ },
+ {
+  "term": "Gig worker",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A person who earns by taking short, task-based jobs rather than holding a permanent job with one employer.",
+  "example": "A delivery partner who accepts orders through several apps and is paid per delivery is a gig worker."
+ },
+ {
+  "term": "Contract staffing",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Hiring workers through an agency or on fixed-term contracts so the agency, not you, handles their payroll and compliance.",
+  "example": "A factory takes 40 temporary packers via a staffing agency during the festive rush instead of hiring them permanently."
+ },
+ {
+  "term": "Fractional executive",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A senior professional, such as a finance head, who works part-time for several companies, giving expert guidance at a fraction of a full-time cost.",
+  "example": "A startup hires a fractional CFO for two days a month rather than a full-time finance chief."
+ },
+ {
+  "term": "Apprenticeship",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A structured arrangement where a person learns a trade on the job while working under experienced staff, usually for a modest stipend.",
+  "example": "A tailoring unit takes a 19-year-old apprentice for a year to learn cutting and stitching under its master tailor."
+ },
+ {
+  "term": "Skill matrix",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A grid listing team members against needed skills and their levels, revealing gaps and who can cover for whom.",
+  "example": "A workshop's skill matrix shows only one person can operate the laser cutter, so two others get training."
+ },
+ {
+  "term": "Cross-training",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Teaching employees skills outside their main role so they can step in during absences or busy periods.",
+  "example": "The cashier learns inventory counting and the stock clerk learns billing, so the shop runs when either is absent."
+ },
+ {
+  "term": "Job rotation",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Moving employees between roles or departments for set periods to build wider skills and reduce boredom.",
+  "example": "A management trainee spends two months each in purchasing, sales and operations before settling in one team."
+ },
+ {
+  "term": "Peter principle",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "The observation that people get promoted for doing well until they reach a role they cannot do well, where they then stay stuck.",
+  "example": "The best salesperson becomes sales manager, but is poor at coaching and planning, hurting the whole team."
+ },
+ {
+  "term": "Two-pizza team",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A rule of thumb that a team should be small enough to be fed by two pizzas, so communication stays simple and ownership clear.",
+  "example": "The founder splits a 14-person product group into two teams of seven, each owning its own features."
+ },
+ {
+  "term": "Tuckman stages",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A model saying teams usually go through forming, storming, norming and performing as they come together and mature.",
+  "example": "A new project team argues over roles in the storming stage, then settles working rules before becoming productive."
+ },
+ {
+  "term": "Psychological safety",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A team climate where people feel safe to raise doubts, admit mistakes and ask questions without fear of ridicule or punishment.",
+  "example": "A junior packer flags a labelling error early because he knows the supervisor will thank him, not scold him."
+ },
+ {
+  "term": "Servant leadership",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A leadership style where the leader's main job is serving the team by removing obstacles and helping people grow.",
+  "example": "The shop owner personally fixes the broken billing machine and arranges training, so staff can focus on customers."
+ },
+ {
+  "term": "Micromanagement",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Controlling every small detail of an employee's work, which often slows people down and weakens trust.",
+  "example": "A manager who approves every email draft before it is sent is micromanaging, and the team waits hours for sign-off."
+ },
+ {
+  "term": "Delegation",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Handing a task and the authority to complete it to someone else, while remaining accountable for the final result.",
+  "example": "The owner lets her supervisor choose suppliers for packaging up to a set budget instead of approving each order herself."
+ },
+ {
+  "term": "RACI matrix",
+  "full": "Responsible, Accountable, Consulted, Informed",
+  "tags": [
+   "Hiring & Team",
+   "Operations"
+  ],
+  "meaning": "A chart assigning each task's roles: who does it, who is finally answerable, who gives input and who is just kept informed.",
+  "example": "For a product launch, the designer is Responsible, the founder Accountable, the lawyer Consulted and sales team Informed."
+ },
+ {
+  "term": "Skip-level meeting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A meeting where a senior leader talks directly with employees two levels below, bypassing their immediate manager, to hear unfiltered views.",
+  "example": "The founder meets junior packers monthly without their supervisors to learn what is really slowing dispatch."
+ },
+ {
+  "term": "One-on-one",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A regular private meeting between a manager and one team member to discuss progress, obstacles and growth.",
+  "example": "Every Friday, the team lead spends 20 minutes with each designer talking about workload and goals."
+ },
+ {
+  "term": "eNPS",
+  "full": "Employee Net Promoter Score",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "A simple survey metric asking employees how likely they are to recommend the company as a workplace, scored from the mix of promoters and detractors.",
+  "example": "A firm asks staff quarterly how likely they would recommend working there, and tracks the eNPS score to see morale trends."
+ },
+ {
+  "term": "Presenteeism",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Being physically at work, often long hours or while unwell, without being truly productive.",
+  "example": "Staff stay until 9 pm to look committed, yet half the evening is spent scrolling their phones."
+ },
+ {
+  "term": "Hybrid work",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "An arrangement where employees split time between the office and working from home.",
+  "example": "A design studio asks the team to come in Tuesday to Thursday and work from home on Monday and Friday."
+ },
+ {
+  "term": "Moonlighting",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "Taking up a second job or paid side work while still employed full-time, sometimes against company rules.",
+  "example": "A developer does weekend freelance projects for another client, which her employment contract may restrict."
+ },
+ {
+  "term": "Employee engagement",
+  "full": "",
+  "tags": [
+   "Hiring & Team"
+  ],
+  "meaning": "How emotionally committed and motivated employees are toward their work and company, beyond just being satisfied with pay.",
+  "example": "Staff who suggest ideas, help colleagues and care about customer outcomes show strong engagement."
+ },
+ {
+  "term": "Lean",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A way of running operations that cuts out everything that adds no value for the customer while keeping quality high.",
+  "example": "A tailoring shop removes unnecessary steps in alterations and cuts delivery from five days to three."
+ },
+ {
+  "term": "Kaizen",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A Japanese approach of continuous improvement through many small changes suggested by everyone, not occasional big overhauls.",
+  "example": "Every week, packers suggest one tiny change, like moving tape closer to the table, which together speed up packing."
+ },
+ {
+  "term": "Six Sigma",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A data-driven method to reduce defects and variation in a process, aiming for near-perfect consistent output.",
+  "example": "A pickle maker tracks jar-sealing failures, finds the cause in a faulty machine setting and cuts leaking jars sharply."
+ },
+ {
+  "term": "5S",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A workplace organising method with five steps: sort, set in order, shine, standardise and sustain, which keeps spaces tidy and efficient.",
+  "example": "A workshop labels every tool's place on a shadow board, so workers stop wasting time hunting for spanners."
+ },
+ {
+  "term": "Kanban",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A visual system using cards or boards to show work in progress and signal when to produce or restock, limiting overload.",
+  "example": "A kitchen puts a card in each empty spice container as a signal to refill it from the store."
+ },
+ {
+  "term": "Just-in-time",
+  "full": "JIT",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Receiving materials or producing goods only as they are needed, to hold minimal stock and reduce storage cost.",
+  "example": "A furniture maker orders fabric only after a customer confirms a sofa, so no cloth sits idle."
+ },
+ {
+  "term": "Poka-yoke",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Mistake-proofing: designing a process or tool so errors are impossible or instantly obvious.",
+  "example": "A packing station uses a tray with cut-outs that only fit the right parts, so a missing item shows immediately."
+ },
+ {
+  "term": "Muda",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A Japanese word for waste, meaning any activity that consumes time or money without adding value, like waiting, rework or excess movement.",
+  "example": "Workers walking 50 metres to fetch a part repeatedly is muda; placing it near the workstation removes the waste."
+ },
+ {
+  "term": "Gemba",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The actual place where work happens. The idea is that managers should go and see it themselves to understand real problems.",
+  "example": "The owner stands at the dispatch counter for an hour and spots a repeated labelling delay no report had shown."
+ },
+ {
+  "term": "Takt time",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The pace at which you must finish one unit to meet customer demand, calculated from available working time divided by units demanded.",
+  "example": "If a bakery has 480 working minutes and must make 240 cakes, its takt time is two minutes per cake."
+ },
+ {
+  "term": "Value stream mapping",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Drawing every step from order to delivery to see where time is wasted, so improvement efforts target the right points.",
+  "example": "A mapping exercise shows an order waits two days for approval but only three hours for actual stitching."
+ },
+ {
+  "term": "Bottleneck",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The slowest step in a process, which limits the speed of everything after it.",
+  "example": "If three machines cut 100 pieces an hour but only one stitches 60, stitching is the bottleneck."
+ },
+ {
+  "term": "Theory of constraints",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A management idea that every system has one main limiting factor; improving that constraint boosts overall output more than improving anything else.",
+  "example": "Rather than buying more cutters, the unit adds a second stitching machine, the true constraint, and output jumps."
+ },
+ {
+  "term": "Throughput",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The amount a process actually completes in a given time, such as orders shipped per day.",
+  "example": "A warehouse that packs and ships 400 orders a day has a throughput of 400 orders daily."
+ },
+ {
+  "term": "Cycle time",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The time taken to complete one unit of work from start to finish at a given step or process.",
+  "example": "Making one cup of filter coffee from order to handover takes a stall about two minutes of cycle time."
+ },
+ {
+  "term": "Economic order quantity",
+  "full": "EOQ",
+  "tags": [
+   "Operations",
+   "Profit & Margins"
+  ],
+  "meaning": "The order size that minimises the combined cost of placing orders and holding stock, balancing frequent small orders against few large ones.",
+  "example": "A shop finds that ordering 500 units at a time is cheaper overall than ordering 100 weekly or 2,000 yearly."
+ },
+ {
+  "term": "Safety stock",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Cash"
+  ],
+  "meaning": "Extra inventory held as a cushion against sudden demand spikes or late supplier deliveries.",
+  "example": "A pharmacy keeps ten extra strips of a fast-moving medicine in case a delivery is delayed."
+ },
+ {
+  "term": "Reorder point",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The stock level at which a new order should be placed so that stock arrives just before running out.",
+  "example": "If a shop sells 20 units a day and delivery takes 5 days, it reorders when stock hits about 100."
+ },
+ {
+  "term": "ABC analysis",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Sorting items into A, B and C classes by importance, usually by value, so tight control goes to the few items that matter most.",
+  "example": "A hardware store finds 20% of items give most revenue; these A items get daily counting, while minor C items get monthly checks."
+ },
+ {
+  "term": "FEFO",
+  "full": "First Expired, First Out",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A stock-handling rule where items nearest to their expiry date are sold or used first, to avoid wasted perishable goods.",
+  "example": "A dairy ships packets with the nearest expiry dates first, even if newer batches arrived earlier."
+ },
+ {
+  "term": "Bullwhip effect",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The tendency for small changes in customer demand to cause bigger and bigger swings in orders further back in the supply chain.",
+  "example": "A small rise in shop sales makes the retailer overorder, the distributor overorders more, and the factory is flooded."
+ },
+ {
+  "term": "Demand forecasting",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Estimating how much customers will buy in future, using past sales and expected events, to plan stock and staffing.",
+  "example": "A sweet shop uses last three Diwali sales to forecast how many gift boxes to prepare this year."
+ },
+ {
+  "term": "Stockout",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Customers"
+  ],
+  "meaning": "A situation where an item customers want is unavailable because stock has run out.",
+  "example": "A grocery runs out of rice during a sale, and shoppers leave for a competitor."
+ },
+ {
+  "term": "Cross-docking",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Moving goods straight from incoming vehicles to outgoing ones with little or no storage in between.",
+  "example": "A distributor unloads cartons from a factory truck and loads them directly onto delivery vans for shops, skipping the shelf."
+ },
+ {
+  "term": "Last-mile delivery",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The final leg of a delivery, from a local hub to the customer's door, which is often the costliest and trickiest part.",
+  "example": "A courier shifts parcels from a city hub to riders who deliver them through narrow lanes to customers' homes."
+ },
+ {
+  "term": "Reverse logistics",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Online Selling"
+  ],
+  "meaning": "The process of moving goods backward from customers to sellers, for returns, repairs, recycling or resale.",
+  "example": "An online clothing seller collects returned kurtas, inspects them and puts the good ones back into stock."
+ },
+ {
+  "term": "3PL",
+  "full": "Third-party logistics",
+  "tags": [
+   "Operations",
+   "Online Selling"
+  ],
+  "meaning": "A company hired to handle storage, packing and delivery on your behalf, so you do not run your own warehouses and fleet.",
+  "example": "A small D2C brand hands its warehousing and shipping to a 3PL provider and pays per order."
+ },
+ {
+  "term": "Capacity utilisation",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The share of your maximum possible output that you actually use.",
+  "example": "A factory able to make 1,000 units a day but making 700 runs at 70% capacity utilisation."
+ },
+ {
+  "term": "OEE",
+  "full": "Overall Equipment Effectiveness",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A score showing how much of a machine's scheduled time produces good output, combining availability, speed and quality.",
+  "example": "A packing line that runs often, slowly and with some rejects might score only 60% OEE, revealing room to improve."
+ },
+ {
+  "term": "Downtime",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Time when a machine, system or service is not working and therefore not producing or serving.",
+  "example": "A broken oven stops the bakery for six hours, which counts as six hours of downtime."
+ },
+ {
+  "term": "Preventive maintenance",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Servicing equipment on a schedule before it breaks, to avoid costly sudden failures.",
+  "example": "A print shop oils and cleans its press every month rather than waiting for it to jam during a big order."
+ },
+ {
+  "term": "Root cause analysis",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Digging past symptoms to find the real underlying reason a problem happens, so it can be fixed for good.",
+  "example": "Late deliveries kept happening; the root cause was not slow riders but orders being packed after the pickup slot."
+ },
+ {
+  "term": "5 Whys",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A simple technique of asking why repeatedly, about five times, to move from a problem's surface to its real cause.",
+  "example": "Why were jars leaking? Faulty seals. Why? Wrong lids. Why? Supplier changed. Why? Price cut. Fix: specify lids in the order."
+ },
+ {
+  "term": "Fishbone diagram",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A diagram shaped like a fish skeleton that groups possible causes of a problem under headings like people, machines, materials and methods.",
+  "example": "A restaurant maps causes of slow service on a fishbone, covering staff, equipment, ingredients and processes."
+ },
+ {
+  "term": "Pareto principle",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The observation that a small share of causes, often about 20%, produces most of the effects, around 80%.",
+  "example": "A shop finds a few products give most of its profits and a few customers cause most of its complaints."
+ },
+ {
+  "term": "PDCA cycle",
+  "full": "Plan-Do-Check-Act",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A repeating four-step loop for improving things: plan a change, try it, check the results and act on what you learned.",
+  "example": "A cafe plans a new order flow, tests it for a week, compares wait times, and keeps the version that worked."
+ },
+ {
+  "term": "Quality assurance",
+  "full": "QA",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Setting up the processes and checks that prevent defects from happening in the first place, rather than merely catching them at the end.",
+  "example": "A masala maker writes clear recipes, trains staff and checks raw material before mixing so batches stay consistent."
+ },
+ {
+  "term": "ISO 9001",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "An international standard for quality management systems that shows a company follows documented, consistent processes for quality.",
+  "example": "A parts maker seeks ISO 9001 certification to reassure bigger buyers that its quality processes are dependable."
+ },
+ {
+  "term": "First pass yield",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The share of items made correctly the first time, with no rework or scrap.",
+  "example": "If 90 of every 100 shirts pass checking without fixes, first pass yield is 90%."
+ },
+ {
+  "term": "Rework",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Redoing a product or task that was done wrongly, which costs extra time, materials and labour.",
+  "example": "Shirts with misaligned buttons go back to the tailor to be re-stitched, adding cost without extra revenue."
+ },
+ {
+  "term": "Job work",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Work done on materials owned by another business: a processor performs a step, like dyeing or machining, and returns the goods.",
+  "example": "A garment maker sends cut fabric to a unit that embroiders it and returns the pieces for finishing."
+ },
+ {
+  "term": "Contract manufacturing",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Startups"
+  ],
+  "meaning": "Having another firm make your product to your specifications, so you avoid owning a factory.",
+  "example": "A skincare brand has a licensed factory produce its creams and fills orders under its own label."
+ },
+ {
+  "term": "Make-or-buy decision",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Choosing whether to produce an item yourself or purchase it from a supplier, based on cost, quality, control and capacity.",
+  "example": "A bakery compares baking its own cake boxes with buying printed ones and chooses to buy, since it is cheaper."
+ },
+ {
+  "term": "Procurement",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The whole process of finding suppliers, negotiating and buying the goods and services a business needs.",
+  "example": "The restaurant's procurement includes choosing vegetable vendors, agreeing prices and placing weekly orders."
+ },
+ {
+  "term": "Purchase order",
+  "full": "PO",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A formal document from a buyer to a supplier stating what is being ordered, in what quantity and at what price.",
+  "example": "The shop sends a purchase order for 200 notebooks at ₹40 each, to be delivered by the 10th."
+ },
+ {
+  "term": "Goods received note",
+  "full": "GRN",
+  "tags": [
+   "Operations",
+   "Accounting"
+  ],
+  "meaning": "A record made when goods arrive, showing what was actually delivered and in what condition.",
+  "example": "The storekeeper writes a GRN noting 195 notebooks arrived, though 200 were ordered, and 3 were damaged."
+ },
+ {
+  "term": "Three-way matching",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Accounting"
+  ],
+  "meaning": "Checking that the purchase order, goods received note and supplier invoice all agree before paying, to catch errors and fraud.",
+  "example": "Accounts spots that the invoice bills 200 units while only 195 arrived, and pays for 195."
+ },
+ {
+  "term": "Landed cost",
+  "full": "",
+  "tags": [
+   "Operations",
+   "Profit & Margins"
+  ],
+  "meaning": "The full cost of getting a product to your door: purchase price plus freight, duties, insurance and handling.",
+  "example": "A ₹500 imported item costs ₹640 once shipping, duty and clearing charges are added, which is its landed cost."
+ },
+ {
+  "term": "Service level agreement",
+  "full": "SLA",
+  "tags": [
+   "Operations",
+   "Legal"
+  ],
+  "meaning": "A written promise defining the standard of service a provider will deliver, such as response times, with consequences if missed.",
+  "example": "The courier's SLA promises delivery within 48 hours, with a refund of shipping charges if it is late."
+ },
+ {
+  "term": "Turnaround time",
+  "full": "TAT",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "The time taken from receiving a request or order to completing it.",
+  "example": "A dry cleaner promising clothes back in 48 hours has a turnaround time of two days."
+ },
+ {
+  "term": "Little's law",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A simple rule saying the average number of items in a process equals arrival rate times the average time each stays there.",
+  "example": "If 30 customers arrive hourly and each stays 20 minutes, about ten are in the shop at once."
+ },
+ {
+  "term": "Andon",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A signal, like a light or cord, that lets any worker stop production and call for help the moment a problem appears.",
+  "example": "An operator spots a faulty seal, pulls a cord, the line stops and a supervisor fixes the issue before more bad units are made."
+ },
+ {
+  "term": "Heijunka",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "Levelling production so that quantities and mix stay steady across days, rather than swinging with each order.",
+  "example": "A snack maker produces a steady mix of flavours daily instead of making one flavour all week and then another."
+ },
+ {
+  "term": "Cold chain",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A supply chain that keeps products at controlled low temperatures from production to the customer, for items like dairy or vaccines.",
+  "example": "An ice-cream seller uses refrigerated vans and freezers at each stop so the product never melts in transit."
+ },
+ {
+  "term": "Hub-and-spoke",
+  "full": "",
+  "tags": [
+   "Operations"
+  ],
+  "meaning": "A distribution layout where goods flow to a central hub and then out to smaller points, instead of being shipped directly between all places.",
+  "example": "A courier brings all parcels to a city hub, sorts them, and sends them out to area delivery points."
+ },
+ {
+  "term": "Blue ocean strategy",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Creating new, uncontested market space by offering something different, instead of fighting rivals in a crowded market.",
+  "example": "Rather than competing with many tuition centres, a startup offers a unique monthly mentor-led programme that nobody else sells."
+ },
+ {
+  "term": "Red ocean",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A crowded, existing market where many rivals fight over the same customers, often with price cuts.",
+  "example": "Local tea stalls selling near-identical chai on one street compete in a red ocean."
+ },
+ {
+  "term": "Porter's Five Forces",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A framework judging an industry's attractiveness through five pressures: rivals, new entrants, substitutes, buyer power and supplier power.",
+  "example": "Before opening a gym, an owner checks how many gyms exist, how easily others can start, and what alternatives people have."
+ },
+ {
+  "term": "Value chain",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Operations"
+  ],
+  "meaning": "The series of activities, from sourcing to sales and service, through which a business adds value to what it sells.",
+  "example": "A juice brand's value chain runs from buying fruit through pressing, bottling, distribution and customer service."
+ },
+ {
+  "term": "Core competency",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A special strength or skill that a company does especially well and that rivals find hard to copy.",
+  "example": "A small mithai firm's core competency is its secret ghee-making method that gives a signature taste."
+ },
+ {
+  "term": "Ansoff matrix",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A framework showing four growth paths: sell more existing products in existing markets, find new markets, develop new products, or diversify.",
+  "example": "A snack brand sells more in its city, enters a neighbouring city, launches a new flavour, or starts a spice line."
+ },
+ {
+  "term": "BCG matrix",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A tool that sorts a firm's products by market growth and market share into stars, cash cows, question marks and dogs to guide investment.",
+  "example": "A firm reviews its range, backing the growing product and milking the old steady one, while dropping a poor performer."
+ },
+ {
+  "term": "Cash cow",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Profit & Margins"
+  ],
+  "meaning": "A mature product with a strong market position that earns steady profit without needing much new investment.",
+  "example": "An old, well-known pickle recipe sells reliably each year and funds the company's newer products."
+ },
+ {
+  "term": "Diversification",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Expanding into new products or markets different from the current business, which spreads risk but needs new skills.",
+  "example": "A school-uniform maker begins selling corporate uniforms and also launches a line of sportswear."
+ },
+ {
+  "term": "Cost leadership",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Pricing"
+  ],
+  "meaning": "A strategy of becoming the lowest-cost producer in an industry so you can price lower or earn better margins than rivals.",
+  "example": "A trader buys in bulk, keeps tiny overheads and sells staples cheaper than any nearby store."
+ },
+ {
+  "term": "Differentiation",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Making your product stand out from competitors through features, quality, design or service, so customers will pay more or choose it.",
+  "example": "A bakery sells only eggless, preservative-free cakes, which sets it apart from every other local shop."
+ },
+ {
+  "term": "Stuck in the middle",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A weak position where a firm is neither the cheapest nor clearly different, and so loses to both low-cost and premium rivals.",
+  "example": "A mid-priced shirt brand with ordinary quality loses to cheap sellers on price and to premium brands on style."
+ },
+ {
+  "term": "Disruptive innovation",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A simpler, cheaper offering that starts at the low end or a neglected group and gradually grows to overtake established players.",
+  "example": "A basic budget clinic app serves patients whom big hospitals ignore, then steadily improves and challenges them."
+ },
+ {
+  "term": "Barriers to entry",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Obstacles such as high costs, licences, brand loyalty or scale that make it hard for new competitors to enter a market.",
+  "example": "Opening a pharma factory needs large capital and permissions, which keeps new entrants out."
+ },
+ {
+  "term": "Switching costs",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Customers"
+  ],
+  "meaning": "The time, money or effort a customer faces when changing from one provider to another.",
+  "example": "A shop that has stored all its billing history in one software hesitates to move because re-entering data is painful."
+ },
+ {
+  "term": "Lock-in",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Customers"
+  ],
+  "meaning": "A situation where customers find it so costly or inconvenient to leave that they stay with a provider even if alternatives look better.",
+  "example": "A school ERP holds all student records, so the school keeps renewing despite a cheaper rival appearing."
+ },
+ {
+  "term": "Platform strategy",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Startups"
+  ],
+  "meaning": "Building a business that connects two or more groups, like buyers and sellers, and earns from their interactions, rather than selling its own goods.",
+  "example": "A local app brings home tutors and parents together, taking a small fee on each booked class."
+ },
+ {
+  "term": "Flywheel",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A self-reinforcing loop where each success makes the next one easier, so momentum keeps building.",
+  "example": "More sellers attract more shoppers, which attracts still more sellers, spinning the marketplace faster."
+ },
+ {
+  "term": "Land and expand",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Sales"
+  ],
+  "meaning": "Winning a small first deal with a customer, then growing the relationship by selling more over time.",
+  "example": "A software seller starts with one branch of a pharmacy chain, then expands to all fifteen outlets."
+ },
+ {
+  "term": "Beachhead market",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Startups"
+  ],
+  "meaning": "A narrow, well-chosen first market a new business dominates before expanding outward.",
+  "example": "A tutoring startup first focuses only on Class 10 maths students in one city, then widens."
+ },
+ {
+  "term": "Crossing the chasm",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Startups"
+  ],
+  "meaning": "The tough gap between early adopters, who love new things, and the practical mainstream majority, whom a new product must win next.",
+  "example": "A budgeting app wins tech-savvy users easily but struggles to convince ordinary shopkeepers who need proof it works."
+ },
+ {
+  "term": "Strategic alliance",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A partnership between companies to pursue shared goals while staying independent, often sharing resources or customers.",
+  "example": "A homemade snack brand and a gifting website agree to bundle products and promote each other."
+ },
+ {
+  "term": "Joint venture",
+  "full": "JV",
+  "tags": [
+   "Strategy",
+   "Ownership"
+  ],
+  "meaning": "A separate business created by two or more firms that share ownership, costs, risks and profits.",
+  "example": "Two companies form a new entity, owned equally, to run cold storage warehouses together."
+ },
+ {
+  "term": "Acquisition",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Ownership"
+  ],
+  "meaning": "One company buying another, gaining its customers, products or team.",
+  "example": "A regional dairy buys a small curd maker to enter new neighbourhoods and take over its loyal customer base."
+ },
+ {
+  "term": "Merger",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Ownership"
+  ],
+  "meaning": "Two companies combining into one, usually to gain scale, reach or complementary strengths.",
+  "example": "Two local tuition chains merge into one brand, sharing teachers and cutting rent."
+ },
+ {
+  "term": "Acqui-hire",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Hiring & Team"
+  ],
+  "meaning": "Buying a company mainly to gain its talented team rather than its product or customers.",
+  "example": "A larger firm buys a tiny app startup, mostly to hire its four skilled engineers."
+ },
+ {
+  "term": "Horizontal integration",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Ownership"
+  ],
+  "meaning": "Growing by taking over or merging with companies at the same stage of the supply chain that sell similar things.",
+  "example": "A chain of salons buys several other salons across the city to expand quickly."
+ },
+ {
+  "term": "Backward integration",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Operations"
+  ],
+  "meaning": "A company taking over its own suppliers so it controls inputs, quality and cost.",
+  "example": "A bakery chain buys a flour mill to secure steady supply of its main ingredient."
+ },
+ {
+  "term": "Forward integration",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Sales"
+  ],
+  "meaning": "A company taking over later steps, like distribution or retail, to reach customers directly.",
+  "example": "A tea estate opens its own shops instead of selling only through wholesalers."
+ },
+ {
+  "term": "Balanced scorecard",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A management tool that tracks performance across four views: financial, customers, internal processes and learning and growth, not money alone.",
+  "example": "A firm tracks profit, customer satisfaction, delivery speed and staff training together rather than only sales."
+ },
+ {
+  "term": "Scenario planning",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Imagining several plausible futures, such as boom, steady or slump, and preparing responses for each.",
+  "example": "A shop owner plans actions for three scenarios: demand rising, flat or falling by a third next year."
+ },
+ {
+  "term": "Pre-mortem",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Imagining that a project has already failed and listing why, in order to spot and fix risks before starting.",
+  "example": "Before launching a new outlet, the team imagines it has failed and lists reasons, such as poor location, then checks each."
+ },
+ {
+  "term": "Opportunity cost",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "What you give up by choosing one option over the next best alternative.",
+  "example": "Using the shop's spare room as storage means giving up ₹8,000 monthly rent it could have earned."
+ },
+ {
+  "term": "Sunk cost fallacy",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "The mistake of continuing something because of money or effort already spent, even when future prospects are poor.",
+  "example": "Owner keeps funding a failing product because he has already spent ₹5 lakh, instead of stopping."
+ },
+ {
+  "term": "Trade-off",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Giving up some of one benefit to gain another, because you cannot have everything at once.",
+  "example": "A cafe can serve faster with a smaller menu, but then offers customers less choice."
+ },
+ {
+  "term": "Fast follower",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A company that lets others pioneer a new idea, then quickly copies and improves it with lessons from their mistakes.",
+  "example": "The brand waits for a rival to test a new product category, then launches a better, cheaper version."
+ },
+ {
+  "term": "Commoditisation",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Pricing"
+  ],
+  "meaning": "When products become so alike that customers choose mainly on price, squeezing profits.",
+  "example": "Basic phone chargers from many sellers are almost identical, so buyers pick the cheapest."
+ },
+ {
+  "term": "Long tail",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Online Selling"
+  ],
+  "meaning": "The idea that selling many niche items, each in small quantities, can add up to as much as a few big sellers.",
+  "example": "An online bookshop earns from thousands of rarely-bought titles as well as its bestsellers."
+ },
+ {
+  "term": "Jugaad",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A resourceful Indian approach of improvising a quick, low-cost fix with limited means, often creative but not always scalable.",
+  "example": "A mechanic makes a pump from spare parts that works for a farmer at a fraction of a new pump's cost."
+ },
+ {
+  "term": "Frugal innovation",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Designing simple, low-cost products or services that meet essential needs without extra features.",
+  "example": "A clinic builds a basic, low-cost diagnostic kit that works without electricity in remote villages."
+ },
+ {
+  "term": "Bottom of the pyramid",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Customers"
+  ],
+  "meaning": "The very large group of low-income customers, whom businesses can serve profitably with affordable, small-quantity products.",
+  "example": "A company sells shampoo in single-use sachets for a few rupees, which low-income customers can afford."
+ },
+ {
+  "term": "Hedgehog concept",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A focus idea saying to find the overlap of what you are best at, what drives your economics and what you are passionate about.",
+  "example": "A small catering firm focuses solely on weddings, where its skill, profits and passion overlap."
+ },
+ {
+  "term": "Three horizons",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A planning model that splits efforts into today's core business, emerging opportunities and longer-term bets.",
+  "example": "A stationery firm balances its current shop business, a new online store and a long-term idea of making eco-friendly paper."
+ },
+ {
+  "term": "PESTLE analysis",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A checklist for scanning outside forces affecting a business: political, economic, social, technological, legal and environmental.",
+  "example": "Before expanding, a firm lists regulation changes, local incomes, social trends, technology and weather factors."
+ },
+ {
+  "term": "VRIO",
+  "full": "Valuable, Rare, Inimitable, Organised",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A test asking whether a resource is valuable, rare, hard to copy and supported by the organisation, which decides if it gives lasting advantage.",
+  "example": "A restaurant's secret recipe is valuable, rare and hard to copy, and staff are trained to use it, so it passes VRIO."
+ },
+ {
+  "term": "Experience curve",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Profit & Margins"
+  ],
+  "meaning": "The observation that costs fall as a firm produces more over time through learning and efficiency.",
+  "example": "As a unit makes its thousandth stitched bag, workers get faster and waste drops, so each bag costs less."
+ },
+ {
+  "term": "Economies of scope",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Profit & Margins"
+  ],
+  "meaning": "Cost savings from making several different products together using the same resources, instead of separately.",
+  "example": "A bakery uses one oven and one team to make breads, cakes and biscuits, sharing fuel and labour."
+ },
+ {
+  "term": "Coopetition",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Cooperating with competitors in some areas while still competing in others, for mutual benefit.",
+  "example": "Rival shops in a market lane jointly hire a security guard and run a festival promotion, yet compete on sales."
+ },
+ {
+  "term": "Market penetration",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Marketing"
+  ],
+  "meaning": "Growing by selling more of existing products to existing markets, through promotion, pricing or wider reach.",
+  "example": "A juice brand adds more local outlets and loyalty offers to sell more in the city it already serves."
+ },
+ {
+  "term": "Benchmarking",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "Comparing your performance and practices with the best in your field to see where you fall short and learn improvements.",
+  "example": "A cafe compares its table turnaround time and waste with leading cafes and adopts their faster ordering method."
+ },
+ {
+  "term": "Contingency plan",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "A prepared backup plan describing what to do if something important goes wrong.",
+  "example": "A caterer arranges a standby cook and a second gas supplier in case of a no-show on a big event day."
+ },
+ {
+  "term": "White space",
+  "full": "",
+  "tags": [
+   "Strategy"
+  ],
+  "meaning": "An unserved gap in a market where customer needs exist but no one offers a good solution yet.",
+  "example": "A city has many coaching centres for exams, but none for hobby skills for working adults, a white space."
+ },
+ {
+  "term": "Brand extension",
+  "full": "",
+  "tags": [
+   "Strategy",
+   "Marketing"
+  ],
+  "meaning": "Using an existing brand name to launch a new product, often in a related category.",
+  "example": "A trusted ghee brand launches paneer and butter under the same name."
+ }
+]
