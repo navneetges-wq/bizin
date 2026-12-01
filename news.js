@@ -486,13 +486,6 @@ window.NEWS = [
 "topics": []
 },
 {
-"title": "India’s IPL is getting too rich for cricket",
-"url": "https://economictimes.indiatimes.com/industry/media/entertainment/media/indias-ipl-is-getting-too-rich-for-cricket-bcci-indian-premier-league-media-rights-reliance-ambani-ipl-more-teams-to-join/articleshow/136313597.cms",
-"source": "ET Industry",
-"date": "2026-12-01",
-"topics": []
-},
-{
 "title": "Accor and Adani Realty enter into strategic management agreement encompassing four hotels",
 "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/accor-partners-with-adani-realty-to-manage-four-luxury-hotels-in-india-adding-695-rooms-to-portfolio/articleshow/136313070.cms",
 "source": "ET Industry",
@@ -2826,13 +2819,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Nasscom opens Mumbai office to deepen Maharashtra engagement",
-"url": "https://www.thehindubusinessline.com/companies/nasscom-opens-mumbai-office-to-deepen-maharashtra-engagement/article71761116.ece",
-"source": "BusinessLine",
-"date": "2026-11-30",
-"topics": []
-},
-{
 "title": "ZF India exits legacy products, bets on affordable ADAS as safety norms tighten",
 "url": "https://www.thehindubusinessline.com/companies/zf-india-exits-legacy-products-bets-on-affordable-adas-as-safety-norms-tighten/article71760954.ece",
 "source": "BusinessLine",
@@ -3677,13 +3663,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Ola Electric Slips Below Greaves Electric In November E2W Registrations",
-"url": "https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/",
-"source": "Inc42",
-"date": "2026-11-30",
-"topics": []
-},
-{
 "title": "OpenAI Challenges India’s Copyright Jurisdiction In ANI Case",
 "url": "https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case/",
 "source": "Inc42",
@@ -3763,16 +3742,6 @@ window.NEWS = [
 "source": "YourStory",
 "date": "2026-11-30",
 "topics": []
-},
-{
-"title": "How AI is changing celebrity marketing, from one shoot to weekly ads",
-"url": "https://yourstory.com/2026/11/how-ai-is-changing-celebrity-marketing-from-one-shoot-to-weekly-ads",
-"source": "YourStory",
-"date": "2026-11-30",
-"topics": [
-"Brands & retail",
-"Tech & AI"
-]
 },
 {
 "title": "7 Ways to save money without giving up your favourite things",
@@ -4643,13 +4612,6 @@ window.NEWS = [
 "topics": []
 },
 {
-"title": "YouTube accounts for 55% of podcast reach in India, while regional platforms drive higher daily engagement: S&amp;P",
-"url": "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtube-accounts-for-55-of-podcast-reach-in-india-while-regional-platforms-drive-higher-daily-engagement-sp/articleshow/136261729.cms",
-"source": "ET Industry",
-"date": "2026-11-29",
-"topics": []
-},
-{
 "title": "Trevel in talks to raise USD 2.5 mn to expand presence, plans entry into 10 cities: Co-Founder",
 "url": "https://economictimes.indiatimes.com/industry/renewables/trevel-in-talks-to-raise-usd-2-5-mn-to-expand-presence-plans-entry-into-10-cities-co-founder/articleshow/136261676.cms",
 "source": "ET Industry",
@@ -4751,30 +4713,11 @@ window.NEWS = [
 ]
 },
 {
-"title": "Weather, supply risks may push up India inflation in coming months: FinMin",
-"url": "https://www.business-standard.com/economy/news/weather-supply-risks-may-push-up-india-inflation-in-coming-months-finmin-126112800436_1.html",
-"source": "Business Standard",
-"date": "2026-11-28",
-"topics": [
-"Pricing"
-]
-},
-{
 "title": "Commerce secretary asks exporters to leverage FTAs, build supply chains",
 "url": "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html",
 "source": "Business Standard",
 "date": "2026-11-28",
 "topics": []
-},
-{
-"title": "El Niño, wedding season demand pose upside risks to inflation: Finance Ministry",
-"url": "https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/",
-"source": "Indian Express",
-"date": "2026-11-28",
-"topics": [
-"Pricing",
-"Policy"
-]
 },
 {
 "title": "Tata Trusts row: Tata Sons moves Bombay High Court, Supreme Court with caveats ahead of meeting",
@@ -4900,15 +4843,6 @@ window.NEWS = [
 "Pricing",
 "Growth",
 "Policy"
-]
-},
-{
-"title": "India inflation may rise in coming months amid festive demand, wedding season: Govt report",
-"url": "https://www.livemint.com/economy/india-inflation-may-rise-in-coming-months-amid-festive-demand-wedding-season-govt-report-11795858979016.html",
-"source": "Mint Economy",
-"date": "2026-11-28",
-"topics": [
-"Pricing"
 ]
 },
 {
@@ -6486,13 +6420,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "India’s kharif foodgrains estimate 5% lower on weather woes",
-"url": "https://www.thehindubusinessline.com/economy/indias-kharif-foodgrains-estimate-5-lower-on-weather-woes/article71745520.ece",
-"source": "BusinessLine Agri",
-"date": "2026-11-26",
-"topics": []
-},
-{
 "title": "Boost domestic fertiliser output, diversify raw material sources to cushion global shocks: FAI",
 "url": "https://www.thehindubusinessline.com/economy/agri-business/boost-domestic-fertiliser-output-diversify-raw-material-sources-to-cushion-global-shocks-fai/article71747005.ece",
 "source": "BusinessLine Agri",
@@ -6810,15 +6737,6 @@ window.NEWS = [
 "source": "Mint",
 "date": "2026-11-26",
 "topics": []
-},
-{
-"title": "Raymond taps Jaideep Ahlawat as ‘Friend of the Brand’ to revive retro Bollywood fashion: All you need to know",
-"url": "https://www.livemint.com/companies/people/raymond-taps-jaideep-ahlawat-as-friend-of-the-brand-to-revive-retro-bollywood-fashion-all-you-need-to-know-11795703077416.html",
-"source": "Mint",
-"date": "2026-11-26",
-"topics": [
-"Marketing"
-]
 },
 {
 "title": "Singh, Srinivasan ask charity commissioner to rein in Tata suit",
@@ -7391,13 +7309,6 @@ window.NEWS = [
 "topics": []
 },
 {
-"title": "Vallarpadam: Exporters seek waiver of detention, demurrage charges levied during scanning boycott by trailer crew",
-"url": "https://www.thehindubusinessline.com/economy/logistics/exporters-seek-waiver-of-detention-demurrage-charges-at-vallarpadam/article71737476.ece",
-"source": "BusinessLine Logistics",
-"date": "2026-11-24",
-"topics": []
-},
-{
 "title": "VOC port’s coastal shipping volume rise by 32% in H1’27",
 "url": "https://www.thehindubusinessline.com/economy/logistics/voc-ports-coastal-shipping-volume-rise-by-32-in-h127/article71737245.ece",
 "source": "BusinessLine Logistics",
@@ -7581,5 +7492,95 @@ window.NEWS = [
 "Growth",
 "Brands & retail"
 ]
+},
+{
+"title": "Not just clean air, this Mumbai-based start-up is engineering custom air for the world",
+"url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/not-just-clean-air-this-mumbai-based-start-up-is-engineering-custom-air-for-the-world/articleshow/136089591.cms",
+"source": "ET Startups",
+"date": "2026-11-23",
+"topics": []
+},
+{
+"title": "Indian markets fall 1.8% on profit booking, but experts remain optimistic",
+"url": "https://indianexpress.com/article/business/sensex-nifty-fall-profit-booking-fno-expiry-india-markets-10975373/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": [
+"Growth"
+]
+},
+{
+"title": "RBI moots trusted-person checks, instant debit freeze to curb banking fraud",
+"url": "https://indianexpress.com/article/business/rbi-trusted-person-stop-switch-digital-banking-fraud-rules-10975272/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": [
+"Policy"
+]
+},
+{
+"title": "Tata Steel to now acquire 26.6% stake in APL Apollo Tubes for Rs 15,510 crore",
+"url": "https://indianexpress.com/article/business/tata-steel-to-buy-26-6-stake-in-apl-apollo-promoters-for-rs-15510-crore-10975241/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": [
+"Funding",
+"Growth"
+]
+},
+{
+"title": "Tata Sons board meet postponed to November 30 amid Noel Tata’s objections",
+"url": "https://indianexpress.com/article/business/tata-sons-board-meeting-postponed-noel-tata-10975180/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": [
+"Leadership"
+]
+},
+{
+"title": "Gold Rate Today, 23 November 2026: Gold prices spike to Rs 1,24,677 per 10 grams after hitting 14-month low",
+"url": "https://indianexpress.com/article/business/market/gold-rate-today-23-november-2026-gold-prices-spike-to-rs-124677-per-10-grams-after-hitting-14-month-low-10974713/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": [
+"Pricing"
+]
+},
+{
+"title": "Nirmala Sitharaman writes: The decade India turned the tide on poverty",
+"url": "https://indianexpress.com/article/business/poverty-india-world-bank-nirmala-sitharaman-10974412/",
+"source": "Indian Express",
+"date": "2026-11-23",
+"topics": []
+},
+{
+"title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+"url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+"source": "BBC Business",
+"date": "2026-11-23",
+"topics": [
+"Tech & AI"
+]
+},
+{
+"title": "Jupiter Wagons enters agreement with Woojin for metro coaches, propulsion systems",
+"url": "https://www.thehindubusinessline.com/economy/logistics/jupiter-wagons-enters-agreement-with-woojin-for-metro-coaches-propulsion-systems/article71735317.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-23",
+"topics": []
+},
+{
+"title": "Pilots body questions DGCA’s selective action, seeks enhanced oversight of SpiceJet ops",
+"url": "https://www.thehindubusinessline.com/economy/logistics/pilots-body-questions-dgcas-selective-action-seeks-enhanced-oversight-of-spicejet-ops/article71735449.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-23",
+"topics": []
+},
+{
+"title": "Cyprus seeks strong maritime ties, air connectivity with India",
+"url": "https://www.thehindubusinessline.com/economy/logistics/cyprus-seeks-strong-maritime-ties-air-connectivity-with-india/article71734987.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-23",
+"topics": []
 }
 ];

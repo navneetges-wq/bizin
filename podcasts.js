@@ -7,16 +7,6 @@ window.EPISODES = {
 "date": "2026-12-01"
 },
 {
-"title": "The 3 Voice Techniques That Make People Listen to You | Roger Love | FO594 Raj Shamani",
-"id": "Uz-T7r3uFW8",
-"date": "2026-11-28"
-},
-{
-"title": "What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain | FO593 Raj Shamani",
-"id": "S3HBv7aFrjc",
-"date": "2026-11-26"
-},
-{
 "title": "How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla | FO592 Raj Shamani",
 "id": "KmZKA_DG4-0",
 "date": "2026-11-24"
@@ -64,11 +54,6 @@ window.EPISODES = {
 "date": "2026-11-29"
 },
 {
-"title": "How Much Is a City Worth? | Balaji Srinivasan | WTF is Finance | Trailer",
-"id": "gLhRZ-Zx7qQ",
-"date": "2026-11-28"
-},
-{
 "title": "Story Behind Radico Khaitan",
 "id": "bzg3SEB5EOg",
 "date": "2026-11-27"
@@ -106,33 +91,8 @@ window.EPISODES = {
 ],
 "The Barbershop": [
 {
-"title": "Why Indians Wait Years to Change Their Toothbrush",
-"id": "X0Yiewxdjms",
-"date": "2026-11-24"
-},
-{
-"title": "Do your best, forget the rest😌",
-"id": "QMQjORhzi9A",
-"date": "2026-11-22"
-},
-{
-"title": "Wait for stars to align ✨❤️",
-"id": "JblTaOR3zjM",
-"date": "2026-11-22"
-},
-{
 "title": "Entrepreneurship is a lonely journey!",
 "id": "yCJg3U-y8Zg",
-"date": "2026-11-21"
-},
-{
-"title": "Advice for Every 20-Year-Old in India",
-"id": "k6x58Altk7M",
-"date": "2026-11-21"
-},
-{
-"title": "😌♥️",
-"id": "4XGkwAeLYls",
 "date": "2026-11-21"
 },
 {
@@ -146,16 +106,6 @@ window.EPISODES = {
 "date": "2026-11-20"
 },
 {
-"title": "Rent khao, Ghar betho🥰",
-"id": "9UrDkl8uzgg",
-"date": "2026-11-20"
-},
-{
-"title": "Episode Out Now",
-"id": "9eYOwdpyWoM",
-"date": "2026-11-19"
-},
-{
 "title": "Why Is Urban Company Building Products? | Founder’s Playbook for Building a ₹25,000 Cr Institution",
 "id": "gLFOxVeeW7E",
 "date": "2026-11-19"
@@ -164,98 +114,13 @@ window.EPISODES = {
 "title": "History Behind Gilette!",
 "id": "g7Fugl8xCfU",
 "date": "2026-11-19"
-},
-{
-"title": "This Diwali, Made in India wasn’t just a decoration, it was the statement! 🇮🇳🪔✨",
-"id": "2-TtCqSeTCI",
-"date": "2026-11-19"
-},
-{
-"title": "Anandi-NEAT is scheduled on November 29th and we wish all the candidates the very best!",
-"id": "BcfW-i-KyXg",
-"date": "2026-11-19"
-},
-{
-"title": "Anandi Fellows will intern at Offbeat this summer and be mentored by Aman Gupta!",
-"id": "8-gtyfYY644",
-"date": "2026-11-19"
 }
 ],
 "The Ranveer Show": [
 {
-"title": "Love Is the Best Feeling in the World!",
-"id": "VNe4Jbv_DiI",
-"date": "2026-12-01"
-},
-{
-"title": "Scorpio Girls, Assemble Here!",
-"id": "lv4n1W12_RE",
-"date": "2026-12-01"
-},
-{
-"title": "Who Is Kaal Bhairav?",
-"id": "4sL0mLRCm6g",
-"date": "2026-11-30"
-},
-{
-"title": "The Mindset of India's Special Forces",
-"id": "Db1_9ex8jo8",
-"date": "2026-11-30"
-},
-{
-"title": "How Does the Suicidal Brain Function?",
-"id": "hSMS8fTR-Dk",
-"date": "2026-11-29"
-},
-{
-"title": "How Your Brain Makes You Do Things",
-"id": "co4OBrpCa_g",
-"date": "2026-11-29"
-},
-{
-"title": "Unlock Your Brain's Potential with Brain Chips",
-"id": "e8bWmwxkxS8",
-"date": "2026-11-28"
-},
-{
-"title": "The Most Mature Take on Love",
-"id": "gILpnDYxDPs",
-"date": "2026-11-28"
-},
-{
-"title": "How to Make Better Decisions",
-"id": "IsrMC4SA4bQ",
-"date": "2026-11-27"
-},
-{
-"title": "Dear Men, You Need to Hear This!",
-"id": "5rOibaerb7k",
-"date": "2026-11-27"
-},
-{
 "title": "The Biggest Problem with Gen Z Employees! 🚨 | What Employers Need to Know",
 "id": "r9IDj1doLVs",
 "date": "2026-11-26"
-},
-{
-"title": "The Biggest Mistake Indian Creators Are Making! 🇮🇳🚨",
-"id": "vORTA_OYVUc",
-"date": "2026-11-26"
-},
-{
-"title": "Every Tantra Upasak Must Watch This! 🔱🙏",
-"id": "Z-VN4EvqvbI",
-"date": "2026-11-25"
-},
-{
-"title": "The Best & Worst Aspects of Maya Explained! 🕉️✨",
-"id": "MJetFYbs_i0",
-"date": "2026-11-25"
-},
-{
-"title": "Neem Karoli Baba’s Divine Blessings in Krishna Das’s Voice 🕉️🙏✨",
-"id": "6f-ecc56Luw",
-"date": "2026-11-24"
 }
 ],
 "Think School": [
@@ -347,11 +212,6 @@ window.EPISODES = {
 "date": "2026-11-30"
 },
 {
-"title": "Why Microsoft Couldn't Succeed In Mobile",
-"id": "dlJuHMFP1bg",
-"date": "2026-11-30"
-},
-{
 "title": "Why AI Models Have No Customer Loyalty | Anshuman Singh, Arcfront & Scaler",
 "id": "8M_XJ-1We1g",
 "date": "2026-11-29"
@@ -362,49 +222,14 @@ window.EPISODES = {
 "date": "2026-11-29"
 },
 {
-"title": "Why Microsoft Failed in Mobile",
-"id": "6gAOsmqDNnk",
-"date": "2026-11-27"
-},
-{
-"title": "Ratan Tata's Promise After the 26/11",
-"id": "PYil3JArM4A",
-"date": "2026-11-26"
-},
-{
 "title": "What I've Seen Inside the AI Labs Worries Me for Founders | Anshuman Singh, Arcfront & Scaler",
 "id": "wc3syU9DyYA",
 "date": "2026-11-26"
 },
 {
-"title": "TRUE STORY: The Morning After 26/11",
-"id": "yyKnJrUEnlE",
-"date": "2026-11-26"
-},
-{
-"title": "How India Got Its First Luxury Hotel",
-"id": "o_Z6oOQLGMs",
-"date": "2026-11-26"
-},
-{
-"title": "Full Ep Releasing Tomorrow | Anshuman Singh, Arcfront & Scaler",
-"id": "Jhh12YvpZZg",
-"date": "2026-11-25"
-},
-{
 "title": "Most Important Aspect Of Company Building | Anshuman Singh, Arcfront & Scaler",
 "id": "Y4vGUN5bdOU",
 "date": "2026-11-25"
-},
-{
-"title": "Why I Left Scaler | Anshuman Singh | Arcfront",
-"id": "HBM3Ja9sgSM",
-"date": "2026-11-25"
-},
-{
-"title": "Macro Optimistic, Micro Pessimistic | Manohar Paluri | Warp Sciences",
-"id": "lFuT4SyVfHU",
-"date": "2026-11-24"
 },
 {
 "title": "The Market Is Creating A Level Playing Field | Mohandas Pai",
@@ -417,16 +242,6 @@ window.EPISODES = {
 "title": "Your US Stocks Gained 26%. Did You Still Lose to the Index?",
 "id": "0MjhK_4owK4",
 "date": "2026-11-28"
-},
-{
-"title": "Should You Buy It New or Second-Hand? I Priced Both",
-"id": "FeVjxU2hhzE",
-"date": "2026-11-25"
-},
-{
-"title": "₹1 Crore Ka Health Cover, Sasta Kaise Padega? | Ditto Insurance",
-"id": "w8mT9e1PCcs",
-"date": "2026-11-22"
 }
 ],
 "My First Million": [
@@ -448,11 +263,6 @@ window.EPISODES = {
 {
 "title": "The dark side of AI nobody talks about",
 "id": "8WP_oW4IrWU",
-"date": "2026-11-27"
-},
-{
-"title": "The dating profile mistake that kills attraction",
-"id": "9R9sveQyORg",
 "date": "2026-11-27"
 },
 {
@@ -603,11 +413,6 @@ window.EPISODES = {
 "title": "Disney Paid $4 Billion for Marvel. What Did It Get?",
 "id": "Zdg8rzp4u_o",
 "date": "2026-08-20"
-},
-{
-"title": "How Pixar Actually Makes a Movie",
-"id": "VJICp5cqDGQ",
-"date": "2026-08-18"
 },
 {
 "title": "Disney: The Renaissance and the Empire (Audio)",
@@ -1069,34 +874,9 @@ window.EPISODES = {
 ],
 "The Diary of a CEO": [
 {
-"title": "WE HAVE 18 MONTHS LEFT...",
-"id": "4CbQQ6dXxrA",
-"date": "2026-12-01"
-},
-{
 "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
 "id": "RYn8d5hmKgw",
 "date": "2026-11-30"
-},
-{
-"title": "YOUR CHARGER IS SPYING ON YOU",
-"id": "BN_Jcb_zF8w",
-"date": "2026-11-27"
-},
-{
-"title": "THERE'S A 90% CHANCE THIS KILLS EVERYBODY",
-"id": "LVja1L8W7WM",
-"date": "2026-11-26"
-},
-{
-"title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
-"id": "Uj81Qo15wBc",
-"date": "2026-11-26"
-},
-{
-"title": "A RECESSION IS COMING!",
-"id": "pEIWY6lXw8I",
-"date": "2026-11-23"
 },
 {
 "title": "Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman",
@@ -1104,121 +884,21 @@ window.EPISODES = {
 "date": "2026-11-23"
 },
 {
-"title": "\"I WORRY ABOUT WHAT'S COMING...\"",
-"id": "u2YxtyIKff0",
-"date": "2026-11-20"
-},
-{
-"title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!",
-"id": "eocM1C3HfQg",
-"date": "2026-11-19"
-},
-{
-"title": "HOW SPIES ARE TRAINED TO HONEYTRAP",
-"id": "M-FACdo_bfY",
-"date": "2026-11-18"
-},
-{
 "title": "$5 BILLION NVIDIA SPY OPERATION",
 "id": "Cz-sbWva2fA",
 "date": "2026-11-17"
-},
-{
-"title": "HOW DID A SPY GET INTO NVIDIA?",
-"id": "49gIAR6Pzj8",
-"date": "2026-11-16"
-},
-{
-"title": "How I Seduce A Man In 5 Seconds!! | John Kiriakou & Aliia Roza",
-"id": "1mDHHi398ig",
-"date": "2026-11-16"
-},
-{
-"title": "ORANGE JUICE HAS MORE SUGAR THAN YOU THINK!",
-"id": "HAXzFdJ9U-0",
-"date": "2026-11-15"
-},
-{
-"title": "WHAT ALZHEIMER'S IS REALLY LIKE 💔",
-"id": "Aop2MN2s-7w",
-"date": "2026-11-14"
 }
 ],
 "The Tim Ferriss Show": [
-{
-"title": "The Missing Piece in Every Health Tracker",
-"id": "d5jc9w_DCEo",
-"date": "2026-11-27"
-},
-{
-"title": "Why You Know What Keeps You Stuck and Still Don’t Change",
-"id": "fA0LY_YRmas",
-"date": "2026-11-26"
-},
-{
-"title": "Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
-"id": "6kCJcDu01K8",
-"date": "2026-11-26"
-},
-{
-"title": "Watch This If The News Is Making You Lose Hope",
-"id": "GXCEJyXIdeA",
-"date": "2026-11-25"
-},
-{
-"title": "Timeless Principles for Fast-Changing Times — Asymmetric Bets, Identity Diversification, and More",
-"id": "URwlV0URyH0",
-"date": "2026-11-20"
-},
-{
-"title": "Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, and More",
-"id": "f4r3aUiWpQY",
-"date": "2026-11-11"
-},
-{
-"title": "The Question I Ask Friends Before Committing to Anything",
-"id": "FS_XhSIBjDE",
-"date": "2026-11-04"
-},
-{
-"title": "Is Back Pain All in Your Head? Tim Ferriss on Dr. Sarno",
-"id": "L8f9P3JRJf0",
-"date": "2026-11-03"
-},
-{
-"title": "Watch These 5 Minutes if Overthinking Has You Paralyzed",
-"id": "5LMx2zhvxRY",
-"date": "2026-11-02"
-},
-{
-"title": "Does The 4-Hour Body Still Work After 40? (I’m 49)",
-"id": "5qP0hT4blKQ",
-"date": "2026-11-01"
-},
-{
-"title": "The 10x Question for Deciding What Matters",
-"id": "9FvMm01QpU8",
-"date": "2026-10-31"
-},
 {
 "title": "The 4-Hour Workweek in a World of AI",
 "id": "7HmiGzd-7WQ",
 "date": "2026-10-30"
 },
 {
-"title": "Legendary Chef Jacques Pépin — The Pursuit of Mastery, Meeting Julia Child, and More",
-"id": "9AIZhBfomp4",
-"date": "2026-10-27"
-},
-{
 "title": "Q&A with Tim — The 4-Hour Workweek in a World of AI, The 4-Hour Body After 40, and More",
 "id": "SH5b_drlotY",
 "date": "2026-10-21"
-},
-{
-"title": "The Dream Experiment That May Treat Trauma and PTSD",
-"id": "Lw-aknepabM",
-"date": "2026-10-18"
 }
 ],
 "Y Combinator": [
@@ -1377,74 +1057,9 @@ window.EPISODES = {
 ],
 "Rory Sutherland": [
 {
-"title": "Melbourne in August. BE THERE",
-"id": "GWL5BfZMwfw",
-"date": "2026-06-10"
-},
-{
-"title": "The Tesla Gigafactory.",
-"id": "jSW7DHafDAE",
-"date": "2026-03-11"
-},
-{
-"title": "Quick morning Shower thoughts",
-"id": "n_ZQdLxydCY",
-"date": "2026-02-26"
-},
-{
-"title": "The Psycho-Logic of the Scroll: Why TikTok Actually Works",
-"id": "WgalrA92K8I",
-"date": "2026-02-19"
-},
-{
-"title": "The illusion of control : How the future will change you anyway!!#behaviouralscience #rorysutherland",
-"id": "b0jWU4ctHxg",
-"date": "2025-07-29"
-},
-{
-"title": "I.Q tests are practically bullsh*t  #behaviouralscience #intelligencequotient #intelligence",
-"id": "lBzXZe1aQeE",
-"date": "2025-07-25"
-},
-{
-"title": "easiest way of solving complex problems #behaviouralscience #rorysutherland #Rory #lateralthinking",
-"id": "ZNe_DazDw2M",
-"date": "2025-07-25"
-},
-{
-"title": "DOWNSIDE OF BEING TOO LOGICAL #behaviouralscience #marketingmindset",
-"id": "lfK8WwtX6NA",
-"date": "2025-07-25"
-},
-{
 "title": "The Power of Perception: How Customers Define Value #behaviouralscience #rorysutherland #ogilvy",
 "id": "VDWfjXMMDAM",
 "date": "2025-07-21"
-},
-{
-"title": "How value is built in the mind",
-"id": "i93Qu7dckn4",
-"date": "2025-07-18"
-},
-{
-"title": "THE MAP IS NOT THE TERRITORY......",
-"id": "y24GfXmojdE",
-"date": "2025-07-18"
-},
-{
-"title": "THE FUTURE ALREADY EXISTS!!",
-"id": "MzU0P96ojTA",
-"date": "2025-07-18"
-},
-{
-"title": "Technological advances are Psychological",
-"id": "wfIECkFFE0o",
-"date": "2025-07-18"
-},
-{
-"title": "LAZY PEOPLE ARE INCREDIBLY SMART!!!",
-"id": "DmlqRAzWxRE",
-"date": "2025-07-18"
 },
 {
 "title": "THE DANGER WITH CAREER",
@@ -1685,79 +1300,9 @@ window.EPISODES = {
 ],
 "Science of People": [
 {
-"title": "The Health Marker You're Missing: Social Health!",
-"id": "Ojd9S6rMSq0",
-"date": "2026-11-25"
-},
-{
-"title": "Intense Rest Is Required For Intense Work",
-"id": "sJSpENDvFyA",
-"date": "2026-11-24"
-},
-{
-"title": "Instead of 'How Are You' Try THIS!",
-"id": "cSn4EsPx_ZE",
-"date": "2026-11-23"
-},
-{
-"title": "How Meeting Emma Grede Changed the Way I Think",
-"id": "yxPfhyOtC6c",
-"date": "2026-11-20"
-},
-{
-"title": "Being Liked Might Not Matter…",
-"id": "Z_juS9XkKgs",
-"date": "2026-11-19"
-},
-{
-"title": "How You Rehearse Matters More Than You Think! w/ @askvinh",
-"id": "5gTXJ7sl7AY",
-"date": "2026-11-19"
-},
-{
-"title": "Your Story Determines Your Life",
-"id": "cwlbpZUGZxI",
-"date": "2026-11-18"
-},
-{
-"title": "You Don't Have to FORCE Being An Extrovert...",
-"id": "dis31qOqi5c",
-"date": "2026-11-17"
-},
-{
-"title": "Is Social Media Ruining Small Talk?",
-"id": "OGtJPD86Yfc",
-"date": "2026-11-16"
-},
-{
 "title": "Stop Following Passion | How to Build Your Dream Job NOW!",
 "id": "j7x_a_ehHfc",
 "date": "2026-11-13"
-},
-{
-"title": "My FAVORITE Public Speaking Tip!",
-"id": "wOlXglxzB58",
-"date": "2026-11-13"
-},
-{
-"title": "The One Personality I Can't Crack!",
-"id": "zhvlX-uPHgA",
-"date": "2026-11-10"
-},
-{
-"title": "One Question. Then Divorce.",
-"id": "d13cetAcsiM",
-"date": "2026-11-10"
-},
-{
-"title": "Reacting to My OWN Body Language Flub!",
-"id": "egvJznUdOGg",
-"date": "2026-11-09"
-},
-{
-"title": "You Sound Like You're Lying: This Is Why",
-"id": "q_I8wDhuEBA",
-"date": "2026-11-06"
 }
 ],
 "Modern MBA": [
@@ -1815,11 +1360,6 @@ window.EPISODES = {
 "title": "Why the West Can't Build a Cheap EV",
 "id": "UhhZu0ZHdw4",
 "date": "2026-05-23"
-},
-{
-"title": "Why Movie Theaters Need Popcorn to Survive",
-"id": "yAVtDyK4_Vs",
-"date": "2026-04-11"
 },
 {
 "title": "How Big Food Makes More Money Selling You Less",
@@ -2586,79 +2126,14 @@ window.EPISODES = {
 ],
 "Simon Sinek": [
 {
-"title": "How to Get Out of Your Own Head | Neuroscientist Dr. Heather Berlin",
-"id": "RTTKqW7NX5w",
-"date": "2026-12-01"
-},
-{
 "title": "Same Employee, COMPLETELY Different Results",
 "id": "V87zmG4P6ks",
 "date": "2026-11-30"
 },
 {
-"title": "Is Success Harder Than Failure? | Jefferson Fisher + Simon Sinek | A Bit of Optimism Podcast",
-"id": "GUgBf9rGQ1U",
-"date": "2026-11-29"
-},
-{
-"title": "My Favorite Definition of Culture | Simon Sinek",
-"id": "4gijztwV87w",
-"date": "2026-11-28"
-},
-{
 "title": "Great Leaders Have Great Courage | Simon Sinek",
 "id": "KxAJd-vdJTY",
 "date": "2026-11-27"
-},
-{
-"title": "Do You Follow Your Own Advice? | Simon Sinek + Jefferson Fisher | A Bit of Optimism Podcast",
-"id": "BRKfQWS2qeo",
-"date": "2026-11-26"
-},
-{
-"title": "This Isn't \"Severance\": The Link Between Work and Home",
-"id": "ujnx7wObT6w",
-"date": "2026-11-25"
-},
-{
-"title": "What We LOSE When We WIN Every Argument | Jefferson Fisher + Simon Sinek | A Bit of Optimism Podcast",
-"id": "qVqZKxi1EnY",
-"date": "2026-11-24"
-},
-{
-"title": "The Mindset Shift That Makes Hard Conversations Easier | Communication Expert Jefferson Fisher",
-"id": "MCsFfS5dU7w",
-"date": "2026-11-24"
-},
-{
-"title": "You Don't Always Have To Put On a Brave Face",
-"id": "nc6sHbRKPxU",
-"date": "2026-11-23"
-},
-{
-"title": "Listen to Your Gut and Rewire Your Brain | Jim Curtis + Simon Sinek | A Bit of Optimism Podcast",
-"id": "NecaakclaUY",
-"date": "2026-11-22"
-},
-{
-"title": "When I Discovered the Concept of WHY",
-"id": "iqfM0O1L4oI",
-"date": "2026-11-21"
-},
-{
-"title": "The Trick to Disney Imagineers' Innovation | Simon Sinek",
-"id": "soFIy5cNzrM",
-"date": "2026-11-20"
-},
-{
-"title": "What is the ultimate currency? | Simon Sinek + Jim Curtis | A Bit of Optimism",
-"id": "1aODxPdCClY",
-"date": "2026-11-19"
-},
-{
-"title": "Save This For When It's Hard to \"Be Yourself\" | Quest for Craft Feature",
-"id": "ybKBI8iuLuw",
-"date": "2026-11-18"
 }
 ],
 "Codie Sanchez": [
@@ -2877,235 +2352,24 @@ window.EPISODES = {
 "date": "2026-11-29"
 }
 ],
-"Vinh Giang": [
-{
-"title": "Did your parents express emotions?",
-"id": "ceAWIlDLBjs",
-"date": "2026-12-01"
-},
-{
-"title": "How To Be A Top 1% Conversationalist",
-"id": "3mHEnidEC-c",
-"date": "2026-11-30"
-},
-{
-"title": "Don't leave your communication skills to chance",
-"id": "SHcK-Gu60AQ",
-"date": "2026-11-30"
-},
-{
-"title": "Don't do this with your hands!",
-"id": "T5jDc-bMz40",
-"date": "2026-11-29"
-},
-{
-"title": "Keep getting passed over at work?",
-"id": "Iktogkq8-Ao",
-"date": "2026-11-28"
-},
-{
-"title": "This is how you find your best stories to tell 😂",
-"id": "VypBNHp-IDQ",
-"date": "2026-11-27"
-},
-{
-"title": "Communication saved my family 🥹",
-"id": "5FCioqwHns4",
-"date": "2026-11-25"
-},
-{
-"title": "Changing your voice ISN'T fake!",
-"id": "du60zB9JvLE",
-"date": "2026-11-24"
-},
-{
-"title": "The only thing \"REAL\" in 2027",
-"id": "cHEapFkdWB8",
-"date": "2026-11-23"
-},
-{
-"title": "I'm not good at basketball",
-"id": "9325DYc-8Xc",
-"date": "2026-11-22"
-},
-{
-"title": "This was SO embarrassing  😳",
-"id": "pP_DEfyYIeA",
-"date": "2026-11-22"
-},
-{
-"title": "Ever wanted to learn communication with me?",
-"id": "EYUch0vWxwY",
-"date": "2026-11-21"
-},
-{
-"title": "Are you outgrowing your friends?",
-"id": "mGFZw47YSx8",
-"date": "2026-11-20"
-},
-{
-"title": "Speak like this if you're SHY",
-"id": "eIfVryx8qUI",
-"date": "2026-11-20"
-},
-{
-"title": "My Black Friday Sale (88% OFF)",
-"id": "qiv7Ro0Itfw",
-"date": "2026-11-20"
-}
-],
+"Vinh Giang": [],
 "Jefferson Fisher": [
-{
-"title": "Confidence Expert: How to Sound Charismatic Even When You're Not",
-"id": "DSm0qc2f830",
-"date": "2026-12-01"
-},
-{
-"title": "How to Handle Yelling During an Argument | Jefferson Fisher",
-"id": "LKNvCkJ_yMI",
-"date": "2026-11-29"
-},
-{
-"title": "Why Some People Need to Text Instead of Talk ft. Carly Pearce",
-"id": "XPpL_NbkFlA",
-"date": "2026-11-27"
-},
-{
-"title": "Watch This Before You See Your Family This Holiday",
-"id": "w188hewpsvg",
-"date": "2026-11-24"
-},
-{
-"title": "How to Stay Calm in a World Trying to Make You Angry | Jefferson Fisher",
-"id": "W7XQXXL_sk0",
-"date": "2026-11-22"
-},
-{
-"title": "Married 26 Years: “I Talk It Out. He Leaves the Room.” ft. Amy Grant",
-"id": "1HX8PQ9FiCU",
-"date": "2026-11-20"
-},
-{
-"title": "How to Truly Find Peace in Your Life Ft Dr. Martha Beck",
-"id": "6V_85YoeDXg",
-"date": "2026-11-17"
-},
-{
-"title": "Why Difficult People Act That Way (And What to Do About It) | Jefferson Fisher",
-"id": "Gng8Xmraspk",
-"date": "2026-11-15"
-},
 {
 "title": "Workplace Expert Explains: Why Good Employees Become Bad Bosses ft. George Stern",
 "id": "J6V3oPNBrac",
 "date": "2026-11-13"
-},
-{
-"title": "How To Let Go Of Every Emotion You Keep Clinging To",
-"id": "6LdIa0ydIlU",
-"date": "2026-11-10"
-},
-{
-"title": "The Secret to Better Communication With Your Partner | Jefferson Fisher",
-"id": "eDdb_HV8HZY",
-"date": "2026-11-08"
-},
-{
-"title": "#1 Speaking Expert: How to Sound Confident (Even When You Don't Feel It)",
-"id": "EyyUfmWpZZc",
-"date": "2026-11-06"
-},
-{
-"title": "Friendship Expert: This Research Proves People Don't Understand Friendship",
-"id": "u5qH8AZCo2A",
-"date": "2026-11-03"
-},
-{
-"title": "The Fastest Way to Make People Respect You | Jefferson Fisher",
-"id": "kkaPWyvh83I",
-"date": "2026-11-02"
-},
-{
-"title": "Sheryl Crow on How to Stop Caring What People Think of You",
-"id": "DoB6HXUz2YY",
-"date": "2026-10-30"
 }
 ],
 "Matt Abrahams": [
-{
-"title": "Office Gossip Can Quickly Turn Into Conspiracy Theories - And Every Office Has Them",
-"id": "eTXRkWMdMys",
-"date": "2026-12-01"
-},
-{
-"title": "Why Conspiracy Theorists Feel The Need To Believe In Conspiracy Theories",
-"id": "uTpOZTVPu5k",
-"date": "2026-11-30"
-},
-{
-"title": "Workplace Misinformation: Why Do People Believe Conspiracy Theories?",
-"id": "IDiwZ1Mh2Ek",
-"date": "2026-11-30"
-},
-{
-"title": "How To Open A Meeting? Tips For A Successful Meeting",
-"id": "ojCxHeWyQII",
-"date": "2026-11-29"
-},
-{
-"title": "How to Build a Better Night Routine, One Habit at a Time",
-"id": "ObfMCX4R5d0",
-"date": "2026-11-27"
-},
 {
 "title": "This Hurts People in the Age of AI",
 "id": "yXQIH4eitCg",
 "date": "2026-11-26"
 },
 {
-"title": "Find the Vibe: Build Stronger Connections Through Communication Part 2",
-"id": "jTrKZaK3i4A",
-"date": "2026-11-26"
-},
-{
-"title": "How To Prepare For A Meeting Beyond Setting An Agenda?",
-"id": "2sAG1nG1k9o",
-"date": "2026-11-25"
-},
-{
-"title": "Designing High-Stakes Conversations Is An Art And A Science",
-"id": "tDXk_ZMQr9w",
-"date": "2026-11-24"
-},
-{
-"title": "What Is The Most Overlooked Skill Of A Good Facilitator?",
-"id": "Fj6olNODOnk",
-"date": "2026-11-23"
-},
-{
-"title": "Facilitation: An Important Communication Skill You Need to Learn | Lisa Kay Solomon",
-"id": "jw1EcNPcXcc",
-"date": "2026-11-23"
-},
-{
 "title": "Try This Fun AI Prompt If You’re Looking For A Fresh Perspective On Your Responses",
 "id": "XBaSH2z3kpY",
 "date": "2026-11-22"
-},
-{
-"title": "Public Speaking Anxiety: 2 Quick Ways to Calm Your Body",
-"id": "hR2ndLfEXa0",
-"date": "2026-11-21"
-},
-{
-"title": "Make Virtual Presentations More Engaging",
-"id": "U2-bdGxGzXw",
-"date": "2026-11-20"
-},
-{
-"title": "Self-Judgment is Blocking Your Best Answers",
-"id": "3CtVL7Tx0PE",
-"date": "2026-11-19"
 }
 ],
 "a16z": [
@@ -3123,11 +2387,6 @@ window.EPISODES = {
 "title": "OpenAI’s Plan to Reinvent Drug Discovery",
 "id": "RwYz8XhZiu0",
 "date": "2026-11-23"
-},
-{
-"title": "How one college football game nearly bankrupted DoorDash.",
-"id": "_EFi5y_ULE4",
-"date": "2026-11-20"
 },
 {
 "title": "Why AI Has DHH Working 16-Hour Days",
@@ -3418,92 +2677,12 @@ window.EPISODES = {
 ],
 "Dostcast": [
 {
-"title": "Nithaari Kaand Dark Reality 🤯 | Dostcast",
-"id": "wRy6OXmIGXg",
-"date": "2026-12-01"
-},
-{
-"title": "How Criminals are Always Caught 💀 | Dostcast",
-"id": "HVB3YIXd3hc",
-"date": "2026-11-30"
-},
-{
-"title": "Staged Crime Scene Reality 🤯 | Dostcast",
-"id": "FN4vtgvmbxs",
-"date": "2026-11-28"
-},
-{
-"title": "Truth Serum Test by Police 🤯 | Dostcast",
-"id": "Ujp0sqwI1sA",
-"date": "2026-11-28"
-},
-{
-"title": "Government Reading Your Messages? 💀 | Dostcast",
-"id": "S3NRvIEJ1VY",
-"date": "2026-11-28"
-},
-{
-"title": "Forensic Expert vs Dr. Salunkhe 😂| Dostcast",
-"id": "49hGRltp7s4",
-"date": "2026-11-27"
-},
-{
-"title": "DNA, Fingerprints & Blood: How Police Catch a Killer ft. Ex-CBI Officer & Forensic Expert | Dostcast",
-"id": "AAoukSUWw4w",
-"date": "2026-11-27"
-},
-{
-"title": "Shree Ram’s True Appearance ❤️ | Dostcast",
-"id": "2HkkBi-hMcQ",
-"date": "2026-11-23"
-},
-{
-"title": "Ravan’s Dark Reality 🤯 | Dostcast",
-"id": "2yJV_w05ID4",
-"date": "2026-11-23"
-},
-{
-"title": "Truth of Sita’s Agni Pariksha 🤯 | Dostcast",
-"id": "l9sF_tXMRQ4",
-"date": "2026-11-22"
-},
-{
-"title": "Ram’s Love for Sita ❤️| Dostcast",
-"id": "fxM3J2DEAkE",
-"date": "2026-11-21"
-},
-{
-"title": "Was Ravan Really a Shiv Bhakt? 🤯 | Dostcast",
-"id": "gAbtZhVzXNU",
-"date": "2026-11-21"
-},
-{
-"title": "Ramayana Honest Movie Review ft. Scholar Ami Ganatra",
-"id": "GKE6_b3Cfok",
-"date": "2026-11-20"
-},
-{
-"title": "Why India Stopped Worshipping Its Greatest God (Indra’s Real Story)",
-"id": "SO0fsLNU7Zo",
-"date": "2026-11-15"
-},
-{
 "title": "Is This Startup Beating ISRO? Awais Ahmed On Elon Musk, Starlink And Jio",
 "id": "YjGFasCgnBk",
 "date": "2026-11-06"
 }
 ],
 "Backstage with Millionaires": [
-{
-"title": "How WeWork became successful in India? (Podcast)",
-"id": "3avWq5MX5hw",
-"date": "2026-12-01"
-},
-{
-"title": "Why Freshmenu shut down?",
-"id": "11BhraKK1Ew",
-"date": "2026-11-30"
-},
 {
 "title": "The real reason Flipkart 'Fired' its CEO!",
 "id": "nMX0bzjerF0",
@@ -3523,11 +2702,6 @@ window.EPISODES = {
 "title": "Running a profitable cloud kitchen brand in India is extremely difficult.",
 "id": "vFld5nQOZAI",
 "date": "2026-11-17"
-},
-{
-"title": "Backstage with WeWork India 🙌🙌",
-"id": "dDNl4_4yYlM",
-"date": "2026-11-16"
 },
 {
 "title": "The Real Reason 'Pronto' is Recording Inside Your Homes - Indian Startups News 337",
@@ -3550,24 +2724,9 @@ window.EPISODES = {
 "date": "2026-10-20"
 },
 {
-"title": "Can 'FirstClub' Beat Blinkit and Zepto in grocery delivery war?",
-"id": "0C1A7lmXm4k",
-"date": "2026-10-17"
-},
-{
-"title": "Why is FreshMenu Struggling to Survive?",
-"id": "yDTDGxw0BM4",
-"date": "2026-10-14"
-},
-{
 "title": "Can Apple Pay Win in the Indian Market? - Indian Startups News 333",
 "id": "bvRPInmYaIU",
 "date": "2026-10-10"
-},
-{
-"title": "Why is Rebel Foods Struggling to Survive?",
-"id": "HReiHwYEK5w",
-"date": "2026-10-03"
 }
 ]
 };

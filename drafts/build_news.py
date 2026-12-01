@@ -117,6 +117,8 @@ for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
         continue
     seen.update([key, item["url"]])
     merged.append(item)
+OFFTOPIC = re.compile(r"\b(horoscope|astrology|zodiac|celebrity|bollywood|actor|actress|box office|web series|cricket|ipl|football|premier league|t20|test match|world cup|olympic|"
+                      r"recipe|weather|earthquake|murder|rape|accident|stabbed|arrested for|dies at|obituary|wedding|engagement|divorce|kiss|dating|fashion week|red carpet|trailer|reality show)\b", re.I)
 STOP = set("the a an and or of to in on for at by with from as is are was were be been it its this that these those into over after before about up down out new says say said will may could how why what who when where than more less not no vs".split())
 def keywords(t):
     t = re.sub(r"[^a-z0-9 ]", " ", t.lower().replace("'s", ""))
@@ -128,6 +130,7 @@ def same_story(a, b):
     return inter >= 3 and inter / min(len(a), len(b)) >= 0.6
 unique, seen_kw = [], []
 for it in merged:                      # newest first: keep the first outlet that reported it
+    if OFFTOPIC.search(it["title"]): continue
     kw = keywords(it["title"])
     if any(same_story(kw, k) for k in seen_kw[-400:]): continue
     seen_kw.append(kw); unique.append(it)

@@ -89,6 +89,31 @@ for show, cid in CHANNELS.items():
     except Exception as ex:
         print(f"{show:24} FAILED ({ex}); keeping old data")
 
+
+# ---- keep only business-relevant episodes ----
+import re
+BLOCK = re.compile(r"\b(relationship|dating|marriage|wedding|horoscope|astrology|spiritual|religion|meditation|yoga|diet|weight loss|fitness|workout|skincare|recipe|vlog|"
+                   r"cricket|football|movie|trailer|celebrity|gossip|song|music video|rest|sleep|depress|anxiety|trauma|grief|divorce|parenting|self[- ]love|manifest)\b", re.I)
+ALLOW = re.compile(r"\b(business|businesses|company|companies|startup|startups|founder|founders|entrepreneur|entrepreneurs|brand|marketing|market|markets|sales|sell|selling|customer|customers|"
+                   r"client|clients|revenue|profit|pricing|price|invest|investor|investing|investment|money|finance|financial|economy|economic|leader|leaders|leadership|manager|management|ceo|boss|"
+                   r"hire|hiring|career|negotiate|negotiation|deal|deals|strategy|product|pitch|funding|venture|vc|ipo|stock|stocks|tax|bank|banking|loan|credit|salary|jobs?|employee|employees|"
+                   r"team|corporate|retail|ecommerce|industry|consumer|growth|scale|cash|debt|crypto|wealth|rich|millionaire|billionaire|billion|ai|tech|supply chain|gst|profit|loss|competition|"
+                   r"entrepreneurship|history behind|story behind|case study|jobless|unemployment|gillette|gilette|cost|budget|valuation|equity|shares|trade|trading|export|import|inflation|gdp|rbi|sebi|bankruptcy|acquisition|merger|monopoly|moat)\b", re.I)
+CORE = {"Alex Hormozi", "April Dunford", "Chris Voss", "Jeremy Miner", "Modern MBA", "Company Man", "Harvard Business Review", "Wendover Productions", "ColdFusion",
+        "Stanford GSB", "The Plain Bagel", "Patrick Boyle", "Aswath Damodaran", "CA Rachana Ranade", "Zerodha Varsity", "Akshat Shrivastava", "Codie Sanchez", "Dan Martell",
+        "Shark Tank India", "a16z", "Sequoia Capital", "Asianometry", "Labour Law Advisor", "Y Combinator", "20VC", "My First Million", "Acquired", "Think School", "How I Built This",
+        "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
+def relevant(show, title):
+    if BLOCK.search(title): return False
+    return True if show in CORE else bool(ALLOW.search(title))
+removed = []
+for show in list(result):
+    keep = [e for e in result[show] if relevant(show, e["title"])]
+    removed += [(show, e["title"]) for e in result[show] if not relevant(show, e["title"])]
+    result[show] = keep
+print(f"removed {len(removed)} off-topic episodes")
+for sh, t in removed[:14]: print("  -", sh, "|", t[:70])
+
 if ok == 0 and old:
     print("All feeds failed; keeping the old file.")
     sys.exit(0)
