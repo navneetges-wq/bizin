@@ -42,14 +42,14 @@
   <div class="marquee" id="marq"><div class="track" id="forYou"></div></div>
 
   <div class="tiles">
-    <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><div><h2>Stories</h2><small id="c-stories"></small></div></a>
-    <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg><div><h2>Failures</h2><small id="c-fails"></small></div></a>
-    <a class="tile" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13L6 7"/><path d="M12 13l6-6"/><path d="M6 7V4m0 3H3m3 0h3"/><path d="M18 7V4m0 3h-3m3 0h3"/></svg><div><h2>Decisions</h2><small id="c-dec"></small></div></a>
-    <a class="tile" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><div><h2>News</h2><small id="c-news"></small></div></a>
-    <a class="tile" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><div><h2>Words</h2><small>1,400+</small></div></a>
-    <a class="tile" href="learn.html#psychology"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><div><h2>Psychology</h2><small id="c-fx"></small></div></a>
-    <a class="tile" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg><div><h2>Podcasts</h2><small id="c-pod"></small></div></a>
-    <a class="tile" href="notes.html"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><div><h2>Notes</h2><small>Write &amp; highlight</small></div></a>
+    <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h2>Stories</h2></a>
+    <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg><h2>Failures</h2></a>
+    <a class="tile" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13L6 7"/><path d="M12 13l6-6"/><path d="M6 7V4m0 3H3m3 0h3"/><path d="M18 7V4m0 3h-3m3 0h3"/></svg><h2>Decisions</h2></a>
+    <a class="tile" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><h2>News</h2></a>
+    <a class="tile" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h2>Words</h2></a>
+    <a class="tile" href="learn.html#psychology"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><h2>Psychology</h2></a>
+    <a class="tile" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg><h2>Podcasts</h2></a>
+    <a class="tile" href="notes.html"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><h2>Notes</h2></a>
   </div>
 
   <div id="watchBox"><div class="row-title"><h2>Watch</h2><a href="learn.html#podcasts">All</a></div><div class="rail" id="watch"></div></div>
@@ -73,9 +73,6 @@ const EPS = Object.entries(window.EPISODES || {}).flatMap(([show, list]) => list
 const NEWS = window.NEWS || [];
 const h = new Date().getHours();
 $("#hi").textContent = h < 5 ? "Still up?" : h < 12 ? "Good morning." : h < 18 ? "Good afternoon." : "Good evening.";
-const n = (id, v, w) => { const el = $(id); if (el && v) el.textContent = v.toLocaleString("en-IN") + " " + w; };
-n("#c-stories", CAT.filter(a => a.kind === "case").length, "stories"); n("#c-fails", CAT.filter(a => a.kind === "failure").length, "stories");
-n("#c-dec", CAT.length, "calls"); n("#c-news", NEWS.length, "headlines"); n("#c-fx", FX.length, "ideas"); n("#c-pod", EPS.length, "episodes");
 
 function forYou() {
   const cards = shuffle([
@@ -91,11 +88,11 @@ function forYou() {
 }
 function watch() {
   const eps = pick(EPS, 6); $("#watchBox").hidden = !eps.length;
-  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}</small></a>`).join("");
+  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`).join("");
 }
 function headlines() {
   const x = pick(NEWS.slice(0, 200), 4); $("#newsBox").hidden = !x.length;
-  $("#news").innerHTML = x.map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}<small>${esc(i.source)}</small></a>`).join("");
+  $("#news").innerHTML = x.map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>`).join("");
 }
 const all = () => { forYou(); watch(); headlines(); };
 $("#shuffle").onclick = () => { all(); window.scrollTo({ top: 0, behavior: "smooth" }); };
