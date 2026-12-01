@@ -1,0 +1,49 @@
+name: Daily refresh (news, podcasts, premortem shut-downs)
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get premortem's public data (read only)
+        uses: actions/checkout@v4
+        with:
+          repository: navneetges-wq/premortem
+          path: premortem
+          fetch-depth: 0
+
+      - name: Fetch premortem data branch
+        run: git -C premortem fetch origin data:refs/remotes/origin/data || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Latest headlines
+        run: python3 drafts/build_news.py news.js
+
+      - name: Latest podcast episodes
+        run: python3 drafts/build_podcasts.py podcasts.js
+
+      - name: Premortem shut-downs
+        run: python3 drafts/build_shutdowns.py premortem shutdowns.js
+
+      - name: Publish if anything changed
+        run: |
+          rm -rf premortem
+          git config user.name "bizin-bot"
+          git config user.email "bizin-bot@users.noreply.github.com"
+          git add news.js podcasts.js shutdowns.js
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git commit -m "Daily refresh: news, podcasts, shut-downs"
+          git push
