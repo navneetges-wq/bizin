@@ -22,13 +22,27 @@ FEEDS = [
     ("BusinessLine", "https://www.thehindubusinessline.com/companies/feeder/default.rss"),
     ("BusinessLine", "https://www.thehindubusinessline.com/economy/feeder/default.rss"),
     ("Indian Express", "https://indianexpress.com/section/business/feed/"),
+    ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
+    ("The Guardian Business", "https://www.theguardian.com/uk/business/rss"),
+    ("Mint Technology", "https://www.livemint.com/rss/technology"),
+    ("Mint Economy", "https://www.livemint.com/rss/economy"),
+    ("BusinessLine Tech", "https://www.thehindubusinessline.com/info-tech/feeder/default.rss"),
+    ("BusinessLine Agri", "https://www.thehindubusinessline.com/economy/agri-business/feeder/default.rss"),
+    ("BusinessLine Logistics", "https://www.thehindubusinessline.com/economy/logistics/feeder/default.rss"),
+    ("BS Technology", "https://www.business-standard.com/rss/technology-108.rss"),
+    ("BS Industry", "https://www.business-standard.com/rss/industry-217.rss"),
+    ("ET Auto", "https://economictimes.indiatimes.com/industry/auto/rssfeeds/64829342.cms"),
+    ("ET Retail", "https://economictimes.indiatimes.com/industry/cons-products/rssfeeds/13358759.cms"),
+    ("ET Jobs", "https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms"),
+    ("Indian Express Tech", "https://indianexpress.com/section/technology/feed/"),
+    ("Inc42 Startups", "https://inc42.com/buzz/feed/"),
 ]
 # topic -> keywords (lowercase, matched on word boundaries)
 TOPICS = {
     "Shut-downs": ["shut down", "shuts down", "shutting down", "shutdown", "shuts", "closure", "winds up", "wind up", "insolvency", "bankrupt",
                    "liquidation", "ceases operations", "layoff", "layoffs", "lays off", "sacks", "job cuts"],
     "Funding": ["raises", "raised", "funding", "series a", "series b", "series c", "seed", "pre-seed", "valuation", "investors", "investment",
-                "venture", "vc ", "unicorn", "ipo", "listing", "drhp", "stake", "backed", "round"],
+                "venture", "vc ", "unicorn", "stake", "backed", "round"],
     "Pricing": ["price", "prices", "pricing", "tariff", "discount", "subscription", "fee", "fees", "cheaper", "costlier", "hike", "inflation", "mrp", "cost"],
     "Debt": ["debt", "loan", "loans", "default", "lender", "lenders", "nclt", "creditors", "npa", "borrow", "bond", "credit", "bank"],
     "Growth": ["revenue", "profit", "growth", "expands", "expansion", "turnover", "crore", "fy25", "fy26", "fy27", "sales", "results", "quarter",
@@ -39,9 +53,12 @@ TOPICS = {
     "Tech & AI": ["ai", "artificial intelligence", "tech", "software", "app", "digital", "data", "cloud", "startup", "startups", "platform", "saas"],
     "Small business": ["msme", "small business", "kirana", "sme", "udyam", "mudra", "gst", "shopkeeper", "trader", "traders", "self-employed"],
     "Policy": ["sebi", "rbi", "government", "ministry", "regulation", "regulator", "policy", "tax", "budget", "rules", "law", "court", "supreme court"],
-    "Markets": ["sensex", "nifty", "shares", "stock", "stocks", "market", "markets", "investors", "rupee", "ipo", "fii"],
+    "Markets": ["sensex", "nifty", "shares", "stock", "stocks", "rupee", "fii", "ipo", "listing", "drhp", "gmp", "allotment", "subscription status"],
+    "Autos": ["car", "cars", "ev", "electric vehicle", "suv", "motorcycle", "two-wheeler", "tesla", "maruti", "tata motors", "mahindra"],
+    "Jobs & work": ["jobs", "hiring", "layoffs", "salary", "employees", "workplace", "recruit", "attrition", "gig"],
+    "World business": ["us ", "china", "uk ", "europe", "global", "tariff", "trade war", "oil", "fed "],
 }
-KEEP = 700
+KEEP = 900
 UA = {"User-Agent": "Mozilla/5.0 (compatible; BizIn news reader)"}
 
 
@@ -100,7 +117,16 @@ for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
         continue
     seen.update([key, item["url"]])
     merged.append(item)
-merged = merged[:KEEP]
+IPO = re.compile(r"\b(ipo|gmp|listing|drhp|allotment|sensex|nifty|stock market|share price|shares of)\b", re.I)
+capped, cnt_ipo, per_src = [], 0, {}
+for it in merged:                      # newest first; keep a balanced mix, not an IPO/stock wall
+    if IPO.search(it["title"]):
+        if cnt_ipo >= KEEP * 0.06: continue
+        cnt_ipo += 1
+    if per_src.get(it["source"], 0) >= KEEP * 0.14: continue
+    per_src[it["source"]] = per_src.get(it["source"], 0) + 1
+    capped.append(it)
+merged = capped[:KEEP]
 
 if ok == 0 and old:
     print("All feeds failed; keeping the old file.")

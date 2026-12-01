@@ -4,117 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Notes — BizIn</title>
-<link rel="stylesheet" href="style.css?v=5">
-<script src="chrome.js" defer></script>
+<link rel="stylesheet" href="style.css?v=6">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="BizIn">
 <style>
-  .note-box { padding: 20px 22px; border-radius: var(--radius); margin-bottom: 14px; display: flex; flex-direction: column; gap: 12px; }
-  .note-box .src { font-size: 13px; color: var(--muted); }
+  .composer { border-radius: var(--radius); padding: 16px; margin: 20px 0 22px; }
+  .composer textarea { width: 100%; min-height: 150px; border: 0; background: transparent; color: var(--text); font: 400 18px/1.65 var(--serif); resize: vertical; padding: 4px; }
+  .composer textarea:focus { outline: none; }
+  .composer textarea::placeholder { color: #5f5a51; font-style: italic; }
+  .composer .bar { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+  .thought, .note-box { border-radius: var(--radius); padding: 18px 20px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .thought textarea { width: 100%; border: 0; background: transparent; color: var(--text); font: 400 17px/1.65 var(--serif); resize: none; overflow: hidden; padding: 0; min-height: 28px; }
+  .thought textarea:focus { outline: none; }
+  .foot { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: var(--muted); }
+  .foot button { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
+  .foot button:hover { color: var(--bad); }
+  .note-box .src { font-size: 12.5px; color: var(--muted); }
   .note-box .src a { color: var(--text); font-weight: 600; text-decoration: none; }
-  .note-box .src a:hover { text-decoration: underline; }
-  .note-box .quote { margin: 0; font-size: 17.5px; line-height: 1.6; }
-  .note-box .quote span { background: rgba(253,224,71,.30); border-radius: 3px; padding: 1px 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-  .note-box textarea { width: 100%; min-height: 44px; border: 0; border-top: 1px solid var(--line); padding: 12px 0 0; font: inherit; font-size: 15.5px; line-height: 1.55; color: var(--text); background: transparent; resize: none; overflow: hidden; }
+  .note-box .quote { margin: 0; font-family: var(--serif); font-size: 18px; line-height: 1.6; }
+  .note-box .quote span { background: rgba(216,184,120,.28); border-radius: 3px; padding: 1px 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .note-box textarea { width: 100%; min-height: 40px; border: 0; border-top: 1px solid var(--line); padding: 12px 0 0; font: inherit; font-size: 15px; line-height: 1.55; color: var(--text); background: transparent; resize: none; overflow: hidden; }
   .note-box textarea:focus { outline: none; }
-  .note-box textarea::placeholder { color: #6c6c78; }
-  .note-box .foot { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); }
-  .note-box .foot button { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; padding: 0; }
-  .note-box .foot button:hover { color: var(--bad); }
-  .tools { display: flex; gap: 18px; align-items: center; margin: 4px 0 16px; font-size: 14px; }
+  .tools { display: flex; gap: 18px; align-items: center; margin: 22px 0 0; font-size: 13.5px; }
   .tools .spacer { flex: 1; }
-  .howto { text-align: center; padding: 50px 10px; color: var(--muted); }
-  .howto h2 { color: var(--text); font-size: 22px; margin: 0 0 6px; }
 </style>
+<script src="chrome.js" defer></script>
 </head>
 <body data-nohl>
 <div id="chrome"></div>
-<div class="pagehead"><div class="wrap"><h1>Notes</h1></div></div>
+<div class="pagehead"><div class="wrap">
+  <h1>Notes</h1>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="write" aria-selected="true">Thoughts</button>
+    <button role="tab" data-tab="marks" aria-selected="false">Highlights</button>
+  </nav>
+</div></div>
 
 <main class="wrap">
-  <div id="controls" hidden>
-    <input type="search" id="q" placeholder="Search" aria-label="Search your notes">
-    <div class="filters" id="groups"></div>
-    <div class="tools">
-      <span class="note" id="count" style="margin:0"></span>
-      <span class="spacer"></span>
-      <button class="btn ghost" id="copy">Copy all</button>
-      <button class="btn ghost" id="dl">Download</button>
-      <button class="btn ghost" id="clear" style="color:var(--muted)">Clear all</button>
+  <section id="write">
+    <div class="composer glass">
+      <textarea id="draft" placeholder="Write anything. An idea, a plan, a worry, a lesson…" aria-label="Write a thought"></textarea>
+      <div class="bar"><span id="drafthint">Saved as you type</span><button class="btn" id="saveThought">Keep</button></div>
     </div>
-  </div>
-  <div id="list"></div>
+    <input type="search" id="tq" placeholder="Search thoughts" aria-label="Search thoughts">
+    <div id="thoughts"></div>
+  </section>
+
+  <section id="marks" hidden>
+    <div id="controls" hidden>
+      <input type="search" id="q" placeholder="Search" aria-label="Search highlights">
+      <div class="filters" id="groups"></div>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <div class="tools"><button class="btn ghost" id="dl">Download everything</button><span class="spacer"></span><button class="btn ghost" id="clear" style="color:var(--muted)">Clear all</button></div>
 </main>
 
 <script>
-const KEY = "bizin.notes.v1";
-const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
-const save = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch {} };
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const when = t => new Date(t).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-let group = "All";
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const when = t => new Date(t).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+const grow = t => { t.style.height = "auto"; t.style.height = Math.max(28, t.scrollHeight) + "px"; };
+const HK = "bizin.notes.v1", TK = "bizin.thoughts.v1", DK = "bizin.thoughts.draft";
 
-function openUrl(h) {
-  if (h.page === "learn.html") return `learn.html${h.read ? "?read=" + encodeURIComponent(h.read) : ""}#${h.tab || "reading"}`;
-  if (h.page === "jargon.html") return `jargon.html${h.q ? "?q=" + encodeURIComponent(h.q) : ""}#list`;
-  return h.page || "index.html";
+/* ---------- thoughts ---------- */
+const draft = $("#draft"); draft.value = read(DK, "");
+draft.oninput = () => { write(DK, draft.value); $("#drafthint").textContent = "Saved as you type"; };
+$("#saveThought").onclick = () => {
+  const text = draft.value.trim(); if (!text) return;
+  const all = read(TK, []); all.unshift({ id: "t" + Date.now().toString(36), t: Date.now(), text }); write(TK, all);
+  draft.value = ""; write(DK, ""); $("#drafthint").textContent = "Kept ✓"; renderThoughts();
+};
+function renderThoughts() {
+  const q = $("#tq").value.trim().toLowerCase();
+  const l = read(TK, []).filter(x => !q || x.text.toLowerCase().includes(q));
+  $("#thoughts").innerHTML = l.length ? l.map(x => `<article class="thought glass"><textarea data-t="${x.id}" rows="1">${esc(x.text)}</textarea><div class="foot"><span>${when(x.t)}</span><button data-delt="${x.id}">Delete</button></div></article>`).join("")
+    : `<p class="empty">${q ? "Nothing matches." : "Your thoughts will live here."}</p>`;
+  document.querySelectorAll("textarea[data-t]").forEach(grow);
 }
-function visible() {
+$("#tq").oninput = renderThoughts;
+
+/* ---------- highlights ---------- */
+let group = "All";
+const openUrl = h => h.page === "learn.html" ? `learn.html${h.read ? "?read=" + encodeURIComponent(h.read) : ""}#${h.tab || "reading"}` : h.page === "jargon.html" ? `jargon.html${h.q ? "?q=" + encodeURIComponent(h.q) : ""}#list` : (h.page || "index.html");
+function renderMarks() {
+  const all = read(HK, []); $("#controls").hidden = !all.length;
+  if (!all.length) { $("#list").innerHTML = '<p class="empty">Select any text on a page and tap Highlight.</p>'; return; }
+  const groups = [...new Set(all.map(h => h.group || "Other"))]; if (group !== "All" && !groups.includes(group)) group = "All";
+  $("#groups").innerHTML = ["All", ...groups].map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="${g === group}">${esc(g)}</button>`).join("");
   const q = $("#q").value.trim().toLowerCase();
-  return load().filter(h => (group === "All" || h.group === group) && (!q || (h.text + " " + h.label + " " + (h.note || "")).toLowerCase().includes(q)))
-    .sort((a, b) => b.t - a.t);
-}
-function render() {
-  const all = load();
-  $("#controls").hidden = !all.length;
-  if (!all.length) {
-    $("#list").innerHTML = `<div class="howto"><h2>Nothing yet</h2><p>Select any text and tap Highlight.</p><p style="margin-top:18px"><a class="btn" href="learn.html">Start reading</a></p></div>`;
-    return;
-  }
-  const groups = [...new Set(all.map(h => h.group || "Other"))];
-  if (group !== "All" && !groups.includes(group)) group = "All";
-  $("#groups").innerHTML = ["All", ...groups].map(g => `<button class="chip" data-g="${esc(g)}" aria-pressed="${g === group}">${esc(g)}${g === "All" ? "" : " " + all.filter(h => h.group === g).length}</button>`).join("");
-  const list = visible();
-  $("#count").textContent = `${list.length} highlight${list.length === 1 ? "" : "s"}`;
-  $("#list").innerHTML = list.length ? list.map(h => `<article class="note-box" data-id="${h.id}">
-      <div class="src"><span>${esc(h.group || "Other")}</span><span style="margin:0 .55em">·</span><a href="${esc(openUrl(h))}">${esc(h.label || "Open")}</a></div>
-      <p class="quote"><span>${esc(h.text)}</span></p>
-      <textarea rows="1" placeholder="Add your note…" data-note="${h.id}">${esc(h.note || "")}</textarea>
-      <div class="foot"><span>${when(h.t)}</span><button data-del="${h.id}">Delete</button></div>
-    </article>`).join("") : `<p class="empty">No notes match.</p>`;
+  const l = all.filter(h => (group === "All" || h.group === group) && (!q || (h.text + " " + h.label + " " + (h.note || "")).toLowerCase().includes(q))).sort((a, b) => b.t - a.t);
+  $("#list").innerHTML = l.map(h => `<article class="note-box glass"><div class="src">${esc(h.group || "Other")} · <a href="${esc(openUrl(h))}">${esc(h.label || "Open")}</a></div>
+    <p class="quote"><span>${esc(h.text)}</span></p><textarea rows="1" placeholder="Add your note…" data-note="${h.id}">${esc(h.note || "")}</textarea>
+    <div class="foot"><span>${when(h.t)}</span><button data-del="${h.id}">Delete</button></div></article>`).join("") || '<p class="empty">Nothing matches.</p>';
   document.querySelectorAll("textarea[data-note]").forEach(grow);
 }
-function grow(t) { t.style.height = "auto"; t.style.height = Math.max(44, t.scrollHeight) + "px"; }
+$("#q").oninput = renderMarks;
 
 document.addEventListener("input", e => {
   const t = e.target;
-  if (t.id === "q") return render();
-  if (t.dataset && t.dataset.note) {
-    const all = load(), h = all.find(x => x.id === t.dataset.note); if (h) { h.note = t.value; save(all); }
-    grow(t);
-  }
+  if (t.dataset && t.dataset.t) { const a = read(TK, []), x = a.find(i => i.id === t.dataset.t); if (x) { x.text = t.value; write(TK, a); } grow(t); }
+  if (t.dataset && t.dataset.note) { const a = read(HK, []), x = a.find(i => i.id === t.dataset.note); if (x) { x.note = t.value; write(HK, a); } grow(t); }
 });
 document.addEventListener("click", e => {
-  const g = e.target.closest("[data-g]"); if (g) { group = g.dataset.g; return render(); }
-  const d = e.target.closest("[data-del]"); if (d) { save(load().filter(h => h.id !== d.dataset.del)); return render(); }
+  const g = e.target.closest("[data-g]"); if (g) { group = g.dataset.g; return renderMarks(); }
+  const d = e.target.closest("[data-del]"); if (d) { write(HK, read(HK, []).filter(h => h.id !== d.dataset.del)); return renderMarks(); }
+  const dt = e.target.closest("[data-delt]"); if (dt) { write(TK, read(TK, []).filter(h => h.id !== dt.dataset.delt)); renderThoughts(); }
 });
-function asText() {
-  const hs = load().sort((a, b) => b.t - a.t);
-  return "BizIn notes\n\n" + hs.map(h => `“${h.text}”\n— ${h.label} (${h.group}), ${when(h.t)}${h.note ? "\nMy note: " + h.note : ""}`).join("\n\n") + "\n";
-}
-$("#copy").onclick = async () => { try { await navigator.clipboard.writeText(asText()); $("#copy").textContent = "Copied ✓"; setTimeout(() => $("#copy").textContent = "Copy all", 1800); } catch { alert("Could not copy. Use Download instead."); } };
-$("#dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([asText()], { type: "text/plain" })); a.download = "bizin-notes.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
-$("#clear").onclick = () => { if (confirm("Delete all your highlights and notes? This can't be undone.")) { save([]); render(); } };
-addEventListener("storage", e => { if (e.key === KEY) render(); });
-render();
-
-if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+$("#dl").onclick = () => {
+  const th = read(TK, []).map(x => `${when(x.t)}\n${x.text}`).join("\n\n— — —\n\n");
+  const hl = read(HK, []).sort((a, b) => b.t - a.t).map(h => `“${h.text}”\n— ${h.label} (${h.group})${h.note ? "\nMy note: " + h.note : ""}`).join("\n\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([`BizIn notes\n\nTHOUGHTS\n\n${th}\n\n\nHIGHLIGHTS\n\n${hl}\n`], { type: "text/plain" })); a.download = "bizin-notes.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+$("#clear").onclick = () => { if (confirm("Delete all your thoughts and highlights? This can't be undone.")) { write(TK, []); write(HK, []); write(DK, ""); draft.value = ""; renderThoughts(); renderMarks(); } };
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== b.dataset.tab);
+  try { history.replaceState(null, "", "#" + b.dataset.tab); } catch {}
+});
+addEventListener("storage", () => { renderThoughts(); renderMarks(); });
+renderThoughts(); renderMarks();
+if (location.hash === "#marks") document.querySelector('[data-tab="marks"]').click();
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
   addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>

@@ -1,13 +1,13 @@
 {
-  "name": "BizIn — Learn business",
+  "name": "BizIn \u2014 Learn business",
   "short_name": "BizIn",
   "description": "Learn business from real Indian stories.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
   "icons": [
     {
       "src": "icons/icon-192.png",

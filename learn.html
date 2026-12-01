@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -71,7 +71,7 @@
     <button role="tab" data-tab="failures" aria-selected="false">Failures</button>
     <button role="tab" data-tab="game" aria-selected="false">Decisions</button>
     <button role="tab" data-tab="latest" aria-selected="false">News</button>
-    <button role="tab" data-tab="psychology" aria-selected="false">Mind</button>
+    <button role="tab" data-tab="psychology" aria-selected="false">Psychology</button>
     <button role="tab" data-tab="podcasts" aria-selected="false">Podcasts</button>
     <button role="tab" data-tab="saved" aria-selected="false">Saved</button>
   </nav>
@@ -247,7 +247,7 @@ function renderSaved() {
     if (t === "a") { const a = ARTICLES.find(x => x.id === k); a && arts.push(a); }
     if (t === "e") { const e = FX.find(x => x[0] === k); e && fx.push(e); } });
   $("#savedBody").innerHTML = arts.length || fx.length
-    ? (arts.length ? `<div class="grid">${arts.map(articleCard).join("")}</div>` : "") + (fx.length ? `<h2 class="section-head">Mind</h2><div class="grid">${fx.map(fxCard).join("")}</div>` : "")
+    ? (arts.length ? `<div class="grid">${arts.map(articleCard).join("")}</div>` : "") + (fx.length ? `<h2 class="section-head">Psychology</h2><div class="grid">${fx.map(fxCard).join("")}</div>` : "")
     : '<p class="empty">Tap the bookmark on anything to keep it here.</p>';
 }
 
