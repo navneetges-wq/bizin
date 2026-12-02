@@ -170,7 +170,7 @@ window.EPISODES = {
 "date": "2026-11-29"
 },
 {
-"title": "2 Years, Zero Returns: Is the Indian Stock Market Dead Money? | India’s Great Investment Debate",
+"title": "India vs USA: Which Market Makes You Richer by 2030? | India’s Great Investment Debate",
 "id": "DwluoN67e84",
 "date": "2026-11-29"
 },
@@ -246,6 +246,11 @@ window.EPISODES = {
 ],
 "My First Million": [
 {
+"title": "Software Is About to Become Worthless?",
+"id": "_x9hDMwHdsg",
+"date": "2026-12-02"
+},
+{
 "title": "Why Moving Fast is the Secret",
 "id": "7V3BRBVhvUo",
 "date": "2026-11-30"
@@ -309,11 +314,6 @@ window.EPISODES = {
 "title": "Give me 54 minutes and I'll make you disgustingly good at talking to people",
 "id": "HWBcvNp2wT8",
 "date": "2026-11-20"
-},
-{
-"title": "How Sega gave Nvidia six months to survive",
-"id": "MM901_Ta82A",
-"date": "2026-11-19"
 }
 ],
 "How I Built This": [
@@ -653,6 +653,11 @@ window.EPISODES = {
 ],
 "Masters of Scale": [
 {
+"title": "What we lose when we let AI think for us (professor Ethan Mollick) | Masters of Scale Summit 2026",
+"id": "uX-Q9vW_cGw",
+"date": "2026-12-01"
+},
+{
 "title": "The case for becoming a spacefaring species",
 "id": "8ooziiSbAMQ",
 "date": "2026-11-30"
@@ -706,16 +711,6 @@ window.EPISODES = {
 "title": "The AI that matters isn’t the AI you hear about (with The Atlantic’s Josh Tyrangiel) | Summit 2026",
 "id": "lzhwkVwpe_w",
 "date": "2026-11-19"
-},
-{
-"title": "From near-collapse to $9 billion: Replit’s Amjad Masad on riding the AI boom | Summit 2026",
-"id": "KTgRt6VQN9g",
-"date": "2026-11-18"
-},
-{
-"title": "How Danny Meyer Builds Community Around a Business",
-"id": "LXZXMB3GKFA",
-"date": "2026-11-18"
 }
 ],
 "Invest Like the Best": [
@@ -903,6 +898,11 @@ window.EPISODES = {
 ],
 "Y Combinator": [
 {
+"title": "Paul Graham: Startups Are in the Perfect Position",
+"id": "7t-cUDouVkw",
+"date": "2026-12-01"
+},
+{
 "title": "How To Build The Future: Supabase",
 "id": "B73FE9Pypt0",
 "date": "2026-11-30"
@@ -971,14 +971,14 @@ window.EPISODES = {
 "title": "Engineers Make Great Founders",
 "id": "lqdc1MeyIfs",
 "date": "2026-11-02"
-},
-{
-"title": "The $1B Company Fixing AI’s Software Bottleneck",
-"id": "NVzgt2AEvDg",
-"date": "2026-11-02"
 }
 ],
 "Alex Hormozi": [
+{
+"title": "A completely booked sales calendar isn't always the goal.",
+"id": "_qvYQC-q6YU",
+"date": "2026-12-02"
+},
 {
 "title": "For the love of God, call your leads within 60 seconds.",
 "id": "3MwtyVxbA0Y",
@@ -1047,11 +1047,6 @@ window.EPISODES = {
 {
 "title": "Say the price, then let them consider it.",
 "id": "BdHOZtluOvs",
-"date": "2026-11-27"
-},
-{
-"title": "It’s easier to sell one really expensive thing to one really rich person than many cheap things to",
-"id": "hq79ROs2T_c",
 "date": "2026-11-27"
 }
 ],
@@ -1146,6 +1141,11 @@ window.EPISODES = {
 ],
 "Chris Voss": [
 {
+"title": "How I Got Into Harvard Law 💀",
+"id": "LsLxDbkGRsA",
+"date": "2026-12-01"
+},
+{
 "title": "Chris Voss' Keynote at TED Talk!",
 "id": "ZyTjOefMLIw",
 "date": "2026-11-30"
@@ -1214,14 +1214,14 @@ window.EPISODES = {
 "title": "Why Al Qaeda Started Kidnapping People 😭",
 "id": "wTyAhiA5wDQ",
 "date": "2026-11-17"
-},
-{
-"title": "The Underlying Motivations of All Humans | Chris Voss & Daryl Davis",
-"id": "g4KyMDn97Dc",
-"date": "2026-11-17"
 }
 ],
 "Jeremy Miner": [
+{
+"title": "Don't sound like an amateur...",
+"id": "mPfCgPUXAM4",
+"date": "2026-12-01"
+},
 {
 "title": "Quit saying this...",
 "id": "LqABxE0MmIo",
@@ -1291,14 +1291,14 @@ window.EPISODES = {
 "title": "The intention frame...",
 "id": "jx3hgqxFnqs",
 "date": "2026-11-11"
-},
-{
-"title": "How to follow up.",
-"id": "Kz9S_UZcm70",
-"date": "2026-11-09"
 }
 ],
 "Science of People": [
+{
+"title": "Diary of a CEO Behind the Scenes Secrets!",
+"id": "bjySTgjo3oA",
+"date": "2026-12-01"
+},
 {
 "title": "Stop Following Passion | How to Build Your Dream Job NOW!",
 "id": "j7x_a_ehHfc",
@@ -1533,6 +1533,11 @@ window.EPISODES = {
 ],
 "Wendover Productions": [
 {
+"title": "The Decay of the National Park Service",
+"id": "uyCqyj-MDNg",
+"date": "2026-12-01"
+},
+{
 "title": "The Airport Lounge Race",
 "id": "HDfFSvCD8j0",
 "date": "2026-11-21"
@@ -1601,11 +1606,6 @@ window.EPISODES = {
 "title": "What Went Wrong With California High Speed Rail",
 "id": "2NK0wBBZZ24",
 "date": "2026-05-20"
-},
-{
-"title": "How Car Dealerships Scam America",
-"id": "GREaEG_0Xcw",
-"date": "2026-05-05"
 }
 ],
 "ColdFusion": [
@@ -1620,7 +1620,7 @@ window.EPISODES = {
 "date": "2026-11-28"
 },
 {
-"title": "The Real Reason NVIDIA’s Board Folded",
+"title": "Something Strange is Going on With NVIDIA",
 "id": "UWvObtGg6Rk",
 "date": "2026-11-25"
 },
@@ -2138,6 +2138,11 @@ window.EPISODES = {
 ],
 "Codie Sanchez": [
 {
+"title": "Which \"Boring\" Business Will Make You Rich In 2027",
+"id": "3o0S0kZpagY",
+"date": "2026-12-01"
+},
+{
 "title": "Fast And Wrong Is Better Than Undecided",
 "id": "qz-uZAHRYJE",
 "date": "2026-11-28"
@@ -2206,14 +2211,14 @@ window.EPISODES = {
 "title": "The Science Of Making Money",
 "id": "mF-LByja63U",
 "date": "2026-11-13"
-},
-{
-"title": "You can’t buy back your reputation once it’s gone…",
-"id": "nu9cdvKtyQg",
-"date": "2026-11-12"
 }
 ],
 "Dan Martell": [
+{
+"title": "Would you train or fire these employees?",
+"id": "Ev7_yDn0uzI",
+"date": "2026-12-01"
+},
 {
 "title": "Stop using AI to do dumb things faster",
 "id": "-rqe3kT6w-Y",
@@ -2282,11 +2287,6 @@ window.EPISODES = {
 {
 "title": "Winners lose more. Here's why.",
 "id": "MHAMZqHK8H8",
-"date": "2026-11-25"
-},
-{
-"title": "10 things that will dramatically improve the quality of your life (under $100)",
-"id": "ZoklIEHm9K8",
 "date": "2026-11-25"
 }
 ],
@@ -2727,6 +2727,308 @@ window.EPISODES = {
 "title": "Can Apple Pay Win in the Indian Market? - Indian Startups News 333",
 "id": "bvRPInmYaIU",
 "date": "2026-10-10"
+}
+],
+"McKinsey & Company": [
+{
+"title": "Oil and Gas in Focus: Reflections on the Energy Outlook",
+"id": "JGng2GKmo8s",
+"date": "2026-12-01"
+},
+{
+"title": "Securing Critical Infrastructure: Navigating an Evolving Threat Landscape",
+"id": "brS__-Pkdfc",
+"date": "2026-12-01"
+},
+{
+"title": "Disrupt yourself first",
+"id": "kfOUSEkuNt4",
+"date": "2026-12-01"
+},
+{
+"title": "Why Leadership Intelligence Matters in the AI Age",
+"id": "FoiLa3a_p4s",
+"date": "2026-11-30"
+},
+{
+"title": "The value in deciding what not to do",
+"id": "wykIE0f78-s",
+"date": "2026-11-30"
+},
+{
+"title": "Why even great strategies can't guarantee success",
+"id": "EeX5tgLvbcY",
+"date": "2026-11-30"
+},
+{
+"title": "AI is not a strategy",
+"id": "_faPZMDNqoU",
+"date": "2026-11-28"
+},
+{
+"title": "How to prioritize AI investments for greater impact",
+"id": "UwTWcTrqSNI",
+"date": "2026-11-27"
+},
+{
+"title": "The AI Value Gap: Adoption Everywhere, Value Still Emerging",
+"id": "VVyWcWRUl10",
+"date": "2026-11-27"
+},
+{
+"title": "Why AI is changing expectations for the C-suite",
+"id": "pRkyxykgIaI",
+"date": "2026-11-25"
+},
+{
+"title": "McKinsey.org Forward Alumni Event - Lima #takeastepforward",
+"id": "iFUpkCxybbY",
+"date": "2026-11-25"
+},
+{
+"title": "Equinix CEO Adaire Fox-Martin: A neutral AI platform matters",
+"id": "N2bb9nfAvwE",
+"date": "2026-11-24"
+},
+{
+"title": "Equinix CEO on the Future of AI Infrastructure and Data Centers",
+"id": "KtF9KlgPGLQ",
+"date": "2026-11-24"
+},
+{
+"title": "Why Employees Are More Ready for AI Than Their Companies",
+"id": "gO1ErKe0o4E",
+"date": "2026-11-24"
+}
+],
+"The Leadership Podcast": [
+{
+"title": "Why NASA leaders stop giving answers | Brady Pyle #leadership",
+"id": "2dzT8xCSEZ4",
+"date": "2026-11-30"
+},
+{
+"title": "Why NASA separated tech authority from cost | Brady Pyle  #leadership",
+"id": "Lsqq-otBv_E",
+"date": "2026-11-26"
+},
+{
+"title": "TLP539: The High Cost of Silence with Brady Pyle",
+"id": "zgfEYF-CnL4",
+"date": "2026-11-25"
+},
+{
+"title": "Why High Performers Can Struggle as People Leaders",
+"id": "Y62UhsW5iKc",
+"date": "2026-11-23"
+},
+{
+"title": "Why Visibility Is a Form of Service",
+"id": "DpVesiWUka4",
+"date": "2026-11-19"
+},
+{
+"title": "TLP538: The Difference Between Being Valuable and Being Sought After with Uma Subramanian",
+"id": "SPloyvn1olI",
+"date": "2026-11-18"
+},
+{
+"title": "Why Great Individual Contributors Don't Always Make Great Leaders #Leadership",
+"id": "UQOYlwoJEiw",
+"date": "2026-11-16"
+},
+{
+"title": "Why Leaders Must Think for Themselves Before Using AI #Leadership",
+"id": "Q91b-lrpsKw",
+"date": "2026-11-12"
+},
+{
+"title": "TLP 537: The More You Control, the Less You Lead with Andy Moye",
+"id": "n_DRWGXsi-A",
+"date": "2026-11-11"
+},
+{
+"title": "The Leadership Mistake of Treating Everything as a People Problem",
+"id": "gKmp-CTtrqY",
+"date": "2026-11-09"
+},
+{
+"title": "Great Leaders Address the Ache Beneath the Problem",
+"id": "PMJpFsRgTkE",
+"date": "2026-11-05"
+},
+{
+"title": "TLP 536: The Problem Beneath the Problem with Simon Bowen",
+"id": "3fAqbTb22D8",
+"date": "2026-11-04"
+},
+{
+"title": "The Benevolent Monarchy: Authority with Compassion",
+"id": "6MRI7D6ylx8",
+"date": "2026-11-02"
+},
+{
+"title": "Good Leaders Should Learn from Younger Employees",
+"id": "hXJzNJjgOIc",
+"date": "2026-10-29"
+},
+{
+"title": "TLP535: The Benevolent Monarch: Leading with Authority, Not Ego",
+"id": "OiSmMLp4X88",
+"date": "2026-10-28"
+}
+],
+"MIT Sloan": [
+{
+"title": "Understanding MIT Sloan's Finance Certificate",
+"id": "CzC8b-IqLK4",
+"date": "2026-11-12"
+},
+{
+"title": "Career is Everywhere at MIT Sloan—See How",
+"id": "q1ASTGv7j1Q",
+"date": "2026-11-10"
+},
+{
+"title": "Sitting down with women in the MIT Sloan Master of Business Analytics program",
+"id": "VABFZEJ1zqs",
+"date": "2026-11-03"
+},
+{
+"title": "Explaining the MIT Sloan Master of Finance Program",
+"id": "cvVF2lsNgPg",
+"date": "2026-10-30"
+},
+{
+"title": "Career Paths for MIT Sloan Master of Business Analytics Graduates",
+"id": "AyJo-uwtN34",
+"date": "2026-10-28"
+},
+{
+"title": "Learn About the MIT Sloan Master of Business Analytics Program Curriculum",
+"id": "WRGx0NTtGA4",
+"date": "2026-10-27"
+},
+{
+"title": "LGBTQ+ in Business School: MIT Sloan Alumni Share their Stories",
+"id": "vmJfvwmAN0I",
+"date": "2026-09-15"
+}
+],
+"Wharton School": [
+{
+"title": "Why AI Stocks Are So Hard to Value",
+"id": "dXM8ZH4w-Ns",
+"date": "2026-11-27"
+},
+{
+"title": "Wharton's Jeremy Siegel: The Problem With Valuing AI Stocks",
+"id": "29ldJkx3mCw",
+"date": "2026-11-27"
+},
+{
+"title": "Could AI Agents Collude Without Talking?",
+"id": "BJqntq0vIks",
+"date": "2026-11-24"
+},
+{
+"title": "Can AI Agents Manipulate Financial Markets?",
+"id": "Nrmw9hpO2vM",
+"date": "2026-11-24"
+},
+{
+"title": "Why Auto Renew Could Cost Companies Customers",
+"id": "gdc24LxKaFs",
+"date": "2026-11-20"
+},
+{
+"title": "Why Auto Renew Could Be Bad for Business",
+"id": "N_qigOLiGJE",
+"date": "2026-11-20"
+},
+{
+"title": "Can You Trust an AI Agent to Shop for You?",
+"id": "6rsUuVGkIhE",
+"date": "2026-11-19"
+},
+{
+"title": "How Amex Turns Transactions Into Marketing Insights",
+"id": "YOKF5nfw6YY",
+"date": "2026-11-19"
+},
+{
+"title": "Can Anthropic Put AI Safety Ahead of Profits?",
+"id": "Jc0pA9GTfFk",
+"date": "2026-11-18"
+}
+],
+"INSEAD": [
+{
+"title": "AgeTech Scaling in Singapore and India: SSUP! Team Age-ntic",
+"id": "ldLuQbfvx60",
+"date": "2026-12-01"
+},
+{
+"title": "Women Leading in AI: SSUP! Team Chain Reaction",
+"id": "hVtx32fTERs",
+"date": "2026-11-29"
+},
+{
+"title": "Learnings from China’s Waste-To-Value Model: Team Delta Terra",
+"id": "epsjj4EcXyg",
+"date": "2026-11-28"
+},
+{
+"title": "What If Your Next Colleague Is AI? | INSEAD",
+"id": "UfhiuY-bajI",
+"date": "2026-11-26"
+},
+{
+"title": "Renewable Energy in Europe: SSUP! Team GP Energy Ventures",
+"id": "5h3wKjDzWuA",
+"date": "2026-11-26"
+},
+{
+"title": "Running Small F&B Businesses: SSUP! Team Praxis Europe",
+"id": "5fIuu1c4Xew",
+"date": "2026-11-22"
+},
+{
+"title": "Convenience Retail in Three Markets: SSUP! Team Guaki",
+"id": "MAZjMtCiZtU",
+"date": "2026-11-21"
+},
+{
+"title": "INSEAD San Francisco Hub for Business Innovation | Fall Recap 2026",
+"id": "7hjoQafN_CA",
+"date": "2026-11-20"
+}
+],
+"Atlassian": [
+{
+"title": "Scaling AI Native Software Delivery | Teamwork Reinvention with Accenture and Atlassian | Atlassian",
+"id": "1r20iuiEE3w",
+"date": "2026-08-21"
+},
+{
+"title": "Rovo AI in Confluence: Create faster, collaborate better, and know more with Rovo | Atlassian",
+"id": "xm3Y3u2GP4g",
+"date": "2025-10-08"
+},
+{
+"title": "Jira Service Management and Confluence are better together | Confluence | Atlassian",
+"id": "9l_BJJqjwGY",
+"date": "2025-05-07"
+},
+{
+"title": "Confluence Product Tour | Confluence | Atlassian",
+"id": "NISDE06_jjA",
+"date": "2025-02-21"
+},
+{
+"title": "Fostering IT team collaboration | Confluence | Atlassian",
+"id": "FyVVm5fOyuM",
+"date": "2024-10-02"
 }
 ]
 };

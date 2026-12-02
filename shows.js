@@ -49,4 +49,10 @@ window.SHOWS = [["India","Figuring Out","Raj Shamani","Hindi / English","Entrepr
 ["Global","Asianometry","Asianometry","English","Tech","","Asianometry"],
 ["India","Labour Law Advisor","Labour Law Advisor","English","Legal & HR","","Labour Law Advisor"],
 ["India","Dostcast","Dostcast","English","Entrepreneurship","","Dostcast"],
-["India","Backstage with Millionaires","Backstage with Millionaires","English","Entrepreneurship","","Backstage with Millionaires"]];
+["India","Backstage with Millionaires","Backstage with Millionaires","English","Entrepreneurship","","Backstage with Millionaires"],
+["Global","McKinsey & Company","McKinsey & Company","English","Leadership","","McKinsey & Company"],
+["Global","The Leadership Podcast","The Leadership Podcast","English","Leadership","","The Leadership Podcast"],
+["Global","MIT Sloan","MIT Sloan","English","Leadership","","MIT Sloan"],
+["Global","Wharton School","Wharton School","English","Leadership","","Wharton School"],
+["Global","INSEAD","INSEAD","English","Leadership","","INSEAD"],
+["Global","Atlassian","Atlassian","English","Leadership","","Atlassian"]];

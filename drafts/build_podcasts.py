@@ -59,6 +59,12 @@ CHANNELS = {
     "Labour Law Advisor": "UCVOTBwF0vnSxMRIbfSE_K_g",
     "Dostcast": "UCpeRzRS1b1NvY4og1huE7jw",
     "Backstage with Millionaires": "UCnpekFV93kB1O0rVqEKSumg",
+    "McKinsey & Company": "UCQMqUlg362Hhar_iCZ9tcjQ",
+    "The Leadership Podcast": "UCOuQh7R9e0VoHIfQit1QdlA",
+    "MIT Sloan": "UCtlOAjz5Pn3-nBPDZdLPeLw",
+    "Wharton School": "UCIf6t3gpKr_D46xuWlj9UAQ",
+    "INSEAD": "UC9aeQQ-NqjHS3nfiod2PMSA",
+    "Atlassian": "UCmM5yxBJKu-JMJ3Js2wE6vw",
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -102,7 +108,7 @@ ALLOW = re.compile(r"\b(business|businesses|company|companies|startup|startups|f
 CORE = {"Alex Hormozi", "April Dunford", "Chris Voss", "Jeremy Miner", "Modern MBA", "Company Man", "Harvard Business Review", "Wendover Productions", "ColdFusion",
         "Stanford GSB", "The Plain Bagel", "Patrick Boyle", "Aswath Damodaran", "CA Rachana Ranade", "Zerodha Varsity", "Akshat Shrivastava", "Codie Sanchez", "Dan Martell",
         "Shark Tank India", "a16z", "Sequoia Capital", "Asianometry", "Labour Law Advisor", "Y Combinator", "20VC", "My First Million", "Acquired", "Think School", "How I Built This",
-        "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
+        "McKinsey & Company", "The Leadership Podcast", "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
 def relevant(show, title):
     if BLOCK.search(title): return False
     return True if show in CORE else bool(ALLOW.search(title))

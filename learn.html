@@ -22,7 +22,11 @@
   .reader p { font-size: 17px; margin: 0 0 15px; color: #e4e4ea; }
   .reader h4 { margin: 0 0 8px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
   .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .topbtns .btn { font-size: 14px; }
+  .topbtns .icons { display: flex; gap: 8px; flex: none; }
+  .ibtn { width: 38px; height: 38px; display: grid; place-items: center; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+  .ibtn:hover { border-color: var(--accent); color: var(--accent); }
+  .ibtn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .topbtns .meta { min-width: 0; flex-wrap: wrap; }
   .progressbar { position: sticky; top: 0; height: 3px; background: rgba(255,255,255,.1); margin: -34px -34px 24px; z-index: 2; }
   .progressbar span { display: block; height: 100%; width: 0; background: #fff; }
   .numbers { display: flex; flex-wrap: wrap; gap: 18px 34px; margin: 8px 0 12px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -177,7 +181,7 @@ function openReader(id) {
   const list = (t, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${t}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
   $("#readerBody").innerHTML = `<div class="progressbar"><span id="readProg"></span></div>
     <div class="topbtns"><div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span></div>
-      <span><button class="btn ghost" onclick="shareStory('${a.id}')">Share</button> <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></span></div>
+      <span class="icons"><button class="ibtn" aria-label="Share this story" title="Share" onclick="shareStory('${a.id}')"><svg viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button><button class="ibtn" aria-label="Close" title="Close" onclick="document.getElementById('reader').close()"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div>
     <h2>${esc(a.title)}</h2><p class="lede">${esc(a.summary)}</p>
     ${a.keyNumbers && a.keyNumbers.length ? `<div class="numbers">${a.keyNumbers.map(n => `<div><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("")}</div>` : ""}
     ${a.sections.map(s => `<h3 class="sec">${esc(s.heading)}</h3>${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
