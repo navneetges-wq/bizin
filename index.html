@@ -20,7 +20,6 @@
   #splash .mark { display: flex; align-items: center; gap: 18px; }
   #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; background: #ece8df; color: #0b0a09; display: grid; place-items: center; font: 700 40px/1 var(--serif); animation: popin .6s cubic-bezier(.2,.9,.3,1.25) both; }
   #splash .word { font: 600 34px/1 var(--serif); letter-spacing: .02em; color: #ece8df; clip-path: inset(0 100% 0 0); animation: reveal .7s .45s cubic-bezier(.5,0,.2,1) forwards; }
-  #splash .word i { font-style: normal; color: #d8b878; }
   @keyframes popin { from { transform: scale(.4) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
   @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
   @media (prefers-reduced-motion: reduce) { #splash { display: none; } }
@@ -34,7 +33,7 @@
   #ask input:focus { border-color: var(--accent); }
   #ask .acts { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
   #ask .skip { background: none; border: 0; color: var(--muted); font: 14px var(--sans); cursor: pointer; padding: 6px 2px; }
-  .nm { cursor: pointer; border-bottom: 1px dashed rgba(236,232,223,.3); }
+  .nm { cursor: pointer; }
   .hello { padding: 30px 0 8px; }
   .hello h1 { font-size: clamp(34px, 7vw, 56px); margin: 0; }
   .hello p { margin: 6px 0 0; color: var(--muted); font-family: var(--serif); font-style: normal; font-size: 18px; }
@@ -64,7 +63,7 @@
 <meta name="twitter:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 </head>
 <body>
-<div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b">B</div><div class="word">Biz<i>In</i></div></div></div>
+<div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b">B</div><div class="word">BizIn</div></div></div>
 <script>
   (function () {
     var sp = document.getElementById("splash"), seen = false;
