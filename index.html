@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -61,7 +61,7 @@
     <a class="tile" href="notes.html"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><h2>Notes</h2></a>
   </div>
 
-  <div id="watchBox"><div class="row-title"><h2>Watch</h2><a href="learn.html#podcasts">All</a></div><div class="rail" id="watch"></div></div>
+  <div id="watchBox"><div class="row-title"><h2>Watch</h2><a href="learn.html#podcasts">All</a></div><div class="marquee" id="marqW"><div class="track vtrack" id="watch"></div></div></div>
   <div id="newsBox"><div class="row-title"><h2>Headlines</h2><a href="learn.html#latest">All</a></div><div class="news-row" id="news"></div></div>
   <div class="again"><button id="shuffle">Show me something else</button></div>
 </main>
@@ -96,7 +96,12 @@ function forYou() {
   t.style.animationDuration = Math.max(150, cards.length * 15) + "s";
 }
 function watch() {
-  const eps = pick(EPS, 6); $("#watchBox").hidden = !eps.length;
+  const eps = pick(EPS, 8); $("#watchBox").hidden = !eps.length;
+  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`;
+  const once = eps.map(card).join("");
+  $("#watch").innerHTML = once + once;                              // twice, so the drift loops without a jump
+  $("#watch").style.animationDuration = Math.max(120, eps.length * 18) + "s";
+  return;
   $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`).join("");
 }
 function headlines() {
