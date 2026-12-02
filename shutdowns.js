@@ -348,8 +348,106 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/streaming%20and%20OTT"
     }
    ],
-   "total": 0,
-   "companies": []
+   "total": 8,
+   "companies": [
+    {
+     "name": "Wynk Music",
+     "country": "India",
+     "founded": 0,
+     "closed": 2024,
+     "money": "",
+     "line": "Parent company Bharti Airtel partnered with Apple and rolled users into Apple Music.",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://www.musicbusinessworldwide.com/hungama-music-shutters-streamings-service-marking-third-major-exit-from-india"
+    },
+    {
+     "name": "Voot",
+     "country": "India",
+     "founded": 0,
+     "closed": 2023,
+     "money": "",
+     "line": "Ceased standalone operations after its content library was integrated into JioCinema.",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://yourstory.com/weekender/one-year-of-lockdown-indian-ott-industry-trends"
+    },
+    {
+     "name": "BigFlix",
+     "country": "India",
+     "founded": 0,
+     "closed": 0,
+     "money": "",
+     "line": "Discontinued due to strong competition and market pressures.",
+     "causes": [
+      "beaten by bigger competitors"
+     ],
+     "source": "https://residentswatch.in/ott-wars"
+    },
+    {
+     "name": "Spuul",
+     "country": "India",
+     "founded": 0,
+     "closed": 0,
+     "money": "",
+     "line": "Failed to keep up with competition and lacked a strong content pipeline.",
+     "causes": [
+      "beaten by bigger competitors"
+     ],
+     "source": "https://residentswatch.in/ott-wars"
+    },
+    {
+     "name": "discovery+",
+     "country": "United States",
+     "founded": 2020,
+     "closed": 2026,
+     "money": "",
+     "line": "High content costs and low subscriber willingness to pay led to shutting down standalone operations.",
+     "causes": [
+      "not enough customers wanted it"
+     ],
+     "source": "https://www.livemint.com/industry/media/niche-otts-aggregation-licensing-standalone-apps-warner-bros-discovery-discovery-11789289029683.html"
+    },
+    {
+     "name": "HOOQ",
+     "country": "Singapore",
+     "founded": 2015,
+     "closed": 2020,
+     "money": "",
+     "line": "Faced severe financial struggles leading to a global shutdown in 2020.",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://residentswatch.in/ott-wars"
+    },
+    {
+     "name": "Quibi",
+     "country": "United States",
+     "founded": 2018,
+     "closed": 2020,
+     "money": "> $50M",
+     "line": "Shut down despite raising $1.8 billion from investors and having an experienced team.",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://www.failory.com/startups/streaming-failures"
+    },
+    {
+     "name": "Viu",
+     "country": "Hong Kong",
+     "founded": 2016,
+     "closed": 2019,
+     "money": "",
+     "line": "High market investments with no path to sustained monetization.",
+     "causes": [
+      "not enough customers wanted it",
+      "ran out of money"
+     ],
+     "source": "https://www.exchange4media.com/media-others-news/ott-service-viu-to-shut-down-india-operations-101482.html"
+    }
+   ]
   },
   "parleg": {
    "label": "snacks and packaged food",
