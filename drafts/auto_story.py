@@ -142,7 +142,7 @@ RULES
 - If sources disagree, say so. If something isn't in the sources, leave it out.
 - Plain English, short sentences, explain jargon. Use ₹ and lakh/crore where the source does.
 - Write in your own words. No copied sentences. At most one direct quote under 15 words.
-- Body length: 450-650 words across 3-4 sections.
+- Body length: {'600-750' if longer else '500-650'} words across 4 sections (MINIMUM 500 words: each section needs 3 full paragraphs of 3-4 sentences). Count before answering; too short will be rejected.
 - No made-up people or anecdotes. Use "alleged" for allegations.
 
 Return JSON with exactly these keys:
@@ -205,7 +205,7 @@ def check(a, docs, kind, company="", brief=False):
         problems.append("missing warningSigns")
     body = " ".join(p for s in a["sections"] for p in s.get("paragraphs", []))
     words = len(body.split())
-    if words < (380 if brief else 1900):
+    if words < (400 if brief else 1900):
         problems.append(f"too short ({words} words)")
     if not (3 if brief else 6) <= len(a["sections"]) <= (5 if brief else 10):
         problems.append(f"{len(a['sections'])} sections")
@@ -295,8 +295,8 @@ def main():
         return
     a, model = write(company, kind, status, docs, brief=BRIEF)
     problems, words = check(a, docs, kind, company, BRIEF)
-    if not BRIEF and any(p.startswith("too short") for p in problems):
-        a, model = write(company, kind, status, docs, longer=True)
+    if any(p.startswith("too short") for p in problems):
+        a, model = write(company, kind, status, docs, longer=True, brief=BRIEF)
         problems, words = check(a, docs, kind, company)
     if problems:
         log(f"{company}: NOT published ({'; '.join(problems)})")
