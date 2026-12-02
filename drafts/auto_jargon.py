@@ -34,9 +34,21 @@ def model_candidates():
 
 
 def post(url, body, headers):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read())
+    import time, urllib.error
+    last = None
+    for wait in (0, 20, 60, 120):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
+            with urllib.request.urlopen(req, timeout=240) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504): raise
+            last = e
+        except (TimeoutError, urllib.error.URLError) as e:
+            last = e
+    raise last
+
 
 
 def gemini(prompt):
