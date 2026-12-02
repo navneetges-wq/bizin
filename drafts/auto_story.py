@@ -16,6 +16,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 LOG = HERE / "auto_log.md"
 DRY = "--dry-run" in sys.argv
+BRIEF = "--brief" in sys.argv   # daily short brief (about 500 words, 3-4 sections) instead of the long weekly story
 
 # (id, company, kind, status for failures, industry hint)
 QUEUE = [
@@ -91,16 +92,18 @@ def post(url, body, headers):
 
 
 # ---------- research ----------
-def research(company, kind):
+def research(company, kind, brief=False):
     key = os.environ["TAVILY_API_KEY"]
     angle = "why it failed shut down" if kind == "failure" else "strategy growth decisions"
     queries = [f"{company} India company history founders", f"{company} revenue profit loss crore FY",
                f"{company} {angle}", f"{company} key decision analysis"]
+    if brief:
+        queries = [f"{company} India latest news business", f"{company} {angle}"]
     docs, seen = [], set()
     for q in queries:
         try:
             res = post("https://api.tavily.com/search",
-                       {"query": q, "search_depth": "advanced", "max_results": 5, "include_raw_content": True},
+                       {"query": q, "search_depth": "basic" if brief else "advanced", "max_results": 5, "include_raw_content": True},
                        {"Authorization": f"Bearer {key}"})
         except Exception as e:
             log(f"Tavily search failed for '{q}': {e}")
@@ -111,8 +114,8 @@ def research(company, kind):
             if not url or url in seen or len(text) < 400 or "wikipedia.org" in url and len(docs) > 8:
                 continue
             seen.add(url)
-            docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:7000]})
-    return docs[:14]
+            docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:4500 if brief else 7000]})
+    return docs[:7 if brief else 14]
 
 
 # ---------- writing ----------
@@ -125,11 +128,34 @@ SCHEMA_HINT = """Return JSON with exactly these keys:
  "sources": [list of source numbers you used, at least 4]}"""
 
 
-def write(company, kind, status, docs, longer=False):
+def write(company, kind, status, docs, longer=False, brief=False):
     key = os.environ["GEMINI_API_KEY"]
     sources = "\n\n".join(f"[{i + 1}] {d['title']} ({d['url']})\n{d['text']}" for i, d in enumerate(docs))
     extra = '"warningSigns": [4-5 warning signs a small business owner could spot], ' if kind == "failure" else ""
-    prompt = f"""You write long, careful business case studies for Indian founders and small-business owners.
+    if brief:
+        prompt = f"""You write short, careful business briefs for Indian founders and small-business owners.
+Write a brief about {company}{' (a ' + status.lower() + ' story)' if status else ''}, focused on what happened recently and why it matters.
+
+RULES
+- Use ONLY facts found in the numbered sources below. Never add facts, numbers or dates from memory.
+- If sources disagree, say so. If something isn't in the sources, leave it out.
+- Plain English, short sentences, explain jargon. Use ₹ and lakh/crore where the source does.
+- Write in your own words. No copied sentences. At most one direct quote under 15 words.
+- Body length: 450-650 words across 3-4 sections.
+- No made-up people or anecdotes. Use "alleged" for allegations.
+
+Return JSON with exactly these keys:
+{{"title": str (max 70 chars), "industry": str, "topics": [2-3 of {TOPICS}],
+ "summary": str (2 sentences), "keyNumbers": [{{"label": str, "value": str}}] (2-3, each copied from a source),
+ "sections": [{{"heading": str, "paragraphs": [str, ...]}}] (3-4 sections),
+ {extra}"lessons": [3-4 one-sentence lessons], "tryThis": [2-3 concrete actions for a small Indian business],
+ "decision": {{"year": str, "situation": str (second person), "choices": [3 options], "actual": 0|1|2, "what": str, "lesson": str}},
+ "sources": [list of source numbers you used, at least 3]}}
+
+SOURCES
+{sources}"""
+    else:
+      prompt = f"""You write long, careful business case studies for Indian founders and small-business owners.
 Write about {company}{' (a ' + status.lower() + ' story)' if status else ''}.
 
 RULES
@@ -150,7 +176,7 @@ SOURCES
         try:
             res = post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                        {"contents": [{"parts": [{"text": prompt}]}],
-                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4, "maxOutputTokens": 16000}},
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4, "maxOutputTokens": 6000 if brief else 16000}},
                        {"x-goog-api-key": key})
             text = res["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text), m
@@ -168,7 +194,7 @@ def norm_nums(s):
     return {n.replace(",", "") for n in NUM.findall(s)}
 
 
-def check(a, docs, kind, company=""):
+def check(a, docs, kind, company="", brief=False):
     problems = []
     need = ["title", "industry", "topics", "summary", "keyNumbers", "sections", "lessons", "tryThis", "decision", "sources"]
     problems += [f"missing {k}" for k in need if not a.get(k)]
@@ -178,15 +204,16 @@ def check(a, docs, kind, company=""):
         problems.append("missing warningSigns")
     body = " ".join(p for s in a["sections"] for p in s.get("paragraphs", []))
     words = len(body.split())
-    if words < 1900:
+    if words < (380 if brief else 1900):
         problems.append(f"too short ({words} words)")
-    if not 6 <= len(a["sections"]) <= 10:
+    if not (3 if brief else 6) <= len(a["sections"]) <= (5 if brief else 10):
         problems.append(f"{len(a['sections'])} sections")
     src = [i for i in a["sources"] if isinstance(i, int) and 1 <= i <= len(docs)]
-    if len(set(src)) < 4:
-        problems.append("fewer than 4 valid sources")
+    need_src = 3 if brief else 4
+    if len(set(src)) < need_src:
+        problems.append(f"fewer than {need_src} valid sources")
     mentions = sum(1 for d in docs if company.lower().split()[0] in d["text"].lower())
-    if mentions < 4:
+    if mentions < (2 if brief else 4):
         problems.append(f"company named in only {mentions} sources")
     d = a["decision"]
     if len(d.get("choices", [])) != 3 or d.get("actual") not in (0, 1, 2):
@@ -221,7 +248,7 @@ def gemini_json(prompt):
     return None
 
 
-def discover(done_ids):
+def discover(done_ids, brief=False):
     """When the fixed list runs out, pick a new Indian company from this week's headlines."""
     news = (ROOT / "news.js").read_text()
     heads = json.loads(news[news.index("["):news.rindex("]") + 1])
@@ -231,7 +258,7 @@ def discover(done_ids):
         tried = {m.lower() for m in re.findall(r"UTC: ([^:]+?): (?:NOT published|only)", LOG.read_text())}
     have_names = {json.loads(p.read_text()).get("company", "").lower() for p in HERE.glob("*.json")}
     out = gemini_json(f"""From these Indian business headlines, choose ONE well-known Indian company (or a company with a big India
-business) that deserves a long case study: its story must be well covered in the news over several years, not just this week.
+business) that deserves a {'short brief: it should be in the news in the last few days and have a clear business lesson' if brief else 'long case study: its story must be well covered in the news over several years, not just this week'}.
 Avoid companies already covered: {sorted(have_names | tried)}. Say whether it is a "case" (a success or strategy story) or
 a "failure" (shut down, insolvent, or in deep crisis; then set status to "Shut down", "In insolvency" or "Crisis").
 Return JSON: {{"company": str, "kind": "case"|"failure", "status": str|null, "industry": str}}, or {{"company": ""}} if none fits.
@@ -252,29 +279,29 @@ def main():
     if not os.environ.get("TAVILY_API_KEY") or not os.environ.get("GEMINI_API_KEY"):
         log("Skipped: TAVILY_API_KEY / GEMINI_API_KEY secrets are not set")
         return
-    todo = [q for q in QUEUE if q[0] not in have]
+    todo = [q for q in QUEUE if q[0] not in have] if not BRIEF else []
     if not todo:
-        found = discover(have)
+        found = discover(have, BRIEF)
         if not found:
             log("No new company found in this week's headlines")
             return
         todo = [found]
         log(f"Chose a new company from the news: {found[1]}")
     aid, company, kind, status, industry = todo[0]
-    docs = research(company, kind)
-    if len(docs) < 5:
+    docs = research(company, kind, BRIEF)
+    if len(docs) < (3 if BRIEF else 5):
         log(f"{company}: only {len(docs)} usable sources found, not published")
         return
-    a, model = write(company, kind, status, docs)
-    problems, words = check(a, docs, kind, company)
-    if any(p.startswith("too short") for p in problems):
+    a, model = write(company, kind, status, docs, brief=BRIEF)
+    problems, words = check(a, docs, kind, company, BRIEF)
+    if not BRIEF and any(p.startswith("too short") for p in problems):
         a, model = write(company, kind, status, docs, longer=True)
         problems, words = check(a, docs, kind, company)
     if problems:
         log(f"{company}: NOT published ({'; '.join(problems)})")
         return
     a.update({
-        "id": aid, "kind": kind, "company": company, "auto": True,
+        "id": aid + ("-" + datetime.now(timezone.utc).strftime("%Y%m%d") if BRIEF else ""), "brief": BRIEF, "kind": kind, "company": company, "auto": True,
         "researched": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "sources": [{"title": docs[i - 1]["title"], "url": docs[i - 1]["url"]} for i in dict.fromkeys(a["sources"]) if 1 <= i <= len(docs)],
     })
@@ -283,7 +310,7 @@ def main():
     if DRY:
         print(json.dumps(a, ensure_ascii=False, indent=1)[:3000])
         return
-    (HERE / f"{aid}.json").write_text(json.dumps(a, ensure_ascii=False, indent=1))
+    (HERE / f"{a['id']}.json").write_text(json.dumps(a, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, "-I", str(HERE / "build_articles.py"), str(HERE), str(ROOT / "articles.js")], check=True)
     log(f"{company}: published ({words} words, {len(a['sources'])} sources, model {model})")
 

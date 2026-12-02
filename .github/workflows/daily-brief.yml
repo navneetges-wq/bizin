@@ -1,0 +1,38 @@
+name: Daily AI brief
+
+on:
+  schedule:
+    - cron: "45 0 * * *"    # 06:15 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bizin-publish
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Research, write and check one short brief
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python3 -u drafts/auto_story.py --brief
+      - name: Publish what passed the checks
+        run: |
+          git config user.name "bizin-bot"
+          git config user.email "bizin-bot@users.noreply.github.com"
+          git add drafts/ articles.js
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git commit -m "Daily AI brief"
+          git pull --rebase -q
+          git push
