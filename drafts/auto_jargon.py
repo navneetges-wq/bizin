@@ -5,13 +5,32 @@ ONLY those pages. A term is added only if the term appears in a fetched page, is
 the dictionary, and has a source URL. Added terms are labelled 'Added automatically by AI' with the source.
 Needs TAVILY_API_KEY and GEMINI_API_KEY. Usage: python3 drafts/auto_jargon.py
 """
-import json, os, pathlib, re, sys, urllib.request
+import re, json, os, pathlib, re, sys, urllib.request
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TAGS = ["Basics", "Profit & Margins", "Cash", "Pricing", "Customers", "Marketing", "Sales", "Online Selling", "Startups",
         "Funding", "Ownership", "Banking & Loans", "Accounting", "Tax & GST", "Legal", "Hiring & Team", "Operations", "Strategy"]
 MAX_NEW, MAX_AUTO = 3, 150
+
+
+def model_candidates():
+    """Env override first, then flash models this key can actually call (newest first)."""
+    import os, json, urllib.request
+    out = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                     headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+        ms = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("models", [])
+        names = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+        good = [n for n in names if "flash" in n and not re.search(r"image|tts|live|audio|thinking|exp|vision|robotics|computer|8b", n)]
+        good.sort(key=lambda n: (("preview" in n), ("lite" in n), [-int(x) for x in re.findall(r"\d+", n)]))
+        out += good[:4]
+        print("Gemini models available:", good[:4])
+    except Exception as e:
+        print("could not list models:", e)
+        out += ["gemini-2.5-flash", "gemini-2.0-flash"]
+    return list(dict.fromkeys(out))
 
 
 def post(url, body, headers):
@@ -22,7 +41,7 @@ def post(url, body, headers):
 
 def gemini(prompt):
     key = os.environ["GEMINI_API_KEY"]
-    for m in dict.fromkeys([os.environ.get("GEMINI_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite"]):
+    for m in model_candidates():
         try:
             r = post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                      {"contents": [{"parts": [{"text": prompt}]}],
