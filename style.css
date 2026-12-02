@@ -1,3 +1,39 @@
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/InstrumentSans-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/InstrumentSans-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 /* BizIn — warm editorial dark. Serif headlines, brass accent, quiet panels. */
 :root {
   --bg: #0b0a09;
@@ -10,8 +46,8 @@
   --warn: #e0bd68;
   --bad: #e58a7e;
   --radius: 16px;
-  --serif: ui-serif, "Iowan Old Style", "New York", "Palatino Linotype", Georgia, serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --serif: "Bricolage Grotesque", "Instrument Sans", -apple-system, "Segoe UI", sans-serif;
+  --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
@@ -32,9 +68,9 @@ a { color: var(--accent); }
 /* ---- top bar / tab bar ---- */
 .topbar { position: sticky; top: 0; z-index: 30; background: rgba(11,10,9,.62); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; }
-.brand { font-family: var(--serif); font-weight: 600; font-size: 25px; font-style: italic; letter-spacing: -.02em; color: var(--text); text-decoration: none; padding: 0 2px; }
+.brand { font-family: var(--serif); font-weight: 600; font-size: 25px; font-style: normal; letter-spacing: -.02em; color: var(--text); text-decoration: none; padding: 0 2px; }
 .brandwrap { display: flex; align-items: center; gap: 14px; min-width: 0; }
-.tagline { font-family: var(--serif); font-style: italic; font-size: 15.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 14px; border-left: 1px solid var(--line); line-height: 1.2; }
+.tagline { font-family: var(--serif); font-style: normal; font-size: 15.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 14px; border-left: 1px solid var(--line); line-height: 1.2; }
 @media (max-width: 420px) { .tagline { font-size: 14px; } }
 .mainnav { display: flex; gap: 22px; }
 .mainnav a { text-decoration: none; color: var(--muted); font-size: 14.5px; padding: 6px 0; border-bottom: 1px solid transparent; }
@@ -47,7 +83,7 @@ a { color: var(--accent); }
 
 /* ---- headings ---- */
 .pagehead { padding: 30px 0 0; }
-h1 { font-family: var(--serif); font-size: 36px; line-height: 1.1; letter-spacing: -.02em; font-weight: 500; margin: 0 0 16px; }
+h1 { font-family: var(--serif); font-size: 36px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 0 0 16px; }
 .sub { color: var(--muted); margin: -6px 0 16px; font-size: 15px; }
 main { padding: 18px 0 90px; }
 section[hidden] { display: none; }
@@ -94,13 +130,13 @@ input[type=search]:focus, .field:focus { outline: none; border-color: rgba(216,1
 .btn.ghost { background: none; color: var(--accent); padding: 0; border-radius: 0; font-weight: 500; }
 .btn.ghost:hover { text-decoration: underline; filter: none; }
 .btn.big { padding: 13px 28px; font-size: 15.5px; }
-.empty { color: var(--muted); padding: 30px 0; text-align: center; font-family: var(--serif); font-style: italic; }
+.empty { color: var(--muted); padding: 30px 0; text-align: center; font-family: var(--serif); font-style: normal; }
 .note { font-size: 12.5px; color: #6f6a60; margin-top: 24px; }
 
 /* ---- choices (decisions, quiz) ---- */
 .choice, .opt { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 15px 18px; border-radius: 14px; font: inherit; font-size: 15.5px; line-height: 1.5; margin-bottom: 10px; cursor: pointer; }
 .choice:hover:not(:disabled), .opt:hover:not(:disabled) { border-color: rgba(216,184,120,.55); }
-.choice .letter { font-family: var(--serif); font-style: italic; color: var(--accent); margin-right: 10px; }
+.choice .letter { font-family: var(--serif); font-style: normal; color: var(--accent); margin-right: 10px; }
 .choice.picked { border-color: var(--accent); }
 .choice.actual, .opt.right { border-color: var(--good); background: rgba(143,207,159,.1); }
 .opt.wrongpick { border-color: var(--bad); background: rgba(229,138,126,.1); }

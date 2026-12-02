@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -14,9 +14,30 @@
 <meta name="apple-mobile-web-app-title" content="BizIn">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
+  /* intro: logo pops in, wordmark follows, then the page fades up. Once per visit. */
+  #splash { position: fixed; inset: 0; z-index: 200; background: #0b0a09; display: grid; place-items: center; transition: opacity .45s ease, visibility .45s; }
+  #splash.gone { opacity: 0; visibility: hidden; }
+  #splash .mark { display: flex; align-items: center; gap: 18px; }
+  #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; background: #ece8df; color: #0b0a09; display: grid; place-items: center; font: 700 40px/1 var(--serif); animation: popin .6s cubic-bezier(.2,.9,.3,1.25) both; }
+  #splash .word { font: 600 34px/1 var(--serif); letter-spacing: .02em; color: #ece8df; clip-path: inset(0 100% 0 0); animation: reveal .7s .45s cubic-bezier(.5,0,.2,1) forwards; }
+  #splash .word i { font-style: normal; color: #d8b878; }
+  @keyframes popin { from { transform: scale(.4) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
+  @media (prefers-reduced-motion: reduce) { #splash { display: none; } }
+  /* first-visit name card */
+  #ask { position: fixed; inset: 0; z-index: 150; display: none; place-items: center; padding: 20px; background: rgba(11,10,9,.72); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  #ask.show { display: grid; }
+  #ask .box { width: min(400px, 100%); background: #14130f; border: 1px solid var(--line); border-radius: 20px; padding: 26px 24px 22px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+  #ask h2 { margin: 0 0 6px; font: 600 24px/1.2 var(--serif); letter-spacing: -.01em; }
+  #ask p { margin: 0 0 16px; color: var(--muted); font-size: 14.5px; }
+  #ask input { width: 100%; box-sizing: border-box; padding: 13px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: 17px var(--sans); outline: none; }
+  #ask input:focus { border-color: var(--accent); }
+  #ask .acts { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+  #ask .skip { background: none; border: 0; color: var(--muted); font: 14px var(--sans); cursor: pointer; padding: 6px 2px; }
+  .nm { cursor: pointer; border-bottom: 1px dashed rgba(236,232,223,.3); }
   .hello { padding: 30px 0 8px; }
   .hello h1 { font-size: clamp(34px, 7vw, 56px); margin: 0; }
-  .hello p { margin: 6px 0 0; color: var(--muted); font-family: var(--serif); font-style: italic; font-size: 18px; }
+  .hello p { margin: 6px 0 0; color: var(--muted); font-family: var(--serif); font-style: normal; font-size: 18px; }
   .row-title { display: flex; justify-content: space-between; align-items: baseline; margin: 28px 0 10px; }
   .row-title h2 { margin: 0; font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .16em; color: var(--muted); }
   .row-title a { font-size: 13px; text-decoration: none; }
@@ -43,6 +64,19 @@
 <meta name="twitter:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 </head>
 <body>
+<div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b">B</div><div class="word">Biz<i>In</i></div></div></div>
+<script>
+  (function () {
+    var sp = document.getElementById("splash"), seen = false;
+    try { seen = sessionStorage.getItem("bizin.splash") === "1"; sessionStorage.setItem("bizin.splash", "1"); } catch (e) {}
+    if (seen) { sp.parentNode.removeChild(sp); return; }
+    var done = function () { sp.classList.add("gone"); setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); window.dispatchEvent(new Event("bizin:ready")); }, 480); };
+    sp.addEventListener("click", done);
+    setTimeout(done, 1900);
+  })();
+</script>
+<div id="ask" role="dialog" aria-modal="true" aria-labelledby="askT"><div class="box"><h2 id="askT">What should we call you?</h2><p>Just a first name, so BizIn can say hello. It stays on this device.</p>
+  <input id="askIn" type="text" maxlength="30" autocomplete="given-name" placeholder="Your name"><div class="acts"><button class="skip" id="askSkip">Skip</button><button class="btn" id="askGo">Continue</button></div></div></div>
 <div id="chrome"></div>
 <main class="wrap">
   <div class="hello"><h1 id="hi">Hello.</h1><p>Something new, every time.</p></div>
@@ -81,7 +115,28 @@ const CAT = window.CATALOG || [], WORDS = window.BASE_TERMS || [], FX = (window.
 const EPS = Object.entries(window.EPISODES || {}).flatMap(([show, list]) => list.map(e => ({ ...e, show })));
 const NEWS = window.NEWS || [];
 const h = new Date().getHours();
-$("#hi").textContent = h < 5 ? "Still up?" : h < 12 ? "Good morning." : h < 18 ? "Good afternoon." : "Good evening.";
+const NAME_KEY = "bizin.name";
+const getName = () => { try { return (localStorage.getItem(NAME_KEY) || "").trim(); } catch (e) { return ""; } };
+function greet() {
+  const g = h < 5 ? "Still up" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening", n = getName(), el = $("#hi");
+  el.textContent = g;
+  if (n) { el.append(", "); const sp = document.createElement("span"); sp.className = "nm"; sp.title = "Change name"; sp.textContent = n; sp.onclick = () => askName(true); el.append(sp); }
+  el.append(".");
+}
+function askName(force) {
+  const box = $("#ask"), inp = $("#askIn");
+  inp.value = getName(); box.classList.add("show"); setTimeout(() => inp.focus(), 60);
+  const close = save => {
+    try { if (save) localStorage.setItem(NAME_KEY, inp.value.trim().slice(0, 30)); localStorage.setItem("bizin.asked", "1"); } catch (e) {}
+    box.classList.remove("show"); greet();
+  };
+  $("#askGo").onclick = () => close(true);
+  $("#askSkip").onclick = () => close(false);
+  inp.onkeydown = e => { if (e.key === "Enter") close(true); };
+}
+greet();
+let asked = false; try { asked = localStorage.getItem("bizin.asked") === "1"; } catch (e) { asked = true; }
+if (!asked) { const go = () => setTimeout(() => askName(false), 250); document.getElementById("splash") ? window.addEventListener("bizin:ready", go, { once: true }) : go(); }
 
 function forYou() {
   const cards = shuffle([
