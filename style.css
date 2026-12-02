@@ -163,3 +163,8 @@ mark.hl { background: rgba(216,184,120,.3); color: inherit; border-radius: 3px; 
   h1 { font-size: 30px; }
 }
 @media (min-width: 761px) and (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+
+.sitefoot { border-top: 1px solid var(--line); margin-top: 48px; padding: 22px 0 28px; font-size: 12.5px; color: var(--muted); }
+.sitefoot .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.sitefoot a { color: var(--muted); }
+@media (max-width: 760px) { .sitefoot { padding-bottom: 96px; } }

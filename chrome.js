@@ -19,6 +19,10 @@
   bar.innerHTML = items.map(i => `<a href="${i[0]}"${cur(i[0])}><svg viewBox="0 0 24 24">${i[2]}</svg><span>${i[1]}</span></a>`).join("");
   const slot = document.getElementById("chrome");
   if (slot) { slot.replaceWith(top); } else { document.body.prepend(top); }
+  const foot = document.createElement("footer");
+  foot.className = "sitefoot";
+  foot.innerHTML = '<div class="wrap"><span>BizIn · for learning, not advice</span><span><a href="about.html">About</a> · <a href="about.html#report">Report a mistake</a></span></div>';
+  document.body.appendChild(foot);
   document.body.appendChild(bar);
 })();
 

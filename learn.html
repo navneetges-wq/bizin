@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -59,7 +59,16 @@
   .endcard h2 { font-size: 40px; margin: 0 0 6px; letter-spacing: -0.03em; }
   @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
-<script src="chrome.js" defer></script>
+<script src="chrome.js?v=2" defer></script>
+<meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BizIn">
+<meta property="og:title" content="Learn — BizIn">
+<meta property="og:description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
+<meta property="og:url" content="https://navneetges-wq.github.io/bizin/learn.html">
+<meta property="og:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 </head>
 <body>
 <div id="chrome"></div>
@@ -168,7 +177,7 @@ function openReader(id) {
   const list = (t, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${t}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
   $("#readerBody").innerHTML = `<div class="progressbar"><span id="readProg"></span></div>
     <div class="topbtns"><div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span></div>
-      <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></div>
+      <span><button class="btn ghost" onclick="shareStory('${a.id}')">Share</button> <button class="btn ghost" onclick="document.getElementById('reader').close()">Close</button></span></div>
     <h2>${esc(a.title)}</h2><p class="lede">${esc(a.summary)}</p>
     ${a.keyNumbers && a.keyNumbers.length ? `<div class="numbers">${a.keyNumbers.map(n => `<div><b>${esc(n.value)}</b><span>${esc(n.label)}</span></div>`).join("")}</div>` : ""}
     ${a.sections.map(s => `<h3 class="sec">${esc(s.heading)}</h3>${s.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
@@ -181,6 +190,15 @@ function openReader(id) {
   $("#reader").showModal();
   const r = $("#readerBody"); r.scrollTop = 0;
   r.onscroll = () => { $("#readProg").style.width = (100 * r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight)) + "%"; };
+}
+async function shareStory(id) {
+  const a = ARTICLES.find(x => x.id === id); if (!a) return;
+  const url = new URL("learn.html?read=" + encodeURIComponent(id), location.href).href;
+  try {
+    if (navigator.share) { await navigator.share({ title: a.title, text: a.title + " · BizIn", url }); return; }
+    await navigator.clipboard.writeText(url);
+    alert("Link copied");
+  } catch (e) { /* cancelled */ }
 }
 $("#reader").addEventListener("click", e => { if (e.target.id === "reader") e.target.close(); });
 
