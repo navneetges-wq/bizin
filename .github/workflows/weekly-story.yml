@@ -44,5 +44,5 @@ jobs:
           git add drafts/ articles.js terms_auto.js
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Weekly AI story and jargon"
-          git pull --rebase -q
+          git pull --rebase --autostash -q
           git push
