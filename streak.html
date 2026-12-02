@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Streak — BizIn</title>
+<link rel="stylesheet" href="style.css?v=10">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+  .streak { max-width: 520px; margin: 0 auto; padding: 36px 20px 60px; }
+  .big { display: flex; align-items: baseline; gap: 14px; }
+  .big b { font: 700 clamp(88px, 24vw, 128px)/0.95 var(--serif); letter-spacing: -.04em; }
+  .big span { font-size: 17px; color: var(--muted); }
+  .note { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+  .cal { margin-top: 34px; }
+  .calhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .calhead h2 { margin: 0; font: 600 12px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .nav { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; padding: 0; }
+  .nav:disabled { opacity: .3; cursor: default; }
+  .nav svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 6px; }
+  .dow { text-align: center; font-size: 11.5px; letter-spacing: .08em; color: var(--muted); padding-bottom: 8px; }
+  .d { position: relative; height: 46px; display: grid; place-items: center; font-size: 13.5px; color: var(--muted); }
+  .d.future { opacity: .35; }
+  .d .band { position: absolute; top: 50%; height: 20px; transform: translateY(-50%); background: rgba(216,184,120,.38); display: block; }
+  .d .band.l { left: 0; right: 50%; }
+  .d .band.r { left: 50%; right: 0; }
+  .d .dot { position: relative; z-index: 1; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; }
+  .d.on .dot { background: var(--accent); color: #0b0a09; }
+  .d.on .dot svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .d.today:not(.on) .dot { border: 1px solid var(--accent); color: var(--text); }
+  .stats { display: flex; gap: 38px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .stats div b { display: block; font: 600 26px var(--serif); }
+  .stats div span { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .rule { margin-top: 26px; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+</style>
+<meta name="description" content="Your BizIn day streak.">
+</head>
+<body>
+<div id="chrome"></div>
+<main class="streak">
+  <div class="big"><b id="n">0</b><span id="lbl">day streak</span></div>
+  <p class="note" id="note"></p>
+
+  <section class="cal">
+    <div class="calhead">
+      <button class="nav" id="prev" aria-label="Previous month"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h2 id="month"></h2>
+      <button class="nav" id="next" aria-label="Next month"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <div class="stats"><div><b id="best">0</b><span>Best streak</span></div><div><b id="total">0</b><span>Days visited</span></div></div>
+  <p class="rule">A day counts when you open BizIn. Miss a day and the streak starts again. Kept only on this device.</p>
+</main>
+<script src="chrome.js?v=4" defer></script>
+<script>
+addEventListener("DOMContentLoaded", () => {
+  const S = window.BizStreak || { count: 0, best: 0, days: [], today: "" };
+  const on = new Set(S.days), $ = id => document.getElementById(id);
+  const key = (y, m, d) => y + "-" + String(m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+  $("n").textContent = S.count; $("lbl").textContent = S.count === 1 ? "day" : "day streak";
+  $("note").textContent = S.count >= 7 ? "Look at you, showing up." : S.count >= 2 ? "Keep it going." : "Come back tomorrow to start a streak.";
+  $("best").textContent = S.best; $("total").textContent = S.days.length;
+  const t = new Date(); let y = t.getFullYear(), m = t.getMonth();
+  const first = S.days.length ? new Date(S.days[0] + "T00:00:00") : t, minY = first.getFullYear(), minM = first.getMonth();
+  const CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  function draw() {
+    $("month").textContent = new Date(y, m, 1).toLocaleDateString(undefined, { month: "long", year: "numeric" });
+    const lead = new Date(y, m, 1).getDay(), dim = new Date(y, m + 1, 0).getDate();
+    let h = "SMTWTFS".split("").map(c => `<div class="dow">${c}</div>`).join("");
+    for (let i = 0; i < lead; i++) h += "<div></div>";
+    for (let d = 1; d <= dim; d++) {
+      const k = key(y, m, d), col = (lead + d - 1) % 7, isOn = on.has(k);
+      const prevOn = col > 0 && d > 1 && on.has(key(y, m, d - 1)), nextOn = col < 6 && d < dim && on.has(key(y, m, d + 1));
+      const future = new Date(y, m, d) > t && k !== S.today;
+      h += `<div class="d${isOn ? " on" : ""}${k === S.today ? " today" : ""}${future ? " future" : ""}">` +
+        (isOn && prevOn ? '<i class="band l"></i>' : "") + (isOn && nextOn ? '<i class="band r"></i>' : "") +
+        `<span class="dot">${isOn ? CHECK : d}</span></div>`;
+    }
+    $("grid").innerHTML = h;
+    $("prev").disabled = y === minY && m === minM; $("next").disabled = y === t.getFullYear() && m === t.getMonth();
+  }
+  $("prev").onclick = () => { m--; if (m < 0) { m = 11; y--; } draw(); };
+  $("next").onclick = () => { m++; if (m > 11) { m = 0; y++; } draw(); };
+  draw();
+});
+</script>
+</body>
+</html>
