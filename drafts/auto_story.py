@@ -70,6 +70,7 @@ def model_candidates():
     except Exception as e:
         print("could not list models:", e)
         out += ["gemini-2.5-flash", "gemini-2.0-flash"]
+    out += ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
     return list(dict.fromkeys(out))
 
 
@@ -83,7 +84,7 @@ def post(url, body, headers):
             with urllib.request.urlopen(req, timeout=150) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504): raise
+            if e.code not in (500, 502, 503, 504): raise
             last = e
         except (TimeoutError, urllib.error.URLError) as e:
             last = e
