@@ -2345,6 +2345,108 @@ window.ARTICLES = [
   "company": "Aircel"
  },
  {
+  "title": "Air India's Ongoing Transformation Amid Heavy Losses",
+  "industry": "Aviation",
+  "topics": [
+   "Crisis",
+   "Operations",
+   "Leadership"
+  ],
+  "summary": "Air India's board remains committed to its ongoing transformation despite facing a massive loss of over Rs 22,000 crore driven by external shocks. The airline is currently navigating a series of operational adjustments, cost-efficiency drives, and leadership reviews under the Tata Group.",
+  "keyNumbers": [
+   {
+    "label": "Annual Loss",
+    "value": "Rs 22,000 crore"
+   },
+   {
+    "label": "Acquisition Cost",
+    "value": "Rs 18,000 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Financial Pressures and Board Review",
+    "paragraphs": [
+     "Air India incurred a loss of over Rs 22,000 crore for the year ended March 2026. Independent Director Sanjiv Mehta noted that external shocks, such as Pakistan airspace closure and surging fuel prices, largely drove these financial figures.",
+     "Despite these heavy financial setbacks, the board remains fully determined to see through the airline's ongoing transformation. Senior leadership, including Tata Sons Chairman N Chandrasekaran and board member Noel Tata, recently reviewed the airline's performance at its Gurugram headquarters.",
+     "During these strategic reviews, the leadership focused heavily on implementing necessary cost cuts and discussing upcoming integration plans. The airline is exploring various measures to tackle mounting expenses while maintaining its broader commercial goals."
+    ]
+   },
+   {
+    "heading": "Operational Integration and Cost Control",
+    "paragraphs": [
+     "To combat rising operational hurdles, Air India and Air India Express are planning closer operational coordination. This integration effort aims to streamline finance, human resources, and information technology functions between the two carriers.",
+     "While backend functions are being merged for greater efficiency, operational and customer-facing activities will be kept strictly separate. New Chief Tewolde Gebremerium is leading these efforts with a practical, hands-on approach focused on strong commercial execution.",
+     "At the same time, the airline is evaluating stringent cost-cutting options across the board. Discussions have reportedly included potential employee furloughs and the temporary postponement of bonus payouts to manage cash flow."
+    ]
+   },
+   {
+    "heading": "Expanding Partnerships and Global Reach",
+    "paragraphs": [
+     "Air India continues to focus on strengthening its network through strategic international partnerships. The carrier recently upgraded its previous interline arrangement with Malta's national airline, KM Malta, into a codeshare agreement.",
+     "Starting December 1, this agreement allows Air India to place its 'AI' designator code on flights operated by KM Malta between Malta and six major European destinations. These locations include Amsterdam, Paris, Rome, Zurich, and both London Gatwick and London Heathrow.",
+     "Executives from both airlines highlight that this collaboration creates seamless single-itinerary travel for passengers. It also supports growing leisure and business travel demand between India and important international markets."
+    ]
+   },
+   {
+    "heading": "Regulatory Scrutiny and Facilities Management",
+    "paragraphs": [
+     "Regulatory bodies have ramped up inspections across key properties and commercial establishments associated with the airline. The Maharashtra Food and Drugs Administration recently inspected multiple establishments inside the state-owned Air India building.",
+     "During these routine checks, the regulatory agency recovered financial penalties and issued improvement notices for various safety and hygiene violations. Such compliance checks highlight the constant need for meticulous facility management in large corporate properties.",
+     "Management must ensure that all internal vendors and leased spaces strictly adhere to local statutory norms. Failing to maintain these operational standards invites public scrutiny and regulatory penalties that can harm organizational reputation."
+    ]
+   }
+  ],
+  "warningSigns": [
+   "Surging overhead costs outpacing incoming revenue streams during periods of external market shocks.",
+   "Heavy reliance on external subsidies or piecemeal funding arrangements to sustain daily operations.",
+   "Frequent regulatory penalties and compliance failures across office spaces or operational units.",
+   "A heavy backlog of overdue financial obligations or delayed vendor payments."
+  ],
+  "lessons": [
+   "External economic shocks and rising fuel prices can severely destabilize high-overhead businesses.",
+   "Close operational coordination between parent entities and subsidiaries helps streamline backend expenses.",
+   "Strategic partnerships like codeshare agreements allow businesses to expand global reach without heavy capital expenditure."
+  ],
+  "tryThis": [
+   "Audit all recurring operational expenses to identify immediate areas for cost rationalization.",
+   "Integrate administrative functions across related business units to eliminate administrative redundancies."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You are managing a legacy business facing massive financial losses and rising operational costs. You must decide how to approach the turnaround.",
+   "choices": [
+    "Keep operating independently with existing structures and absorb ongoing losses.",
+    "Execute strict operational integration, cost-efficiency drives, and strategic partnership expansion.",
+    "Shut down operations immediately to avoid any further financial liabilities."
+   ],
+   "actual": 1,
+   "what": "The leadership chose to pursue a rigorous transformation plan centered on cost efficiency, backend integration with subsidiaries, and expanded global codeshare partnerships.",
+   "lesson": "Deep structural transformation and focused execution are essential to steady a troubled enterprise against external market shocks."
+  },
+  "sources": [
+   {
+    "title": "Air India : Latest News Headlines, Videos and Photo Galleries on Air India | Business Standard",
+    "url": "https://www.business-standard.com/topic/air-india"
+   },
+   {
+    "title": "Latest News on air india - ANI News - Asia’s Premier News Agency",
+    "url": "https://www.aninews.in/topic/air-india/page/6"
+   },
+   {
+    "title": "Air India Express: Latest News, News Articles, Photos, Videos - NewsBytes",
+    "url": "https://www.newsbytesapp.com/news/business/air-india-express"
+   }
+  ],
+  "id": "airindia-20261202",
+  "brief": true,
+  "kind": "failure",
+  "company": "Air India",
+  "auto": true,
+  "researched": "2026-12-02",
+  "status": "Crisis"
+ },
+ {
   "id": "bisleri",
   "kind": "case",
   "brief": true,

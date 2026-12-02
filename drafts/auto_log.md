@@ -14,3 +14,5 @@
 - 2026-12-02 06:54 UTC: No new company found in this week's headlines
 - 2026-12-02 07:05 UTC: Chose a new company from the news: Ola Electric
 - 2026-12-02 07:05 UTC: Ola Electric: NOT published (too short (248 words))
+- 2026-12-02 07:06 UTC: Chose a new company from the news: Air India
+- 2026-12-02 07:07 UTC: Air India: published (413 words, 3 sources, model gemini-flash-lite-latest)
