@@ -34,3 +34,17 @@ try { history.scrollRestoration = "manual"; } catch (e) {}
   addEventListener("pageshow", top);
   addEventListener("hashchange", () => window.scrollTo(0, 0));
 })();
+
+/* Day streak: counts each calendar day (your device's time) the app is opened; a missed day resets it to 1. Stored only on this device. */
+window.BizStreak = (function () {
+  const KEY = "bizin.streak", day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const now = new Date(), today = day(now), y = new Date(now); y.setDate(y.getDate() - 1);
+  let s = { last: "", count: 0, best: 0 };
+  try { s = Object.assign(s, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+  if (s.last !== today) {
+    s.count = s.last === day(y) ? s.count + 1 : 1;
+    s.best = Math.max(s.best || 0, s.count); s.last = today;
+    try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
+  }
+  return { count: s.count, best: s.best };
+})();
