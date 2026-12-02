@@ -64,7 +64,7 @@ def model_candidates():
         names = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
         good = [n for n in names if "flash" in n and not re.search(r"image|tts|live|audio|thinking|exp|vision|robotics|computer|8b", n)]
         good.sort(key=lambda n: (("preview" in n), ("lite" in n), [-int(x) for x in re.findall(r"\d+", n)]))
-        out += good[:4]
+        out += good[:3]
         print("Gemini models available:", good[:4])
     except Exception as e:
         print("could not list models:", e)
@@ -75,11 +75,11 @@ def model_candidates():
 def post(url, body, headers):
     import time, urllib.error
     last = None
-    for wait in (0, 20, 60, 120):
+    for wait in (0, 20):
         time.sleep(wait)
         try:
             req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
-            with urllib.request.urlopen(req, timeout=240) as r:
+            with urllib.request.urlopen(req, timeout=150) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504): raise

@@ -11,7 +11,7 @@ permissions:
 jobs:
   story:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -24,14 +24,14 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python3 drafts/auto_story.py
+        run: python3 -u drafts/auto_story.py
 
       - name: Add new jargon terms from this week's headlines
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python3 drafts/auto_jargon.py
+        run: python3 -u drafts/auto_jargon.py
 
       - name: Publish what passed the checks
         run: |
