@@ -1,0 +1,3 @@
+- 2026-12-02 06:14 UTC: Gemini  failed: HTTP Error 404: Not Found
+- 2026-12-02 06:14 UTC: Gemini  failed: HTTP Error 404: Not Found
+- 2026-12-02 06:14 UTC: BharatPe: NOT published (too short (599 words))
