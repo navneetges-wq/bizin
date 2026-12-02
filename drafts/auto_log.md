@@ -12,3 +12,5 @@
 - 2026-12-02 06:54 UTC: Gemini gemini-2.5-flash-lite failed while finding a company: HTTP Error 404: Not Found
 - 2026-12-02 06:54 UTC: Gemini gemini-2.0-flash failed while finding a company: HTTP Error 404: Not Found
 - 2026-12-02 06:54 UTC: No new company found in this week's headlines
+- 2026-12-02 07:05 UTC: Chose a new company from the news: Ola Electric
+- 2026-12-02 07:05 UTC: Ola Electric: NOT published (too short (248 words))
