@@ -112,7 +112,7 @@ def research(company, kind, brief=False):
         for r in res.get("results", []):
             url = r.get("url", "")
             text = (r.get("raw_content") or r.get("content") or "").strip()
-            if not url or url in seen or len(text) < 400 or "wikipedia.org" in url and len(docs) > 8:
+            if not url or re.search(r"/(topic|topics|tag|tags|page|category|author|search)/", url) or url in seen or len(text) < 400 or "wikipedia.org" in url and len(docs) > 8:
                 continue
             seen.add(url)
             docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:4500 if brief else 7000]})
