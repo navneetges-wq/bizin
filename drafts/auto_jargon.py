@@ -24,7 +24,7 @@ def model_candidates():
         ms = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("models", [])
         names = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
         good = [n for n in names if "flash" in n and not re.search(r"image|tts|live|audio|thinking|exp|vision|robotics|computer|8b", n)]
-        good.sort(key=lambda n: (("preview" in n), ("lite" in n), [-int(x) for x in re.findall(r"\d+", n)]))
+        good.sort(key=lambda n: (("lite" not in n), ("preview" in n), [-int(x) for x in re.findall(r"\d+", n)]))  # free tier only covers the Flash-Lite model
         out += good[:3]
         print("Gemini models available:", good[:4])
     except Exception as e:
