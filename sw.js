@@ -4,7 +4,7 @@
    - Icons: cache first.
    - Anything from other sites (news links, YouTube) is never touched.
    Bump VERSION only if you change this file's strategy. */
-const VERSION = "bizin-v17";
+const VERSION = "bizin-v18";
 const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "about.html", "streak.html", "style.css?v=12", "chrome.js?v=5", "highlights.js", "manifest.webmanifest",
   "articles.js", "catalog.js", "shutdowns.js", "news.js", "podcasts.js", "shows.js", "effects.js", "effects_more.js", "terms_base.js", "terms_more.js",
   "terms_auto.js", "fonts/BricolageGrotesque-latin.woff2", "fonts/InstrumentSans-latin.woff2", "icons/icon-192.png", "icons/icon-512.png"];

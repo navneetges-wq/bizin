@@ -7,6 +7,9 @@ that show is kept. Shows without a verified channel simply have no auto-episodes
 import json, pathlib, sys, urllib.request, xml.etree.ElementTree as ET
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "podcasts.js")
+import json as _json
+DUR_FILE = pathlib.Path(__file__).resolve().parent / "durations.json"      # video id -> seconds, so each video is looked up once
+DUR = _json.loads(DUR_FILE.read_text()) if DUR_FILE.exists() else {}
 # show name (must match learn.html) -> YouTube channel id (each verified by reading its latest videos)
 CHANNELS = {
     "Figuring Out": "UCzwCEE_PchiBULMnAJqhGVg",
@@ -66,6 +69,30 @@ CHANNELS = {
     "INSEAD": "UC9aeQQ-NqjHS3nfiod2PMSA",
     "Atlassian": "UCmM5yxBJKu-JMJ3Js2wE6vw",
 }
+import re, time
+HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept-Language": "en", "Cookie": "CONSENT=YES+1"}
+MIN_SECONDS = 10 * 60          # podcasts page: only full-length episodes (10 minutes or more)
+KEEP_PER_SHOW = 40
+
+
+def duration(vid):
+    """Length in seconds from the watch page (read only until it shows up), or None."""
+    try:
+        r = urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/watch?v=" + vid, headers=HEADERS), timeout=25)
+        buf = ""
+        while len(buf) < 3_000_000:
+            chunk = r.read(200_000).decode("utf8", "ignore")
+            if not chunk:
+                break
+            buf += chunk
+            m = re.search(r'"lengthSeconds":"(\d+)"', buf)
+            if m:
+                return int(m.group(1))
+    except Exception:
+        pass
+    return None
+
+
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 old = {}
@@ -89,9 +116,18 @@ for show, cid in CHANNELS.items():
                 continue
             eps.append({"title": title, "id": vid, "date": (e.findtext("a:published", namespaces=NS) or "")[:10]})
         if eps:
-            result[show] = eps[:15]
+            merged = {e["id"]: e for e in old.get(show, [])}
+            merged.update({e["id"]: e for e in eps[:15]})
+            for e in merged.values():
+                if e["id"] not in DUR:
+                    d = duration(e["id"]); time.sleep(0.15)
+                    if d is not None:
+                        DUR[e["id"]] = d
+                if e["id"] in DUR:
+                    e["dur"] = DUR[e["id"]]
+            result[show] = sorted(merged.values(), key=lambda e: e["date"], reverse=True)[:KEEP_PER_SHOW]
             ok += 1
-        print(f"{show:24} {len(eps[:15])} episodes, newest {eps[0]['date'] if eps else '-'}")
+        print(f"{show:24} {len(eps[:15])} in feed, {len(result.get(show, []))} kept, newest {eps[0]['date'] if eps else '-'}")
     except Exception as ex:
         print(f"{show:24} FAILED ({ex}); keeping old data")
 
@@ -114,7 +150,7 @@ def relevant(show, title):
     return True if show in CORE else bool(ALLOW.search(title))
 removed = []
 for show in list(result):
-    keep = [e for e in result[show] if relevant(show, e["title"])]
+    keep = [e for e in result[show] if relevant(show, e["title"]) and e.get("dur", 0) >= MIN_SECONDS]
     removed += [(show, e["title"]) for e in result[show] if not relevant(show, e["title"])]
     result[show] = keep
 print(f"removed {len(removed)} off-topic episodes")
@@ -125,4 +161,5 @@ if ok == 0 and old:
     sys.exit(0)
 OUT.write_text("/* Newest episodes per show from YouTube channel feeds. Updated by drafts/build_podcasts.py */\n"
                "window.EPISODES = " + json.dumps(result, ensure_ascii=False, indent=0) + ";\n")
+DUR_FILE.write_text(_json.dumps(DUR))
 print(f"wrote {len(result)} shows to {OUT}")
