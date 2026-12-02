@@ -5,3 +5,10 @@
 - 2026-12-02 06:51 UTC: Gemini gemini-3.8-flash failed while finding a company: HTTP Error 429: Too Many Requests
 - 2026-12-02 06:51 UTC: Gemini gemini-3.7-flash failed while finding a company: HTTP Error 429: Too Many Requests
 - 2026-12-02 06:51 UTC: No new company found in this week's headlines
+- 2026-12-02 06:53 UTC: Gemini gemini-flash-latest failed while finding a company: HTTP Error 503: Service Unavailable
+- 2026-12-02 06:53 UTC: Gemini gemini-3.8-flash failed while finding a company: HTTP Error 429: Too Many Requests
+- 2026-12-02 06:54 UTC: Gemini gemini-3.7-flash failed while finding a company: HTTP Error 503: Service Unavailable
+- 2026-12-02 06:54 UTC: Gemini gemini-2.5-flash failed while finding a company: HTTP Error 404: Not Found
+- 2026-12-02 06:54 UTC: Gemini gemini-2.5-flash-lite failed while finding a company: HTTP Error 404: Not Found
+- 2026-12-02 06:54 UTC: Gemini gemini-2.0-flash failed while finding a company: HTTP Error 404: Not Found
+- 2026-12-02 06:54 UTC: No new company found in this week's headlines
