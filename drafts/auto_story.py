@@ -115,15 +115,15 @@ def research(company, kind, brief=False):
             if not url or re.search(r"/(topic|topics|tag|tags|page|category|author|search)/", url) or url in seen or len(text) < 400 or "wikipedia.org" in url and len(docs) > 8:
                 continue
             seen.add(url)
-            docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:4500 if brief else 7000]})
-    return docs[:7 if brief else 14]
+            docs.append({"url": url, "title": r.get("title", url), "text": re.sub(r"\s+", " ", text)[:4500 if brief else 5000]})
+    return docs[:7 if brief else 9]
 
 
 # ---------- writing ----------
 SCHEMA_HINT = """Return JSON with exactly these keys:
 {"title": str (max 70 chars), "industry": str, "topics": [2-4 of %s],
  "summary": str (2 sentences), "keyNumbers": [{"label": str, "value": str}] (3-5, each copied from a source),
- "sections": [{"heading": str, "paragraphs": [str, ...]}] (7-9 sections),
+ "sections": [{"heading": str, "paragraphs": [str, ...]}] (5-7 sections),
  %s"lessons": [4-6 one-sentence lessons], "tryThis": [3-4 concrete actions for a small Indian business],
  "decision": {"year": str, "situation": str (second person), "choices": [3 options], "actual": 0|1|2, "what": str, "lesson": str},
  "sources": [list of source numbers you used, at least 4]}"""
@@ -156,7 +156,7 @@ Return JSON with exactly these keys:
 SOURCES
 {sources}"""
     else:
-      prompt = f"""You write long, careful business case studies for Indian founders and small-business owners.
+      prompt = f"""You write careful, medium-length business case studies for Indian founders and small-business owners.
 Write about {company}{' (a ' + status.lower() + ' story)' if status else ''}.
 
 RULES
@@ -164,7 +164,7 @@ RULES
 - If sources disagree, say so. If something isn't in the sources, leave it out.
 - Plain English, short sentences, explain jargon. Use ₹ and lakh/crore where the source does.
 - Write in your own words. No copied sentences. At most one direct quote under 15 words.
-- Body length: {'2,400-2,800' if longer else '2,100-2,600'} words across the sections.
+- Body length: {'1,300-1,600' if longer else '1,100-1,400'} words across the sections (MINIMUM 1,000).
 - No made-up people or anecdotes. Use "alleged" for allegations.
 
 {SCHEMA_HINT % (TOPICS, extra)}
@@ -205,9 +205,9 @@ def check(a, docs, kind, company="", brief=False):
         problems.append("missing warningSigns")
     body = " ".join(p for s in a["sections"] for p in s.get("paragraphs", []))
     words = len(body.split())
-    if words < (400 if brief else 1900):
+    if words < (400 if brief else 950):
         problems.append(f"too short ({words} words)")
-    if not (3 if brief else 6) <= len(a["sections"]) <= (5 if brief else 10):
+    if not (3 if brief else 5) <= len(a["sections"]) <= (5 if brief else 9):
         problems.append(f"{len(a['sections'])} sections")
     src = [i for i in a["sources"] if isinstance(i, int) and 1 <= i <= len(docs)]
     need_src = 3 if brief else 4
