@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -34,7 +34,6 @@
   #ask .acts { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
   #ask .skip { background: none; border: 0; color: var(--muted); font: 14px var(--sans); cursor: pointer; padding: 6px 2px; }
   .nm { cursor: pointer; }
-  #streak { text-decoration: none; margin-left: 10px; font: 500 12px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
   .hello { padding: 30px 0 8px; }
   .hello h1 { font-size: clamp(34px, 7vw, 56px); margin: 0; }
   .hello p { margin: 6px 0 0; color: var(--muted); font-family: var(--serif); font-style: normal; font-size: 18px; }
@@ -52,7 +51,7 @@
   .again button { border: 1px solid var(--line); background: none; color: var(--muted); padding: 9px 20px; border-radius: 999px; font: inherit; font-size: 13.5px; cursor: pointer; }
   .again button:hover { color: var(--accent); border-color: var(--accent); }
 </style>
-<script src="chrome.js?v=4" defer></script>
+<script src="chrome.js?v=5" defer></script>
 <meta name="description" content="Free business learning for Indian founders: real case studies, failures, a plain-English dictionary, podcasts and daily news.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -79,7 +78,7 @@
   <input id="askIn" type="text" maxlength="30" autocomplete="given-name" placeholder="Your name"><div class="acts"><button class="skip" id="askSkip">Skip</button><button class="btn" id="askGo">Continue</button></div></div></div>
 <div id="chrome"></div>
 <main class="wrap">
-  <div class="hello"><h1 id="hi">Hello.</h1><p>Something new, every time.<a id="streak" href="streak.html" aria-label="Open your streak"></a></p></div>
+  <div class="hello"><h1 id="hi">Hello.</h1><p>Something new, every time.</p></div>
 
   <div class="row-title"><h2>For you</h2></div>
   <div class="marquee" id="marq"><div class="track" id="forYou"></div></div>
@@ -135,7 +134,6 @@ function askName(force) {
   inp.onkeydown = e => { if (e.key === "Enter") close(true); };
 }
 greet();
-addEventListener("DOMContentLoaded", () => { const n = window.BizStreak && window.BizStreak.count; if (n >= 1) $("#streak").textContent = "· " + n + (n === 1 ? " day" : " day streak"); });
 let asked = false; try { asked = localStorage.getItem("bizin.asked") === "1"; } catch (e) { asked = true; }
 if (!asked) { const go = () => setTimeout(() => askName(false), 250); document.getElementById("splash") ? window.addEventListener("bizin:ready", go, { once: true }) : go(); }
 

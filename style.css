@@ -206,3 +206,9 @@ mark.hl { background: rgba(216,184,120,.3); color: inherit; border-radius: 3px; 
 @media (max-width: 760px) { .sitefoot { padding-bottom: 96px; } }
 
 .vtrack > .vid { flex: 0 0 min(280px, 72vw); width: min(280px, 72vw); }
+
+.flame { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: #f0a04b; font: 600 14px var(--sans); padding: 6px 10px; border-radius: 999px; margin-left: auto; margin-right: 18px; }
+.flame svg { width: 22px; height: 22px; fill: currentColor; filter: drop-shadow(0 0 6px rgba(240,160,75,.35)); }
+.flame b { font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+.flame:hover, .flame[aria-current] { background: rgba(240,160,75,.1); }
+@media (max-width: 760px) { .flame { margin-right: 0; } }

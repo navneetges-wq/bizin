@@ -56,3 +56,14 @@ window.BizStreak = (function () {
   try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
   return { count: s.count, best: s.best, days: s.days, today: today };
 })();
+
+/* Flame: streak count in the top bar, links to the streak calendar. */
+(function () {
+  const top = document.querySelector(".topbar .wrap"), nav = document.querySelector(".mainnav");
+  if (!top || !window.BizStreak) return;
+  const a = document.createElement("a");
+  a.className = "flame"; a.href = "streak.html"; a.setAttribute("aria-label", window.BizStreak.count + " day streak");
+  if (location.pathname.split("/").pop() === "streak.html") a.setAttribute("aria-current", "page");
+  a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.3 1.8c.3 3.2 1.9 5.2 3.7 7.1 1.7 1.8 3.2 3.7 3.2 6.6a7.2 7.2 0 0 1-14.4 0c0-2.3 1-4 2.3-5.4.2 1.4.9 2.3 1.9 2.7-.2-3.6.2-7.3 3.3-11zM12 20.4a3.2 3.2 0 0 0 3.2-3.2c0-1.4-.9-2.4-1.8-3.4-.5-.5-.9-1.1-1.1-1.9-.8 1-2.2 2.2-2.2 4.1.1 2.1 1 4.4 1.9 4.4z"/></svg><b>' + window.BizStreak.count + '</b>';
+  nav ? top.insertBefore(a, nav) : top.appendChild(a);
+})();
