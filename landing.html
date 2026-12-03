@@ -341,6 +341,64 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 .tip, .scrollhint { font: 400 13.5px "IBM Plex Sans Condensed", sans-serif; color: var(--grey); margin: 10px 0 0; text-transform: none; letter-spacing: 0; }
 .guide { display: grid; grid-template-columns: 1fr; gap: 10px; }
 
+
+/* ---- pinned install scene ---- */
+.pin { height: 340vh; position: relative; }
+.pin .classi { position: sticky; top: 64px; height: calc(100vh - 64px); min-height: 560px; display: flex; flex-direction: column; justify-content: center; padding: 0 !important; overflow: hidden; }
+.pin .classi h2 { margin-bottom: 2px; }
+.pin .classi .lede { margin-bottom: 18px; }
+.steps li.on { transform: none; }
+@media (max-width: 860px) {
+  .pin .classi { min-height: 0; justify-content: flex-start; padding-top: 18px !important; }
+  .pin .classi h2 { font-size: 27px; } .pin .classi .lede { font-size: 15px; margin-bottom: 6px; }
+  .inst { grid-template-columns: 1fr; gap: 4px; }
+  .stage { height: 300px !important; width: 100%; }
+  .phonewrap { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.54); }
+  .stage .stepnum { font-size: 240px !important; }
+  .stage .dots2 { display: none; }
+  .instcol { display: flex; flex-direction: column; align-items: center; }
+  .seg { margin: 0 0 10px; } .seg button { padding: 6px 12px; font-size: 11.5px; }
+  .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0; width: 100%; }
+  .steps::before, .steps .fill { display: none; }
+  .steps li { margin: 0; padding: 8px; grid-template-columns: 24px 1fr; gap: 8px; font-size: 12.5px; line-height: 1.3; border: 1px solid var(--hair); }
+  .steps li.on { border-color: #161412; background: #e6e0d4; }
+  .steps li .n { width: 22px; height: 22px; font-size: 11px; }
+  .steps b { font-size: 14px; }
+  .tip { font-size: 12px; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .pin { height: auto; } .pin .classi { position: static; height: auto; } }
+
+/* ---- hero: an editor's red pen corrects the word ---- */
+.edit { position: relative; display: inline-block; }
+.edit .old { position: relative; display: inline-block; transition: color .4s; }
+.edit .old::after { content: ""; position: absolute; left: -2%; right: -2%; top: 52%; height: .07em; background: var(--red); transform: scaleX(0) rotate(-2deg); transform-origin: left; transition: transform .35s cubic-bezier(.5,0,.3,1); }
+.edit.strike .old::after { transform: scaleX(1) rotate(-2deg); }
+.edit .new { position: absolute; left: 4%; bottom: 82%; font: italic 400 .42em/1 var(--head); color: var(--red); white-space: nowrap; opacity: 0; transform: translateY(8px) rotate(-3deg); transition: opacity .3s, transform .35s; pointer-events: none; }
+.edit .new::before { content: "‸"; position: absolute; left: 22%; top: 100%; font-style: normal; font-size: 1.4em; line-height: .7; }
+.edit.show .new { opacity: 1; transform: translateY(0) rotate(-3deg); }
+.edit .old.fresh { color: var(--red); }
+
+/* ---- letterpress: tiles press into the paper as they arrive ---- */
+.press { opacity: .28; filter: blur(1.4px); transform: scale(1.012); transition: opacity .7s ease, filter .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.press.inked { opacity: 1; filter: none; transform: none; }
+
+/* ---- streak calendar in "how it works" ---- */
+.week { display: flex; gap: 6px; margin-top: 14px; align-items: center; }
+.week i { width: 30px; height: 34px; border: 1.5px solid var(--ink); display: grid; place-items: center; font: 600 11px var(--cond); font-style: normal; position: relative; }
+.week i::after { content: "✓"; position: absolute; inset: 0; display: grid; place-items: center; background: var(--ink); color: var(--paper); font: 700 16px var(--cond); transform: scale(0); transition: transform .3s cubic-bezier(.2,.9,.3,1.4); }
+.week i.ok::after { transform: scale(1); }
+.week .fl { width: 34px; height: 34px; color: #b9b1a3; transition: color .5s, transform .5s cubic-bezier(.2,.9,.3,1.5); transform: scale(.7); }
+.week .fl svg { width: 100%; height: 100%; fill: currentColor; }
+.week .fl.lit { color: #d9772b; transform: scale(1.05); }
+.week b.cnt { font: 700 18px var(--head); color: var(--ink); margin-left: 2px; opacity: 0; transition: opacity .4s; }
+.week b.cnt.on { opacity: 1; }
+
+/* ---- the verdict stamp thumps down ---- */
+.stamp { animation: thump .5s cubic-bezier(.3,1.6,.4,1) both; }
+@keyframes thump { 0% { opacity: 0; transform: scale(2.4) rotate(-14deg); } 60% { opacity: 1; transform: scale(.94) rotate(-3deg); } 100% { transform: scale(1) rotate(-4deg); } }
+.verdict.shake { animation: shake .3s .3s; }
+@keyframes shake { 30% { transform: translate(2px, 1px); } 60% { transform: translate(-2px, -1px); } }
+
 /* ================= landing layout ================= */
 body::before { opacity: .25; }
 .nav { position: sticky; top: 0; z-index: 40; background: rgba(241,237,228,.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
@@ -411,7 +469,7 @@ footer .links a { margin-left: 18px; }
 <main class="page">
   <section class="hero">
     <div>
-      <h1>Learn one business lesson a day.</h1>
+      <h1>Learn one business <span class="edit" id="edit"><span class="old" id="editOld">lesson</span><span class="new" id="editNew"></span></span> a day.</h1>
       <p class="sub">Real case studies, failures, news and business words, in one free app.</p>
       <div class="btns"><a class="cta" href="index.html">Open BizIn, it's free</a><a class="cta line" href="#classifieds">Add to your phone</a></div>
       <div class="trust"><span>Free</span><span>No sign-up</span><span>New every morning</span></div>
@@ -428,12 +486,12 @@ footer .links a { margin-left: 18px; }
     <h2>Everything business, in one place.</h2>
     <p class="lede">Pick a section. Each takes five minutes.</p>
     <div class="tiles">
-      <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h3>Case studies</h3><p>How Jio, Amul and DMart grew.</p><span class="go">Read →</span></a>
-      <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg><h3>Failures</h3><p>Why Kingfisher and Byju's fell.</p><span class="go">Read →</span></a>
-      <a class="tile" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13L6 7M12 13l6-6M6 7V3M18 7V3"/></svg><h3>Decisions</h3><p>Make the founder's call.</p><span class="go">Play →</span></a>
-      <a class="tile" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h3>Words</h3><p>1,400+ terms in plain English.</p><span class="go">Learn →</span></a>
-      <a class="tile" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>News</h3><p>Today's business headlines.</p><span class="go">Browse →</span></a>
-      <a class="tile" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcasts</h3><p>Full episodes from 50+ shows.</p><span class="go">Listen →</span></a>
+      <a class="tile press" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h3>Case studies</h3><p>How Jio, Amul and DMart grew.</p><span class="go">Read →</span></a>
+      <a class="tile press" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg><h3>Failures</h3><p>Why Kingfisher and Byju's fell.</p><span class="go">Read →</span></a>
+      <a class="tile press" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13L6 7M12 13l6-6M6 7V3M18 7V3"/></svg><h3>Decisions</h3><p>Make the founder's call.</p><span class="go">Play →</span></a>
+      <a class="tile press" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h3>Words</h3><p>1,400+ terms in plain English.</p><span class="go">Learn →</span></a>
+      <a class="tile press" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>News</h3><p>Today's business headlines.</p><span class="go">Browse →</span></a>
+      <a class="tile press" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcasts</h3><p>Full episodes from 50+ shows.</p><span class="go">Listen →</span></a>
     </div>
   </section>
 
@@ -443,7 +501,8 @@ footer .links a { margin-left: 18px; }
     <div class="how">
       <div><b>1</b><h3>Open BizIn</h3><p>On your phone or laptop.</p></div>
       <div><b>2</b><h3>Read today's pick</h3><p>A story, a word, a headline.</p></div>
-      <div><b>3</b><h3>Come back tomorrow</h3><p>Your streak grows every day.</p></div>
+      <div><b>3</b><h3>Come back tomorrow</h3><p>Your streak grows every day.</p>
+        <div class="week" id="week"><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i><span class="fl" id="wkFlame"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.3 1.8c.3 3.2 1.9 5.2 3.7 7.1 1.7 1.8 3.2 3.7 3.2 6.6a7.2 7.2 0 0 1-14.4 0c0-2.3 1-4 2.3-5.4.2 1.4.9 2.3 1.9 2.7-.2-3.6.2-7.3 3.3-11zM12 20.4a3.2 3.2 0 0 0 3.2-3.2c0-1.4-.9-2.4-1.8-3.4-.5-.5-.9-1.1-1.1-1.9-.8 1-2.2 2.2-2.2 4.1.1 2.1 1 4.4 1.9 4.4z"/></svg></span><b class="cnt" id="wkCnt">7</b></div></div>
     </div>
   </section>
 
@@ -460,6 +519,7 @@ footer .links a { margin-left: 18px; }
     </div>
   </section>
 
+  <div class="pin" id="pin">
   <section class="block classi" id="classifieds">
     <h2 style="text-align:center">Put BizIn on your phone</h2>
     <p class="lede" style="text-align:center">Free. No app store.</p>
@@ -484,6 +544,7 @@ footer .links a { margin-left: 18px; }
       </div>
     </div>
   </section>
+  </div>
 </main>
 
 <section class="closing">
@@ -529,10 +590,41 @@ function verdict(pick) {
   $("ballot").querySelectorAll("label").forEach((l, i) => { l.classList.toggle("right", i === d.a); l.querySelector("input").disabled = true; });
   $("verdict").innerHTML = `<div class="stamp ${same ? "ok" : ""}">${same ? "Same call as the company" : "They chose " + "ABC"[d.a]}</div><p>${esc(d.w)}</p>
     <button class="btnline solid" id="nextD">Next</button><a class="btnline" href="learn.html#game">Play 10 rounds</a>`;
+  $("verdict").classList.remove("shake"); void $("verdict").offsetWidth; $("verdict").classList.add("shake");
   $("nextD").onclick = () => { di = (di + 1) % DEC.length; ask(); };
 }
 ask();
 
+
+
+/* ---------- hero: the red pen ---------- */
+(function () {
+  const ed = $("edit"), oldW = $("editOld"), newW = $("editNew");
+  const WORDS = ["lesson", "story", "mistake", "decision", "word"];
+  let k = 0;
+  if (STILL) return;
+  function cycle() {
+    const next = WORDS[(k + 1) % WORDS.length];
+    ed.classList.add("strike");
+    setTimeout(() => { newW.textContent = next; ed.classList.add("show"); }, 420);
+    setTimeout(() => { ed.classList.remove("strike", "show"); oldW.textContent = next; oldW.classList.add("fresh"); k++; }, 1700);
+    setTimeout(() => oldW.classList.remove("fresh"), 2300);
+  }
+  setTimeout(() => { cycle(); setInterval(() => { if (!document.hidden) cycle(); }, 3600); }, 1600);
+})();
+
+/* ---------- letterpress tiles ---------- */
+document.querySelectorAll(".press").forEach((el, i) => {
+  if (STILL) { el.classList.add("inked"); return; }
+  onView(el, t => setTimeout(() => t.classList.add("inked"), (i % 3) * 120), { threshold: .35 });
+});
+
+/* ---------- streak week ---------- */
+onView($("week"), w => {
+  const days = [...w.querySelectorAll("i")];
+  days.forEach((d, i) => setTimeout(() => d.classList.add("ok"), STILL ? 0 : 200 + i * 170));
+  setTimeout(() => { $("wkFlame").classList.add("lit"); $("wkCnt").classList.add("on"); }, STILL ? 0 : 200 + days.length * 170 + 150);
+}, { threshold: .6 });
 
 /* ---------- film ---------- */
 const v = $("filmV");
@@ -547,11 +639,11 @@ const GUIDES = {
   ios: { bar: ["back", "fwd", "share", "book", "tabs"], hot: 2,
     sheet: [["Copy", ""], ["Add to Reading List", ""], ["Add to Home Screen", "＋"], ["Find on Page", ""]],
     steps: [["Open in Safari", "Not Chrome."], ["Tap Share", "The square with an arrow."], ["Add to Home Screen", "Then tap Add."], ["Open BizIn", "From your home screen."]],
-    tip: "Scroll or swipe on the phone to walk through it." },
+    tip: "Keep scrolling to see each step." },
   and: { bar: ["back", "home", "tabs"], hot: -1,
     sheet: [["New tab", ""], ["Bookmarks", ""], ["Install app", "＋"], ["Share", ""]],
     steps: [["Open in Chrome", "Any Android phone."], ["Tap ⋮", "Top right of the address bar."], ["Install app", "Or Add to Home screen."], ["Open BizIn", "From your apps."]],
-    tip: "Scroll or swipe on the phone to walk through it." } };
+    tip: "Keep scrolling to see each step." } };
 let os = /android/i.test(navigator.userAgent) ? "and" : "ios", step = -1, timer = null, launchT = null, touched = false;
 const phone = $("phone"), tap = $("tap");
 function pill() { const b = os === "ios" ? $("tIos") : $("tAnd"); $("segPill").style.width = b.offsetWidth + "px"; $("segPill").style.transform = "translateX(" + (b.offsetLeft - 4) + "px)"; }
@@ -565,7 +657,7 @@ function renderGuide() {
   $("home").innerHTML = Array.from({ length: 11 }, (_, i) => `<span style="animation-delay:${i * 35}ms"></span>`).join("") + '<span class="bz" style="animation-delay:520ms">B</span>';
   $("steps").innerHTML = '<span class="fill" id="fill"></span>' + g.steps.map((s, i) => `<li><span class="n">${i + 1}</span><div><b>${s[0]}</b>${s[1]}</div></li>`).join("");
   $("tip").textContent = g.tip;
-  [...$("steps").querySelectorAll("li")].forEach((li, i) => li.onclick = () => { touched = true; clearInterval(timer); go(i); });
+  [...$("steps").querySelectorAll("li")].forEach((li, i) => li.onclick = () => { if (STILL) { go(i); return; } scrollTo({ top: pin.offsetTop + pinTotal() * (i + .5) / 4, behavior: "smooth" }); });
   const keep = step; step = -1; go(Math.max(0, keep));
 }
 function target(i) {
@@ -592,41 +684,28 @@ function go(i) {
   setTimeout(() => tap.classList.add("press"), i === 3 ? 700 : 350);
   if (i === 3) launchT = setTimeout(() => $("launch").classList.add("go"), 1500);
 }
-function restart() { clearInterval(timer); timer = null; if (!STILL && !touched) timer = setInterval(() => { if (!document.hidden) go((step + 1) % 4); }, 3200); }
-/* scrolling or swiping over the phone steps through the guide; past the first or last step the page scrolls as normal */
-let lock = 0, acc = 0;
-function nudge(dir, e) {
-  const next = step + dir;
-  if (next < 0 || next > 3) return false;            // let the page scroll
-  if (e) e.preventDefault();
-  const now = performance.now();
-  if (now < lock) return true;
-  lock = now + 520; touched = true; clearInterval(timer); go(next); return true;
+function restart() {}
+/* the page pins this section; scrolling through it plays the four steps, then the page moves on */
+const pin = $("pin");
+function pinTotal() { return Math.max(1, pin.offsetHeight - innerHeight); }
+function onPin() {
+  if (STILL) return;
+  const r = pin.getBoundingClientRect();
+  const p = Math.min(1, Math.max(0, (-r.top) / pinTotal()));
+  go(Math.min(3, Math.floor(p * 4 * 0.999)));
 }
-const stage = $("stage");
-stage.addEventListener("wheel", e => {
-  acc += e.deltaY;
-  const dir = acc > 0 ? 1 : -1, next = step + dir;
-  if (next < 0 || next > 3) { acc = 0; return; }
-  e.preventDefault();
-  if (Math.abs(acc) > 30) { nudge(dir, null); acc = 0; }
-}, { passive: false });
-let ty = null;
-stage.addEventListener("touchstart", e => { ty = e.touches[0].clientY; }, { passive: true });
-stage.addEventListener("touchmove", e => {
-  if (ty === null) return;
-  const dy = ty - e.touches[0].clientY, dir = dy > 0 ? 1 : -1, next = step + dir;
-  if (next < 0 || next > 3) return;                  // at an end: normal page scroll
-  e.preventDefault();
-  if (Math.abs(dy) > 36) { nudge(dir, null); ty = e.touches[0].clientY; }
-}, { passive: false });
-stage.addEventListener("touchend", () => { ty = null; });
+addEventListener("scroll", onPin, { passive: true });
+let pinLoop = 0;   // while the section is on screen, follow the scroll every frame so the step never lags
+new IntersectionObserver(es => es.forEach(e => {
+  cancelAnimationFrame(pinLoop);
+  if (e.isIntersecting && !STILL) { const tick = () => { onPin(); pinLoop = requestAnimationFrame(tick); }; tick(); }
+})).observe(pin);
 function swapOS(next) { if (next === os) return; os = next; phone.classList.remove("swap"); void phone.offsetWidth; phone.classList.add("swap"); setTimeout(renderGuide, 330); restart(); }
 $("tIos").onclick = () => swapOS("ios");
 $("tAnd").onclick = () => swapOS("and");
 renderGuide();
 addEventListener("resize", pill);
-onView($("install"), restart, { threshold: .15 });
+onPin();
 
 
 })();
