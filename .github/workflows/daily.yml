@@ -65,7 +65,7 @@ jobs:
 
       - name: Publish the brief
         run: |
-          git add drafts/ articles.js
+          git add drafts/ articles.js catalog.js
           git diff --cached --quiet && echo "No new brief" && exit 0
           git commit -m "Daily AI brief"
           git pull --rebase --autostash -q

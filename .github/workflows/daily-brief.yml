@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "bizin-bot"
           git config user.email "bizin-bot@users.noreply.github.com"
-          git add drafts/ articles.js
+          git add drafts/ articles.js catalog.js
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Daily AI brief"
           git pull --rebase --autostash -q
