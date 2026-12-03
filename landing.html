@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <style>html,body{background:#f1ede4}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The BizIn — a free daily paper for people who build businesses</title>
+<title>BizIn — learn one business lesson a day</title>
 <meta name="description" content="BizIn is a free daily business paper and app for Indian founders and business enthusiasts: case studies, failures, decisions, news, jargon and podcasts, every morning.">
 <meta name="theme-color" content="#f1ede4">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -13,8 +13,8 @@
 <link rel="preload" href="fonts/LibreCaslonText-normal-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
-<meta property="og:title" content="The BizIn — a free daily paper for people who build businesses">
-<meta property="og:description" content="Case studies, failures, decisions, news, jargon and podcasts. Every morning. Free, no sign-up.">
+<meta property="og:title" content="BizIn — learn one business lesson a day">
+<meta property="og:description" content="Real case studies, failures, news and business words, in one free app.">
 <meta property="og:url" content="https://navneetges-wq.github.io/bizin/landing.html">
 <meta property="og:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -340,87 +340,116 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 .steps b { display: block; font: 700 19px "Libre Caslon Text", Georgia, serif; color: #161412; }
 .tip, .scrollhint { font: 400 13.5px "IBM Plex Sans Condensed", sans-serif; color: var(--grey); margin: 10px 0 0; text-transform: none; letter-spacing: 0; }
 .guide { display: grid; grid-template-columns: 1fr; gap: 10px; }
+
+/* ================= landing layout ================= */
+body::before { opacity: .25; }
+.nav { position: sticky; top: 0; z-index: 40; background: rgba(241,237,228,.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+.nav .page { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 22px var(--head); letter-spacing: -.01em; }
+.logo i { width: 32px; height: 32px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font: 700 19px var(--head); font-style: normal; }
+.nav nav { display: flex; gap: 28px; font: 600 14px var(--cond); text-transform: uppercase; letter-spacing: .05em; }
+.nav nav a { text-decoration: none; } .nav nav a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .nav nav { display: none; } }
+.cta { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; background: var(--ink); color: var(--paper); font: 600 15px var(--cond); text-transform: uppercase; letter-spacing: .05em; text-decoration: none; border: 1.5px solid var(--ink); }
+.cta:hover { background: var(--red); border-color: var(--red); }
+.cta.line { background: transparent; color: var(--ink); }
+.cta.line:hover { background: var(--ink); color: var(--paper); }
+.cta.sm { padding: 9px 14px; font-size: 13px; }
+
+.hero { display: grid; grid-template-columns: 1fr 1.08fr; gap: 56px; align-items: center; padding: 70px 0 60px; border-bottom: 1px solid var(--rule); }
+.hero h1 { margin: 0; font: 700 clamp(44px, 6.4vw, 84px)/1 var(--head); letter-spacing: -.02em; }
+.hero p.sub { margin: 20px 0 30px; font: 400 clamp(19px, 1.8vw, 22px)/1.45 var(--body); color: var(--ink2); max-width: 38ch; }
+.hero .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.trust { margin-top: 26px; display: flex; gap: 22px; flex-wrap: wrap; font: 600 13px var(--cond); text-transform: uppercase; letter-spacing: .05em; color: var(--grey); }
+.trust span::before { content: "✓ "; color: var(--green); }
+.photo { margin: 0; border: 1.5px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); }
+.caption { border-bottom: 0; padding-top: 12px; }
+@media (max-width: 900px) { .hero { grid-template-columns: 1fr; gap: 34px; padding: 40px 0; } .photo { box-shadow: 6px 6px 0 var(--ink); } }
+
+.block { padding: 70px 0; border-bottom: 1px solid var(--rule); }
+.block h2 { margin: 0 0 8px; font: 700 clamp(32px, 4vw, 50px)/1.05 var(--head); letter-spacing: -.015em; }
+.block .lede { margin: 0 0 34px; font-size: 19px; color: var(--ink2); }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
+.tile { border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); padding: 26px 24px 28px; text-decoration: none; display: block; transition: background .2s; }
+.tile:hover { background: var(--paper2); }
+.tile svg { width: 30px; height: 30px; stroke: var(--ink); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.tile h3 { margin: 14px 0 4px; font: 700 24px var(--head); }
+.tile p { margin: 0; color: var(--ink2); font-size: 16.5px; }
+.tile .go { display: inline-block; margin-top: 12px; font: 600 13px var(--cond); text-transform: uppercase; letter-spacing: .05em; }
+@media (max-width: 900px) { .tiles { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .tiles { grid-template-columns: 1fr 1fr; } .tile { padding: 18px 14px 20px; } .tile h3 { font-size: 20px; margin-top: 10px; } .tile p { font-size: 14.5px; } .tile .go { display: none; } }
+
+.how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.how div { padding: 0 28px; border-left: 1.5px solid var(--ink); }
+.how div:first-child { padding-left: 0; border-left: 0; }
+.how b { display: block; font: 700 64px/1 var(--head); color: var(--red); }
+.how h3 { margin: 10px 0 4px; font: 700 23px var(--head); }
+.how p { margin: 0; color: var(--ink2); }
+@media (max-width: 760px) { .how { grid-template-columns: 1fr; gap: 26px; } .how div { padding: 0; border-left: 0; } }
+
+.poll { border-bottom: 0; }
+.poll > div { padding-top: 0; padding-bottom: 0; }
+.classi { padding: 70px 0 90px; border-bottom: 0; }
+
+.closing { background: var(--ink); color: var(--paper); text-align: center; padding: 80px 20px; }
+.closing h2 { margin: 0 0 12px; font: 700 clamp(36px, 5vw, 60px)/1.05 var(--head); }
+.closing p { margin: 0 0 28px; color: #c9c2b5; font-size: 19px; }
+.closing .cta { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.closing .cta:hover { background: #fff; }
+footer { grid-template-columns: 1fr auto; }
+footer .links a { margin-left: 18px; }
+@media (max-width: 760px) { footer .links a { margin: 0 14px 0 0; } }
 </style>
 </head>
 <body>
-<div class="page">
-  <div class="topline"><span id="today">—</span><span><a href="index.html">Open the app</a> · <a href="#classifieds">Get it on your phone</a> · <a href="about.html">About</a></span></div>
-
-  <header class="mast">
-    <div class="ear"><b>Price: ₹0</b>No sign-up. No ads.</div>
-    <h1><small>The</small> BizIn</h1>
-    <div class="ear r"><b>Printed daily</b>06:00 IST</div>
-  </header>
-  <p class="motto">“All of business. One place.”</p>
-  <div class="dateline"><span id="vol">Vol. I · No. 1</span><span id="dl">India edition</span><span>For founders and business enthusiasts</span><span>Free</span></div>
-</div>
-<div class="ticker" aria-hidden="true"><div class="t" id="tape"></div></div>
+<header class="nav"><div class="page">
+  <a class="logo" href="landing.html"><i>B</i>BizIn</a>
+  <nav><a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#classifieds">Get the app</a></nav>
+  <a class="cta sm" href="index.html">Open BizIn</a>
+</div></header>
 
 <main class="page">
-  <section class="front">
-    <article class="lead">
-      <p class="kicker">The lead · A note from the desk</p>
-      <h2>A free daily paper for people who build businesses</h2>
-      <p class="deck">Learn one real business lesson a day. Free, on your phone.</p>
-      <div class="byline"><span>By the BizIn desk</span><span>No sign-up · No ads</span></div>
-      <figure class="photo" id="photo" style="margin-left:0;margin-right:0">
-        <video id="filmV" preload="none" playsinline poster="media/bizin-film-poster.jpg" data-src="media/bizin-film.mp4"></video>
-        <button class="play" id="playBtn" aria-label="Play the BizIn film"><span><svg viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z"/></svg>Watch: a day on BizIn, 45 sec</span></button>
-      </figure>
-      <figcaption class="caption">FILM · A day on BizIn, 45 seconds.</figcaption>
-      <ul class="plain desks">
-        <li><b>Case studies</b><span>How Jio, Amul and DMart really grew.</span></li>
-        <li><b>Failures</b><span>Why Kingfisher and Byju's fell, and the warning signs.</span></li>
-        <li><b>Decisions</b><span>Make the founder's call, then see theirs.</span></li>
-        <li><b>Words</b><span>1,400+ business terms in plain English.</span></li>
-        <li><b>News &amp; podcasts</b><span>Fresh every morning at 06:00.</span></li>
-      </ul>
-      <p class="cont"><a href="index.html">Open today's edition →</a></p>
-    </article>
-
-    <aside class="side">
-      <div class="box"><h3>Inside today's edition</h3>
-        <ul class="plain index">
-          <li><a href="learn.html#reading">Case studies</a><span>Page 2</span></li>
-          <li><a href="learn.html#failures">Failures</a><span>Page 3</span></li>
-          <li><a href="learn.html#game">Decisions</a><span>Page 4</span></li>
-          <li><a href="jargon.html">Words</a><span>Page 5</span></li>
-          <li><a href="learn.html#latest">News</a><span>Page 6</span></li>
-          <li><a href="learn.html#podcasts">Podcasts</a><span>Page 7</span></li>
-        </ul>
-      </div>
-      <div class="box"><h3>The story board</h3>
-        <table class="mkt"><thead><tr><th>Company</th><th>Story</th><th>Move</th></tr></thead><tbody id="mkt"></tbody></table>
-        
-      </div>
-      <div class="box"><h3>News in brief</h3><ul class="plain brief" id="brief"><li>Loading this morning's headlines…</li></ul></div>
-    </aside>
-  </section>
-
-  <section class="row3">
-    <div class="sec">
-      <h3>Case study of the day</h3>
-      <div id="cod"></div>
-    </div>
-    <div class="sec">
-      <h3>Obituaries</h3>
-      <div class="obit">
-        <div class="cross">In memoriam</div>
-        <h4>Kingfisher Airlines</h4>
-        <div class="yrs">9 May 2005 – October 2012</div>
-        <p>Bought Air Deccan for ₹550 crore to grow fast. Never had a profitable quarter. Grounded with staff unpaid.</p>
-        <p style="margin:0"><i>Survived by its lessons.</i> <a href="learn.html?read=kingfisher" class="cond" style="text-decoration:none;border-bottom:1px solid">Read the full story</a></p>
-      </div>
-    </div>
-    <div class="sec dict">
-      <h3>Word of the day</h3>
-      <div id="wod"></div>
-    </div>
-  </section>
-
-  <section class="poll" id="decide">
+  <section class="hero">
     <div>
-      <p class="kicker">Readers' chair</p>
+      <h1>Learn one business lesson a day.</h1>
+      <p class="sub">Real case studies, failures, news and business words, in one free app.</p>
+      <div class="btns"><a class="cta" href="index.html">Open BizIn, it's free</a><a class="cta line" href="#classifieds">Add to your phone</a></div>
+      <div class="trust"><span>Free</span><span>No sign-up</span><span>New every morning</span></div>
+    </div>
+    <div>
+      <figure class="photo" id="photo">
+        <video id="filmV" preload="none" playsinline poster="media/bizin-film-poster.jpg" data-src="media/bizin-film.mp4"></video>
+        <button class="play" id="playBtn" aria-label="Play the BizIn film"><span><svg viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z"/></svg>Watch in 45 sec</span></button>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="inside">
+    <h2>Everything business, in one place.</h2>
+    <p class="lede">Pick a section. Each takes five minutes.</p>
+    <div class="tiles">
+      <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h3>Case studies</h3><p>How Jio, Amul and DMart grew.</p><span class="go">Read →</span></a>
+      <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg><h3>Failures</h3><p>Why Kingfisher and Byju's fell.</p><span class="go">Read →</span></a>
+      <a class="tile" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13L6 7M12 13l6-6M6 7V3M18 7V3"/></svg><h3>Decisions</h3><p>Make the founder's call.</p><span class="go">Play →</span></a>
+      <a class="tile" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h3>Words</h3><p>1,400+ terms in plain English.</p><span class="go">Learn →</span></a>
+      <a class="tile" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>News</h3><p>Today's business headlines.</p><span class="go">Browse →</span></a>
+      <a class="tile" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcasts</h3><p>Full episodes from 50+ shows.</p><span class="go">Listen →</span></a>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <h2>How it works</h2>
+    <p class="lede">No account. Nothing to set up.</p>
+    <div class="how">
+      <div><b>1</b><h3>Open BizIn</h3><p>On your phone or laptop.</p></div>
+      <div><b>2</b><h3>Read today's pick</h3><p>A story, a word, a headline.</p></div>
+      <div><b>3</b><h3>Come back tomorrow</h3><p>Your streak grows every day.</p></div>
+    </div>
+  </section>
+
+  <section class="block poll" id="decide">
+    <div>
+      <p class="kicker">Try it now</p>
       <h2>You run the company. What do you do?</h2>
       <p id="pq" style="font-size:18.5px"></p>
       <p class="cond" style="color:var(--grey)" id="pmeta"></p>
@@ -431,9 +460,9 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
     </div>
   </section>
 
-  <section class="classi" id="classifieds">
-    <h3>Classifieds</h3>
-    <div class="wanted"><b>Wanted:</b> a small space on your home screen. Free. No app store.</div>
+  <section class="block classi" id="classifieds">
+    <h2 style="text-align:center">Put BizIn on your phone</h2>
+    <p class="lede" style="text-align:center">Free. No app store.</p>
     <div class="inst" id="install">
       <div class="stage" id="stage">
         <div class="stepnum" aria-hidden="true"><span id="ghostN">1</span></div>
@@ -455,56 +484,27 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
       </div>
     </div>
   </section>
-
-  <footer>
-    <div><b>Corrections</b><a href="about.html#report">Report a mistake</a></div>
-    <div><b>The small print</b>For learning, not advice. Your notes stay on your phone.</div>
-    <div><b>Film credits</b>Sounds by flag2, Dpoggioli (CC BY 4.0) and pauliperez1999 (CC BY 3.0) via freesound.org. Voice: macOS “Aman”.</div>
-  </footer>
 </main>
 
-<script src="catalog.js" defer></script>
-<script src="terms_base.js" defer></script>
-<script src="news.js" defer></script>
-<script defer>
+<section class="closing">
+  <h2>Start today.</h2>
+  <p>One business lesson a day. Free, forever.</p>
+  <a class="cta" href="index.html">Open BizIn</a>
+</section>
+
+<footer class="page">
+  <div>BizIn · For learning, not advice. Film sounds: flag2, Dpoggioli (CC BY 4.0), pauliperez1999 (CC BY 3.0) via freesound.org; voice: macOS “Aman”.</div>
+  <div class="links"><a href="about.html">About</a><a href="about.html#report">Report a mistake</a></div>
+</footer>
+
+<script>
 (() => {
 "use strict";
 const $ = id => document.getElementById(id);
 const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const onView = (el, fn, opts) => { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } }), opts || { threshold: .25 }); io.observe(el); };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-
-/* ---------- dateline: today's date and edition number ---------- */
-const now = new Date(), first = new Date(2026, 10, 27);
-$("today").textContent = now.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-$("vol").textContent = "Vol. I · No. " + Math.max(1, Math.floor((now - first) / 864e5) + 1);
-const dayN = Math.floor(now / 864e5);
-
-/* ---------- ticker and story board ---------- */
-const MOVES = [["Jio", "100M users in about 6 months", "u", "▲ Rose"], ["Kingfisher", "Grounded in 2012", "d", "▼ Shut"], ["Zerodha", "Made investing free", "u", "▲ Rose"],
-  ["Byju's", "$22B, then insolvency", "d", "▼ Insolvent"], ["Amul", "Farmer-owned since 1946", "u", "▲ Rose"], ["Tata Nano", "The 'cheapest car' label", "d", "▼ Stopped"],
-  ["DMart", "Owns its stores", "u", "▲ Rose"], ["Satyam", "Accounts fraud, 2009", "d", "▼ Sold"], ["Nirma", "Beat Surf on price", "u", "▲ Rose"], ["Jet Airways", "Debt spiral, 2019", "d", "▼ Grounded"]];
-const tape = MOVES.map(m => `<span><b>${m[0].toUpperCase()}</b><span class="${m[2]}">${m[2] === "u" ? "▲" : "▼"} ${esc(m[1])}</span></span>`).join("");
-$("tape").innerHTML = tape + tape;
-$("mkt").innerHTML = MOVES.slice(0, 5).map(m => `<tr><td><b>${m[0]}</b></td><td>${esc(m[1])}</td><td class="${m[2]}">${m[3]}</td></tr>`).join("");
-
-/* ---------- news in brief, case of the day, word of the day ---------- */
-addEventListener("load", () => {
-  const news = (window.NEWS || []).filter(n => n.title.length < 90).slice(0, 4);
-  if (news.length) $("brief").innerHTML = news.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a><small>${esc(n.source)}</small></li>`).join("");
-  else $("brief").innerHTML = '<li>Headlines load in the app. <a href="learn.html#latest">Open News</a></li>';
-  const cases = (window.CATALOG || []).filter(a => a.kind === "case" && !a.brief);
-  if (cases.length) {
-    const c = cases[dayN % cases.length];
-    $("cod").innerHTML = `<h4>${esc(c.title)}</h4><p class="cond" style="color:var(--grey)">${esc(c.industry)} · ${c.mins} min read</p><p class="clamp3">${esc(c.summary)}</p><a class="btnline solid" href="learn.html?read=${esc(c.id)}">Read the case</a>`;
-  }
-  const terms = (window.BASE_TERMS || []).filter(t => t[3] && t[4]);
-  if (terms.length) {
-    const t = terms[(dayN * 7) % terms.length];
-    $("wod").innerHTML = `<div><span class="hw">${esc(t[0])}</span>${t[1] ? `<span class="pr">(${esc(t[1])})</span>` : ""}</div><div class="pos">noun · business</div><ol><li>${esc(t[3])}</li></ol><p class="eg">${esc(t[4])}</p><a class="btnline" href="jargon.html?q=${encodeURIComponent(t[0])}">More words</a>`;
-  }
-});
-
+const dayN = Math.floor(Date.now() / 864e5);
 /* ---------- readers' chair: a real decision ---------- */
 const DEC = [
   { co: "Jio", yr: "2016", q: "You have built a huge 4G network but have zero customers. Three big rivals own the market. A wealthy parent company backs you.",
@@ -532,6 +532,7 @@ function verdict(pick) {
   $("nextD").onclick = () => { di = (di + 1) % DEC.length; ask(); };
 }
 ask();
+
 
 /* ---------- film ---------- */
 const v = $("filmV");
