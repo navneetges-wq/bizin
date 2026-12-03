@@ -399,6 +399,26 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 .verdict.shake { animation: shake .3s .3s; }
 @keyframes shake { 30% { transform: translate(2px, 1px); } 60% { transform: translate(-2px, -1px); } }
 
+
+/* ---- page curl: each tile's corner peels back to show a real sample ---- */
+@property --c { syntax: "<number>"; inherits: true; initial-value: 0.07; }
+.tile { position: relative; overflow: hidden; --S: 360px; --c: .07; transition: --c .55s cubic-bezier(.3,.7,.2,1), background .2s; }
+.tile:hover, .tile.peeled, .tile:focus-visible { --c: .8; background: var(--paper); }
+.tile .peek { position: absolute; inset: 0; background: var(--ink); color: var(--paper); pointer-events: none;
+  clip-path: polygon(100% calc(100% - var(--c) * var(--S)), 100% 100%, calc(100% - var(--c) * var(--S)) 100%); }
+.tile .pk { position: absolute; right: 16px; bottom: 14px; width: 56%; text-align: right; opacity: calc((var(--c) - .4) * 2.6); }
+.tile .pk small { display: block; font: 600 11px var(--cond); text-transform: uppercase; letter-spacing: .1em; color: #b9b1a3; margin-bottom: 4px; }
+.tile .pk b { display: block; font: 700 21px/1.15 var(--head); }
+.tile .pk em { display: block; margin-top: 4px; font: italic 400 15px/1.3 var(--head); color: #ddd6c8; }
+.tile .pk .dn { color: #f0948a; font-style: normal; }
+.tile .curlw { position: absolute; inset: 0; pointer-events: none; filter: drop-shadow(-3px -3px 5px rgba(22,20,18,.28)); }
+.tile .curl { position: absolute; inset: 0;
+  clip-path: polygon(calc(100% - var(--c) * var(--S)) 100%, 100% calc(100% - var(--c) * var(--S)), calc(100% - var(--c) * var(--S)) calc(100% - var(--c) * var(--S)));
+  background: linear-gradient(315deg, #fbf8f1 0%, #ece6da 38%, #d6cebf 50%, #f3efe6 50.5%, #e2dccf 100%); }
+.tile:hover svg, .tile.peeled svg { transform: rotate(-6deg); transition: transform .4s; }
+@media (max-width: 560px) { .tile { --S: 260px; } .tile .pk { width: 78%; right: 10px; bottom: 10px; } .tile .pk b { font-size: 16px; } .tile .pk em { font-size: 12.5px; } }
+@media (prefers-reduced-motion: reduce) { .tile { transition: none; } }
+
 /* ================= landing layout ================= */
 body::before { opacity: .25; }
 .nav { position: sticky; top: 0; z-index: 40; background: rgba(241,237,228,.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
@@ -457,6 +477,8 @@ body::before { opacity: .25; }
 footer { grid-template-columns: 1fr auto; }
 footer .links a { margin-left: 18px; }
 @media (max-width: 760px) { footer .links a { margin: 0 14px 0 0; } }
+.tiles .tile { position: relative; overflow: hidden; transition: --c .55s cubic-bezier(.3,.7,.2,1), background .2s, opacity .7s ease, filter .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.tiles .tile:hover, .tiles .tile.peeled { background: var(--paper); }
 </style>
 </head>
 <body>
@@ -486,12 +508,12 @@ footer .links a { margin-left: 18px; }
     <h2>Everything business, in one place.</h2>
     <p class="lede">Pick a section. Each takes five minutes.</p>
     <div class="tiles">
-      <a class="tile press" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h3>Case studies</h3><p>How Jio, Amul and DMart grew.</p><span class="go">Read →</span></a>
-      <a class="tile press" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg><h3>Failures</h3><p>Why Kingfisher and Byju's fell.</p><span class="go">Read →</span></a>
-      <a class="tile press" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13L6 7M12 13l6-6M6 7V3M18 7V3"/></svg><h3>Decisions</h3><p>Make the founder's call.</p><span class="go">Play →</span></a>
-      <a class="tile press" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h3>Words</h3><p>1,400+ terms in plain English.</p><span class="go">Learn →</span></a>
-      <a class="tile press" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>News</h3><p>Today's business headlines.</p><span class="go">Browse →</span></a>
-      <a class="tile press" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcasts</h3><p>Full episodes from 50+ shows.</p><span class="go">Listen →</span></a>
+      <a class="tile press" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h3>Case studies</h3><p>How Jio, Amul and DMart grew.</p><span class="go">Read →</span><span class="peek" aria-hidden="true"><span class="pk"><small>From the case file</small><b>JIO</b><em>170 days to 100 million users</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
+      <a class="tile press" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M21 12v5h-5"/></svg><h3>Failures</h3><p>Why Kingfisher and Byju's fell.</p><span class="go">Read →</span><span class="peek" aria-hidden="true"><span class="pk"><small>Failure</small><b>KINGFISHER <i class="dn">▼</i></b><em>Never had a profitable quarter</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
+      <a class="tile press" href="learn.html#game"><svg viewBox="0 0 24 24"><path d="M12 20v-7M12 13L6 7M12 13l6-6M6 7V3M18 7V3"/></svg><h3>Decisions</h3><p>Make the founder's call.</p><span class="go">Play →</span><span class="peek" aria-hidden="true"><span class="pk"><small>Your call</small><b>10% cheaper, or free?</b><em>Jio chose free. It won.</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
+      <a class="tile press" href="jargon.html"><svg viewBox="0 0 24 24"><path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/></svg><h3>Words</h3><p>1,400+ terms in plain English.</p><span class="go">Learn →</span><span class="peek" aria-hidden="true"><span class="pk"><small>Word</small><b>EBITDA</b><em>Profit before loans, tax and wear-and-tear</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
+      <a class="tile press" href="learn.html#latest"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>News</h3><p>Today's business headlines.</p><span class="go">Browse →</span><span class="peek" aria-hidden="true"><span class="pk"><small>This morning</small><b id="pkNewsSrc">News</b><em id="pkNews">Fresh headlines at 06:00</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
+      <a class="tile press" href="learn.html#podcasts"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcasts</h3><p>Full episodes from 50+ shows.</p><span class="go">Listen →</span><span class="peek" aria-hidden="true"><span class="pk"><small>Now playing · 1h 1m</small><b>Modern MBA</b><em>Bars have 90% margins. Most still go broke.</em></span></span><span class="curlw" aria-hidden="true"><span class="curl"></span></span></a>
     </div>
   </section>
 
@@ -612,6 +634,18 @@ ask();
   }
   setTimeout(cycle, 1400);
 })();
+
+
+/* ---------- tiles: phones peel each corner as it crosses the middle of the screen; News shows this morning's headline ---------- */
+if (matchMedia("(hover: none)").matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("peeled", e.isIntersecting)), { rootMargin: "-38% 0px -38% 0px" });
+  document.querySelectorAll(".tile").forEach(t => io.observe(t));
+}
+addEventListener("load", () => {
+  const sc = document.createElement("script"); sc.src = "news.js"; sc.async = true;
+  sc.onload = () => { const n = (window.NEWS || []).find(x => x.title.length < 70); if (n) { $("pkNews").textContent = n.title; $("pkNewsSrc").textContent = n.source; } };
+  document.body.appendChild(sc);
+});
 
 /* ---------- letterpress tiles ---------- */
 document.querySelectorAll(".press").forEach((el, i) => {
