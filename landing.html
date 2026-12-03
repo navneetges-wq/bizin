@@ -469,7 +469,7 @@ footer .links a { margin-left: 18px; }
 <main class="page">
   <section class="hero">
     <div>
-      <h1>Learn one business <span class="edit" id="edit"><span class="old" id="editOld">lesson</span><span class="new" id="editNew"></span></span> a day.</h1>
+      <h1>Learn one business <span class="edit" id="edit"><span class="old" id="editOld">story</span><span class="new" id="editNew"></span></span> a day.</h1>
       <p class="sub">Real case studies, failures, news and business words, in one free app.</p>
       <div class="btns"><a class="cta" href="index.html">Open BizIn, it's free</a><a class="cta line" href="#classifieds">Add to your phone</a></div>
       <div class="trust"><span>Free</span><span>No sign-up</span><span>New every morning</span></div>
@@ -600,9 +600,9 @@ ask();
 /* ---------- hero: the red pen ---------- */
 (function () {
   const ed = $("edit"), oldW = $("editOld"), newW = $("editNew");
-  const WORDS = ["lesson", "story", "mistake", "decision", "word"];
+  const WORDS = ["story", "lesson"];   // one correction, then it stays
   let k = 0;
-  if (STILL) return;
+  if (STILL) { oldW.textContent = "lesson"; return; }
   function cycle() {
     const next = WORDS[(k + 1) % WORDS.length];
     ed.classList.add("strike");
@@ -610,7 +610,7 @@ ask();
     setTimeout(() => { ed.classList.remove("strike", "show"); oldW.textContent = next; oldW.classList.add("fresh"); k++; }, 1700);
     setTimeout(() => oldW.classList.remove("fresh"), 2300);
   }
-  setTimeout(() => { cycle(); setInterval(() => { if (!document.hidden) cycle(); }, 3600); }, 1600);
+  setTimeout(cycle, 1400);
 })();
 
 /* ---------- letterpress tiles ---------- */
