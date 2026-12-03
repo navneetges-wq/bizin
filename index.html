@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<style>html,body{background:#0b0a09}html.splashing body>:not(#splash){visibility:hidden}</style>
+<script>(function(){try{if(sessionStorage.getItem("bizin.splash")!=="1"&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.className+=" splashing";setTimeout(function(){document.documentElement.className=document.documentElement.className.replace(" splashing","")},5000)}}catch(e){}})()</script>
+<link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
 <link rel="stylesheet" href="style.css?v=12">
@@ -18,10 +21,12 @@
   #splash { position: fixed; inset: 0; z-index: 200; background: #0b0a09; display: grid; place-items: center; transition: opacity .45s ease, visibility .45s; }
   #splash.gone { opacity: 0; visibility: hidden; }
   #splash .mark { display: flex; align-items: center; gap: 18px; }
-  #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; background: #ece8df; color: #0b0a09; display: grid; place-items: center; font: 700 40px/1 var(--serif); animation: popin .6s cubic-bezier(.2,.9,.3,1.25) both; }
-  #splash .word { font: 600 34px/1 var(--serif); letter-spacing: .02em; color: #ece8df; clip-path: inset(0 100% 0 0); animation: reveal .7s .45s cubic-bezier(.5,0,.2,1) forwards; }
+  #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; background: #ece8df; color: #0b0a09; display: grid; place-items: center; font: 700 40px/1 var(--serif); opacity: 0; }
+  #splash .word { font: 600 34px/1 var(--serif); letter-spacing: .02em; color: #ece8df; opacity: 0; }
+  #splash.go .tile-b { animation: popin .55s cubic-bezier(.2,.9,.3,1.25) both; }
+  #splash.go .word { animation: slidein .6s .35s cubic-bezier(.3,.7,.2,1) both; }
   @keyframes popin { from { transform: scale(.4) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
-  @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
+  @keyframes slidein { from { transform: translateX(-14px); opacity: 0; } to { transform: none; opacity: 1; } }
   @media (prefers-reduced-motion: reduce) { #splash { display: none; } }
   /* first-visit name card */
   #ask { position: fixed; inset: 0; z-index: 150; display: none; place-items: center; padding: 20px; background: rgba(11,10,9,.72); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
@@ -66,12 +71,20 @@
 <div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b">B</div><div class="word">BizIn</div></div></div>
 <script>
   (function () {
-    var sp = document.getElementById("splash"), seen = false;
+    var sp = document.getElementById("splash"), seen = false, html = document.documentElement;
     try { seen = sessionStorage.getItem("bizin.splash") === "1"; sessionStorage.setItem("bizin.splash", "1"); } catch (e) {}
-    if (seen) { sp.parentNode.removeChild(sp); return; }
-    var done = function () { sp.classList.add("gone"); setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); window.dispatchEvent(new Event("bizin:ready")); }, 480); };
-    sp.addEventListener("click", done);
-    setTimeout(done, 1900);
+    if (seen) { sp.parentNode.removeChild(sp); html.className = html.className.replace(" splashing", ""); return; }
+    var started = false, finished = false;
+    var finish = function () {
+      if (finished) return; finished = true;
+      html.className = html.className.replace(" splashing", "");
+      sp.classList.add("gone");
+      setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); window.dispatchEvent(new Event("bizin:ready")); }, 480);
+    };
+    var start = function () { if (started) return; started = true; sp.classList.add("go"); setTimeout(finish, 1500); };   // begin once the font is ready, so the letters never swap
+    sp.addEventListener("click", finish);
+    try { document.fonts.load('700 40px "Bricolage Grotesque"').then(start, start); } catch (e) { start(); }
+    setTimeout(start, 700);
   })();
 </script>
 <div id="ask" role="dialog" aria-modal="true" aria-labelledby="askT"><div class="box"><h2 id="askT">What should we call you?</h2><p>Just a first name, so BizIn can say hello. It stays on this device.</p>
