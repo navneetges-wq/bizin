@@ -349,22 +349,20 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 .pin .classi .lede { margin-bottom: 18px; }
 .steps li.on { transform: none; }
 @media (max-width: 860px) {
-  .pin .classi { min-height: 0; justify-content: flex-start; padding-top: 18px !important; }
-  .pin .classi h2 { font-size: 27px; } .pin .classi .lede { font-size: 15px; margin-bottom: 6px; }
-  .inst { grid-template-columns: 1fr; gap: 4px; }
-  .stage { height: 300px !important; width: 100%; }
-  .phonewrap { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.54); }
-  .stage .stepnum { font-size: 240px !important; }
+  .pin .classi { min-height: 0; justify-content: center; padding: 0 !important; }
+  .pin .classi h2 { font-size: 27px; } .pin .classi .lede { font-size: 15px; margin-bottom: 14px; }
+  .inst { grid-template-columns: 138px 1fr; gap: 16px; align-items: center; }
+  .stage { height: 290px !important; width: 138px; }
+  .phonewrap { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.52); }
+  .stage .stepnum { font-size: 220px !important; }
   .stage .dots2 { display: none; }
-  .instcol { display: flex; flex-direction: column; align-items: center; }
-  .seg { margin: 0 0 10px; } .seg button { padding: 6px 12px; font-size: 11.5px; }
-  .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0; width: 100%; }
-  .steps::before, .steps .fill { display: none; }
-  .steps li { margin: 0; padding: 8px; grid-template-columns: 24px 1fr; gap: 8px; font-size: 12.5px; line-height: 1.3; border: 1px solid var(--hair); }
-  .steps li.on { border-color: #161412; background: #e6e0d4; }
-  .steps li .n { width: 22px; height: 22px; font-size: 11px; }
-  .steps b { font-size: 14px; }
-  .tip { font-size: 12px; text-align: center; }
+  .seg { margin: 0 0 12px; } .seg button { padding: 6px 10px; font-size: 11px; }
+  .steps { padding-left: 0; }
+  .steps::before, .steps .fill { left: 12px; top: 20px; bottom: 20px; }
+  .steps li { margin-left: 0; padding: 9px 0; grid-template-columns: 26px 1fr; gap: 10px; font-size: 13px; line-height: 1.3; }
+  .steps li .n { width: 26px; height: 26px; font-size: 12px; }
+  .steps b { font-size: 15px; }
+  .tip { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .pin { height: auto; } .pin .classi { position: static; height: auto; } }
 
@@ -748,6 +746,8 @@ $("tIos").onclick = () => swapOS("ios");
 $("tAnd").onclick = () => swapOS("and");
 renderGuide();
 addEventListener("resize", pill);
+if (document.fonts) document.fonts.ready.then(pill);
+addEventListener("load", pill);
 onPin();
 
 
