@@ -154,6 +154,12 @@ a { color: inherit; }
 .photo .play svg { width: 14px; height: 14px; fill: currentColor; }
 .photo.playing .play { display: none; }
 .caption { font: 400 13.5px/1.4 var(--cond); color: var(--grey); padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+.desks { margin: 16px 0 6px; }
+.desks li { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px dotted var(--hair); font-size: 17px; }
+.desks li b { font: 700 18px var(--head); }
+.desks li span { color: var(--ink2); }
+@media (max-width: 560px) { .desks li { grid-template-columns: 1fr; gap: 2px; } }
+.cont { margin-top: 14px; }
 .cols2 { column-count: 2; column-gap: 26px; column-rule: 1px solid var(--hair); margin-top: 14px; text-align: justify; hyphens: auto; }
 .cols2 p { margin: 0 0 11px; }
 .cols2 p:first-child::first-letter { float: left; font: 700 76px/.82 var(--head); padding: 6px 8px 0 0; }
@@ -183,13 +189,14 @@ table.mkt td:last-child, table.mkt th:last-child { text-align: right; }
 @media (max-width: 960px) { .row3 { grid-template-columns: 1fr; } .row3 > .sec { padding: 22px 0; border-right: 0; border-bottom: 1px solid var(--hair); } }
 .sec h4 { margin: 4px 0 8px; font: 700 27px/1.12 var(--head); }
 .sec p { margin: 0 0 10px; }
+.clamp3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .num { font: 700 46px/1 var(--head); margin: 6px 0 2px; }
 .numcap { font: 500 13.5px var(--cond); color: var(--grey); margin-bottom: 10px; }
 .obit { text-align: center; border: 1px solid var(--rule); padding: 18px 16px 16px; outline: 1px solid var(--rule); outline-offset: 3px; }
 .obit .cross { font: 400 13px var(--cond); letter-spacing: .3em; text-transform: uppercase; color: var(--grey); }
 .obit h4 { font-size: 26px; margin: 6px 0 2px; }
 .obit .yrs { font: italic 400 17px var(--head); margin-bottom: 10px; }
-.obit p { text-align: left; font-size: 15.5px; }
+.obit p { font-size: 16px; }
 .dict .hw { font: 700 34px var(--head); }
 .dict .pr { font: italic 400 16px var(--head); color: var(--grey); margin-left: 8px; }
 .dict .pos { font: italic 400 15px var(--head); }
@@ -215,6 +222,11 @@ table.mkt td:last-child, table.mkt th:last-child { text-align: right; }
 
 /* ---- classifieds + install ---- */
 .classi { padding: 24px 0 30px; border-bottom: 3px double var(--rule); }
+.wanted { text-align: center; font: italic 400 18px var(--head); margin: 0 0 22px; }
+.wanted b { font-style: normal; font: 700 15px var(--cond); text-transform: uppercase; letter-spacing: .05em; margin-right: 4px; }
+.inst { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; max-width: 920px; margin: 0 auto; }
+.instcol { max-width: 420px; }
+@media (max-width: 860px) { .inst { grid-template-columns: 1fr; gap: 18px; } .instcol { max-width: none; } }
 .classi > h3 { margin: 0 0 14px; font: 400 clamp(34px, 4.6vw, 56px)/1 var(--mast); text-align: center; border-bottom: 1px solid var(--rule); padding-bottom: 10px; }
 .cgrid { display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 0; }
 .cgrid > div { padding: 0 20px; border-right: 1px solid var(--rule); }
@@ -309,7 +321,9 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 /* the phone keeps BizIn's own dark look; the paper around it stays paper */
 .stage { --bg: #0b0a09; --ink: #ece8df; --muted: #8f897d; --line: rgba(236,232,223,.12); --panel: rgba(236,232,223,.045); --brass: #d8b878;
   --head: "Bricolage Grotesque", sans-serif; --body: "Instrument Sans", sans-serif; height: 560px; color: var(--ink); font-family: var(--body); }
+.stage .stepnum { left: 50% !important; transform: translate(-50%, -52%) !important; font-size: 460px !important; }
 .stepnum { color: rgba(22,20,18,.07) !important; font-family: "Libre Caslon Text", Georgia, serif !important; font-weight: 700 !important; }
+.stage .dots2 { right: 6px; }
 .dots2 i { background: var(--hair); } .dots2 i.on { background: #161412; }
 .seg { position: relative; display: inline-flex; padding: 3px; border: 1.5px solid #161412; border-radius: 0; background: transparent; margin: 0 0 14px; }
 .seg i { position: absolute; top: 3px; bottom: 3px; left: 3px; border-radius: 0; background: #161412; transition: transform .45s cubic-bezier(.3,.7,.2,1.1), width .45s; }
@@ -323,7 +337,7 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 .steps li.done .n { background: #e2dccf; }
 .steps li.on { color: #161412; }
 .steps li.on .n { background: #161412; color: #f1ede4; }
-.steps b { display: block; font: 700 17px "Libre Caslon Text", Georgia, serif; color: #161412; }
+.steps b { display: block; font: 700 19px "Libre Caslon Text", Georgia, serif; color: #161412; }
 .tip, .scrollhint { font: 400 13.5px "IBM Plex Sans Condensed", sans-serif; color: var(--grey); margin: 10px 0 0; text-transform: none; letter-spacing: 0; }
 .guide { display: grid; grid-template-columns: 1fr; gap: 10px; }
 </style>
@@ -333,9 +347,9 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
   <div class="topline"><span id="today">—</span><span><a href="index.html">Open the app</a> · <a href="#classifieds">Get it on your phone</a> · <a href="about.html">About</a></span></div>
 
   <header class="mast">
-    <div class="ear"><b>Price: ₹0</b>No sign-up. No ads. No paywall, ever.</div>
+    <div class="ear"><b>Price: ₹0</b>No sign-up. No ads.</div>
     <h1><small>The</small> BizIn</h1>
-    <div class="ear r"><b>Printed daily</b>at 06:00 IST, with fresh news and a new brief every morning.</div>
+    <div class="ear r"><b>Printed daily</b>06:00 IST</div>
   </header>
   <p class="motto">“All of business. One place.”</p>
   <div class="dateline"><span id="vol">Vol. I · No. 1</span><span id="dl">India edition</span><span>For founders and business enthusiasts</span><span>Free</span></div>
@@ -347,20 +361,21 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
     <article class="lead">
       <p class="kicker">The lead · A note from the desk</p>
       <h2>A free daily paper for people who build businesses</h2>
-      <p class="deck">Every morning BizIn prints a case study, a failure, the day's news, a new word and a podcast worth your hour. You read it on your phone, like an app.</p>
-      <div class="byline"><span>By the BizIn desk</span><span>India · 6 min read</span></div>
+      <p class="deck">Learn one real business lesson a day. Free, on your phone.</p>
+      <div class="byline"><span>By the BizIn desk</span><span>No sign-up · No ads</span></div>
       <figure class="photo" id="photo" style="margin-left:0;margin-right:0">
         <video id="filmV" preload="none" playsinline poster="media/bizin-film-poster.jpg" data-src="media/bizin-film.mp4"></video>
         <button class="play" id="playBtn" aria-label="Play the BizIn film"><span><svg viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z"/></svg>Watch: a day on BizIn, 45 sec</span></button>
       </figure>
-      <figcaption class="caption">FILM · At six every morning, BizIn's board resets with the day's reading. Sounds: “Page Turn” by flag2 (CC BY 4.0), “Hallway Ambience” by Dpoggioli (CC BY 4.0), “paper sliding and falling gently” by pauliperez1999 (CC BY 3.0), via freesound.org; voice: macOS “Aman”.</figcaption>
-      <div class="cols2">
-        <p>Most business lessons arrive too late: after the shop shuts, after the loan comes due, after a rival takes the market. BizIn is built on a simple idea. Read what really happened to real companies, early and often, and you will make fewer of their mistakes.</p>
-        <p>The paper runs on six desks. <b>Case studies</b> trace how firms such as Jio, Amul and DMart grew, with the numbers and the turning points. <b>Failures</b> do the same for those that collapsed, and list the warning signs a small owner can spot. <b>Decisions</b> puts you in the founder's chair before telling you what they chose.</p>
-        <p><b>Words</b> is a plain-English dictionary of more than 1,400 business terms. <b>News</b> gathers fresh headlines from many Indian and global outlets each morning. <b>Podcasts</b> lists full-length episodes from more than 50 business shows. Highlights, notes and a daily streak stay private, on your own phone.</p>
-        <p>It costs nothing and asks for nothing: no account, no email, no tracking. Newer stories are researched by AI from public sources and marked as such; everything else is written from cited reporting. It is for learning, not advice.</p>
-        <p class="cont">Continued in the app — <a href="index.html">open today's edition</a></p>
-      </div>
+      <figcaption class="caption">FILM · A day on BizIn, 45 seconds.</figcaption>
+      <ul class="plain desks">
+        <li><b>Case studies</b><span>How Jio, Amul and DMart really grew.</span></li>
+        <li><b>Failures</b><span>Why Kingfisher and Byju's fell, and the warning signs.</span></li>
+        <li><b>Decisions</b><span>Make the founder's call, then see theirs.</span></li>
+        <li><b>Words</b><span>1,400+ business terms in plain English.</span></li>
+        <li><b>News &amp; podcasts</b><span>Fresh every morning at 06:00.</span></li>
+      </ul>
+      <p class="cont"><a href="index.html">Open today's edition →</a></p>
     </article>
 
     <aside class="side">
@@ -371,14 +386,12 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
           <li><a href="learn.html#game">Decisions</a><span>Page 4</span></li>
           <li><a href="jargon.html">Words</a><span>Page 5</span></li>
           <li><a href="learn.html#latest">News</a><span>Page 6</span></li>
-          <li><a href="learn.html#psychology">Psychology</a><span>Page 7</span></li>
-          <li><a href="learn.html#podcasts">Podcasts</a><span>Page 8</span></li>
-          <li><a href="notes.html">Your notes</a><span>Back page</span></li>
+          <li><a href="learn.html#podcasts">Podcasts</a><span>Page 7</span></li>
         </ul>
       </div>
       <div class="box"><h3>The story board</h3>
         <table class="mkt"><thead><tr><th>Company</th><th>Story</th><th>Move</th></tr></thead><tbody id="mkt"></tbody></table>
-        <p class="cond" style="color:var(--grey);margin:6px 0 0;font-size:11px">How each story ended, from BizIn's case files.</p>
+        
       </div>
       <div class="box"><h3>News in brief</h3><ul class="plain brief" id="brief"><li>Loading this morning's headlines…</li></ul></div>
     </aside>
@@ -395,7 +408,7 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
         <div class="cross">In memoriam</div>
         <h4>Kingfisher Airlines</h4>
         <div class="yrs">9 May 2005 – October 2012</div>
-        <p>A premium airline launched on a beer brand's name, it promised five-star flying and briefly became India's largest carrier after buying Air Deccan for ₹550 crore. It never posted a profitable quarter. It stopped flying in October 2012, with staff unpaid for months and banks owed thousands of crores.</p>
+        <p>Bought Air Deccan for ₹550 crore to grow fast. Never had a profitable quarter. Grounded with staff unpaid.</p>
         <p style="margin:0"><i>Survived by its lessons.</i> <a href="learn.html?read=kingfisher" class="cond" style="text-decoration:none;border-bottom:1px solid">Read the full story</a></p>
       </div>
     </div>
@@ -420,42 +433,33 @@ footer b { display: block; text-transform: uppercase; letter-spacing: .05em; col
 
   <section class="classi" id="classifieds">
     <h3>Classifieds</h3>
-    <div class="cgrid">
-      <div>
-        <div class="ad"><div class="w">Wanted</div><p>A small space on your home screen. Will bring a fresh business story every morning. No rent. References: 60+ case studies.</p></div>
-        <div class="ad"><div class="w">iPhone owners</div><ol><li>Open the link in <b>Safari</b>.</li><li>Tap <b>Share</b> (the square with an arrow).</li><li>Tap <b>Add to Home Screen</b>, then Add.</li></ol></div>
+    <div class="wanted"><b>Wanted:</b> a small space on your home screen. Free. No app store.</div>
+    <div class="inst" id="install">
+      <div class="stage" id="stage">
+        <div class="stepnum" aria-hidden="true"><span id="ghostN">1</span></div>
+        <div class="phonewrap"><div class="phone" id="phone">
+          <div class="ph-url" id="phUrl">navneetges-wq.github.io/bizin</div>
+          <div class="ph-page" id="phPage"><b>Good morning.</b><i style="width:70%"></i><i></i><i style="width:85%"></i><i style="width:60%;height:60px;margin-top:18px"></i></div>
+          <div class="ph-bar" id="phBar"></div>
+          <div class="sheet" id="sheet"></div>
+          <div class="home" id="home"></div>
+          <div class="launch" id="launch"><div><i>B</i>BizIn</div></div>
+          <div class="tap" id="tap"></div>
+        </div></div>
+        <div class="dots2" id="dots2" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       </div>
-      <div>
-        <div class="ad"><div class="w">Android owners</div><ol><li>Open the link in <b>Chrome</b>.</li><li>Tap the <b>⋮</b> menu.</li><li>Tap <b>Install app</b> (or Add to Home screen).</li></ol></div>
-        <div class="ad sm">LAPTOP? Chrome or Edge: click the install icon at the right end of the address bar.</div>
-        <div class="ad sm">NOTICE: already installed an older version? Delete the icon and add it again for the new one.</div>
-      </div>
-      <div id="install">
+      <div class="instcol">
         <div class="seg" role="tablist"><i id="segPill"></i><button role="tab" id="tIos" aria-selected="true">iPhone</button><button role="tab" id="tAnd" aria-selected="false">Android</button></div>
-        <div class="guide">
-          <div class="stage" id="stage">
-            <div class="stepnum" aria-hidden="true"><span id="ghostN">1</span></div>
-            <div class="dots2" id="dots2" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-            <div class="phonewrap"><div class="phone" id="phone">
-              <div class="ph-url" id="phUrl">navneetges-wq.github.io/bizin</div>
-              <div class="ph-page" id="phPage"><b>Good morning.</b><i style="width:70%"></i><i></i><i style="width:85%"></i><i style="width:60%;height:60px;margin-top:18px"></i></div>
-              <div class="ph-bar" id="phBar"></div>
-              <div class="sheet" id="sheet"></div>
-              <div class="home" id="home"></div>
-              <div class="launch" id="launch"><div><i>B</i>BizIn</div></div>
-              <div class="tap" id="tap"></div>
-            </div></div>
-          </div>
-          <div><ol class="steps" id="steps"></ol><p class="tip" id="tip"></p><p class="scrollhint">Scroll or swipe on the phone to go through the steps.</p></div>
-        </div>
+        <ol class="steps" id="steps"></ol>
+        <p class="tip" id="tip"></p>
       </div>
     </div>
   </section>
 
   <footer>
-    <div><b>Printed daily</b>Fresh at 06:00 IST: news, podcasts and a new AI-researched brief. Long reads arrive on Mondays.</div>
-    <div><b>Corrections</b>Spotted a wrong fact? <a href="about.html#report">Report a mistake</a> and we'll fix or remove it. BizIn is for learning, not financial, legal or tax advice.</div>
-    <div><b>The small print</b>No accounts, no tracking, no ads. Your notes stay on your device. <a href="about.html">About BizIn</a> · <a href="index.html">Open the app</a></div>
+    <div><b>Corrections</b><a href="about.html#report">Report a mistake</a></div>
+    <div><b>The small print</b>For learning, not advice. Your notes stay on your phone.</div>
+    <div><b>Film credits</b>Sounds by flag2, Dpoggioli (CC BY 4.0) and pauliperez1999 (CC BY 3.0) via freesound.org. Voice: macOS “Aman”.</div>
   </footer>
 </main>
 
@@ -482,22 +486,22 @@ const MOVES = [["Jio", "100M users in about 6 months", "u", "▲ Rose"], ["Kingf
   ["DMart", "Owns its stores", "u", "▲ Rose"], ["Satyam", "Accounts fraud, 2009", "d", "▼ Sold"], ["Nirma", "Beat Surf on price", "u", "▲ Rose"], ["Jet Airways", "Debt spiral, 2019", "d", "▼ Grounded"]];
 const tape = MOVES.map(m => `<span><b>${m[0].toUpperCase()}</b><span class="${m[2]}">${m[2] === "u" ? "▲" : "▼"} ${esc(m[1])}</span></span>`).join("");
 $("tape").innerHTML = tape + tape;
-$("mkt").innerHTML = MOVES.slice(0, 7).map(m => `<tr><td><b>${m[0]}</b></td><td>${esc(m[1])}</td><td class="${m[2]}">${m[3]}</td></tr>`).join("");
+$("mkt").innerHTML = MOVES.slice(0, 5).map(m => `<tr><td><b>${m[0]}</b></td><td>${esc(m[1])}</td><td class="${m[2]}">${m[3]}</td></tr>`).join("");
 
 /* ---------- news in brief, case of the day, word of the day ---------- */
 addEventListener("load", () => {
-  const news = (window.NEWS || []).slice(0, 7);
+  const news = (window.NEWS || []).filter(n => n.title.length < 90).slice(0, 4);
   if (news.length) $("brief").innerHTML = news.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a><small>${esc(n.source)}</small></li>`).join("");
   else $("brief").innerHTML = '<li>Headlines load in the app. <a href="learn.html#latest">Open News</a></li>';
   const cases = (window.CATALOG || []).filter(a => a.kind === "case" && !a.brief);
   if (cases.length) {
     const c = cases[dayN % cases.length];
-    $("cod").innerHTML = `<h4>${esc(c.title)}</h4><p class="cond" style="color:var(--grey)">${esc(c.industry)} · ${c.mins} min read</p><p>${esc(c.summary)}</p><a class="btnline solid" href="learn.html?read=${esc(c.id)}">Read the case</a>`;
+    $("cod").innerHTML = `<h4>${esc(c.title)}</h4><p class="cond" style="color:var(--grey)">${esc(c.industry)} · ${c.mins} min read</p><p class="clamp3">${esc(c.summary)}</p><a class="btnline solid" href="learn.html?read=${esc(c.id)}">Read the case</a>`;
   }
   const terms = (window.BASE_TERMS || []).filter(t => t[3] && t[4]);
   if (terms.length) {
     const t = terms[(dayN * 7) % terms.length];
-    $("wod").innerHTML = `<div><span class="hw">${esc(t[0])}</span>${t[1] ? `<span class="pr">(${esc(t[1])})</span>` : ""}</div><div class="pos">noun · business</div><ol><li>${esc(t[3])}</li></ol><p class="eg">${esc(t[4])}</p><a class="btnline" href="jargon.html?q=${encodeURIComponent(t[0])}">1,400 more words</a>`;
+    $("wod").innerHTML = `<div><span class="hw">${esc(t[0])}</span>${t[1] ? `<span class="pr">(${esc(t[1])})</span>` : ""}</div><div class="pos">noun · business</div><ol><li>${esc(t[3])}</li></ol><p class="eg">${esc(t[4])}</p><a class="btnline" href="jargon.html?q=${encodeURIComponent(t[0])}">More words</a>`;
   }
 });
 
@@ -524,7 +528,7 @@ function verdict(pick) {
   const d = DEC[di], same = pick === d.a;
   $("ballot").querySelectorAll("label").forEach((l, i) => { l.classList.toggle("right", i === d.a); l.querySelector("input").disabled = true; });
   $("verdict").innerHTML = `<div class="stamp ${same ? "ok" : ""}">${same ? "Same call as the company" : "They chose " + "ABC"[d.a]}</div><p>${esc(d.w)}</p>
-    <button class="btnline solid" id="nextD">Next situation</button><a class="btnline" href="learn.html?read=${d.id}">Read the full story</a><a class="btnline" href="learn.html#game">Play ten rounds</a>`;
+    <button class="btnline solid" id="nextD">Next</button><a class="btnline" href="learn.html#game">Play 10 rounds</a>`;
   $("nextD").onclick = () => { di = (di + 1) % DEC.length; ask(); };
 }
 ask();
@@ -541,14 +545,12 @@ const SV = {
 const GUIDES = {
   ios: { bar: ["back", "fwd", "share", "book", "tabs"], hot: 2,
     sheet: [["Copy", ""], ["Add to Reading List", ""], ["Add to Home Screen", "＋"], ["Find on Page", ""]],
-    steps: [["Open in Safari", "Visit navneetges-wq.github.io/bizin in Safari (not Chrome)."], ["Tap Share", "The square with an arrow, at the bottom of the screen."],
-      ["Add to Home Screen", "Scroll the menu and tap it, then tap Add."], ["Open it from your home screen", "BizIn opens full-screen with its own icon, like any app."]],
-    tip: "Already added an older version? Delete the icon and add it again to get the new one." },
+    steps: [["Open in Safari", "Not Chrome."], ["Tap Share", "The square with an arrow."], ["Add to Home Screen", "Then tap Add."], ["Open BizIn", "From your home screen."]],
+    tip: "Scroll or swipe on the phone to walk through it." },
   and: { bar: ["back", "home", "tabs"], hot: -1,
     sheet: [["New tab", ""], ["Bookmarks", ""], ["Install app", "＋"], ["Share", ""]],
-    steps: [["Open in Chrome", "Visit navneetges-wq.github.io/bizin in Chrome."], ["Tap the ⋮ menu", "The three dots at the top-right of the address bar."],
-      ["Tap Install app", "Or “Add to Home screen” on some phones. Confirm with Install."], ["Open it from your apps", "BizIn opens full-screen with its own icon, like any app."]],
-    tip: "On a laptop with Chrome or Edge, click the install icon at the right end of the address bar." } };
+    steps: [["Open in Chrome", "Any Android phone."], ["Tap ⋮", "Top right of the address bar."], ["Install app", "Or Add to Home screen."], ["Open BizIn", "From your apps."]],
+    tip: "Scroll or swipe on the phone to walk through it." } };
 let os = /android/i.test(navigator.userAgent) ? "and" : "ios", step = -1, timer = null, launchT = null, touched = false;
 const phone = $("phone"), tap = $("tap");
 function pill() { const b = os === "ios" ? $("tIos") : $("tAnd"); $("segPill").style.width = b.offsetWidth + "px"; $("segPill").style.transform = "translateX(" + (b.offsetLeft - 4) + "px)"; }
