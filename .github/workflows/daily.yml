@@ -3,15 +3,20 @@ name: Daily refresh (news, podcasts, premortem shut-downs)
 on:
   schedule:
     - cron: "30 0 * * *"   # 06:00 IST every day
+    - cron: "30 6 * * *"   # 12:00 IST backup (GitHub can delay or drop scheduled runs)
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: bizin-publish
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
 
@@ -46,4 +51,22 @@ jobs:
           git add news.js podcasts.js shutdowns.js drafts/durations.json
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Daily refresh: news, podcasts, shut-downs"
+          git pull --rebase --autostash -q
+          git push
+
+      - name: Today's AI brief (skips itself if one already exists)
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          git pull --rebase --autostash -q || true
+          python3 -u drafts/auto_story.py --brief || true
+
+      - name: Publish the brief
+        run: |
+          git add drafts/ articles.js
+          git diff --cached --quiet && echo "No new brief" && exit 0
+          git commit -m "Daily AI brief"
+          git pull --rebase --autostash -q
           git push

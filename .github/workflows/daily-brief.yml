@@ -3,6 +3,7 @@ name: Daily AI brief
 on:
   schedule:
     - cron: "45 0 * * *"    # 06:15 IST every day
+    - cron: "15 9 * * *"    # 14:45 IST backup
   workflow_dispatch:
 
 permissions:

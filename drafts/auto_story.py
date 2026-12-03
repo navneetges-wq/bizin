@@ -280,6 +280,11 @@ def main():
     if not os.environ.get("TAVILY_API_KEY") or not os.environ.get("GEMINI_API_KEY"):
         log("Skipped: TAVILY_API_KEY / GEMINI_API_KEY secrets are not set")
         return
+    if BRIEF:
+        today = datetime.now(timezone.utc).strftime("%Y%m%d")
+        if list(HERE.glob(f"*-{today}.json")):
+            log("Brief: today's brief already exists, skipped")
+            return
     todo = [q for q in QUEUE if q[0] not in have] if not BRIEF else []
     if not todo:
         found = discover(have, BRIEF)
