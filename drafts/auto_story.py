@@ -258,21 +258,22 @@ def discover(done_ids, brief=False):
     if LOG.exists():
         tried = {m.lower() for m in re.findall(r"UTC: ([^:]+?): (?:NOT published|only)", LOG.read_text())}
     have_names = {json.loads(p.read_text()).get("company", "").lower() for p in HERE.glob("*.json")}
-    out = gemini_json(f"""From these Indian business headlines, choose ONE well-known Indian company (or a company with a big India
-business) that deserves a {'short brief: it should be in the news in the last few days and have a clear business lesson' if brief else 'long case study: its story must be well covered in the news over several years, not just this week'}.
-Avoid companies already covered: {sorted(have_names | tried)}. Say whether it is a "case" (a success or strategy story) or
-a "failure" (shut down, insolvent, or in deep crisis; then set status to "Shut down", "In insolvency" or "Crisis").
-Return JSON: {{"company": str, "kind": "case"|"failure", "status": str|null, "industry": str}}, or {{"company": ""}} if none fits.
+    out = gemini_json(f"""From these Indian business headlines, list up to FIVE different well-known Indian companies (or companies with a big India
+business), best first, that each deserve a {'short brief: in the news in the last few days, with a clear business lesson' if brief else 'long case study: well covered in the news over several years, not just this week'}.
+Do NOT include any of these, already covered: {sorted(have_names | tried)}.
+For each say whether it is a "case" (a success or strategy story) or a "failure" (shut down, insolvent, or in deep crisis; then set status to "Shut down", "In insolvency" or "Crisis").
+Return JSON: {{"companies": [{{"company": str, "kind": "case"|"failure", "status": str|null, "industry": str}}]}}.
 
 HEADLINES
 """ + "\n".join(lines))
-    if not out or not out.get("company"):
-        return None
-    cid = re.sub(r"[^a-z0-9]", "", out["company"].lower())
-    if not cid or cid in done_ids or out["company"].lower() in have_names | tried:
-        return None
-    kind = "failure" if out.get("kind") == "failure" else "case"
-    return (cid, out["company"], kind, (out.get("status") or "Crisis") if kind == "failure" else None, out.get("industry") or "Business")
+    for c in (out or {}).get("companies", []) if isinstance(out, dict) else []:
+        name = (c.get("company") or "").strip()
+        cid = re.sub(r"[^a-z0-9]", "", name.lower())
+        if not cid or cid in done_ids or name.lower() in have_names | tried:
+            continue
+        kind = "failure" if c.get("kind") == "failure" else "case"
+        return (cid, name, kind, (c.get("status") or "Crisis") if kind == "failure" else None, c.get("industry") or "Business")
+    return None
 
 
 def main():
