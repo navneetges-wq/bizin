@@ -647,6 +647,15 @@ addEventListener("load", () => {
   document.body.appendChild(sc);
 });
 
+/* ---------- first view: every corner peels once in turn, so people see there is something underneath ---------- */
+onView(document.querySelector(".tiles"), () => {
+  if (STILL) return;
+  const tiles = [...document.querySelectorAll(".tile")];
+  tiles.forEach((t, i) => {
+    setTimeout(() => t.classList.add("peeled"), 700 + i * 260);
+    setTimeout(() => { if (!t.matches(":hover")) t.classList.remove("peeled"); }, 700 + i * 260 + 1500);
+  });
+}, { threshold: .45 });
 /* ---------- letterpress tiles ---------- */
 document.querySelectorAll(".press").forEach((el, i) => {
   if (STILL) { el.classList.add("inked"); return; }
