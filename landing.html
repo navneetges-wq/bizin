@@ -149,7 +149,7 @@ a { color: inherit; }
 .byline { font: 600 13px var(--cond); text-transform: uppercase; letter-spacing: .04em; padding: 8px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .photo { margin: 16px 0 6px; position: relative; background: #0b0a09; aspect-ratio: 16 / 9; overflow: hidden; }
 .photo video { width: 100%; height: 100%; display: block; object-fit: cover; }
-.photo .play { position: absolute; inset: 0; border: 0; background: transparent; cursor: pointer; display: grid; place-items: center; }
+.photo .play { position: absolute; inset: 0; border: 0; background: transparent; cursor: pointer; display: grid; place-items: end center; padding-bottom: 7%; }
 .photo .play span { display: inline-flex; align-items: center; gap: 10px; background: var(--paper); color: var(--ink); font: 600 14px var(--cond); text-transform: uppercase; letter-spacing: .05em; padding: 10px 16px; border: 1px solid var(--ink); }
 .photo .play svg { width: 14px; height: 14px; fill: currentColor; }
 .photo.playing .play { display: none; }
@@ -496,7 +496,7 @@ footer .links a { margin-left: 18px; }
     </div>
     <div>
       <figure class="photo" id="photo">
-        <video id="filmV" preload="none" playsinline poster="media/bizin-film-poster.jpg" data-src="media/bizin-film.mp4"></video>
+        <video id="filmV" preload="none" playsinline poster="media/bizin-film-poster.jpg?v=2" data-src="media/bizin-film.mp4"></video>
         <button class="play" id="playBtn" aria-label="Play the BizIn film"><span><svg viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z"/></svg>Watch in 45 sec</span></button>
       </figure>
     </div>
