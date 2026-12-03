@@ -18,6 +18,8 @@ for id_ in ORDER + extra:
         print(f"MISSING {id_}")
         continue
     a = json.loads(f.read_text())
+    if not isinstance(a, dict) or "sections" not in a or "title" not in a:   # not a story (e.g. durations.json)
+        continue
     a["company"] = a.get("company") or COMPANY.get(id_) or a["title"].split(":")[0]
     body = " ".join(p for s in a["sections"] for p in s["paragraphs"])
     words = len(body.split())
