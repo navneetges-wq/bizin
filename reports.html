@@ -104,6 +104,13 @@
   .tier span { display: none; } .tier { margin: -2px 0 2px; }
   .cbox p { font-size: 13.5px; } .cbox .srcs { display: none; }
   .dots { margin: 0 0 12px; }
+
+  /* vertical stack */
+  .rail { flex-direction: column; overflow: visible; scroll-snap-type: none; gap: 14px; padding: 0 0 8px; }
+  .rc { flex: 0 0 auto; width: 100%; max-width: 640px; }
+  .dots { display: none; }
+  .mini { flex-wrap: wrap; row-gap: 6px; }
+  .tier { font-size: 11px; }
   .legend { color: var(--muted); font-size: 13px; margin: 18px 0 0; max-width: 640px; }
   .legend .badge { margin-right: 4px; }
 </style>
@@ -114,7 +121,7 @@
 <div class="pagehead"><div class="wrap"><h1>Reports</h1></div></div>
 <main class="wrap">
   <div class="filters" id="doms"></div>
-  <div class="mini"><span class="m-ar">Report</span><span class="m-press">Press</span><span class="m-note">BizIn</span></div>
+  <div class="mini"><span class="m-ar">Annual report</span><span class="m-press">News, unverified</span><span class="m-note">Our own take</span></div>
   <div class="tools"><button class="btn" id="bcmp">Compare</button><button class="btn" id="bmix">Quiz</button></div>
   <div class="co" id="cos"></div>
   <div id="cmp"></div>
@@ -135,13 +142,13 @@
 (function () {
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const LABEL = { ar: "Report", press: "Press", note: "BizIn" };
+  const LABEL = { ar: "Annual report", press: "News", note: "Our take" };
   const KINDS = ["How it makes money", "What changed this year", "Biggest risk", "One surprising number", "Word to know"];
   let dom = window.REPORT_DOMAINS[0], cur = null, cmpMode = false, picks = [];
   const q = new URLSearchParams(location.search).get("c");
   const list = () => window.REPORTS.filter(r => r.domain === dom);
   const byId = id => window.REPORTS.find(r => r.id === id);
-  const TIER = { ar: ["Report", "From the annual report"], press: ["Press", "Reported by media, unverified"], note: ["BizIn", "Our own reading or calculation"] };
+  const TIER = { ar: ["Annual report"], press: ["News, unverified"], note: ["Our own take"] };
   const tierOf = (a, intro) => intro && a.some(x => x.kind === "note") ? "note" :  a.some(x => x.kind === "ar") ? "ar" : a.some(x => x.kind === "press") ? "press" : "note";
   const cardTier = c => c.tier || (c.k === "Word to know" || /^(This card is )?BizIn's reading/.test(c.text) ? "note" : null);
   const strip = (a, intro, force) => { const t = force || tierOf(a, intro), mixed = new Set(a.map(x => x.kind)).size > 1; return `<div class="tier ${t}"><i></i><b>${TIER[t][0]}</b></div>`; };
