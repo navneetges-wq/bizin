@@ -74,7 +74,7 @@ addEventListener("DOMContentLoaded", () => {
   const H = window.HOT, box = document.getElementById("hotBox");
   if (!box || !H || !H.items || !H.items.length) return;
   let closed = ""; try { closed = localStorage.getItem("bizin.hotpop.closed") || ""; } catch (e) {}
-  if (box.dataset.home && closed === H.date) return;   // closed on the home page today: show it only in News
+  if (box.dataset.home) return;   // home shows Hot news only as the pop-up; the list lives in News
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const d = new Date(H.date + "T00:00:00");
   document.getElementById("hotLabel").textContent = H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today";
