@@ -69,10 +69,10 @@ window.REPORTS = [
     text:"Trent says it plans 200 to 250 new Zudio stores and about 50 Westside stores a year. BizIn's reading: opening that many stores only works if each new store sells as well as the old ones. That is not a quote from the company.",
     src:[{kind:"press",t:"Apparel Resources on expansion plans",u:"https://in.apparelresources.com/business-news/retail/trent-bets-rapid-store-expansion-drive-next-phase-growth/"},{kind:"note",t:"BizIn's reading of the risk"}] },
   { k:"One surprising number", big:"963", bigNote:"Zudio stores, against 300 for Westside",
-    text:"The younger, cheaper brand now has more than three times as many stores as the older one, a reminder of where Trent's growth is coming from.",
+    text:"The younger, cheaper brand now has more than three times as many stores as the older one, which shows where Trent's growth is coming from.",
     src:[{kind:"press",t:"Apparel Resources",u:"https://in.apparelresources.com/business-news/retail/trent-reports-strong-q4-growth-driven-store-expansion-steady-revenue-momentum/"}] },
   { k:"Word to know", big:"Net adds", bigNote:"openings minus closures",
-    text:"Net store additions are new stores opened minus stores closed. It shows real growth in the network, not just the number of openings announced.",
+    text:"Net store additions are stores opened minus stores closed. It shows how much the network really grew.",
     src:[{kind:"note",t:"BizIn's explanation of the term"}] }
   ] },
 { id:"page", name:"Page Industries", domain:"Retail & jewellery", fy:"FY2025-26", blurb:"The company behind Jockey in India",

@@ -152,10 +152,12 @@
   const tierOf = (a, intro) => intro && a.some(x => x.kind === "note") ? "note" :  a.some(x => x.kind === "ar") ? "ar" : a.some(x => x.kind === "press") ? "press" : "note";
   const cardTier = c => c.tier || (c.k === "Word to know" || /^(This card is )?BizIn's reading/.test(c.text) ? "note" : null);
   const strip = (a, intro, force) => { const t = force || tierOf(a, intro), mixed = new Set(a.map(x => x.kind)).size > 1; return `<div class="tier ${t}"><i></i><b>${TIER[t][0]}</b></div>`; };
-  const srcHtml = a => a.map(s => `<div><span class="badge ${s.kind}">${LABEL[s.kind]}</span>${s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>` : esc(s.t)}</div>`).join("");
+  const DEAD = ["https://www.sahi.com/blogs/eternal-limited-zomato-parent-q4-fy26-results-analysis", "https://www.sahi.com/blogs/tvs-motor-fy-26-results-revenue-rises-30-sales-cross-58-9-lakh-units", "https://www.sahi.com/blogs/cdsl-q4-fy26-results", "https://alphastreet.com/india/wp-json/wp/v2/posts/182624", "https://www.outlookbusiness.com/amp/story/corporate/indigo-flies-into-red-posts-rs-2537-cr-loss-in-q4-on-forex-impact-challenging-ops-conditions"];
+  const srcHtml = a => a.map(s => `<div><span class="badge ${s.kind}">${LABEL[s.kind]}</span>${s.u && !DEAD.includes(s.u) ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>` : esc(s.t) + (s.u ? " (link no longer available)" : "")}</div>`).join("");
 
   const srcBox = a => { const d = {}; a.forEach(x => d[x.kind] = 1); return `<details class="srcs"><summary>${Object.keys(d).map(k => `<i style="background:var(--${k === "ar" ? "good" : k === "press" ? "warn" : "muted"})"></i>`).join("")}Sources (${a.length})</summary>${srcHtml(a)}</details>`; };
-  const clamp = t => `<p class="tx">${esc(t)}</p><button class="more" type="button">More</button>`;
+  const tidy = t => String(t).replace(/^(This card is )?BizIn's reading(, not from [^.]*)?\.\s*/, "");
+  const clamp = t => `<p class="tx">${esc(tidy(t))}</p><button class="more" type="button">More</button>`;
   function drawDoms() {
     $("doms").innerHTML = window.REPORT_DOMAINS.map(d => `<button class="chip" aria-pressed="${d === dom}" data-d="${esc(d)}">${esc(d)}<span class="n">${window.REPORTS.filter(r => r.domain === d).length}</span></button>`).join("");
     $("doms").querySelectorAll("button").forEach(b => b.onclick = () => { dom = b.dataset.d; cur = list()[0].id; draw(); });
@@ -196,7 +198,7 @@
     if (!cmpMode) { $("cmp").innerHTML = ""; return; }
     if (picks.length < 2) { $("cmp").innerHTML = `<div class="panel glass">Pick two companies above.${picks.length ? " Now one more." : ""}</div>`; return; }
     const [a, b] = picks.map(byId);
-    const box = (r, c) => `<div class="cbox glass" data-t="${cardTier(c) || tierOf(c.src)}">${strip(c.src, false, cardTier(c))}<div class="who">${esc(r.name)}</div><div class="big">${esc(c.big)}</div><div class="bn">${esc(c.bigNote)}</div><p>${esc(c.text)}</p><div class="srcs" style="margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${srcHtml(c.src)}</div></div>`;
+    const box = (r, c) => `<div class="cbox glass" data-t="${cardTier(c) || tierOf(c.src)}">${strip(c.src, false, cardTier(c))}<div class="who">${esc(r.name)}</div><div class="big">${esc(c.big)}</div><div class="bn">${esc(c.bigNote)}</div><p>${esc(tidy(c.text))}</p><div class="srcs" style="margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${srcHtml(c.src)}</div></div>`;
     const intro = r => `<div class="cbox glass"><div class="who">${esc(r.name)}</div><div class="big" style="font-size:22px">${esc(r.intro.line)}</div><p style="margin-top:8px">${esc(r.intro.text)}</p></div>`;
     $("cmp").innerHTML = `<div class="cmp"><h3>${esc(a.name)} vs ${esc(b.name)}</h3><div class="crow"><div class="k">The company</div><div class="cpair">${intro(a)}${intro(b)}</div></div>` +
       KINDS.map((k, i) => `<div class="crow"><div class="k">${k}</div><div class="cpair">${box(a, a.cards[i])}${box(b, b.cards[i])}</div></div>`).join("") + "</div>";

@@ -67,7 +67,7 @@ window.REPORTS.push(
   { k:"Biggest risk", big:"-11%", bigNote:"share price fall after lower margin guidance",
     text:"Press coverage says the stock fell more than 11% in a day after the results because management guided lower EBITDA margins for FY27. Margins this high are hard to hold as a company grows.",
     src:[P("Upstox on the share reaction","https://upstox.com/news/market-news/earnings/data-patterns-shares-slump-11-as-q4-revenue-falls-13-yo-y-profit-rises-dividend-declared/article-193757/"),P("Business Standard on FY27 margin guidance","https://www.business-standard.com/markets/news/data-patterns-share-price-q4-results-fy27-margin-guidance-126051500567_1.html")] },
-  { k:"One surprising number", big:"₹926 vs ₹2,062 cr", bigNote:"two order book figures (order book, not revenue)",
+  { k:"One surprising number", big:"Two figures", bigNote:"order book, not revenue: ₹926 cr vs ₹2,062 cr, depending on the source",
     text:"At 31 March 2026 the reported order book was ₹926.48 crore. Management cited about ₹2,062 crore, which also counts orders worth about ₹1,090 crore still being negotiated and not yet awarded. I could not reconcile the two numbers exactly, so be careful which one you quote.",
     src:[P("Multibagg on the order book","https://www.multibagg.ai/market-pulse/articles/data-patterns-q4-results-orderbook-cmp6j0fi90192nu0jytjkog35"),P("Trade Brains on Q4 and order book","https://tradebrains.in/data-pattern-shares-crashes-11-despite-reporting-strong-q4-results-and-record-order-book-heres-why/")] },
   { k:"Word to know", big:"EBITDA margin", bigNote:"operating profit as a share of revenue",
@@ -116,7 +116,7 @@ window.REPORTS.push(
   { k:"One surprising number", big:"40.21%", bigNote:"of the order book is one ship class",
     text:"The P17A frigates were ₹8,257 crore of the ₹20,535 crore order book, about 40.21%. One programme being that large means the order book shrinks quickly as those ships are delivered.",
     src:[P("Multibagg on Q4 FY26","https://www.multibagg.ai/market-pulse/articles/mazagon-dock-q4-fy26-results-cmor2dp9t00d2qz0jht62187q"),NOTE("Calculation by BizIn: 8,257 / 20,535 = 40.2%")] },
-  { k:"Word to know", big:"Balance order value", bigNote:"order value still to deliver",
+  { k:"Word to know", big:"Order book", bigNote:"balance order value: work still to deliver",
     text:"Balance order value is the part of a contract not yet delivered. A ship contract may be worth far more than its balance because part of the work has already been done and counted as revenue.",
     src:[NOTE("BizIn's explanation of the term")] }
   ],
@@ -186,7 +186,7 @@ window.REPORTS.push(
   { k:"One surprising number", big:"₹742 cr", bigNote:"deferred tax asset booked in profit",
     text:"One report says FY26 profit of about ₹3,153 crore includes a deferred tax asset of ₹742 crore. Without it, profit would be about ₹2,411 crore. That is a one-time accounting gain, not extra sales.",
     src:[P("Yahoo Finance on Suzlon FY26","https://finance.yahoo.com/sectors/energy/articles/suzlon-energy-ltd-bom-532667-190048465.html"),NOTE("Calculation by BizIn: 3,153 - 742 = 2,411")] },
-  { k:"Word to know", big:"Deferred tax asset", bigNote:"tax credit to use later",
+  { k:"Word to know", big:"Tax credit", bigNote:"deferred tax asset: a credit to use later",
     text:"A deferred tax asset is a tax benefit a company expects to use against future profits. Recording one raises reported profit now without any extra cash arriving.",
     src:[NOTE("BizIn's explanation of the term")] }
   ],

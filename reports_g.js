@@ -210,7 +210,7 @@ window.REPORTS.push(
   { k:"One surprising number", big:"₹4,037 cr", bigNote:"gap between Arvind Ltd and Arvind Fashions revenue",
     text:"Arvind Ltd's ₹9,303 crore is much bigger than Arvind Fashions' ₹5,266 crore. The gap is BizIn's arithmetic on two reported figures, and the two companies are separate.",
     src:[P("Apparel Resources on Arvind Ltd","https://apparelresources.com/business-news/manufacturing/arvind-limited-reports-double-digit-revenue-growth-q4-fy-26-profit-rises-6/"),P("Free Press Journal on Arvind Fashions","https://www.freepressjournal.in/business/arvind-fashions-q4-profit-rises-to-66-crore-revenue-climbs-15-yoy"),NOTE("Calculation by BizIn: 9,303 - 5,266 = 4,037")] },
-  { k:"Word to know", big:"Exceptional items", bigNote:"one-off gains or costs",
+  { k:"Word to know", big:"One-offs", bigNote:"exceptional items: one-time gains or costs",
     text:"Exceptional items are unusual one-off gains or costs that a company shows separately. Arvind's reported profit of ₹444 crore is before exceptional items, so the final profit may differ.",
     src:[NOTE("BizIn's explanation of the term"),P("Apparel Resources on FY26","https://apparelresources.com/business-news/manufacturing/arvind-limited-reports-double-digit-revenue-growth-q4-fy-26-profit-rises-6/")] }
   ],
@@ -233,7 +233,7 @@ window.REPORTS.push(
   { k:"One surprising number", big:"₹149 cr", bigNote:"swing from profit to loss in a year",
     text:"From a ₹135.75 crore profit to a ₹13.21 crore loss is a swing of about ₹149 crore in one year, on the one report that gives both figures.",
     src:[P("Whalesbook on Kitex FY26","https://www.whalesbook.com/corporate-news/English/consumer-products/Kitex-Garments-FY26-Profit-Plummets-63percent-Posts-Consolidated-Loss-Recommends-indian-rupee050-Dividend/6a1af05bde28c5c0a9130329"),NOTE("Calculation by BizIn: 135.75 + 13.21 = 148.96")] },
-  { k:"Word to know", big:"Qualified opinion", bigNote:"an auditor's caution",
+  { k:"Word to know", big:"Auditor flag", bigNote:"qualified opinion: an auditor's caution",
     text:"A qualified audit opinion means the auditor found an issue in part of the accounts but not enough to reject them. One report says Kitex's FY26 audit opinion was qualified, concerning certain investments.",
     src:[NOTE("BizIn's explanation of the term"),P("Whalesbook on the qualified opinion","https://www.whalesbook.com/corporate-news/English/consumer-products/Kitex-Garments-FY26-Sees-Net-Loss-of-indian-rupee1321-Crore-Qualified-Audit-Opinion-Issued/6a1ae8a8de28c5c0a912dd91")] }
   ],

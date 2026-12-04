@@ -112,10 +112,10 @@ window.REPORTS.push(
   { k:"Biggest risk", big:"Tiny margin", bigNote:"profit is a sliver of revenue",
     text:"BizIn's reading, not from Mahindra Logistics's filing. A profit of about ₹8 to ₹11 crore on ₹6,999 crore of revenue is around 0.1% to 0.15%, so a small rise in costs could push the company back into loss. Its reliance on the auto sector also ties it to car demand.",
     src:[NOTE("BizIn's reading; not from a filing"),NOTE("Calculation by BizIn: 8.2 ÷ 6,999 = 0.12%; 10.57 ÷ 6,999 = 0.15%")] },
-  { k:"One surprising number", big:"₹6.7 cr loss to ₹20.2 cr profit", bigNote:"Q4 swing in one year",
+  { k:"One surprising number", big:"₹27 cr swing", bigNote:"Q4: a ₹6.7 cr loss became a ₹20.2 cr profit",
     text:"The Q4 turn was about ₹27 crore in one year. One report credits a turnaround in the express business, and Q4 revenue was ₹1,791.41 crore in the company release (aggregators show ₹1,795.27 crore, which includes other income).",
     src:[P("Scanx on Q4","https://scanx.trade/stock-market-news/companies/mahindra-logistics-reports-strong-q4-turnaround-with-202-million-net-profit/38491959"),P("Scanx on the express turnaround","https://scanx.trade/stock-market-news/companies/mahindra-logistics-returns-to-profitability-in-fy26-with-strong-express-business-turnaround/39099750"),NOTE("Calculation by BizIn: 20.2 + 6.7 = 26.9")] },
-  { k:"Word to know", big:"Third-party logistics", bigNote:"3PL: running logistics for others",
+  { k:"Word to know", big:"3PL", bigNote:"third-party logistics: running logistics for others",
     text:"BizIn's reading, not from a filing. A third-party logistics firm runs warehouses and transport for other companies so they do not need to. It earns a service fee, which is why margins are thin.",
     src:[NOTE("BizIn's explanation of the term")] }
   ],
