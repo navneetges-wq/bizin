@@ -863,7 +863,6 @@ window.NEWS = [
 "Markets"
 ],
 "srcs": [
-"Indian Express",
 "Mint"
 ]
 },
@@ -1477,82 +1476,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "SpiceJet crisis: Cash-strapped airline to suspend scheduled flights till December 10",
-"url": "https://indianexpress.com/article/business/aviation/spicejet-suspends-scheduled-flights-december-5-to-10-charter-operations-10992136/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
-"url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Debt",
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
-"url": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Barrier-less tolling to save around Rs 2,000 crore across NH toll plazas: Report",
-"url": "https://indianexpress.com/article/business/barrier-less-tolling-around-crore-across-nh-toll-plazas-report-10991090/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised",
-"url": "https://indianexpress.com/article/business/rbi-repo-rate-hiked-50-bps-10990976/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Funding",
-"Pricing",
-"Growth"
-],
-"srcs": [
-"Indian Express",
-"Mint Economy"
-]
-},
-{
-"title": "RBI Monetary Policy meeting Highlights: RBI raises GDP growth forecast for FY-27 as it hikes lending rate to 6%",
-"url": "https://indianexpress.com/article/business/rbi-mpc-meeting-live-updates-repo-rate-announced-governor-sanjay-malhotra-10989908/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Funding",
-"Growth",
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
 "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -1757,8 +1680,8 @@ window.NEWS = [
 ]
 },
 {
-"title": "Number of youth mobility scheme places in UK for each EU country revealed",
-"url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+"title": "Haigh says Labour must seek closer ties with EU despite ‘fraught’ debates",
+"url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
 "source": "The Guardian Business",
 "date": "2026-12-04",
 "topics": [],
@@ -2113,6 +2036,92 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Jobs"
+]
+},
+{
+"title": "SpiceJet crisis: Cash-strapped airline to suspend scheduled flights till December 10",
+"url": "https://indianexpress.com/article/business/aviation/spicejet-suspends-scheduled-flights-december-5-to-10-charter-operations-10992136/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+"url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Debt",
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
+"url": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Barrier-less tolling to save around Rs 2,000 crore across NH toll plazas: Report",
+"url": "https://indianexpress.com/article/business/barrier-less-tolling-around-crore-across-nh-toll-plazas-report-10991090/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Growth"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised",
+"url": "https://indianexpress.com/article/business/rbi-repo-rate-hiked-50-bps-10990976/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Funding",
+"Pricing",
+"Growth"
+],
+"srcs": [
+"Indian Express",
+"Mint Economy"
+]
+},
+{
+"title": "RBI Monetary Policy meeting Highlights: RBI raises GDP growth forecast for FY-27 as it hikes lending rate to 6%",
+"url": "https://indianexpress.com/article/business/rbi-mpc-meeting-live-updates-repo-rate-announced-governor-sanjay-malhotra-10989908/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Funding",
+"Growth",
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Number of youth mobility scheme places in UK for each EU country revealed",
+"url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+"source": "The Guardian Business",
+"date": "2026-12-04",
+"topics": [],
+"srcs": [
+"The Guardian Business"
 ]
 },
 {
@@ -3150,8 +3159,7 @@ window.NEWS = [
 "date": "2026-12-03",
 "topics": [],
 "srcs": [
-"BusinessLine",
-"Indian Express"
+"BusinessLine"
 ]
 },
 {
@@ -3361,80 +3369,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Tata Sons sets up team for IPO; shareholder approval remains key hurdle",
-"url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "TVS tussle: Madras High Court asks family members to explore mediation",
-"url": "https://indianexpress.com/article/business/tvs-tussle-no-interim-relief-for-lakshmi-venu-in-madras-high-court-10989973/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Engaged in ‘forward-looking’ deliberations: Commerce Ministry after US talks",
-"url": "https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "India has big potential in training AI, China surplus global challenge: FICCI chief",
-"url": "https://indianexpress.com/article/business/ficci-president-vijay-sankar-interview-china-surplus-challenge-solution-10989471/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Competition",
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Walmart names new Flipkart CEO Rohit Bhagat, former BlackRock exec",
-"url": "https://indianexpress.com/article/business/new-flipkart-ceo-is-rohit-bhagat-former-blackrock-exec-10989425/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "RBI proposes raising threshold for wilful defaulters to Rs 50 lakh",
-"url": "https://indianexpress.com/article/business/rbi-proposes-raising-threshold-for-willful-defaulters-to-rs-50-lakh-10989303/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "The biggest revelations of Jensen Huang's week in Washington",
 "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -3615,6 +3549,16 @@ window.NEWS = [
 ]
 },
 {
+"title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+"url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+"source": "The Guardian Business",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"The Guardian Business"
+]
+},
+{
 "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
 "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
 "source": "The Guardian Business",
@@ -3645,18 +3589,6 @@ window.NEWS = [
 "source": "The Guardian Business",
 "date": "2026-12-03",
 "topics": [],
-"srcs": [
-"The Guardian Business"
-]
-},
-{
-"title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
-"url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
-"source": "The Guardian Business",
-"date": "2026-12-03",
-"topics": [
-"Markets"
-],
 "srcs": [
 "The Guardian Business"
 ]
@@ -4180,6 +4112,126 @@ window.NEWS = [
 ]
 },
 {
+"title": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
+"url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
+"source": "Inc42 Startups",
+"date": "2026-12-03",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Inc42 Startups"
+]
+},
+{
+"title": "Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
+"url": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/",
+"source": "Inc42 Startups",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"Inc42 Startups"
+]
+},
+{
+"title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
+"url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
+"source": "Inc42 Startups",
+"date": "2026-12-03",
+"topics": [
+"Pricing"
+],
+"srcs": [
+"Inc42 Startups"
+]
+},
+{
+"title": "Tata Sons sets up team for IPO; shareholder approval remains key hurdle",
+"url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "TVS tussle: Madras High Court asks family members to explore mediation",
+"url": "https://indianexpress.com/article/business/tvs-tussle-no-interim-relief-for-lakshmi-venu-in-madras-high-court-10989973/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Engaged in ‘forward-looking’ deliberations: Commerce Ministry after US talks",
+"url": "https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "India has big potential in training AI, China surplus global challenge: FICCI chief",
+"url": "https://indianexpress.com/article/business/ficci-president-vijay-sankar-interview-china-surplus-challenge-solution-10989471/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Competition",
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Walmart names new Flipkart CEO Rohit Bhagat, former BlackRock exec",
+"url": "https://indianexpress.com/article/business/new-flipkart-ceo-is-rohit-bhagat-former-blackrock-exec-10989425/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "RBI proposes raising threshold for wilful defaulters to Rs 50 lakh",
+"url": "https://indianexpress.com/article/business/rbi-proposes-raising-threshold-for-willful-defaulters-to-rs-50-lakh-10989303/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
+"url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
+"source": "The Guardian Business",
+"date": "2026-12-03",
+"topics": [
+"Markets"
+],
+"srcs": [
+"The Guardian Business"
+]
+},
+{
 "title": "‘Good data is good AI’: AWS’s Satinder Pal Singh on the foundations of agentic AI",
 "url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-satinder-pal-singh-foundations-of-agentic-ai-10990249/",
 "source": "Indian Express Tech",
@@ -4214,40 +4266,6 @@ window.NEWS = [
 ],
 "srcs": [
 "Indian Express Tech"
-]
-},
-{
-"title": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
-"url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
-"source": "Inc42 Startups",
-"date": "2026-12-03",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Inc42 Startups"
-]
-},
-{
-"title": "Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
-"url": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/",
-"source": "Inc42 Startups",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"Inc42 Startups"
-]
-},
-{
-"title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
-"url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
-"source": "Inc42 Startups",
-"date": "2026-12-03",
-"topics": [
-"Pricing"
-],
-"srcs": [
-"Inc42 Startups"
 ]
 },
 {
@@ -4556,6 +4574,7 @@ window.NEWS = [
 "Tech & AI"
 ],
 "srcs": [
+"BusinessLine Tech",
 "Mint"
 ]
 },
@@ -5273,60 +5292,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Jio Platform, Accenture to invest $480 mn in global enterprise AI venture",
-"url": "https://indianexpress.com/article/business/article-business-jio-platforms-accenture-480-million-ai-joint-venture-10988788/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Funding",
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"BusinessLine Tech",
-"Indian Express"
-]
-},
-{
-"title": "RBI Ombudsman report flags rising customer complaints",
-"url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Indian stock markets lose heat amid AI trade rebound, rising bond yields",
-"url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Debt",
-"Tech & AI",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Why the rupee’s recovery may have more to do with AI than India’s economy",
-"url": "https://indianexpress.com/article/business/tanay-dalal-interview-rbi-repo-rate-axis-bank-economist-10987598/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Tech & AI",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Decision on Rosebank oil field likely to be pushed into next year",
 "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -5826,6 +5791,60 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Auto"
+]
+},
+{
+"title": "Jio Platform, Accenture to invest $480 mn in global enterprise AI venture",
+"url": "https://indianexpress.com/article/business/article-business-jio-platforms-accenture-480-million-ai-joint-venture-10988788/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Funding",
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"BusinessLine Tech",
+"Indian Express"
+]
+},
+{
+"title": "RBI Ombudsman report flags rising customer complaints",
+"url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Indian stock markets lose heat amid AI trade rebound, rising bond yields",
+"url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Debt",
+"Tech & AI",
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Why the rupee’s recovery may have more to do with AI than India’s economy",
+"url": "https://indianexpress.com/article/business/tanay-dalal-interview-rbi-repo-rate-axis-bank-economist-10987598/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI",
+"Markets"
+],
+"srcs": [
+"Indian Express"
 ]
 },
 {
@@ -7568,72 +7587,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "India turning a manufacturing page, prudent risks key: Shaktikanta Das",
-"url": "https://indianexpress.com/article/business/economy/shaktikanta-das-india-manufacturing-prudent-risk-taking-10987203/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-"url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Centre proposes to expand grid operator’s role in power market operation",
-"url": "https://indianexpress.com/article/business/centre-proposes-to-expand-grid-operators-role-in-power-market-operation-10986922/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Centre to hold talks with solar industry over domestic cell sourcing deadline",
-"url": "https://indianexpress.com/article/business/solar-industry-domestic-cell-sourcing-deadline-centre-10986454/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Tech could lead India, Australia ties; new trade deal talks making headway: High Commissioner Philip Green",
-"url": "https://indianexpress.com/article/business/tech-could-lead-india-australia-ties-new-trade-deal-talks-making-headway-high-commissioner-philip-green-10985984/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Tata Sons’ IPO push faces legal minefield, shareholder wall",
-"url": "https://indianexpress.com/article/business/tata-sons-ipo-push-faces-legal-minefield-shareholder-wall-10985815/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "What in the World",
 "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -8099,6 +8052,72 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Retail"
+]
+},
+{
+"title": "India turning a manufacturing page, prudent risks key: Shaktikanta Das",
+"url": "https://indianexpress.com/article/business/economy/shaktikanta-das-india-manufacturing-prudent-risk-taking-10987203/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
+"url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Centre proposes to expand grid operator’s role in power market operation",
+"url": "https://indianexpress.com/article/business/centre-proposes-to-expand-grid-operators-role-in-power-market-operation-10986922/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Centre to hold talks with solar industry over domestic cell sourcing deadline",
+"url": "https://indianexpress.com/article/business/solar-industry-domestic-cell-sourcing-deadline-centre-10986454/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Tech could lead India, Australia ties; new trade deal talks making headway: High Commissioner Philip Green",
+"url": "https://indianexpress.com/article/business/tech-could-lead-india-australia-ties-new-trade-deal-talks-making-headway-high-commissioner-philip-green-10985984/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Tata Sons’ IPO push faces legal minefield, shareholder wall",
+"url": "https://indianexpress.com/article/business/tata-sons-ipo-push-faces-legal-minefield-shareholder-wall-10985815/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Markets"
+],
+"srcs": [
+"Indian Express"
 ]
 },
 {
@@ -10080,112 +10099,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Tata Sons to pump Rs 11,500 cr into loss-making Air India",
-"url": "https://indianexpress.com/article/business/aviation/tata-sons-11500-crore-infusion-air-india-10985474/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
-"url": "https://indianexpress.com/article/business/economy/india-q2-gdp-growth-7-9-cea-nageswaran-10985304/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Tata Sons board clears IPO plan, rejects Noel Tata’s reorganisation proposal",
-"url": "https://indianexpress.com/article/business/tata-sons-ipo-noel-tata-dissent-chandrasekaran-reappointment-10985196/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Leadership",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Markets surge 2% on MSCI rejig, FPI inflows; Nifty logs 6-year monthly high",
-"url": "https://indianexpress.com/article/business/market/stock-market-jump-2-percent-msci-november-rejig-10985061/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Growth",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Road Ministry to introduce new vehicle safety rating standards in October 2027",
-"url": "https://indianexpress.com/article/business/new-vehicle-safety-rating-standards-october-2027-10985038/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu",
-"url": "https://indianexpress.com/article/business/madras-high-court-lakshmi-venu-sudarshan-venu-tvs-partition-suit-10984883/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
-"url": "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Pricing",
-"Growth",
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Top Indian trade delegation to visit Canada this week; deal talks at ‘advanced stage’",
-"url": "https://indianexpress.com/article/business/india-canada-trade-deal-talks-delegation-visit-10984739/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Days after US proposes fresh tariffs, its team lands in Delhi for talks",
-"url": "https://indianexpress.com/article/business/us-tariffs-india-trade-talks-ustr-team-brendan-lynch-10984406/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
 "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -10402,6 +10315,87 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "BusinessLine Logistics"
+]
+},
+{
+"title": "GE Aerospace plans to manufacture more aero-engine components in India",
+"url": "https://www.thehindubusinessline.com/companies/ge-aerospace-plans-to-manufacture-more-aero-engine-components-in-india/article71761183.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"BusinessLine Logistics"
+]
+},
+{
+"title": "IATA protests slot cancellation at Mumbai airport, raises questions of competitive neutrality",
+"url": "https://www.thehindubusinessline.com/economy/logistics/iata-protests-slot-cancellation-at-mumbai-airport-raises-questions-of-competitive-neutrality/article71760289.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-30",
+"topics": [
+"Funding"
+],
+"srcs": [
+"BusinessLine Logistics"
+]
+},
+{
+"title": "Blue Energy Motors launches India's first AMT-equipped LNG heavy-duty truck",
+"url": "https://www.thehindubusinessline.com/economy/logistics/blue-energy-motors-launches-indias-first-amt-equipped-lng-heavy-duty-truck/article71760174.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-30",
+"topics": [
+"Brands & retail"
+],
+"srcs": [
+"BusinessLine Logistics"
+]
+},
+{
+"title": "Bombay HC defers order on Skoda India's plea over $1.4 billion tax dispute",
+"url": "https://economictimes.indiatimes.com/industry/auto/auto-news/bombay-hc-defers-order-on-skoda-indias-plea-over-1-4-billion-tax-dispute/articleshow/136306635.cms",
+"source": "ET Auto",
+"date": "2026-11-30",
+"topics": [
+"Policy"
+],
+"srcs": [
+"ET Auto"
+]
+},
+{
+"title": "Maruti Suzuki inks pact with Gujarat govt to set up advanced manufacturing labs at ITIs",
+"url": "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms",
+"source": "ET Auto",
+"date": "2026-11-30",
+"topics": [
+"Autos"
+],
+"srcs": [
+"ET Auto"
+]
+},
+{
+"title": "Rs 4.26 crore to quit: Mercedes-Benz may have exit offer for 30,000 employees",
+"url": "https://economictimes.indiatimes.com/industry/auto/auto-news/rs-4-26-crore-to-quit-mercedes-benz-may-have-exit-offer-for-30000-employees/articleshow/136284583.cms",
+"source": "ET Auto",
+"date": "2026-11-30",
+"topics": [
+"Growth",
+"Jobs & work"
+],
+"srcs": [
+"ET Auto"
+]
+},
+{
+"title": "FSSAI wants to make Bisleri 'glaring example' over unsafe bottled water",
+"url": "https://economictimes.indiatimes.com/industry/cons-products/food/fssai-wants-to-make-bisleri-glaring-example-over-unsafe-bottled-water/articleshow/136290001.cms",
+"source": "ET Retail",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"ET Retail"
 ]
 }
 ];
