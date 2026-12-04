@@ -479,8 +479,106 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/investing%20and%20trading"
     }
    ],
-   "total": 0,
-   "companies": []
+   "total": 19,
+   "companies": [
+    {
+     "name": "Investmint",
+     "country": "India",
+     "founded": 0,
+     "closed": 2024,
+     "money": "",
+     "line": "Went for liquidation after struggling to establish a sustainable revenue model.",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://entrackr.com/2024/10/startups-refund-investors-in-ethical-move-after-shutdown-and-failed-pivot"
+    },
+    {
+     "name": "WeTrade",
+     "country": "India",
+     "founded": 2022,
+     "closed": 2023,
+     "money": "More than INR 15 Cr",
+     "line": "Hit by the deepening crypto winter, regulatory headwinds, and heavy government taxation.",
+     "causes": [
+      "outside shock",
+      "government rules or legal trouble"
+     ],
+     "source": "https://inc42.com/features/plagued-by-funding-winter-bad-economics-here-are-15-indian-startups-that-shutdown-in-2023"
+    },
+    {
+     "name": "Pillow",
+     "country": "India",
+     "founded": 2021,
+     "closed": 2023,
+     "money": "$21 Mn",
+     "line": "Shut down operations due to mounting regulatory uncertainties in the cryptocurrency sector.",
+     "causes": [
+      "government rules or legal trouble"
+     ],
+     "source": "https://inc42.com/features/plagued-by-funding-winter-bad-economics-here-are-15-indian-startups-that-shutdown-in-2023"
+    },
+    {
+     "name": "Koinex",
+     "country": "India",
+     "founded": 2017,
+     "closed": 2019,
+     "money": "",
+     "line": "Harsh legal rules and regulatory hurdles against cryptocurrencies forced the platform to shut down.",
+     "causes": [
+      "government rules or legal trouble"
+     ],
+     "source": "https://inc42.com/features/2019-in-review-12-indian-startups-that-shut-down-this-year"
+    },
+    {
+     "name": "Cryptokart",
+     "country": "India",
+     "founded": 0,
+     "closed": 2019,
+     "money": "",
+     "line": "The legal issues and strict stance on cryptocurrency in India forced the platform to shut down.",
+     "causes": [
+      "government rules or legal trouble"
+     ],
+     "source": "https://inc42.com/features/2019-in-review-12-indian-startups-that-shut-down-this-year"
+    },
+    {
+     "name": "Coinome",
+     "country": "India",
+     "founded": 0,
+     "closed": 2019,
+     "money": "",
+     "line": "Regulatory ambiguity and banking restrictions surrounding cryptocurrencies in India forced the platform to cease operations.",
+     "causes": [
+      "government rules or legal trouble"
+     ],
+     "source": "https://www.mybrandbook.co.in/public/index.php/news/indian-startups-that-shut-down-its-shop-this-year-6800d39614101"
+    },
+    {
+     "name": "Coinsecure",
+     "country": "India",
+     "founded": 2014,
+     "closed": 2018,
+     "money": "",
+     "line": "A major cyber hack resulted in the theft of millions in bitcoin, forcing the exchange to shut down.",
+     "causes": [
+      "fraud or bad governance"
+     ],
+     "source": "https://startuptalky.com/indian-startups-shut-down"
+    },
+    {
+     "name": "Zebpay",
+     "country": "India",
+     "founded": 0,
+     "closed": 2018,
+     "money": "",
+     "line": "Regulatory restrictions by the central bank on crypto payments created an uncertain environment that forced closure.",
+     "causes": [
+      "government rules or legal trouble"
+     ],
+     "source": "https://startuptalky.com/indian-startups-shut-down"
+    }
+   ]
   },
   "amul": {
    "label": "dairy brands",

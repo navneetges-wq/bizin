@@ -92,13 +92,13 @@ window.EPISODES = {
 ],
 "My First Million": [
 {
-"title": "These are dead-dumb obvious business ideas",
+"title": "Dead dumb obvious business ideas (from a $50M investor)",
 "id": "eWVlU6zgmV8",
 "date": "2026-12-02",
 "dur": 3032
 },
 {
-"title": "Andrew Wilkinson: \"These are the business I want to own in the next 10 years\"",
+"title": "How I would make $100M when AI eats jobs",
 "id": "LPNei_RVVKA",
 "date": "2026-11-30",
 "dur": 4912
@@ -1636,7 +1636,7 @@ window.EPISODES = {
 "Matt Abrahams": [],
 "a16z": [
 {
-"title": "Why AI Could Help Players Build the Next Minecraft?",
+"title": "How Spawn Uses Claude to Build Games and Run the Company",
 "id": "5SLCzk56hb8",
 "date": "2026-12-01",
 "dur": 2656
@@ -1762,7 +1762,7 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
-"title": "Team LLA's Financial Condition - Bad Loans, Chit Funds",
+"title": "How LLA team invests money? (Badly)",
 "id": "snMExVEnm5U",
 "date": "2026-12-01",
 "dur": 2187
