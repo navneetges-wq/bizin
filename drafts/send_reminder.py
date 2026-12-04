@@ -3,7 +3,7 @@
 Sends one push to everyone who turned on reminders and has not opened Biz/n today (tag last_open != today).
 The message carries today's top Hot news headline. Needs the repo secret ONESIGNAL_REST_KEY.
 """
-import json, os, pathlib, sys, urllib.request
+import json, os, pathlib, sys, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 APP_ID = "08500105-6bc6-4b42-b878-2e76bb97638a"
@@ -28,9 +28,13 @@ body = {
     "url": "https://navneetges-wq.github.io/bizin/",
     "web_push_topic": "bizin-morning-" + today + ("-test" if os.environ.get("TEST") == "1" else ""),
 }
-req = urllib.request.Request("https://api.onesignal.com/notifications?c=push", data=json.dumps(body).encode(),
-                             headers={"Content-Type": "application/json", "Authorization": "Key " + key})
-try:
-    print(urllib.request.urlopen(req, timeout=60).read().decode()[:400])
-except urllib.error.HTTPError as e:
-    print("OneSignal error", e.code, e.read().decode()[:400]); sys.exit(1)
+last = None
+for scheme in ("Key", "Basic"):          # new keys (os_v2_...) use Key, older REST keys use Basic
+    req = urllib.request.Request("https://api.onesignal.com/notifications?c=push", data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "Authorization": scheme + " " + key})
+    try:
+        print("sent with", scheme, urllib.request.urlopen(req, timeout=60).read().decode()[:400]); sys.exit(0)
+    except urllib.error.HTTPError as e:
+        last = (e.code, e.read().decode()[:400])
+        if e.code != 401 and e.code != 403: break
+print("OneSignal error", *last); sys.exit(1)
