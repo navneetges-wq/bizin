@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reports — BizIn</title>
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BizIn">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Annual reports in five swipeable cards: how a company makes money, what changed, the biggest risk, a surprising number and a word to know. Every card names its source.">
+<style>
+  .co { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+  .co button { text-align: left; border-radius: var(--radius); padding: 14px 16px; min-width: 150px; flex: 1 1 200px; color: var(--text); font: inherit; cursor: pointer; }
+  .co button:hover { border-color: rgba(236,232,223,.3); }
+  .co button strong { display: block; font-family: var(--serif); font-size: 18px; letter-spacing: -.015em; }
+  .co button span { color: var(--muted); font-size: 13.5px; }
+  .deck h2 { font-family: var(--serif); font-size: 26px; letter-spacing: -.02em; margin: 0 0 2px; }
+  .deck .sub { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  .rail { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 12px; scrollbar-width: none; }
+  .rail::-webkit-scrollbar { display: none; }
+  .rc { flex: 0 0 min(88%, 420px); scroll-snap-align: start; border-radius: var(--radius); padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 10px; min-height: 430px; }
+  .rc .k { color: var(--accent); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .rc .big { font-family: var(--serif); font-size: 44px; line-height: 1.05; letter-spacing: -.03em; margin: 2px 0 0; }
+  .rc .bn { color: var(--muted); font-size: 13.5px; margin: -4px 0 4px; }
+  .rc p { margin: 0; font-size: 15px; line-height: 1.6; color: #e0dcd2; }
+  .rc .srcs { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; color: var(--muted); }
+  .rc .srcs a { color: var(--muted); text-underline-offset: 2px; }
+  .rc .srcs a:hover { color: var(--text); }
+  .badge { display: inline-block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; margin-right: 6px; border: 1px solid var(--line); }
+  .badge.ar { color: var(--good); } .badge.press { color: var(--warn); } .badge.note { color: var(--muted); }
+  .dots { display: flex; gap: 6px; justify-content: center; margin: 4px 0 18px; }
+  .dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); transition: .2s; }
+  .dots i.on { background: var(--accent); width: 18px; border-radius: 3px; }
+  @media (max-width: 640px) { .co { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 14px; } .co::-webkit-scrollbar { display: none; } .co button { flex: 0 0 auto; min-width: 0; padding: 10px 14px; } .co button span { display: none; } }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; align-items: center; }
+  .btn { border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 14px; cursor: pointer; }
+  .btn:hover { border-color: rgba(236,232,223,.35); } .btn.on, .btn.pri { border-color: var(--accent); color: var(--accent); }
+  .rc.intro { border-color: rgba(216,184,120,.35); }
+  .rc .line { font-family: var(--serif); font-size: 24px; line-height: 1.2; letter-spacing: -.02em; margin: 2px 0 2px; }
+  .facts { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 0; font-size: 14px; }
+  .facts div { display: flex; justify-content: space-between; gap: 14px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .facts span { color: var(--muted); } .facts b { font-weight: 550; text-align: right; }
+  .panel { border-radius: var(--radius); padding: 22px; margin: 6px 0 22px; max-width: 640px; }
+  .panel h3 { margin: 0 0 4px; font-family: var(--serif); font-size: 22px; letter-spacing: -.02em; }
+  .qbar { display: flex; justify-content: space-between; color: var(--muted); font-size: 13.5px; margin-bottom: 10px; }
+  .qq { font-size: 18px; line-height: 1.45; margin: 0 0 14px; }
+  .opt { display: block; width: 100%; text-align: left; margin: 0 0 8px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+  .opt:hover:not(:disabled) { border-color: rgba(236,232,223,.35); }
+  .opt.right { border-color: var(--good); color: var(--good); } .opt.wrong { border-color: var(--bad); color: var(--bad); }
+  .why { color: var(--muted); font-size: 14px; margin: 6px 0 14px; }
+  .cmp h3 { font-family: var(--serif); font-size: 22px; margin: 0 0 14px; letter-spacing: -.02em; }
+  .crow { margin: 0 0 18px; } .crow .k { color: var(--accent); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .cpair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .cbox { border-radius: var(--radius); padding: 16px 18px; } .cbox .who { color: var(--muted); font-size: 12.5px; margin-bottom: 4px; }
+  .cbox .big { font-family: var(--serif); font-size: 30px; line-height: 1.1; letter-spacing: -.02em; } .cbox .bn { color: var(--muted); font-size: 13px; margin: 2px 0 8px; } .cbox p { margin: 0; font-size: 14px; line-height: 1.55; color: #e0dcd2; }
+  .rc, .cbox { border-top: 4px solid var(--line); }
+  .rc[data-t="ar"], .cbox[data-t="ar"] { border-top-color: var(--good); }
+  .rc[data-t="press"], .cbox[data-t="press"] { border-top-color: var(--warn); }
+  .rc[data-t="note"], .cbox[data-t="note"] { border-top-color: #8f897d; }
+  .tier { display: flex; align-items: center; gap: 8px; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; margin: -4px 0 4px; }
+  .tier i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .tier b { font-weight: 650; } .tier span { color: var(--muted); letter-spacing: 0; text-transform: none; font-size: 12px; }
+  .tier.ar { color: var(--good); } .tier.ar i { background: var(--good); }
+  .tier.press { color: var(--warn); } .tier.press i { background: var(--warn); }
+  .tier.note { color: #b9b3a6; } .tier.note i { background: #8f897d; }
+  .key { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 0 0 18px; }
+  .key div { border: 1px solid var(--line); border-top-width: 4px; border-radius: 12px; padding: 10px 12px; font-size: 13px; color: var(--muted); }
+  .key b { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 2px; }
+  .key .ar { border-top-color: var(--good); } .key .ar b { color: var(--good); }
+  .key .press { border-top-color: var(--warn); } .key .press b { color: var(--warn); }
+  .key .note { border-top-color: #8f897d; } .key .note b { color: #b9b3a6; }
+
+  /* minimal pass */
+  .pagehead h1 { margin-bottom: 0; }
+  #doms { margin-top: 18px !important; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 12px; padding-bottom: 2px; }
+  #doms::-webkit-scrollbar, .co::-webkit-scrollbar { display: none; }
+  #doms .chip { flex: 0 0 auto; white-space: nowrap; } #doms .chip .n { display: none; }
+  .mini { display: flex; gap: 14px; margin: 0 0 14px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .mini span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: currentColor; }
+  .mini .m-ar::before { background: var(--good); } .mini .m-press::before { background: var(--warn); } .mini .m-note::before { background: #8f897d; }
+  .tools { margin: 0 0 12px; } .btn { padding: 6px 14px; font-size: 13.5px; }
+  .co { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 8px; margin: 0 0 18px; }
+  .co button { flex: 0 0 auto; min-width: 0; padding: 9px 16px; border-radius: 999px; }
+  .co button strong { font-size: 15px; font-weight: 600; white-space: nowrap; } .co button span { display: none; }
+  .deck h2 { font-size: 22px; } .deck .sub { display: none; }
+  .rc { min-height: 0; padding: 18px 18px 14px; gap: 6px; flex-basis: min(86%, 360px); }
+  .rc .big { font-size: 38px; } .rc .bn { margin: -2px 0 2px; }
+  .rc .tx { margin: 0; font-size: 14.5px; line-height: 1.55; color: #d9d5cb; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .rc.open .tx { display: block; }
+  .more { align-self: flex-start; background: none; border: 0; color: var(--muted); font: inherit; font-size: 12.5px; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  .rc .line { font-size: 21px; }
+  .rc details.srcs { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); display: block; font-size: 12px; color: var(--muted); }
+  .rc details.srcs summary { cursor: pointer; list-style: none; display: flex; gap: 6px; align-items: center; }
+  .rc details.srcs summary::-webkit-details-marker { display: none; }
+  .rc details.srcs summary i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .rc details.srcs[open] summary { margin-bottom: 6px; }
+  .rc details.srcs > div { margin: 4px 0; }
+  .tier span { display: none; } .tier { margin: -2px 0 2px; }
+  .cbox p { font-size: 13.5px; } .cbox .srcs { display: none; }
+  .dots { margin: 0 0 12px; }
+  .legend { color: var(--muted); font-size: 13px; margin: 18px 0 0; max-width: 640px; }
+  .legend .badge { margin-right: 4px; }
+</style>
+<script src="chrome.js?v=6" defer></script>
+</head>
+<body>
+<div id="chrome"></div>
+<div class="pagehead"><div class="wrap"><h1>Reports</h1></div></div>
+<main class="wrap">
+  <div class="filters" id="doms"></div>
+  <div class="mini"><span class="m-ar">Report</span><span class="m-press">Press</span><span class="m-note">BizIn</span></div>
+  <div class="tools"><button class="btn" id="bcmp">Compare</button><button class="btn" id="bmix">Quiz</button></div>
+  <div class="co" id="cos"></div>
+  <div id="cmp"></div>
+  <div class="deck" id="deck"></div>
+  <div id="quiz"></div>
+
+</main>
+<script src="reports.js"></script>
+<script src="reports2.js"></script>
+<script src="reports_a.js"></script>
+<script src="reports_b.js"></script>
+<script src="reports_c.js"></script>
+<script src="reports_d.js"></script>
+<script src="reports_e.js"></script>
+<script src="reports_f.js"></script>
+<script src="reports_g.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const LABEL = { ar: "Report", press: "Press", note: "BizIn" };
+  const KINDS = ["How it makes money", "What changed this year", "Biggest risk", "One surprising number", "Word to know"];
+  let dom = window.REPORT_DOMAINS[0], cur = null, cmpMode = false, picks = [];
+  const q = new URLSearchParams(location.search).get("c");
+  const list = () => window.REPORTS.filter(r => r.domain === dom);
+  const byId = id => window.REPORTS.find(r => r.id === id);
+  const TIER = { ar: ["Report", "From the annual report"], press: ["Press", "Reported by media, unverified"], note: ["BizIn", "Our own reading or calculation"] };
+  const tierOf = (a, intro) => intro && a.some(x => x.kind === "note") ? "note" :  a.some(x => x.kind === "ar") ? "ar" : a.some(x => x.kind === "press") ? "press" : "note";
+  const cardTier = c => c.tier || (c.k === "Word to know" || /^(This card is )?BizIn's reading/.test(c.text) ? "note" : null);
+  const strip = (a, intro, force) => { const t = force || tierOf(a, intro), mixed = new Set(a.map(x => x.kind)).size > 1; return `<div class="tier ${t}"><i></i><b>${TIER[t][0]}</b></div>`; };
+  const srcHtml = a => a.map(s => `<div><span class="badge ${s.kind}">${LABEL[s.kind]}</span>${s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>` : esc(s.t)}</div>`).join("");
+
+  const srcBox = a => { const d = {}; a.forEach(x => d[x.kind] = 1); return `<details class="srcs"><summary>${Object.keys(d).map(k => `<i style="background:var(--${k === "ar" ? "good" : k === "press" ? "warn" : "muted"})"></i>`).join("")}Sources (${a.length})</summary>${srcHtml(a)}</details>`; };
+  const clamp = t => `<p class="tx">${esc(t)}</p><button class="more" type="button">More</button>`;
+  function drawDoms() {
+    $("doms").innerHTML = window.REPORT_DOMAINS.map(d => `<button class="chip" aria-pressed="${d === dom}" data-d="${esc(d)}">${esc(d)}<span class="n">${window.REPORTS.filter(r => r.domain === d).length}</span></button>`).join("");
+    $("doms").querySelectorAll("button").forEach(b => b.onclick = () => { dom = b.dataset.d; cur = list()[0].id; draw(); });
+  }
+  function drawCos() {
+    $("cos").innerHTML = list().map(r => `<button class="glass" data-id="${r.id}"><strong>${esc(r.name)}</strong><span>${esc(r.blurb)}</span></button>`).join("");
+    $("cos").querySelectorAll("button").forEach(b => {
+      const id = b.dataset.id, on = cmpMode ? picks.includes(id) : id === cur;
+      b.style.borderColor = on ? "var(--accent)" : "";
+      b.onclick = () => {
+        if (cmpMode) { picks = picks.includes(id) ? picks.filter(x => x !== id) : picks.concat(id).slice(-2); drawCos(); drawCmp(); }
+        else { cur = id; $("quiz").innerHTML = ""; drawDeck(); drawCos(); $("deck").scrollIntoView({ behavior: "smooth", block: "start" }); }
+      };
+    });
+  }
+  function introCard(r) {
+    const i = r.intro; if (!i) return "";
+    return `<article class="rc glass intro" data-t="${tierOf(i.src, true)}"><div class="k">The company</div>${strip(i.src, true)}<div class="line">${esc(i.line)}</div>${clamp(i.text)}<div class="facts">${i.facts.map(f => `<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join("")}</div>${srcBox(i.src)}</article>`;
+  }
+  function card(c, i, n) {
+    return `<article class="rc glass" data-t="${cardTier(c) || tierOf(c.src)}"><div class="k">${esc(c.k)} · ${i + 1}/${n}</div>${strip(c.src, false, cardTier(c))}<div class="big">${esc(c.big)}</div><div class="bn">${esc(c.bigNote)}</div>${clamp(c.text)}${srcBox(c.src)}</article>`;
+  }
+  function drawDeck() {
+    if (cmpMode) { $("deck").innerHTML = ""; return; }
+    const r = byId(cur) || list()[0]; cur = r.id;
+    const total = r.cards.length + (r.intro ? 1 : 0);
+    $("deck").innerHTML = `<h2>${esc(r.name)} <small style="color:var(--muted);font-size:13px;font-weight:400">${esc(r.fy)}</small></h2><div class="rail" id="rail">${introCard(r)}${r.cards.map((c, i) => card(c, i, r.cards.length)).join("")}</div><div class="dots" id="dots">${Array.from({ length: total }, (_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div><button class="btn pri" id="bq">Quiz</button>`;
+    $("rail").querySelectorAll(".more").forEach(b => b.onclick = () => { const c = b.closest(".rc"); c.classList.toggle("open"); b.textContent = c.classList.contains("open") ? "Less" : "More"; });
+    const rail = $("rail"), dots = $("dots").children;
+    rail.addEventListener("scroll", () => {
+      const w = rail.firstElementChild.getBoundingClientRect().width + 14, k = Math.round(rail.scrollLeft / w);
+      for (let x = 0; x < dots.length; x++) dots[x].classList.toggle("on", x === k);
+    }, { passive: true });
+    $("bq").onclick = () => startQuiz(r.quiz.map(x => Object.assign({ co: r.name }, x)), r.name);
+    history.replaceState(null, "", "?c=" + cur);
+  }
+  function drawCmp() {
+    if (!cmpMode) { $("cmp").innerHTML = ""; return; }
+    if (picks.length < 2) { $("cmp").innerHTML = `<div class="panel glass">Pick two companies above.${picks.length ? " Now one more." : ""}</div>`; return; }
+    const [a, b] = picks.map(byId);
+    const box = (r, c) => `<div class="cbox glass" data-t="${cardTier(c) || tierOf(c.src)}">${strip(c.src, false, cardTier(c))}<div class="who">${esc(r.name)}</div><div class="big">${esc(c.big)}</div><div class="bn">${esc(c.bigNote)}</div><p>${esc(c.text)}</p><div class="srcs" style="margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">${srcHtml(c.src)}</div></div>`;
+    const intro = r => `<div class="cbox glass"><div class="who">${esc(r.name)}</div><div class="big" style="font-size:22px">${esc(r.intro.line)}</div><p style="margin-top:8px">${esc(r.intro.text)}</p></div>`;
+    $("cmp").innerHTML = `<div class="cmp"><h3>${esc(a.name)} vs ${esc(b.name)}</h3><div class="crow"><div class="k">The company</div><div class="cpair">${intro(a)}${intro(b)}</div></div>` +
+      KINDS.map((k, i) => `<div class="crow"><div class="k">${k}</div><div class="cpair">${box(a, a.cards[i])}${box(b, b.cards[i])}</div></div>`).join("") + "</div>";
+  }
+  function startQuiz(qs, title) {
+    qs = qs.slice(); let n = 0, score = 0;
+    const el = $("quiz");
+    function show() {
+      if (n >= qs.length) {
+        el.innerHTML = `<div class="panel glass"><h3>${esc(title)}: ${score} / ${qs.length}</h3><p class="why">${score === qs.length ? "Perfect. You read the cards." : score >= qs.length / 2 ? "Good. Re-read the cards you missed." : "Worth another pass through the cards."}</p><button class="btn pri" id="qa">Try again</button></div>`;
+        $("qa").onclick = () => startQuiz(qs.sort(() => Math.random() - .5), title); return;
+      }
+      const x = qs[n];
+      el.innerHTML = `<div class="panel glass"><div class="qbar"><span>${esc(title)}${x.co && x.co !== title ? " · " + esc(x.co) : ""}</span><span>${n + 1} / ${qs.length}</span></div><p class="qq">${esc(x.q)}</p>${x.o.map((t, i) => `<button class="opt" data-i="${i}">${esc(t)}</button>`).join("")}<div id="fb"></div></div>`;
+      el.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+        const i = +b.dataset.i; if (i === x.a) score++;
+        el.querySelectorAll(".opt").forEach(o => { o.disabled = true; if (+o.dataset.i === x.a) o.classList.add("right"); else if (o === b) o.classList.add("wrong"); });
+        $("fb").innerHTML = `<p class="why">${esc(x.why)}</p><button class="btn pri" id="qn">${n + 1 < qs.length ? "Next" : "See score"}</button>`;
+        $("qn").onclick = () => { n++; show(); };
+      });
+    }
+    show(); el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  $("bcmp").onclick = () => {
+    cmpMode = !cmpMode; $("bcmp").classList.toggle("on", cmpMode); $("bcmp").textContent = cmpMode ? "Back" : "Compare";
+    picks = cmpMode ? [cur].filter(Boolean) : []; $("quiz").innerHTML = ""; drawCos(); drawCmp(); drawDeck();
+  };
+  $("bmix").onclick = () => {
+    const all = []; window.REPORTS.forEach(r => (r.quiz || []).forEach(x => all.push(Object.assign({ co: r.name }, x))));
+    startQuiz(all.sort(() => Math.random() - .5).slice(0, 8), "Mixed quiz");
+  };
+  function draw() { drawDoms(); drawCos(); drawDeck(); }
+  if (q && byId(q)) { dom = byId(q).domain; cur = q; } else cur = list()[0].id;
+  draw();
+})();
+</script>
+</body>
+</html>
