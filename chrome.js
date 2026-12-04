@@ -80,3 +80,13 @@ addEventListener("DOMContentLoaded", () => {
   document.getElementById("hotList").innerHTML = H.items.map((x, i) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span class="hn">${i + 1}</span><span class="hb"><b>${esc(x.title)}</b>${x.why ? `<em>${esc(x.why)}</em>` : ""}<small>${x.outlets > 1 ? `Reported by ${x.outlets} outlets` : esc(x.source)}${x.outlets > 1 ? " · " + esc(x.source) : ""}</small></span></a></li>`).join("");
   box.hidden = false;
 });
+
+/* Streak badge on the home-screen icon (iPhone: iOS 16.4+, app added to home screen, notifications allowed). */
+(function () {
+  try {
+    if (!("setAppBadge" in navigator) || !window.BizStreak) return;
+    const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+    if (!standalone) return;
+    navigator.setAppBadge(window.BizStreak.count).catch(() => {});
+  } catch (e) {}
+})();
