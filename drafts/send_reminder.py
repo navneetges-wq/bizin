@@ -22,11 +22,11 @@ text = (f"🔥 Hot today: {top[:90]}" + ("…" if len(top) > 90 else "") + " Kee
 body = {
     "app_id": APP_ID,
     "target_channel": "push",
-    "filters": [{"field": "tag", "key": "last_open", "relation": "!=", "value": today}],
+    **({"included_segments": ["Total Subscriptions"]} if os.environ.get("TEST") == "1" else {"filters": [{"field": "tag", "key": "last_open", "relation": "!=", "value": today}]}),
     "headings": {"en": "Good morning ☀️"},
     "contents": {"en": text},
     "url": "https://navneetges-wq.github.io/bizin/",
-    "web_push_topic": "bizin-morning-" + today,
+    "web_push_topic": "bizin-morning-" + today + ("-test" if os.environ.get("TEST") == "1" else ""),
 }
 req = urllib.request.Request("https://api.onesignal.com/notifications?c=push", data=json.dumps(body).encode(),
                              headers={"Content-Type": "application/json", "Authorization": "Key " + key})

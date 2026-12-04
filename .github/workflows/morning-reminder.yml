@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "30 2 * * *"    # 08:00 IST every day
   workflow_dispatch:
+    inputs:
+      test:
+        description: "Send to every subscriber (ignore who opened today)"
+        default: "0"
 
 jobs:
   remind:
@@ -14,4 +18,5 @@ jobs:
       - name: Send today's reminder to people who haven't opened Biz/n yet
         env:
           ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+          TEST: ${{ github.event.inputs.test }}
         run: python3 -u drafts/send_reminder.py
