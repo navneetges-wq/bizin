@@ -86,7 +86,7 @@ def fetch(name, url):
         if not title or not link.startswith("http"):
             continue
         items.append({"title": title, "url": link, "source": name,
-                      "date": parse_date(it.findtext("pubDate") or "").strftime("%Y-%m-%d"),
+                      "date": parse_date(it.findtext("pubDate") or "").astimezone(timezone(timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d"),   # Indian date
                       "topics": tags_for(title)})
     return items
 
