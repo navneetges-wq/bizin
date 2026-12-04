@@ -73,6 +73,8 @@ window.BizStreak = (function () {
 addEventListener("DOMContentLoaded", () => {
   const H = window.HOT, box = document.getElementById("hotBox");
   if (!box || !H || !H.items || !H.items.length) return;
+  let closed = ""; try { closed = localStorage.getItem("bizin.hotpop.closed") || ""; } catch (e) {}
+  if (box.dataset.home && closed === H.date) return;   // closed on the home page today: show it only in News
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const d = new Date(H.date + "T00:00:00");
   document.getElementById("hotLabel").textContent = H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today";
@@ -150,7 +152,9 @@ addEventListener("DOMContentLoaded", () => {
     void veil.offsetWidth; setTimeout(() => veil.classList.add("on"), 30);
     try { localStorage.setItem("bizin.hotpop", H.date); } catch (e) {}
     const esck = e => { if (e.key === "Escape") close(); };
-    function close() { veil.classList.remove("on"); setTimeout(() => veil.remove(), 380); document.removeEventListener("keydown", esck); }
+    function close() { veil.classList.remove("on"); setTimeout(() => veil.remove(), 380); document.removeEventListener("keydown", esck);
+      try { localStorage.setItem("bizin.hotpop.closed", H.date); } catch (e) {}
+      const hb = document.getElementById("hotBox"); if (hb && hb.dataset.home) hb.hidden = true; }
     veil.querySelector(".hp-x").onclick = close;
     veil.addEventListener("click", e => { if (e.target === veil) close(); });
     document.addEventListener("keydown", esck);
