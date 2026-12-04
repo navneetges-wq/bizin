@@ -452,7 +452,7 @@ body::before { opacity: .25; }
 .tile h3 { margin: 14px 0 4px; font: 700 24px var(--head); }
 .tile p { margin: 0; color: var(--ink2); font-size: 16.5px; }
 .tile .go { display: inline-block; margin-top: 12px; font: 600 13px var(--cond); text-transform: uppercase; letter-spacing: .05em; }
-@media (max-width: 900px) { .tiles { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .tiles { grid-template-columns: 1fr 1fr; } .tiles .tile:last-child:nth-child(odd) { grid-column: 1 / -1; text-align: center; } .tiles .tile:last-child:nth-child(odd) svg { margin-left: auto; margin-right: auto; display: block; } }
 @media (max-width: 560px) { .tiles { grid-template-columns: 1fr 1fr; } .tile { padding: 18px 14px 20px; } .tile h3 { font-size: 20px; margin-top: 10px; } .tile p { font-size: 14.5px; } .tile .go { display: none; } }
 
 .how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
