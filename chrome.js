@@ -90,3 +90,39 @@ addEventListener("DOMContentLoaded", () => {
     navigator.setAppBadge(window.BizStreak.count).catch(() => {});
   } catch (e) {}
 })();
+
+/* Morning reminders (OneSignal web push). Works on iPhone (iOS 16.4+) once Biz/n is added to the home screen, and on Android/desktop. */
+(function () {
+  const APP_ID = "08500105-6bc6-4b42-b878-2e76bb97638a";
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const pushable = "Notification" in window && "serviceWorker" in navigator && (!isIOS || standalone);
+  const today = () => { const d = new Date(); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  if (pushable) {
+    const sc = document.createElement("script"); sc.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; sc.defer = true; document.head.appendChild(sc);
+    OneSignalDeferred.push(async function (OneSignal) {
+      await OneSignal.init({ appId: APP_ID, serviceWorkerPath: "bizin/OneSignalSDKWorker.js", serviceWorkerParam: { scope: "/bizin/" }, notifyButton: { enable: false } });
+      const tag = () => { try { OneSignal.User.addTags({ last_open: String(today()), streak: String((window.BizStreak || {}).count || 1) }); } catch (e) {} };
+      if (OneSignal.Notifications.permission) tag();
+      OneSignal.Notifications.addEventListener("permissionChange", granted => { if (granted) { tag(); try { navigator.setAppBadge && navigator.setAppBadge((window.BizStreak || {}).count || 1); } catch (e) {} } paint(); });
+    });
+  }
+  // the "Turn on morning reminders" card (home page) and button (streak page)
+  function paint() {
+    const card = document.getElementById("remind"); if (!card) return;
+    let dismissed = false; try { dismissed = localStorage.getItem("bizin.remind.off") === "1"; } catch (e) {}
+    const granted = "Notification" in window && Notification.permission === "granted";
+    const msg = card.querySelector(".rm-msg"), btn = card.querySelector(".rm-on");
+    if (granted) { card.hidden = !card.dataset.always; if (msg) msg.textContent = "Morning reminders are on. See you at 8 AM."; if (btn) btn.hidden = true; return; }
+    if (dismissed && !card.dataset.always) { card.hidden = true; return; }
+    card.hidden = false;
+    if (!pushable) { if (msg) msg.textContent = isIOS ? "To get an 8 AM reminder, add Biz/n to your home screen (Share → Add to Home Screen), then open it from there." : "Reminders aren't supported in this browser."; if (btn) btn.hidden = true; return; }
+    if (btn) btn.onclick = () => OneSignalDeferred.push(async OneSignal => { await OneSignal.Notifications.requestPermission(); paint(); });
+  }
+  addEventListener("DOMContentLoaded", () => {
+    paint();
+    const x = document.querySelector("#remind .rm-x");
+    if (x) x.onclick = () => { try { localStorage.setItem("bizin.remind.off", "1"); } catch (e) {} document.getElementById("remind").hidden = true; };
+  });
+})();
