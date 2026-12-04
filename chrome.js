@@ -126,3 +126,38 @@ addEventListener("DOMContentLoaded", () => {
     if (x) x.onclick = () => { try { localStorage.setItem("bizin.remind.off", "1"); } catch (e) {} document.getElementById("remind").hidden = true; };
   });
 })();
+
+/* Hot news pop-up on the home page: once per edition, after the intro and the name card. The x closes it and lifts the blur. */
+(function () {
+  if (!document.getElementById("hotBox")) return;
+  const H = window.HOT; if (!H || !H.items || !H.items.length) return;
+  let shownFor = ""; try { shownFor = localStorage.getItem("bizin.hotpop") || ""; } catch (e) {}
+  if (shownFor === H.date && !/[?&]hotpop/.test(location.search)) return;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function row(x, i) {
+    return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener"><span class="hn">' + (i + 1) + '</span><span><b>' + esc(x.title) + '</b>' +
+      (x.why ? '<em>' + esc(x.why) + '</em>' : '') + '<small>' + (x.outlets > 1 ? 'Reported by ' + x.outlets + ' outlets · ' : '') + esc(x.source) + '</small></span></a></li>';
+  }
+  function open() {
+    const d = new Date(H.date + "T00:00:00").toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "short" });
+    const veil = document.createElement("div");
+    veil.className = "hotpop-veil"; veil.setAttribute("role", "dialog"); veil.setAttribute("aria-modal", "true"); veil.setAttribute("aria-label", "Hot news");
+    veil.innerHTML = '<div class="hotpop"><button class="hp-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+      '<div class="hp-head"><span class="hp-app">B</span><span class="hp-t">' + (H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today") + '<span class="hp-d">' + esc(d) + '</span></span></div>' +
+      '<ol>' + H.items.slice(0, matchMedia("(max-width: 560px)").matches ? 3 : 5).map(row).join("") + '</ol>' +
+      '<div class="hp-foot"><span>Tap a story to read it</span><a href="learn.html#latest">All news &rarr;</a></div></div>';
+    document.body.appendChild(veil);
+    void veil.offsetWidth; setTimeout(() => veil.classList.add("on"), 30);
+    try { localStorage.setItem("bizin.hotpop", H.date); } catch (e) {}
+    const esck = e => { if (e.key === "Escape") close(); };
+    function close() { veil.classList.remove("on"); setTimeout(() => veil.remove(), 380); document.removeEventListener("keydown", esck); }
+    veil.querySelector(".hp-x").onclick = close;
+    veil.addEventListener("click", e => { if (e.target === veil) close(); });
+    document.addEventListener("keydown", esck);
+  }
+  function whenClear() {
+    if (document.getElementById("splash") || document.querySelector("#ask.show")) return setTimeout(whenClear, 400);
+    setTimeout(open, 500);
+  }
+  addEventListener("load", whenClear);
+})();
