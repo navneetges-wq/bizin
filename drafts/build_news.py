@@ -4,7 +4,7 @@ Fetches public RSS feeds, keeps only headline + link + source + date (no article
 tags each headline with topics, merges with the existing news.js and keeps the newest 200.
 Usage: python3 drafts/build_news.py news.js
 """
-import email.utils, json, pathlib, re, sys, urllib.request, xml.etree.ElementTree as ET
+import email.utils, html, json, pathlib, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "news.js")
@@ -81,7 +81,7 @@ def fetch(name, url):
         root = ET.fromstring(r.read())
     items = []
     for it in root.iter("item"):
-        title = re.sub(r"\s+", " ", (it.findtext("title") or "")).strip()
+        title = html.unescape(html.unescape(re.sub(r"\s+", " ", (it.findtext("title") or "")).strip()))
         link = (it.findtext("link") or "").strip()
         if not title or not link.startswith("http"):
             continue
@@ -109,6 +109,7 @@ for name, url in FEEDS:
     except Exception as e:  # one broken feed must not stop the others
         print(f"{name:18} FAILED: {e}")
 
+for o in old: o["title"] = html.unescape(o["title"])
 seen, merged = set(), []
 cutoff = (datetime.now(timezone.utc) - timedelta(days=120)).strftime("%Y-%m-%d")
 for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
@@ -129,10 +130,17 @@ def same_story(a, b):
     inter = len(a & b)
     return inter >= 3 and inter / min(len(a), len(b)) >= 0.6
 unique, seen_kw = [], []
-for it in merged:                      # newest first: keep the first outlet that reported it
+for it in merged:                      # newest first: keep the first outlet that reported it, and count the others
     if OFFTOPIC.search(it["title"]): continue
     kw = keywords(it["title"])
-    if any(same_story(kw, k) for k in seen_kw[-400:]): continue
+    base = max(0, len(seen_kw) - 400)
+    hit = next((j for j in range(len(seen_kw) - 1, base - 1, -1) if same_story(kw, seen_kw[j])), None)
+    if hit is not None:
+        srcs = set(unique[hit].get("srcs") or [unique[hit]["source"]])
+        srcs.update(it.get("srcs") or [it["source"]])
+        unique[hit]["srcs"] = sorted(srcs)
+        continue
+    it.setdefault("srcs", [it["source"]])
     seen_kw.append(kw); unique.append(it)
 print(f"removed {len(merged) - len(unique)} repeated stories")
 merged = unique

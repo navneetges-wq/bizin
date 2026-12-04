@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -63,7 +63,8 @@
   .endcard h2 { font-size: 40px; margin: 0 0 6px; letter-spacing: -0.03em; }
   @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
-<script src="chrome.js?v=6" defer></script>
+<script src="hot.js" defer></script>
+<script src="chrome.js?v=7" defer></script>
 <meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -94,7 +95,7 @@
   <section id="reading"><div class="filters" id="readingFilters"></div><div class="grid" id="readingGrid"></div></section>
   <section id="failures" hidden><div class="filters" id="failFilters"></div><div class="grid" id="failGrid"></div></section>
   <section id="game" hidden><div class="game" id="gameBody"></div></section>
-  <section id="latest" hidden><div class="filters" id="newsFilters"></div><div class="grid" id="newsList"></div></section>
+  <section id="latest" hidden><section class="hot" id="hotBox" hidden><div class="hot-head"><h2 id="hotLabel">Hot news</h2><span id="hotDate"></span></div><ol id="hotList"></ol></section><div class="filters" id="newsFilters"></div><div class="grid" id="newsList"></div></section>
   <section id="psychology" hidden><div class="filters" id="psychFilters"></div><div class="grid" id="psychGrid"></div></section>
   <section id="podcasts" hidden><div class="filters" id="podFilters"></div><div class="vgrid" id="podGrid"></div><div id="podMore" style="text-align:center;margin-top:18px"></div></section>
   <section id="saved" hidden><div id="savedBody"></div></section>

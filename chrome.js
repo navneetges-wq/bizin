@@ -68,3 +68,15 @@ window.BizStreak = (function () {
   a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.3 1.8c.3 3.2 1.9 5.2 3.7 7.1 1.7 1.8 3.2 3.7 3.2 6.6a7.2 7.2 0 0 1-14.4 0c0-2.3 1-4 2.3-5.4.2 1.4.9 2.3 1.9 2.7-.2-3.6.2-7.3 3.3-11zM12 20.4a3.2 3.2 0 0 0 3.2-3.2c0-1.4-.9-2.4-1.8-3.4-.5-.5-.9-1.1-1.1-1.9-.8 1-2.2 2.2-2.2 4.1.1 2.1 1 4.4 1.9 4.4z"/></svg><b>' + window.BizStreak.count + '</b>';
   nav ? top.insertBefore(a, nav) : top.appendChild(a);
 })();
+
+/* Hot news: the day's most-covered business stories (hot.js, rebuilt every morning). */
+addEventListener("DOMContentLoaded", () => {
+  const H = window.HOT, box = document.getElementById("hotBox");
+  if (!box || !H || !H.items || !H.items.length) return;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const d = new Date(H.date + "T00:00:00");
+  document.getElementById("hotLabel").textContent = H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today";
+  document.getElementById("hotDate").textContent = d.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+  document.getElementById("hotList").innerHTML = H.items.map((x, i) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span class="hn">${i + 1}</span><span class="hb"><b>${esc(x.title)}</b>${x.why ? `<em>${esc(x.why)}</em>` : ""}<small>${x.outlets > 1 ? `Reported by ${x.outlets} outlets` : esc(x.source)}${x.outlets > 1 ? " · " + esc(x.source) : ""}</small></span></a></li>`).join("");
+  box.hidden = false;
+});
