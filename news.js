@@ -2,6 +2,82 @@
 window.NEWS_UPDATED = "2026-12-05";
 window.NEWS = [
 {
+"title": "Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026",
+"url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
+"source": "Inc42",
+"date": "2026-12-05",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Inc42"
+]
+},
+{
+"title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal",
+"url": "https://inc42.com/buzz/kedaara-capital-buys-stake-in-mosaic-wellness-through-secondary-deal/",
+"source": "Inc42",
+"date": "2026-12-05",
+"topics": [
+"Funding"
+],
+"srcs": [
+"Inc42"
+]
+},
+{
+"title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+"url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+"source": "Inc42",
+"date": "2026-12-05",
+"topics": [
+"Funding",
+"Tech & AI"
+],
+"srcs": [
+"Inc42"
+]
+},
+{
+"title": "Jensen Huang's Nvidia stake shrinks by $52.5 million: Where did the missing 345,748 shares go?",
+"url": "https://www.livemint.com/companies/people/jensen-huangs-nvidia-stake-shrinks-by-52-5-million-where-did-the-missing-345-748-shares-go-11796444979198.html",
+"source": "Mint",
+"date": "2026-12-05",
+"topics": [
+"Funding",
+"Markets"
+],
+"srcs": [
+"Mint"
+]
+},
+{
+"title": "After 122 ‘I don’t know’ responses Nvidia CEO Jensen Huang to face House Intelligence Committee grilling on December 10",
+"url": "https://www.livemint.com/companies/news/after-122-i-don-t-know-responses-nvidia-ceo-jensen-huang-to-face-house-intelligence-committee-grilling-on-december-10-11796446549594.html",
+"source": "Mint",
+"date": "2026-12-05",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"Mint"
+]
+},
+{
+"title": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
+"url": "https://www.livemint.com/companies/news/scale-ai-layoffs-meta-backed-startup-cuts-dozens-of-jobs-in-frontier-data-team-amid-restructuring-11796444709847.html",
+"source": "Mint",
+"date": "2026-12-05",
+"topics": [
+"Shut-downs",
+"Funding",
+"Tech & AI"
+],
+"srcs": [
+"Mint"
+]
+},
+{
 "title": "SpiceJet suspends operations for 5 days: Aviation expert raises doubt over airline’s survival",
 "url": "https://www.livemint.com/companies/news/spicejet-suspends-operations-for-5-days-aviation-expert-raises-doubt-over-airline-s-survival-11796440662951.html",
 "source": "Mint",
@@ -39,6 +115,16 @@ window.NEWS = [
 ]
 },
 {
+"title": "Samsung nears $15 billion deal for Modexus Solutions",
+"url": "https://www.thehindubusinessline.com/companies/samsung-nears-15-billion-deal-for-modexus-solutions/article71780018.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
 "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
 "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -48,6 +134,19 @@ window.NEWS = [
 ],
 "srcs": [
 "BBC Business"
+]
+},
+{
+"title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+"url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-05",
+"topics": [
+"Growth",
+"Markets"
+],
+"srcs": [
+"BusinessLine Tech"
 ]
 },
 {
@@ -74,12 +173,13 @@ window.NEWS = [
 ]
 },
 {
-"title": "Rs 5,500-cr order book: CareEdge reaffirms CARE A+ rating for Waaree Renewable, check stock reaction",
-"url": "https://www.businesstoday.in/markets/stocks/story/rs-5500-crore-order-book-careedge-reaffirms-care-a-rating-for-waaree-renewable-check-stock-reaction-571310-2026-12-04?utm_source=rssfeed",
+"title": "Senior citizen fights 75% health insurance premium hike, wins refund and Rs 1 lakh in court costs",
+"url": "https://www.businesstoday.in/personal-finance/story/senior-citizen-fights-75-health-insurance-premium-hike-wins-refund-and-rs-1-lakh-in-court-costs-571421-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [
-"Markets"
+"Pricing",
+"Policy"
 ],
 "srcs": [
 "Business Today"
@@ -145,6 +245,18 @@ window.NEWS = [
 "Shut-downs",
 "Tech & AI",
 "Jobs & work"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "Rs 5,500-cr order book: CareEdge reaffirms CARE A+ rating for Waaree Renewable, check stock reaction",
+"url": "https://www.businesstoday.in/markets/stocks/story/rs-5500-crore-order-book-careedge-reaffirms-care-a-rating-for-waaree-renewable-check-stock-reaction-571310-2026-12-04?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Markets"
 ],
 "srcs": [
 "Business Today"
@@ -223,6 +335,20 @@ window.NEWS = [
 ]
 },
 {
+"title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+"url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
+"source": "Entrackr",
+"date": "2026-12-05",
+"topics": [
+"Funding",
+"Tech & AI"
+],
+"srcs": [
+"Entrackr",
+"YourStory"
+]
+},
+{
 "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
 "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
 "source": "TechCrunch Startups",
@@ -277,6 +403,28 @@ window.NEWS = [
 ]
 },
 {
+"title": "[Update] Flipkart Employees Can Sell 5-8% Of Vested ESOPs At ₹713.40 Apiece",
+"url": "https://inc42.com/buzz/flipkart-kicks-off-esop-buyback-to-rejig-salaries-of-top-executives/",
+"source": "Inc42",
+"date": "2026-12-05",
+"topics": [
+"Jobs & work"
+],
+"srcs": [
+"Inc42"
+]
+},
+{
+"title": "Why people are becoming selective about their friendships",
+"url": "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships",
+"source": "YourStory",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"YourStory"
+]
+},
+{
 "title": "50 years of Indian women breaking boundaries; What’s next for Indian edtech?",
 "url": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
 "source": "YourStory",
@@ -284,6 +432,48 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "YourStory"
+]
+},
+{
+"title": "India’s next energy challenge: Decarbonising industrial heat beyond electrification",
+"url": "https://economictimes.indiatimes.com/small-biz/sustainability/indias-next-energy-challenge-decarbonising-industrial-heat-beyond-electrification/articleshow/136471845.cms",
+"source": "ET Small Business",
+"date": "2026-12-05",
+"topics": [
+"Competition"
+],
+"srcs": [
+"ET Small Business"
+]
+},
+{
+"title": "Who holds the leader? The hidden loneliness of leadership",
+"url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/who-holds-the-leader-the-hidden-loneliness-of-leadership/articleshow/136471401.cms",
+"source": "ET Small Business",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"ET Small Business"
+]
+},
+{
+"title": "New index taps growing demand to trade on climate risk for crops",
+"url": "https://economictimes.indiatimes.com/small-biz/sustainability/new-index-taps-growing-demand-to-trade-on-climate-risk-for-crops/articleshow/136471130.cms",
+"source": "ET Small Business",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"ET Small Business"
+]
+},
+{
+"title": "Ladakh gets second airport after Leh: Thoise flights likely this month, airport sits 10,046 feet above sea level and could make winter travel to Nubra Valley easier",
+"url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/ladakh-gets-second-airport-after-leh-thoise-flights-likely-this-month-airport-sits-10046-feet-above-sea-level-and-could-make-winter-travel-to-nubra-valley-easier/articleshow/136470480.cms",
+"source": "ET Industry",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"ET Industry"
 ]
 },
 {
@@ -296,6 +486,16 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Industry"
+]
+},
+{
+"title": "SpiceJet crisis: Who will protect passengers’ money? CTI seeks escrow account, full refunds | 5 key demands",
+"url": "https://www.livemint.com/companies/news/spicejet-crisis-who-will-protect-passengers-money-cti-seeks-escrow-account-full-refunds-5-key-demands-11796444303421.html",
+"source": "Mint",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Mint"
 ]
 },
 {
@@ -371,6 +571,7 @@ window.NEWS = [
 "Tech & AI"
 ],
 "srcs": [
+"BusinessLine Tech",
 "Mint"
 ]
 },
@@ -387,12 +588,98 @@ window.NEWS = [
 ]
 },
 {
+"title": "Dr Reddy's gets USFDA nod for biosimilars to treat bone complications in cancer patients",
+"url": "https://www.thehindubusinessline.com/companies/dr-reddys-gets-usfda-nod-for-biosimilars-to-treat-bone-complications-in-cancer-patients/article71780140.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Nvidia to delay SEC report in wake of Jensen Huang scandal",
+"url": "https://www.thehindubusinessline.com/companies/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal/article71780021.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Nvidia slides after OpenAI fears, slow 10-Q add to anxiety",
+"url": "https://www.thehindubusinessline.com/markets/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety/article71779988.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
 "title": "Reckitt says India consistently maintaining growth momentum, key contributor",
 "url": "https://www.thehindubusinessline.com/companies/reckitt-says-india-consistently-maintaining-growth-momentum-key-contributor/article71777983.ece",
 "source": "BusinessLine",
 "date": "2026-12-05",
 "topics": [
 "Growth"
+],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Despite high fares, Vande Bharat Sleeper trains witness strong demand",
+"url": "https://www.thehindubusinessline.com/economy/logistics/despite-high-fares-vande-bharat-sleeper-trains-witness-strong-demand/article71780145.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "IBBI issues guidelines for panel of insolvency professionals",
+"url": "https://www.thehindubusinessline.com/economy/ibbi-issues-guidelines-for-panel-of-insolvency-professionals/article71779982.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [
+"Shut-downs"
+],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Can technology close the trust gap in farm credit?",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/can-technology-close-the-trust-gap-in-farm-credit/article71778592.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [
+"Debt"
+],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Understanding India’s sugar market: How regional production, demand and inventory shape trends",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/understanding-indias-sugar-market-how-regional-production-demand-and-inventory-shape-trends/article71778571.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "World Bank’s National Farmers Health Capital Index",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/world-banks-national-farmers-health-capital-index/article71778551.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [
+"Debt"
 ],
 "srcs": [
 "BusinessLine"
@@ -416,19 +703,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "BusinessLine"
-]
-},
-{
-"title": "Government notifies residency check rules for tax relief under treaties",
-"url": "https://indianexpress.com/article/business/government-notifies-residency-check-rules-for-tax-relief-under-treaties-10992301/",
-"source": "Indian Express",
-"date": "2026-12-05",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Business Today",
-"Indian Express"
 ]
 },
 {
@@ -465,6 +739,16 @@ window.NEWS = [
 ]
 },
 {
+"title": "Thousands of toys on offer from £1 at charity sale",
+"url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+"source": "BBC Business",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BBC Business"
+]
+},
+{
 "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
 "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -472,6 +756,29 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "BBC Business"
+]
+},
+{
+"title": "Bill Gates calls AI “replacement for human cognition”, warns US, China firms crossing “dangerous” thresholds",
+"url": "https://www.livemint.com/technology/bill-gates-calls-ai-replacement-for-human-cognition-warns-us-china-firms-crossing-dangerous-thresholds-11796449759546.html",
+"source": "Mint Technology",
+"date": "2026-12-05",
+"topics": [
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"Mint Technology"
+]
+},
+{
+"title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+"url": "https://www.thehindubusinessline.com/info-tech/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/article71780025.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"BusinessLine Tech"
 ]
 },
 {
@@ -485,16 +792,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Auto"
-]
-},
-{
-"title": "Energy independence is a marathon; we need to be strategic: Raiyaan Shingati, Transition VC",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/transition-vc-raiyaan-shingati-india-energy-transition-hardware-startups-china-10991738/",
-"source": "Indian Express Tech",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
 ]
 },
 {
@@ -524,6 +821,29 @@ window.NEWS = [
 ]
 },
 {
+"title": "Rallis India: Tata Group stock hits six-year low, triggers behind the crash & price targets",
+"url": "https://www.businesstoday.in/markets/stocks/story/rallis-india-tata-group-stock-hits-six-year-low-triggers-behind-the-crash-price-targets-571349-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Pricing",
+"Markets"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "‘Nothing criminal’: Trump backs Jensen Huang after Senate grilling, calls for hearings to wrap up",
+"url": "https://www.businesstoday.in/world/story/nothing-criminal-trump-backs-jensen-huang-after-senate-grilling-calls-for-hearings-to-wrap-up-571413-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Business Today"
+]
+},
+{
 "title": "Will banks stop chasing fixed deposits? RBI's new bond framework could change how FDs are priced",
 "url": "https://www.businesstoday.in/personal-finance/story/will-banks-stop-chasing-fixed-deposits-rbis-new-bond-framework-could-change-how-fds-are-priced-571400-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
@@ -532,6 +852,38 @@ window.NEWS = [
 "Debt",
 "Policy"
 ],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "Nvidia's Jensen Huang faces tough questions from US lawmakers over AI chip smuggling: Everything that happened",
+"url": "https://www.businesstoday.in/technology/news/story/nvidias-jensen-huang-faces-tough-questions-from-us-lawmakers-over-ai-chip-smuggling-heres-what-happened-571375-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "NCP(SP) to join Mahayuti? 'Kite-flying by fortune tellers,' says Devendra Fadnavis on reports",
+"url": "https://www.businesstoday.in/india/story/ncpsp-to-join-mahayuti-kite-flying-by-fortune-tellers-says-devendra-fadnavis-on-reports-571417-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "Vande Bharat sleeper services clock 112% occupancy rate, Mumbai-Bengaluru route tops list",
+"url": "https://www.businesstoday.in/india/story/vande-bharat-sleeper-services-clock-112-occupancy-rate-mumbai-bengaluru-route-tops-list-571422-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
 "srcs": [
 "Business Today"
 ]
@@ -549,18 +901,20 @@ window.NEWS = [
 ]
 },
 {
-"title": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
-"url": "https://www.businesstoday.in/crypto/story/crypto-fear-hits-record-extreme-after-bitcoin-crashes-below-42000-to-lowest-level-since-2024-571409-2026-12-05?utm_source=rssfeed",
+"title": "Beijing's new milestone: China tests satellite-mounted weapon against ballistic missile. What it means?",
+"url": "https://www.businesstoday.in/world/story/beijings-new-milestone-china-tests-satellite-mounted-weapon-against-ballistic-missile-what-it-means-571416-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
-"topics": [],
+"topics": [
+"World business"
+],
 "srcs": [
 "Business Today"
 ]
 },
 {
-"title": "India has learnt to SIP, but not to SWP: Is your mutual fund portfolio retirement-ready?",
-"url": "https://www.businesstoday.in/personal-finance/story/india-has-learnt-to-sip-but-not-to-swp-is-your-mutual-fund-portfolio-retirement-ready-571380-2026-12-05?utm_source=rssfeed",
+"title": "Crypto fear hits record extreme after Bitcoin crashes below $42,000 to lowest level since 2024",
+"url": "https://www.businesstoday.in/crypto/story/crypto-fear-hits-record-extreme-after-bitcoin-crashes-below-42000-to-lowest-level-since-2024-571409-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [],
@@ -579,76 +933,8 @@ window.NEWS = [
 ]
 },
 {
-"title": "SpiceJet plans to suspend scheduled flights from Dec 5-10, eyes resumption on December 11",
-"url": "https://www.businesstoday.in/latest/corporate/story/spicejet-plans-to-suspend-scheduled-flights-from-december-5-10-eyes-resumption-on-december-11-571403-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "'We won't be there if...': Mamata's warning to INDIA bloc over cross-voting MPs",
-"url": "https://www.businesstoday.in/india/story/we-wont-be-there-if-mamatas-warning-to-india-bloc-over-cross-voting-mps-571408-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "Inside Shark Tank India judge Namita Thapar's ₹50 crore Pune mansion: LA-style interiors, basketball court and more",
-"url": "https://www.businesstoday.in/real-estate/story/inside-shark-tank-india-judge-namita-thapars-rs50-crore-pune-mansion-la-style-interiors-basketball-court-and-more-571323-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Growth",
-"Policy"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "Best smartphones under ₹10,000 in December 2026: Lava, itel, Ai+ prices and features",
-"url": "https://www.businesstoday.in/latest/photo/best-smartphones-under-rs10000-in-december-2026-lava-itel-ai-prices-and-features-571342-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Pricing",
-"Tech & AI"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "From weddings to Karwa Chauth: India's beloved mehendi tradition gets UNESCO recognition",
-"url": "https://www.businesstoday.in/india/story/from-weddings-to-karwa-chauth-indias-beloved-mehendi-tradition-gets-unesco-recognition-571332-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "Gold loan auctions: Muthoot Finance says it is giving borrowers more time to repay loans",
-"url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-auctions-muthoot-finance-says-it-is-giving-borrowers-more-time-to-repay-loans-571387-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Debt"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "JSW Combat expected to get 10,000 bookings in 24 hours, says Parth Jindal",
-"url": "https://www.businesstoday.in/auto/story/jsw-combat-expected-to-get-10000-bookings-in-24-hours-says-parth-jindal-571402-2026-12-04?utm_source=rssfeed",
+"title": "India has learnt to SIP, but not to SWP: Is your mutual fund portfolio retirement-ready?",
+"url": "https://www.businesstoday.in/personal-finance/story/india-has-learnt-to-sip-but-not-to-swp-is-your-mutual-fund-portfolio-retirement-ready-571380-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [],
@@ -794,11 +1080,26 @@ window.NEWS = [
 ]
 },
 {
-"title": "‘Nothing criminal’: Trump backs Jensen Huang after Senate grilling, calls for hearings to wrap up",
-"url": "https://www.businesstoday.in/world/story/nothing-criminal-trump-backs-jensen-huang-after-senate-grilling-calls-for-hearings-to-wrap-up-571413-2026-12-05?utm_source=rssfeed",
+"title": "GAAR, PPT and tax residency: How India has addressed three tax concerns after the Tiger Global ruling",
+"url": "https://www.businesstoday.in/latest/corporate/story/gaar-ppt-and-tax-residency-how-india-has-addressed-three-tax-concerns-after-the-tiger-global-ruling-571424-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
-"topics": [],
+"topics": [
+"Policy",
+"World business"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "₹9 crore offer: IIT Kharagpur placement season hits historic high with record package from US quant firm",
+"url": "https://www.businesstoday.in/jobs/story/rs9-crore-offer-iit-kharagpur-placement-season-hits-historic-high-with-record-package-from-us-quant-firm-571420-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Growth"
+],
 "srcs": [
 "Business Today"
 ]
@@ -885,6 +1186,18 @@ window.NEWS = [
 ]
 },
 {
+"title": "Gold, silver prices on December 5: Check latest in Delhi, Mumbai, Kolkata, other cities",
+"url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-5-check-latest-in-delhi-mumbai-kolkata-other-cities-571415-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Pricing"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
 "title": "No salary for six months? Here's how much emergency money you should have in your bank account",
 "url": "https://www.businesstoday.in/personal-finance/story/no-salary-for-six-months-heres-how-much-emergency-money-you-should-have-in-your-bank-account-571405-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
@@ -898,12 +1211,13 @@ window.NEWS = [
 ]
 },
 {
-"title": "Rs 5 lakh hospital bill: Should you break your FD, withdraw EPF savings or take a medical loan?",
-"url": "https://www.businesstoday.in/personal-finance/story/rs-5-lakh-hospital-bill-should-you-break-your-fd-withdraw-epf-savings-or-take-a-medical-loan-571399-2026-12-05?utm_source=rssfeed",
+"title": "Inside Shark Tank India judge Namita Thapar's ₹50 crore Pune mansion: LA-style interiors, basketball court and more",
+"url": "https://www.businesstoday.in/real-estate/story/inside-shark-tank-india-judge-namita-thapars-rs50-crore-pune-mansion-la-style-interiors-basketball-court-and-more-571323-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [
-"Debt"
+"Growth",
+"Policy"
 ],
 "srcs": [
 "Business Today"
@@ -975,8 +1289,8 @@ window.NEWS = [
 ]
 },
 {
-"title": "जियो, एयरटेल और वीआई यूजर्स की जेब पर बढ़ सकता है बोझ, जानें कब और कितने महंगे हो सकते हैं रिचार्ज",
-"url": "https://bazaar.businesstoday.in/technology/story/jio-airtel-and-vi-recharge-plans-may-get-costlier-by-up-to-15-percent-know-when-1483659-2026-12-04?utm_source=rssfeed",
+"title": "उन्हें हटा देंगे तो चिप नहीं होंगी', जेन्सन हुआंग के समर्थन में बोले डोनाल्ड ट्रंप",
+"url": "https://bazaar.businesstoday.in/trending/story/donald-trump-defends-nvidia-ceo-jensen-huang-after-senate-grilling-over-ai-chip-exports-and-calls-for-congressional-hearings-to-end-1483882-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [],
@@ -985,20 +1299,18 @@ window.NEWS = [
 ]
 },
 {
-"title": "Top 5 Stories: RBI ने बढ़ाया रेपो रेट, कार खरीदारों पर महंगाई की दोहरी मार और पतंजलि फूड्स को झटका समेत पढ़ें 5 बड़ी खबरें",
-"url": "https://bazaar.businesstoday.in/trending/story/top-5-stories-on-rbi-repo-rate-hike-rising-car-buying-costs-and-patanjali-foods-setback-1483724-2026-12-04?utm_source=rssfeed",
+"title": "50 हजार डॉलर से नीचे आया बिटकॉइन, क्रिप्टो बाजार में हाहाकार, क्या और बढ़ेगी गिरावट?",
+"url": "https://bazaar.businesstoday.in/business-news/story/bitcoin-crashes-below-50000-dollars-as-crypto-market-fear-hits-record-low-amid-ai-security-concerns-and-federal-reserve-rate-hike-expectations-1483869-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
-"topics": [
-"Policy"
-],
+"topics": [],
 "srcs": [
 "Business Today"
 ]
 },
 {
-"title": "केंद्रीय कर्मचारियों और पेंशनर्स को मिल सकते हैं 6 लाख रुपये एक्स्ट्रा, समझें पूरा गणित",
-"url": "https://bazaar.businesstoday.in/personal-finance/story/8th-pay-commission-central-government-employees-and-pensioners-may-get-rs-6-lakh-extra-here-is-the-calculation-1483644-2026-12-04?utm_source=rssfeed",
+"title": "करीब 2,300 रुपये के होंगे जस्टिन बीबर के ईयरबड्स, चार रंगों में मिलेंगे ये फीचर्स",
+"url": "https://bazaar.businesstoday.in/technology/story/justin-bieber-skylrk-to-launch-usb-type-c-wired-earbuds-with-led-lights-in-four-colour-options-alongside-bluetooth-speakers-and-magnetic-power-bank-1483855-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
 "date": "2026-12-05",
 "topics": [],
@@ -1017,6 +1329,39 @@ window.NEWS = [
 ]
 },
 {
+"title": "अमित शाह से अखिलेश यादव तक, एजेंडा आजतक 2026 के मंच पर जुटेंगे देश के कई दिग्गज - इस दिन होगी शुरुआत",
+"url": "https://bazaar.businesstoday.in/trending/story/agenda-aaj-tak-2026-to-bring-together-top-leaders-from-politics-business-defence-and-entertainment-1483686-2026-12-04?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "12 घंटे की पूछताछ में 260 बार बोले 'याद नहीं' और 'पता नहीं', घिरे जेन्सन हुआंग",
+"url": "https://bazaar.businesstoday.in/trending/story/nvidia-chief-jensen-huang-says-i-do-not-recall-and-i-do-not-know-260-times-during-congressional-hearing-over-alleged-chinese-espionage-and-ai-chip-smuggling-1483854-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "Best smartphones under ₹10,000 in December 2026: Lava, itel, Ai+ prices and features",
+"url": "https://www.businesstoday.in/latest/photo/best-smartphones-under-rs10000-in-december-2026-lava-itel-ai-prices-and-features-571342-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Pricing",
+"Tech & AI"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
 "title": "Best 7-seater cars in India under ₹12 lakh: Nissan, Renault, Maruti and Kia prices",
 "url": "https://www.businesstoday.in/latest/photo/best-7-seater-cars-in-india-under-rs12-lakh-nissan-renault-maruti-and-kia-prices-571343-2026-12-05?utm_source=rssfeed",
 "source": "Business Today",
@@ -1024,18 +1369,6 @@ window.NEWS = [
 "topics": [
 "Pricing",
 "Autos"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "Bittu Tabahi reaches Moscow for international forum, shares videos from Russia",
-"url": "https://www.businesstoday.in/latest/world/story/bittu-tabahi-reaches-moscow-for-international-forum-shares-videos-from-russia-571381-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Markets"
 ],
 "srcs": [
 "Business Today"
@@ -1051,7 +1384,8 @@ window.NEWS = [
 ],
 "srcs": [
 "Business Today",
-"Inc42",
+"BusinessLine Tech",
+"Inc42 Startups",
 "YourStory"
 ]
 },
@@ -1233,6 +1567,28 @@ window.NEWS = [
 ]
 },
 {
+"title": "Bittu Tabahi reaches Moscow for international forum, shares videos from Russia",
+"url": "https://www.businesstoday.in/latest/world/story/bittu-tabahi-reaches-moscow-for-international-forum-shares-videos-from-russia-571381-2026-12-05?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Markets"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
+"title": "SpiceJet plans to suspend scheduled flights from Dec 5-10, eyes resumption on December 11",
+"url": "https://www.businesstoday.in/latest/corporate/story/spicejet-plans-to-suspend-scheduled-flights-from-december-5-10-eyes-resumption-on-december-11-571403-2026-12-04?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [],
+"srcs": [
+"Business Today"
+]
+},
+{
 "title": "CBI files chargesheet against Jet Airways, Naresh Goyal in Rs 4,085 crore bank fraud case",
 "url": "https://www.businesstoday.in/latest/corporate/story/cbi-files-chargesheet-against-jet-airways-naresh-goyal-in-rs-4085-crore-bank-fraud-case-571401-2026-12-04?utm_source=rssfeed",
 "source": "Business Today",
@@ -1246,6 +1602,18 @@ window.NEWS = [
 ]
 },
 {
+"title": "Gold loan auctions: Muthoot Finance says it is giving borrowers more time to repay loans",
+"url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-auctions-muthoot-finance-says-it-is-giving-borrowers-more-time-to-repay-loans-571387-2026-12-04?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Debt"
+],
+"srcs": [
+"Business Today"
+]
+},
+{
 "title": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’",
 "url": "https://www.businesstoday.in/india/story/from-upi-to-isro-why-american-entrepreneur-balaji-srinivasan-believes-india-is-fractally-getting-better-571351-2026-12-04?utm_source=rssfeed",
 "source": "Business Today",
@@ -1253,6 +1621,20 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "Business Today"
+]
+},
+{
+"title": "Finance Ministry notifies new tax residency rules",
+"url": "https://www.businesstoday.in/latest/corporate/story/finance-ministry-notifies-new-tax-residency-rules-571338-2026-12-04?utm_source=rssfeed",
+"source": "Business Today",
+"date": "2026-12-05",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Business Today",
+"BusinessLine",
+"Indian Express"
 ]
 },
 {
@@ -1270,50 +1652,51 @@ window.NEWS = [
 ]
 },
 {
-"title": "Would you collect a 'purple gold' coin? Saudi Arabia unveils rare currency for 300-year milestone",
-"url": "https://www.businesstoday.in/latest/world/story/would-you-collect-a-purple-gold-coin-saudi-arabia-unveils-rare-currency-for-300-year-milestone-571328-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
+"title": "Energy independence is a marathon; we need to be strategic: Raiyaan Shingati, Transition VC",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/transition-vc-raiyaan-shingati-india-energy-transition-hardware-startups-china-10991738/",
+"source": "Indian Express Tech",
 "date": "2026-12-05",
 "topics": [],
 "srcs": [
-"Business Today"
+"Indian Express Tech"
 ]
 },
 {
-"title": "Tata Sons IPO: RBI rules out flexibility on listing norms, highlights governance benefits",
-"url": "https://www.businesstoday.in/markets/ipo-corner/story/tata-sons-ipo-rbi-rules-out-flexibility-on-listing-norms-highlights-governance-benefits-571317-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
+"title": "EEPC India urges banks to defer interest rate hike for MSMEs by a quarter",
+"url": "https://economictimes.indiatimes.com/small-biz/sme-sector/eepc-india-urges-banks-to-defer-interest-rate-hike-for-msmes-by-a-quarter/articleshow/136470682.cms",
+"source": "ET Small Business",
 "date": "2026-12-05",
 "topics": [
-"Policy",
-"Markets"
+"Pricing",
+"Growth"
 ],
 "srcs": [
-"Business Today"
+"ET Small Business"
 ]
 },
 {
-"title": "359hp power, 1,100km range! Can JSW Combat give Toyota Fortuner a run for its money?",
-"url": "https://www.businesstoday.in/latest/photo/359hp-power-1100km-range-can-jsw-combat-give-toyota-fortuner-a-run-for-its-money-571289-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
-"url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
-"source": "Indian Express",
+"title": "Indian households see price pressures rising, RBI survey finds",
+"url": "https://www.thehindubusinessline.com/economy/indian-households-see-price-pressures-rising-rbi-survey-finds/article71779978.ece",
+"source": "BusinessLine",
 "date": "2026-12-05",
 "topics": [
 "Pricing",
 "Policy"
 ],
 "srcs": [
-"Indian Express",
-"Mint"
+"BusinessLine"
+]
+},
+{
+"title": "India's forex reserves rise $13.16 billion y-o-y to $699.39 billion: RBI",
+"url": "https://www.thehindubusinessline.com/economy/indias-forex-reserves-rise-1316-billion-y-o-y-to-69939-billion-rbi/article71779946.ece",
+"source": "BusinessLine",
+"date": "2026-12-05",
+"topics": [
+"Policy"
+],
+"srcs": [
+"BusinessLine"
 ]
 },
 {
@@ -1327,65 +1710,30 @@ window.NEWS = [
 ]
 },
 {
-"title": "Gold price crash: Three scenarios for the yellow metal if inflation rises, markets crash or rates fall",
-"url": "https://www.businesstoday.in/personal-finance/story/gold-price-crash-three-scenarios-for-the-yellow-metal-if-inflation-rises-markets-crash-or-rates-fall-571406-2026-12-05?utm_source=rssfeed",
-"source": "Business Today",
+"title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+"url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+"source": "The Hindu Business",
 "date": "2026-12-05",
 "topics": [
-"Pricing"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "Union Budget 2027, stock market: Higher LTCG exemption, lower STT, dividend tax relief on wishlist",
-"url": "https://www.businesstoday.in/markets/stocks/story/union-budget-2027-stock-market-higher-ltcg-exemption-lower-stt-dividend-tax-relief-on-wishlist-571269-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Policy",
-"Markets"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "How FTAs, newer markets offer Indian exporters cushion against fresh US tariffs",
-"url": "https://www.businesstoday.in/latest/economy/story/how-ftas-newer-markets-offer-indian-exporters-cushion-against-fresh-us-tariffs-569617-2026-11-26?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "RBI Repo Rate Hike: Will FD Interest Rates Rise? What Should Savers Do Now?",
-"url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/rbi-repo-rate-hike-will-fd-interest-rates-rise-what-should-savers-do-now-571378-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Pricing",
-"Policy"
-],
-"srcs": [
-"Business Today"
-]
-},
-{
-"title": "RBI Repo Rate Hike: Will Your Home Loan EMI Rise? Check How Much More You May Pay",
-"url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/rbi-repo-rate-hike-will-your-home-loan-emi-rise-check-how-much-more-you-may-pay-571361-2026-12-04?utm_source=rssfeed",
-"source": "Business Today",
-"date": "2026-12-05",
-"topics": [
-"Pricing",
 "Debt",
 "Policy"
 ],
 "srcs": [
-"Business Today"
+"Indian Express",
+"Mint",
+"The Hindu Business"
+]
+},
+{
+"title": "Between Budget and Basket | An exclusive series",
+"url": "https://www.thehindu.com/business/Economy/between-budget-and-basket-an-exclusive-series/article71777068.ece",
+"source": "The Hindu Business",
+"date": "2026-12-05",
+"topics": [
+"Policy"
+],
+"srcs": [
+"The Hindu Business"
 ]
 },
 {
@@ -1535,6 +1883,19 @@ window.NEWS = [
 ]
 },
 {
+"title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
+"url": "https://yourstory.com/2026/12/why-flipkart-picked-wall-street-veteran-ceo-razorpay-plans-rs-2700-crore-fresh-issue",
+"source": "YourStory",
+"date": "2026-12-04",
+"topics": [
+"Growth",
+"Leadership"
+],
+"srcs": [
+"YourStory"
+]
+},
+{
 "title": "Isomorph raises $3.5M in seed round led by RTP Global",
 "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
 "source": "YourStory",
@@ -1549,15 +1910,14 @@ window.NEWS = [
 ]
 },
 {
-"title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-"url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+"title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+"url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
 "source": "YourStory",
 "date": "2026-12-04",
-"topics": [
-"Funding",
-"Tech & AI"
-],
+"topics": [],
 "srcs": [
+"BusinessLine",
+"Entrackr",
 "YourStory"
 ]
 },
@@ -1579,31 +1939,6 @@ window.NEWS = [
 "source": "YourStory",
 "date": "2026-12-04",
 "topics": [],
-"srcs": [
-"YourStory"
-]
-},
-{
-"title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-"url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-"source": "YourStory",
-"date": "2026-12-04",
-"topics": [],
-"srcs": [
-"BusinessLine",
-"Entrackr",
-"YourStory"
-]
-},
-{
-"title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
-"url": "https://yourstory.com/2026/12/why-flipkart-picked-wall-street-veteran-ceo-razorpay-plans-rs-2700-crore-fresh-issue",
-"source": "YourStory",
-"date": "2026-12-04",
-"topics": [
-"Growth",
-"Leadership"
-],
 "srcs": [
 "YourStory"
 ]
@@ -1712,30 +2047,6 @@ window.NEWS = [
 "topics": [
 "Tech & AI",
 "Autos"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "‘You sold out your country’: Jensen Huang grilled at Senate hearing; lawmakers refuse to trust Nvidia CEO | Takeaways",
-"url": "https://www.livemint.com/companies/people/you-sold-out-your-country-jensen-huang-grilled-at-senate-hearing-lawmakers-refuse-to-trust-nvidia-ceo-takeaways-11796350084076.html",
-"source": "Mint",
-"date": "2026-12-04",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "At Flipkart, new CEO Rohit Bhagat inherits a business in transition",
-"url": "https://www.livemint.com/companies/at-flipkart-new-ceo-rohit-bhagat-inherits-a-business-in-transition-11796294908483.html",
-"source": "Mint",
-"date": "2026-12-04",
-"topics": [
-"Leadership"
 ],
 "srcs": [
 "Mint"
@@ -2128,6 +2439,30 @@ window.NEWS = [
 ]
 },
 {
+"title": "‘You sold out your country’: Jensen Huang grilled at Senate hearing; lawmakers refuse to trust Nvidia CEO | Takeaways",
+"url": "https://www.livemint.com/companies/people/you-sold-out-your-country-jensen-huang-grilled-at-senate-hearing-lawmakers-refuse-to-trust-nvidia-ceo-takeaways-11796350084076.html",
+"source": "Mint",
+"date": "2026-12-04",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"Mint"
+]
+},
+{
+"title": "At Flipkart, new CEO Rohit Bhagat inherits a business in transition",
+"url": "https://www.livemint.com/companies/at-flipkart-new-ceo-rohit-bhagat-inherits-a-business-in-transition-11796294908483.html",
+"source": "Mint",
+"date": "2026-12-04",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"Mint"
+]
+},
+{
 "title": "Gold loan interest rates: What decides your rate and how to get the best deal",
 "url": "https://economictimes.indiatimes.com/industry/banking/finance/gold-loan-interest-rates-what-decides-your-rate-and-how-to-get-the-best-deal/articleshow/136448502.cms",
 "source": "ET Industry",
@@ -2154,23 +2489,21 @@ window.NEWS = [
 ]
 },
 {
-"title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised",
-"url": "https://indianexpress.com/article/business/rbi-repo-rate-hiked-50-bps-10990976/",
-"source": "Indian Express",
+"title": "OpenAI falls short of internal fourth-quarter revenue targets, report says",
+"url": "https://www.thehindubusinessline.com/info-tech/openai-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/article71776076.ece",
+"source": "BusinessLine Tech",
 "date": "2026-12-04",
 "topics": [
-"Funding",
-"Pricing",
 "Growth"
 ],
 "srcs": [
-"Indian Express"
+"BusinessLine Tech"
 ]
 },
 {
-"title": "RBI Monetary Policy meeting Highlights: RBI raises GDP growth forecast for FY-27 as it hikes lending rate to 6%",
-"url": "https://indianexpress.com/article/business/rbi-mpc-meeting-live-updates-repo-rate-announced-governor-sanjay-malhotra-10989908/",
-"source": "Indian Express",
+"title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
+"url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece",
+"source": "The Hindu Business",
 "date": "2026-12-04",
 "topics": [
 "Funding",
@@ -2183,15 +2516,18 @@ window.NEWS = [
 ]
 },
 {
-"title": "OpenAI falls short of internal fourth-quarter revenue targets, report says",
-"url": "https://www.thehindubusinessline.com/info-tech/openai-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/article71776076.ece",
-"source": "BusinessLine Tech",
+"title": "RBI’s outsized rate hike to check rising costs, GDP growth forecast raised",
+"url": "https://indianexpress.com/article/business/rbi-repo-rate-hiked-50-bps-10990976/",
+"source": "Indian Express",
 "date": "2026-12-04",
 "topics": [
+"Funding",
+"Pricing",
 "Growth"
 ],
 "srcs": [
-"BusinessLine Tech"
+"Indian Express",
+"Mint Economy"
 ]
 },
 {
@@ -2275,13 +2611,25 @@ window.NEWS = [
 ]
 },
 {
-"title": "Flipkart Kicks Off ESOP Buyback, To Rejig Salaries Of Top Executives",
-"url": "https://inc42.com/buzz/flipkart-kicks-off-esop-buyback-to-rejig-salaries-of-top-executives/",
-"source": "Inc42",
+"title": "The next generation of global businesses could come from India",
+"url": "https://yourstory.com/2026/12/the-next-generation-of-global-businesses-could-come-from-india",
+"source": "YourStory",
+"date": "2026-12-04",
+"topics": [
+"World business"
+],
+"srcs": [
+"YourStory"
+]
+},
+{
+"title": "One Rule, Many Roads: CAFE-III and the Race Between EVs, Hybrids and Efficient Engines",
+"url": "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines",
+"source": "YourStory",
 "date": "2026-12-04",
 "topics": [],
 "srcs": [
-"Inc42"
+"YourStory"
 ]
 },
 {
@@ -2297,28 +2645,6 @@ window.NEWS = [
 {
 "title": "Is Indian edtech doing some soul-searching?",
 "url": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
-"source": "YourStory",
-"date": "2026-12-04",
-"topics": [],
-"srcs": [
-"YourStory"
-]
-},
-{
-"title": "The next generation of global businesses could come from India",
-"url": "https://yourstory.com/2026/12/the-next-generation-of-global-businesses-could-come-from-india",
-"source": "YourStory",
-"date": "2026-12-04",
-"topics": [
-"World business"
-],
-"srcs": [
-"YourStory"
-]
-},
-{
-"title": "One Rule, Many Roads: CAFE-III and the Race Between EVs, Hybrids and Efficient Engines",
-"url": "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines",
 "source": "YourStory",
 "date": "2026-12-04",
 "topics": [],
@@ -2492,7 +2818,6 @@ window.NEWS = [
 "date": "2026-12-04",
 "topics": [],
 "srcs": [
-"Indian Express",
 "Mint"
 ]
 },
@@ -2627,18 +2952,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Electronics startups join hands to overcome supply chain disruptions",
-"url": "https://www.livemint.com/companies/electronics-startups-join-hands-to-overcome-supply-chain-disruptions-11796272098204.html",
-"source": "Mint",
-"date": "2026-12-04",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Mint"
-]
-},
-{
 "title": "Mumbai luxury housing boom: Why are buyers looking beyond Worli as premium home supply rises eightfold? Decoded here",
 "url": "https://www.livemint.com/industry/real-estate/mumbai-luxury-housing-boom-why-are-buyers-looking-beyond-worli-as-premium-home-supply-rises-eightfold-decoded-here-11796395239038.html",
 "source": "Mint",
@@ -2693,7 +3006,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Companies",
-"Indian Express",
 "Mint"
 ]
 },
@@ -2967,19 +3279,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Post Tiger Global ruling by SC: FinMin notifies new tax residency rules",
-"url": "https://www.thehindubusinessline.com/economy/post-tiger-global-ruling-by-sc-finmin-notifies-new-tax-residency-rules/article71776411.ece",
-"source": "BusinessLine",
-"date": "2026-12-04",
-"topics": [
-"Policy",
-"World business"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
 "title": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
 "url": "https://www.thehindubusinessline.com/economy/adb-approves-525-mn-loans-for-rural-roads-higher-education-projects-in-karnataka/article71776412.ece",
 "source": "BusinessLine",
@@ -3093,43 +3392,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
-"url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Debt",
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
-"url": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Barrier-less tolling to save around Rs 2,000 crore across NH toll plazas: Report",
-"url": "https://indianexpress.com/article/business/barrier-less-tolling-around-crore-across-nh-toll-plazas-report-10991090/",
-"source": "Indian Express",
-"date": "2026-12-04",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Why people see totally different social media comments",
 "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -3207,7 +3469,7 @@ window.NEWS = [
 ]
 },
 {
-"title": "How much ££ on a Secret Santa present?",
+"title": "How much do you spend on a Secret Santa present?",
 "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
 "date": "2026-12-04",
@@ -3222,18 +3484,6 @@ window.NEWS = [
 "source": "BBC Business",
 "date": "2026-12-04",
 "topics": [],
-"srcs": [
-"BBC Business"
-]
-},
-{
-"title": "Licence fee decision will be made with cost of living in mind, PM says",
-"url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-"source": "BBC Business",
-"date": "2026-12-04",
-"topics": [
-"Pricing"
-],
 "srcs": [
 "BBC Business"
 ]
@@ -3440,16 +3690,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Ninja Crispi review: A compact air fryer that simplifies cooking",
-"url": "https://indianexpress.com/article/technology/tech-reviews/ninja-crispi-air-fryer-review-10991285/",
-"source": "Indian Express Tech",
-"date": "2026-12-04",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
 "title": "DoorDash says hackers used AI tools to access customer data, contact details compromised",
 "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/doordash-says-hackers-used-ai-tools-to-access-customer-data-contact-details-compromised/articleshow/136437314.cms",
 "source": "ET Companies",
@@ -3514,7 +3754,6 @@ window.NEWS = [
 "Policy"
 ],
 "srcs": [
-"Mint Economy",
 "The Hindu Business"
 ]
 },
@@ -3582,12 +3821,84 @@ window.NEWS = [
 ]
 },
 {
-"title": "Health premiums face upward pressure on 12-15% medical inflation: Generali Central’s Rao",
-"url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
+"title": "Electronics startups join hands to overcome supply chain disruptions",
+"url": "https://www.livemint.com/companies/electronics-startups-join-hands-to-overcome-supply-chain-disruptions-11796272098204.html",
 "source": "Mint",
 "date": "2026-12-04",
 "topics": [
+"Tech & AI"
+],
+"srcs": [
+"Mint"
+]
+},
+{
+"title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+"url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Debt",
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "India’s new tax residency rules: Who gets relief, who faces further scrutiny",
+"url": "https://indianexpress.com/article/business/economy/new-tax-residency-rules-finance-ministry-tiger-global-sc-order-10991475/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Barrier-less tolling to save around Rs 2,000 crore across NH toll plazas: Report",
+"url": "https://indianexpress.com/article/business/barrier-less-tolling-around-crore-across-nh-toll-plazas-report-10991090/",
+"source": "Indian Express",
+"date": "2026-12-04",
+"topics": [
+"Growth"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Licence fee decision will be made with cost of living in mind, PM says",
+"url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+"source": "BBC Business",
+"date": "2026-12-04",
+"topics": [
 "Pricing"
+],
+"srcs": [
+"BBC Business"
+]
+},
+{
+"title": "Ninja Crispi review: A compact air fryer that simplifies cooking",
+"url": "https://indianexpress.com/article/technology/tech-reviews/ninja-crispi-air-fryer-review-10991285/",
+"source": "Indian Express Tech",
+"date": "2026-12-04",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "RBI delivers outsized 50 bps repo rate hike as inflation risks grow",
+"url": "https://www.livemint.com/industry/banking/rbi-raises-key-interest-rate-second-consecutive-time-inflation-11796356132803.html",
+"source": "Mint",
+"date": "2026-12-04",
+"topics": [
+"Pricing",
+"Policy"
 ],
 "srcs": [
 "Mint"
@@ -3690,18 +4001,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Between Budget and Basket | An exclusive series",
-"url": "https://www.thehindu.com/business/Economy/between-budget-and-basket-an-exclusive-series/article71777068.ece",
-"source": "The Hindu Business",
-"date": "2026-12-04",
-"topics": [
-"Policy"
-],
-"srcs": [
-"The Hindu Business"
-]
-},
-{
 "title": "Rupee falls 3 paise to close at 93 against U.S. dollar after RBI policy decision",
 "url": "https://www.thehindu.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776697.ece",
 "source": "The Hindu Business",
@@ -3728,6 +4027,18 @@ window.NEWS = [
 ]
 },
 {
+"title": "Health premiums face upward pressure on 12-15% medical inflation: Generali Central’s Rao",
+"url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
+"source": "Mint",
+"date": "2026-12-04",
+"topics": [
+"Pricing"
+],
+"srcs": [
+"Mint"
+]
+},
+{
 "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
 "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
 "source": "Inc42",
@@ -3743,28 +4054,6 @@ window.NEWS = [
 {
 "title": "Kusha Kapila’s Underneat Clocks ₹80 Cr Revenue In FY26, Posts ₹1.3 Cr Profit",
 "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
-"source": "Inc42",
-"date": "2026-12-03",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Inc42"
-]
-},
-{
-"title": "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
-"url": "https://inc42.com/buzz/centre-asks-social-media-platforms-to-inform-users-of-content-block-orders/",
-"source": "Inc42",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"Inc42"
-]
-},
-{
-"title": "MasterChow Revenue Grows 74% In FY26, Misses 3X Growth Projection",
-"url": "https://inc42.com/buzz/masterchow-revenue-grows-74-in-fy26-misses-3x-growth-projection/",
 "source": "Inc42",
 "date": "2026-12-03",
 "topics": [
@@ -4028,31 +4317,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Flipkart appoints Rohit Bhagat as Executive Chair and CEO",
-"url": "https://www.thehindubusinessline.com/companies/flipkart-appoints-rohit-bhagat-as-executive-chair-and-ceo/article71772069.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"BusinessLine",
-"The Hindu Business"
-]
-},
-{
-"title": "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal; shares slip",
-"url": "https://www.thehindubusinessline.com/markets/stock-markets/tata-steel-says-leverage-to-stay-below-25x-after-revised-apl-apollo-deal-shares-slip/article71771981.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Markets"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
 "title": "Agrifood platform FarMart raises $35 million in Series C funding",
 "url": "https://www.thehindubusinessline.com/economy/agri-business/agrifood-platform-farmart-raises-35-million-in-series-c-funding/article71772753.ece",
 "source": "BusinessLine",
@@ -4086,28 +4350,6 @@ window.NEWS = [
 ],
 "srcs": [
 "BusinessLine"
-]
-},
-{
-"title": "Sugarcane growers demand ₹4,200 per tonne, threaten march to Manjara factory chief’s bungalow",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/sugarcane-growers-demand-4200-per-tonne-threaten-march-to-manjara-factory-chiefs-bungalow/article71771841.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Walmart names new Flipkart CEO Rohit Bhagat, former BlackRock exec",
-"url": "https://indianexpress.com/article/business/new-flipkart-ceo-is-rohit-bhagat-former-blackrock-exec-10989425/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -4254,6 +4496,16 @@ window.NEWS = [
 ]
 },
 {
+"title": "Sugarcane growers demand ₹4,200 per tonne, threaten march to Manjara factory chief’s bungalow",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/sugarcane-growers-demand-4200-per-tonne-threaten-march-to-manjara-factory-chiefs-bungalow/article71771841.ece",
+"source": "BusinessLine Agri",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"BusinessLine Agri"
+]
+},
+{
 "title": "JSW Motors forays into PV market with over Rs 27,000 crore investment commitment",
 "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-combat-enters-passenger-vehicle-market-with-over-rs-27000-crore-investment-commitment/articleshow/136431350.cms",
 "source": "ET Auto",
@@ -4267,15 +4519,25 @@ window.NEWS = [
 ]
 },
 {
-"title": "ChatGPT Plus subscribers get access to Dots, OpenAI’s always-on personal AI assistant",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/chatgpt-plus-subscribers-get-access-to-dots-openais-always-on-personal-ai-assistant-10989271/",
-"source": "Indian Express Tech",
+"title": "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
+"url": "https://inc42.com/buzz/centre-asks-social-media-platforms-to-inform-users-of-content-block-orders/",
+"source": "Inc42 Startups",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"Inc42 Startups"
+]
+},
+{
+"title": "MasterChow Revenue Grows 74% In FY26, Misses 3X Growth Projection",
+"url": "https://inc42.com/buzz/masterchow-revenue-grows-74-in-fy26-misses-3x-growth-projection/",
+"source": "Inc42 Startups",
 "date": "2026-12-03",
 "topics": [
-"Tech & AI"
+"Growth"
 ],
 "srcs": [
-"Indian Express Tech"
+"Inc42 Startups"
 ]
 },
 {
@@ -4291,14 +4553,16 @@ window.NEWS = [
 ]
 },
 {
-"title": "Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
-"url": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/",
-"source": "Inc42 Startups",
+"title": "Rohit Bhagat named executive chair and CEO of Flipkart Group",
+"url": "https://www.thehindu.com/business/Industry/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group/article71772020.ece",
+"source": "The Hindu Business",
 "date": "2026-12-03",
-"topics": [],
+"topics": [
+"Leadership"
+],
 "srcs": [
 "Entrackr",
-"Inc42 Startups"
+"The Hindu Business"
 ]
 },
 {
@@ -4311,6 +4575,17 @@ window.NEWS = [
 ],
 "srcs": [
 "The Hindu Business"
+]
+},
+{
+"title": "Emversity acquires DFLY International",
+"url": "https://entrackr.com/snippets/emversity-acquires-dfly-international-12862494",
+"source": "Entrackr",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"Entrackr",
+"Inc42 Startups"
 ]
 },
 {
@@ -4402,6 +4677,42 @@ window.NEWS = [
 ],
 "srcs": [
 "TechCrunch Startups"
+]
+},
+{
+"title": "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal; shares slip",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/tata-steel-says-leverage-to-stay-below-25x-after-revised-apl-apollo-deal-shares-slip/article71771981.ece",
+"source": "BusinessLine",
+"date": "2026-12-03",
+"topics": [
+"Markets"
+],
+"srcs": [
+"BusinessLine"
+]
+},
+{
+"title": "Walmart names new Flipkart CEO Rohit Bhagat, former BlackRock exec",
+"url": "https://indianexpress.com/article/business/new-flipkart-ceo-is-rohit-bhagat-former-blackrock-exec-10989425/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "ChatGPT Plus subscribers get access to Dots, OpenAI’s always-on personal AI assistant",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/chatgpt-plus-subscribers-get-access-to-dots-openais-always-on-personal-ai-assistant-10989271/",
+"source": "Indian Express Tech",
+"date": "2026-12-03",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
 ]
 },
 {
@@ -4577,16 +4888,6 @@ window.NEWS = [
 ],
 "srcs": [
 "BusinessLine Tech"
-]
-},
-{
-"title": "10 Life lessons from India's most loved fictional characters",
-"url": "https://yourstory.com/2026/12/10-life-lessons-from-indias-most-loved-fictional-characters",
-"source": "YourStory",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"YourStory"
 ]
 },
 {
@@ -4843,8 +5144,7 @@ window.NEWS = [
 "Policy"
 ],
 "srcs": [
-"BusinessLine",
-"Indian Express"
+"BusinessLine"
 ]
 },
 {
@@ -5040,147 +5340,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Vaseline India, Flipkart Beauty run ‘Flip the Ick’ campaign for Gluta-Hya lotion",
-"url": "https://www.thehindubusinessline.com/companies/vaseline-india-flipkart-beauty-run-flip-the-ick-campaign-for-gluta-hya-lotion/article71772309.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Brands & retail"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Fertilizer sector has entered a supercycle as nations try to ensure food security, says top KBR official",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/fertilizer-sector-has-entered-a-supercycle-as-nations-try-to-ensure-food-security-says-top-kbr-official/article71758576.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Agri-staples company Halder Venture to leverage agri-tech to trim cost of organic rice production",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/agri-staples-company-halder-venture-to-leverage-agri-tech-to-trim-cost-of-organic-rice-production/article71773645.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Funding",
-"Pricing",
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Railway Ministry spends 3/4th of capex BE in April-Oct",
-"url": "https://www.thehindubusinessline.com/economy/railway-ministry-spends-34th-of-capex-be-in-april-oct/article71773435.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Out of cash, SpiceJet unable to operate any flight on Thursday",
-"url": "https://www.thehindubusinessline.com/economy/logistics/spicejets-scheduled-operations-halt-amid-cash-crunch/article71774098.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"BusinessLine",
-"Indian Express"
-]
-},
-{
-"title": "Uttar Pradesh hikes state-advised price of sugarcane by 10% across varieties",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/uttar-pradesh-hikes-state-advised-price-of-sugarcane-by-10-across-varieties/article71773910.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [
-"Pricing"
-],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Korean Ambassador visits VOC port as India-Korea shipbuilding cooperation gains momentum",
-"url": "https://www.thehindubusinessline.com/economy/logistics/korean-ambassador-visits-voc-port-as-india-korea-shipbuilding-cooperation-gains-momentum/article71773309.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Cumin acreage may drop as farmers shift to safer crops amidst El Nino concerns",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/cumin-acreage-may-drop-as-farmers-shift-to-safer-crops-amidst-el-nino-concerns/article71769470.ece",
-"source": "BusinessLine",
-"date": "2026-12-03",
-"topics": [],
-"srcs": [
-"BusinessLine"
-]
-},
-{
-"title": "Tata Sons sets up team for IPO; shareholder approval remains key hurdle",
-"url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Engaged in ‘forward-looking’ deliberations: Commerce Ministry after US talks",
-"url": "https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "India has big potential in training AI, China surplus global challenge: FICCI chief",
-"url": "https://indianexpress.com/article/business/ficci-president-vijay-sankar-interview-china-surplus-challenge-solution-10989471/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Competition",
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "RBI proposes raising threshold for wilful defaulters to Rs 50 lakh",
-"url": "https://indianexpress.com/article/business/rbi-proposes-raising-threshold-for-willful-defaulters-to-rs-50-lakh-10989303/",
-"source": "Indian Express",
-"date": "2026-12-03",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Electricity grid operator boss resigns as government backs fresh leadership",
 "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
 "source": "BBC Business",
@@ -5223,18 +5382,6 @@ window.NEWS = [
 "source": "BBC Business",
 "date": "2026-12-03",
 "topics": [],
-"srcs": [
-"BBC Business"
-]
-},
-{
-"title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-"url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-"source": "BBC Business",
-"date": "2026-12-03",
-"topics": [
-"World business"
-],
 "srcs": [
 "BBC Business"
 ]
@@ -5428,19 +5575,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
-"url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-03",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine Tech",
-"The Hindu Business"
-]
-},
-{
 "title": "Indrajaal unveils AI commander for autonomous air defence against drones",
 "url": "https://www.thehindubusinessline.com/info-tech/indrajaalunveils-ai-commander-for-autonomous-air-defence-against-drones/article71772383.ece",
 "source": "BusinessLine Tech",
@@ -5489,6 +5623,19 @@ window.NEWS = [
 ]
 },
 {
+"title": "Makaibari takes Darjeeling tea heritage to a global fashion platform",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/makaibari-takes-darjeeling-tea-heritage-to-a-global-fashion-platform/article71768595.ece",
+"source": "BusinessLine Agri",
+"date": "2026-12-03",
+"topics": [
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"BusinessLine Agri"
+]
+},
+{
 "title": "A Japanese giant is waking up: Can it reclaim its lost ground in India?",
 "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/honda-india-car-launches-alpha-electric-suv-new-models-ev-hybrid-cng-market-share-comeback-a-japanese-giant-is-waking-up-can-it-reclaim-its-lost-ground-in-india/articleshow/136408969.cms",
 "source": "ET Auto",
@@ -5496,43 +5643,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Auto"
-]
-},
-{
-"title": "‘Good data is good AI’: AWS’s Satinder Pal Singh on the foundations of agentic AI",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-satinder-pal-singh-foundations-of-agentic-ai-10990249/",
-"source": "Indian Express Tech",
-"date": "2026-12-03",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "With Muse Charm, Meta tests consumer appetite for a $299 AI pendant",
-"url": "https://indianexpress.com/article/technology/gadgets/with-muse-charm-meta-tests-consumer-appetite-for-a-299-dollar-ai-pendant-10989646/",
-"source": "Indian Express Tech",
-"date": "2026-12-03",
-"topics": [
-"Brands & retail",
-"Tech & AI"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
-"url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
-"source": "Inc42 Startups",
-"date": "2026-12-03",
-"topics": [
-"Pricing"
-],
-"srcs": [
-"Inc42 Startups"
 ]
 },
 {
@@ -5648,6 +5758,18 @@ window.NEWS = [
 ]
 },
 {
+"title": "Anthropic plans to establish an applied frontier AI lab in India",
+"url": "https://www.thehindu.com/business/anthropic-plans-to-establish-an-applied-frontier-ai-lab-in-india/article71774111.ece",
+"source": "The Hindu Business",
+"date": "2026-12-03",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"The Hindu Business"
+]
+},
+{
 "title": "Stock markets fall for 3rd day; Sensex declines 263 points",
 "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-3rd-day-sensex-declines-263-points/article71773104.ece",
 "source": "The Hindu Business",
@@ -5715,6 +5837,103 @@ window.NEWS = [
 ],
 "srcs": [
 "Entrackr"
+]
+},
+{
+"title": "10 Life lessons from India's most loved fictional characters",
+"url": "https://yourstory.com/2026/12/10-life-lessons-from-indias-most-loved-fictional-characters",
+"source": "YourStory",
+"date": "2026-12-03",
+"topics": [],
+"srcs": [
+"YourStory"
+]
+},
+{
+"title": "Tata Sons sets up team for IPO; shareholder approval remains key hurdle",
+"url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Engaged in ‘forward-looking’ deliberations: Commerce Ministry after US talks",
+"url": "https://indianexpress.com/article/business/economy/india-us-trade-talks-forward-looking-deliberations-10989873/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "India has big potential in training AI, China surplus global challenge: FICCI chief",
+"url": "https://indianexpress.com/article/business/ficci-president-vijay-sankar-interview-china-surplus-challenge-solution-10989471/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Competition",
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "RBI proposes raising threshold for wilful defaulters to Rs 50 lakh",
+"url": "https://indianexpress.com/article/business/rbi-proposes-raising-threshold-for-willful-defaulters-to-rs-50-lakh-10989303/",
+"source": "Indian Express",
+"date": "2026-12-03",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "‘Good data is good AI’: AWS’s Satinder Pal Singh on the foundations of agentic AI",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-satinder-pal-singh-foundations-of-agentic-ai-10990249/",
+"source": "Indian Express Tech",
+"date": "2026-12-03",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "With Muse Charm, Meta tests consumer appetite for a $299 AI pendant",
+"url": "https://indianexpress.com/article/technology/gadgets/with-muse-charm-meta-tests-consumer-appetite-for-a-299-dollar-ai-pendant-10989646/",
+"source": "Indian Express Tech",
+"date": "2026-12-03",
+"topics": [
+"Brands & retail",
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
+"url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
+"source": "Inc42 Startups",
+"date": "2026-12-03",
+"topics": [
+"Pricing"
+],
+"srcs": [
+"Inc42 Startups"
 ]
 },
 {
@@ -6003,7 +6222,8 @@ window.NEWS = [
 ],
 "srcs": [
 "BusinessLine Tech",
-"Mint"
+"Mint",
+"The Hindu Business"
 ]
 },
 {
@@ -6264,22 +6484,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Jio Platform, Accenture to invest $480 mn in global enterprise AI venture",
-"url": "https://indianexpress.com/article/business/article-business-jio-platforms-accenture-480-million-ai-joint-venture-10988788/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Funding",
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"BusinessLine Tech",
-"Indian Express",
-"The Hindu Business"
-]
-},
-{
 "title": "WhatsApp to log out iPhone users running outdated iOS versions amid growing malware threat",
 "url": "https://www.livemint.com/technology/apps/whatsapp-to-log-out-iphone-users-running-outdated-ios-versions-amid-growing-malware-threat-11796209222530.html",
 "source": "Mint Technology",
@@ -6362,15 +6566,15 @@ window.NEWS = [
 ]
 },
 {
-"title": "Meta’s IRL app aims to help users connect through local events",
-"url": "https://indianexpress.com/article/technology/social/metas-irl-app-aims-to-help-users-connect-through-local-events-10987729/",
-"source": "Indian Express Tech",
+"title": "Two parties eye stake in SpiceJet, airline tells Govt; officials unconvinced, say sources",
+"url": "https://www.thehindubusinessline.com/economy/logistics/two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced/article71770267.ece",
+"source": "BusinessLine Logistics",
 "date": "2026-12-02",
 "topics": [
-"Tech & AI"
+"Funding"
 ],
 "srcs": [
-"Indian Express Tech"
+"BusinessLine Logistics"
 ]
 },
 {
@@ -6495,6 +6699,34 @@ window.NEWS = [
 ],
 "srcs": [
 "TechCrunch Startups"
+]
+},
+{
+"title": "Jio Platform, Accenture to invest $480 mn in global enterprise AI venture",
+"url": "https://indianexpress.com/article/business/article-business-jio-platforms-accenture-480-million-ai-joint-venture-10988788/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Funding",
+"Tech & AI",
+"World business"
+],
+"srcs": [
+"BusinessLine Tech",
+"Indian Express",
+"The Hindu Business"
+]
+},
+{
+"title": "Meta’s IRL app aims to help users connect through local events",
+"url": "https://indianexpress.com/article/technology/social/metas-irl-app-aims-to-help-users-connect-through-local-events-10987729/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
 ]
 },
 {
@@ -6745,67 +6977,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why",
-"url": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html",
-"source": "Mint",
-"date": "2026-12-02",
-"topics": [
-"Debt"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "'I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning",
-"url": "https://www.livemint.com/companies/news/i-dont-recall-what-nvidia-ceo-jensen-huang-couldnt-answer-in-over-11-hours-of-questioning-11796208057887.html",
-"source": "Mint",
-"date": "2026-12-02",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "Sunil Kant Munjal-backed Lifelong explores IPO at ₹6,000 crore valuation",
-"url": "https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html",
-"source": "Mint",
-"date": "2026-12-02",
-"topics": [
-"Funding",
-"Growth",
-"Markets"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "Amazon layoffs: E-commerce giant cuts jobs across Kindle, books, Amazon Business and HR teams",
-"url": "https://www.livemint.com/companies/news/amazon-layoffs-e-commerce-giant-cuts-jobs-across-kindle-books-amazon-business-and-hr-teams-11796195875186.html",
-"source": "Mint",
-"date": "2026-12-02",
-"topics": [
-"Shut-downs",
-"Jobs & work"
-],
-"srcs": [
-"Mint"
-]
-},
-{
-"title": "CVC, Temasek circle Cronus Pharma in $200-250 mn deal",
-"url": "https://www.livemint.com/companies/news/cronus-pharma-stake-sale-temasek-cvc-capital-11796179827577.html",
-"source": "Mint",
-"date": "2026-12-02",
-"topics": [],
-"srcs": [
-"Mint"
-]
-},
-{
 "title": "India's agritech funding falls 45% in three years to $323 million: CII",
 "url": "https://www.business-standard.com/industry/agriculture/india-s-agritech-funding-falls-45-in-three-years-to-323-million-cii-126120201248_1.html",
 "source": "Business Standard",
@@ -7051,18 +7222,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "RBI Ombudsman report flags rising customer complaints",
-"url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Warren Buffetts AI caution foresaw growing dichotomy in its development",
 "url": "https://www.livemint.com/technology/warren-buffetts-ai-caution-foresaw-growing-dichotomy-in-its-development-11796229595720.html",
 "source": "Mint Technology",
@@ -7125,16 +7284,6 @@ window.NEWS = [
 {
 "title": "Apple iPhone 18 may get manufacturing changes similar to iPhone 18e, leak suggests",
 "url": "https://www.livemint.com/technology/gadgets/apple-iphone-18-may-get-manufacturing-changes-similar-to-iphone-18e-leak-suggests-11796195931931.html",
-"source": "Mint Technology",
-"date": "2026-12-02",
-"topics": [],
-"srcs": [
-"Mint Technology"
-]
-},
-{
-"title": "Looking for a water heater for a family of four? Here's how I'd choose the right capacity",
-"url": "https://www.livemint.com/technology/looking-for-a-water-heater-for-a-family-of-four-heres-how-id-choose-the-right-capacity-11796152666869.html",
 "source": "Mint Technology",
 "date": "2026-12-02",
 "topics": [],
@@ -7293,6 +7442,38 @@ window.NEWS = [
 ]
 },
 {
+"title": "India’s tea production to take a hit on lower rainfall this year",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/indias-tea-production-to-take-a-hit-on-lower-rainfall-this-year/article71769702.ece",
+"source": "BusinessLine Agri",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"BusinessLine Agri"
+]
+},
+{
+"title": "India’s rice procurement drops 10%, but Punjab supplies 23% more to government",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece",
+"source": "BusinessLine Agri",
+"date": "2026-12-02",
+"topics": [
+"Policy"
+],
+"srcs": [
+"BusinessLine Agri"
+]
+},
+{
+"title": "Though organic farming potential is good, it needs better infrastructure, says Organic Tattva top officials",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/though-organic-farming-potential-is-good-it-needs-better-infrastructure-says-organic-tattva-top-officials/article71766234.ece",
+"source": "BusinessLine Agri",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"BusinessLine Agri"
+]
+},
+{
 "title": "IVPA urges dynamic duty slab system to balance farmer and consumer interests",
 "url": "https://www.thehindubusinessline.com/economy/agri-business/ivpa-urges-dynamic-duty-slab-system-to-balance-farmer-and-consumer-interests/article71767937.ece",
 "source": "BusinessLine Agri",
@@ -7344,63 +7525,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Auto"
-]
-},
-{
-"title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/",
-"source": "Indian Express Tech",
-"date": "2026-12-02",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "UK’s Royal Society gets first Indian foreign secretary: Who is Prof Vijay Raghavan?",
-"url": "https://indianexpress.com/article/technology/science/uk-vijay-raghavan-royal-society-first-indian-foreign-secretary-10988004/",
-"source": "Indian Express Tech",
-"date": "2026-12-02",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Google reverses controversial AI search training policy",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/google-reverses-controversial-ai-search-training-policy-10987993/",
-"source": "Indian Express Tech",
-"date": "2026-12-02",
-"topics": [
-"Tech & AI",
-"Policy"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "AWS re:Invent 2026: From new AI models to custom chips, a look at key announcements",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
-"source": "Indian Express Tech",
-"date": "2026-12-02",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "OpenAI brings GPT-6 Cyber to Amazon Bedrock; Sam Altman hails deepening ties with AWS",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-brings-gpt-6-cyber-to-amazon-bedrock-sam-altman-10987387/",
-"source": "Indian Express Tech",
-"date": "2026-12-02",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
 ]
 },
 {
@@ -7499,16 +7623,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "World remembers Warren Buffett after his death at 96",
-"url": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
-"source": "The Hindu Business",
-"date": "2026-12-02",
-"topics": [],
-"srcs": [
-"The Hindu Business"
-]
-},
-{
 "title": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",
 "url": "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554",
 "source": "Entrackr",
@@ -7529,6 +7643,95 @@ window.NEWS = [
 ],
 "srcs": [
 "Entrackr"
+]
+},
+{
+"title": "RBI Ombudsman report flags rising customer complaints",
+"url": "https://indianexpress.com/article/business/rbi-ombudsman-report-2025-26-customer-complaints-rise-private-banks-nbfcs-loan-closure-refunds-10988849/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Looking for a water heater for a family of four? Here's how I'd choose the right capacity",
+"url": "https://www.livemint.com/technology/looking-for-a-water-heater-for-a-family-of-four-heres-how-id-choose-the-right-capacity-11796152666869.html",
+"source": "Mint Technology",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"Mint Technology"
+]
+},
+{
+"title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "UK’s Royal Society gets first Indian foreign secretary: Who is Prof Vijay Raghavan?",
+"url": "https://indianexpress.com/article/technology/science/uk-vijay-raghavan-royal-society-first-indian-foreign-secretary-10988004/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Google reverses controversial AI search training policy",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/google-reverses-controversial-ai-search-training-policy-10987993/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI",
+"Policy"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "AWS re:Invent 2026: From new AI models to custom chips, a look at key announcements",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/aws-reinvent-2026-from-new-ai-models-to-custom-chips-a-look-at-key-announcements-10987447/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "OpenAI brings GPT-6 Cyber to Amazon Bedrock; Sam Altman hails deepening ties with AWS",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-brings-gpt-6-cyber-to-amazon-bedrock-sam-altman-10987387/",
+"source": "Indian Express Tech",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "World remembers Warren Buffett after his death at 96",
+"url": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
+"source": "The Hindu Business",
+"date": "2026-12-02",
+"topics": [],
+"srcs": [
+"The Hindu Business"
 ]
 },
 {
@@ -7939,33 +8142,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Indian stock markets lose heat amid AI trade rebound, rising bond yields",
-"url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Debt",
-"Tech & AI",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Why the rupee’s recovery may have more to do with AI than India’s economy",
-"url": "https://indianexpress.com/article/business/tanay-dalal-interview-rbi-repo-rate-axis-bank-economist-10987598/",
-"source": "Indian Express",
-"date": "2026-12-02",
-"topics": [
-"Tech & AI",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "Lack of AI-ready data biggest hurdle to AI adoption in Indias tax and finance functions: EY survey",
 "url": "https://www.livemint.com/technology/lack-of-ai-ready-data-biggest-hurdle-to-ai-adoption-in-indias-tax-and-finance-functions-ey-survey-11796202612469.html",
 "source": "Mint Technology",
@@ -8003,6 +8179,33 @@ window.NEWS = [
 ],
 "srcs": [
 "The Hindu Business"
+]
+},
+{
+"title": "Indian stock markets lose heat amid AI trade rebound, rising bond yields",
+"url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Debt",
+"Tech & AI",
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Why the rupee’s recovery may have more to do with AI than India’s economy",
+"url": "https://indianexpress.com/article/business/tanay-dalal-interview-rbi-repo-rate-axis-bank-economist-10987598/",
+"source": "Indian Express",
+"date": "2026-12-02",
+"topics": [
+"Tech & AI",
+"Markets"
+],
+"srcs": [
+"Indian Express"
 ]
 },
 {
@@ -8071,40 +8274,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-"url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Centre proposes to expand grid operator’s role in power market operation",
-"url": "https://indianexpress.com/article/business/centre-proposes-to-expand-grid-operators-role-in-power-market-operation-10986922/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Tech could lead India, Australia ties; new trade deal talks making headway: High Commissioner Philip Green",
-"url": "https://indianexpress.com/article/business/tech-could-lead-india-australia-ties-new-trade-deal-talks-making-headway-high-commissioner-philip-green-10985984/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
 "title": "LatentView Analytics appoints Ramakrishnan V as new Chief Technology and AI Officer",
 "url": "https://www.thehindubusinessline.com/info-tech/latentview-analytics-appoints-ramakrishnan-v-as-new-chief-technology-and-ai-officer/article71766353.ece",
 "source": "BusinessLine Tech",
@@ -8154,19 +8323,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Ixana raises $16 million seed funding; to take Bengaluru-designed AI chips into mass production",
-"url": "https://www.thehindubusinessline.com/info-tech/ixana-raises-16-million-to-take-bengaluru-designed-ai-chips-into-mass-production/article71765008.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-01",
-"topics": [
-"Funding",
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine Tech"
-]
-},
-{
 "title": "Karnataka poultry firms to raise minimum grower charge to ₹8/kg",
 "url": "https://www.thehindubusinessline.com/economy/agri-business/karnataka-poultry-firms-to-raise-minimum-grower-charge-to-8kg/article71765565.ece",
 "source": "BusinessLine Agri",
@@ -8208,18 +8364,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Retail"
-]
-},
-{
-"title": "Amazon India customers being migrated to global site, no more UPI payments or Prime Reading",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-kindle-ebooks-india-amazon-com-february-2027-upi-kindle-unlimited-prime-reading-ends-10987101/",
-"source": "Indian Express Tech",
-"date": "2026-12-01",
-"topics": [
-"World business"
-],
-"srcs": [
-"Indian Express Tech"
 ]
 },
 {
@@ -8306,6 +8450,65 @@ window.NEWS = [
 ],
 "srcs": [
 "TechCrunch Startups"
+]
+},
+{
+"title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
+"url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Centre proposes to expand grid operator’s role in power market operation",
+"url": "https://indianexpress.com/article/business/centre-proposes-to-expand-grid-operators-role-in-power-market-operation-10986922/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Tech could lead India, Australia ties; new trade deal talks making headway: High Commissioner Philip Green",
+"url": "https://indianexpress.com/article/business/tech-could-lead-india-australia-ties-new-trade-deal-talks-making-headway-high-commissioner-philip-green-10985984/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Ixana raises $16 million seed funding; to take Bengaluru-designed AI chips into mass production",
+"url": "https://www.thehindubusinessline.com/info-tech/ixana-raises-16-million-to-take-bengaluru-designed-ai-chips-into-mass-production/article71765008.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-01",
+"topics": [
+"Funding",
+"Tech & AI"
+],
+"srcs": [
+"BusinessLine Tech"
+]
+},
+{
+"title": "Amazon India customers being migrated to global site, no more UPI payments or Prime Reading",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-kindle-ebooks-india-amazon-com-february-2027-upi-kindle-unlimited-prime-reading-ends-10987101/",
+"source": "Indian Express Tech",
+"date": "2026-12-01",
+"topics": [
+"World business"
+],
+"srcs": [
+"Indian Express Tech"
 ]
 },
 {
@@ -8770,47 +8973,13 @@ window.NEWS = [
 ]
 },
 {
-"title": "A guide to tracking your personal loan application status online and offline",
-"url": "https://economictimes.indiatimes.com/industry/banking/finance/a-guide-to-tracking-your-personal-loan-application-status-online-and-offline/articleshow/136333112.cms",
+"title": "DGCA directs SpiceJet to revise winter schedule flights, keeps close vigil on operations",
+"url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/dgca-directs-spicejet-to-revise-winter-schedule-flights-keeps-close-vigil-on-operations/articleshow/136339110.cms",
 "source": "ET Industry",
 "date": "2026-12-01",
-"topics": [
-"Debt"
-],
+"topics": [],
 "srcs": [
 "ET Industry"
-]
-},
-{
-"title": "India turning a manufacturing page, prudent risks key: Shaktikanta Das",
-"url": "https://indianexpress.com/article/business/economy/shaktikanta-das-india-manufacturing-prudent-risk-taking-10987203/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Centre to hold talks with solar industry over domestic cell sourcing deadline",
-"url": "https://indianexpress.com/article/business/solar-industry-domestic-cell-sourcing-deadline-centre-10986454/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Tata Sons’ IPO push faces legal minefield, shareholder wall",
-"url": "https://indianexpress.com/article/business/tata-sons-ipo-push-faces-legal-minefield-shareholder-wall-10985815/",
-"source": "Indian Express",
-"date": "2026-12-01",
-"topics": [
-"Markets"
-],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -8849,52 +9018,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Adani, Microsoft plan AI Data Centre project at Dholera",
-"url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine Tech"
-]
-},
-{
-"title": "‘An AI agent doesn’t care whether a company is based in India, Indonesia or the US’",
-"url": "https://www.thehindubusinessline.com/info-tech/an-ai-agent-doesnt-care-whether-a-company-is-based-in-india-indonesia-or-the-us/article71764817.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine Tech"
-]
-},
-{
-"title": "Google announces AI hardware, logistics, skilling initiatives in AP",
-"url": "https://www.thehindubusinessline.com/info-tech/google-announces-ai-hardware-logistics-skilling-initiatives-in-ap/article71765108.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"BusinessLine Tech"
-]
-},
-{
-"title": "Subsea cable concentration and security needs to be addressed for India’s internet resilience: BIF",
-"url": "https://www.thehindubusinessline.com/info-tech/subsea-cable-concentration-inadequate-data-storage-needs-to-be-addressed-for-indias-internet-resilience-bif/article71764224.ece",
-"source": "BusinessLine Tech",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"BusinessLine Tech"
-]
-},
-{
 "title": "Indian consumers may have to pay more for chicken and eggs soon",
 "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-consumers-may-have-to-pay-more-for-chicken-and-eggs-soon/article71765841.ece",
 "source": "BusinessLine Agri",
@@ -8924,16 +9047,6 @@ window.NEWS = [
 "topics": [
 "World business"
 ],
-"srcs": [
-"BusinessLine Agri"
-]
-},
-{
-"title": "IMD Update: 5-day heavy rain spell for Tamil Nadu, Puducherry, Karaikal",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/imd-fresh-andaman-sea-low-signals-four-day-spell-of-heavy-rain-to-tamil-nadu/article71763949.ece",
-"source": "BusinessLine Agri",
-"date": "2026-12-01",
-"topics": [],
 "srcs": [
 "BusinessLine Agri"
 ]
@@ -9092,38 +9205,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "OpenAI says it would rather not build superintelligence than lose human control",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-calls-for-limits-on-superintelligence-human-control-10986046/",
-"source": "Indian Express Tech",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Apple debuts its first (RED) products in three years",
-"url": "https://indianexpress.com/article/technology/gadgets/apple-debuts-its-first-red-products-in-three-years-10985911/",
-"source": "Indian Express Tech",
-"date": "2026-12-01",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Anthropic delays next model until January, calls for safer AI development",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/anthropic-delays-its-next-generation-ai-model-over-safety-concerns-10985804/",
-"source": "Indian Express Tech",
-"date": "2026-12-01",
-"topics": [
-"Tech & AI"
-],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
 "title": "Bringing experience, perspective and expertise to the table: Meet the jury evaluating HR Excellence Awards",
 "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/bringing-experience-perspective-and-expertise-to-the-table-meet-the-jury-evaluating-hr-excellence-awards/articleshow/136320343.cms",
 "source": "ET Companies",
@@ -9190,6 +9271,128 @@ window.NEWS = [
 ]
 },
 {
+"title": "A guide to tracking your personal loan application status online and offline",
+"url": "https://economictimes.indiatimes.com/industry/banking/finance/a-guide-to-tracking-your-personal-loan-application-status-online-and-offline/articleshow/136333112.cms",
+"source": "ET Industry",
+"date": "2026-12-01",
+"topics": [
+"Debt"
+],
+"srcs": [
+"ET Industry"
+]
+},
+{
+"title": "India turning a manufacturing page, prudent risks key: Shaktikanta Das",
+"url": "https://indianexpress.com/article/business/economy/shaktikanta-das-india-manufacturing-prudent-risk-taking-10987203/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Centre to hold talks with solar industry over domestic cell sourcing deadline",
+"url": "https://indianexpress.com/article/business/solar-industry-domestic-cell-sourcing-deadline-centre-10986454/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Tata Sons’ IPO push faces legal minefield, shareholder wall",
+"url": "https://indianexpress.com/article/business/tata-sons-ipo-push-faces-legal-minefield-shareholder-wall-10985815/",
+"source": "Indian Express",
+"date": "2026-12-01",
+"topics": [
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Adani, Microsoft plan AI Data Centre project at Dholera",
+"url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"BusinessLine Tech"
+]
+},
+{
+"title": "‘An AI agent doesn’t care whether a company is based in India, Indonesia or the US’",
+"url": "https://www.thehindubusinessline.com/info-tech/an-ai-agent-doesnt-care-whether-a-company-is-based-in-india-indonesia-or-the-us/article71764817.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"BusinessLine Tech"
+]
+},
+{
+"title": "Google announces AI hardware, logistics, skilling initiatives in AP",
+"url": "https://www.thehindubusinessline.com/info-tech/google-announces-ai-hardware-logistics-skilling-initiatives-in-ap/article71765108.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"BusinessLine Tech"
+]
+},
+{
+"title": "Subsea cable concentration and security needs to be addressed for India’s internet resilience: BIF",
+"url": "https://www.thehindubusinessline.com/info-tech/subsea-cable-concentration-inadequate-data-storage-needs-to-be-addressed-for-indias-internet-resilience-bif/article71764224.ece",
+"source": "BusinessLine Tech",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"BusinessLine Tech"
+]
+},
+{
+"title": "OpenAI says it would rather not build superintelligence than lose human control",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-calls-for-limits-on-superintelligence-human-control-10986046/",
+"source": "Indian Express Tech",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Apple debuts its first (RED) products in three years",
+"url": "https://indianexpress.com/article/technology/gadgets/apple-debuts-its-first-red-products-in-three-years-10985911/",
+"source": "Indian Express Tech",
+"date": "2026-12-01",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Anthropic delays next model until January, calls for safer AI development",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/anthropic-delays-its-next-generation-ai-model-over-safety-concerns-10985804/",
+"source": "Indian Express Tech",
+"date": "2026-12-01",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
 "title": "Gold prices outlook for December: Will fed rate hikes, US jobs data and $3,500 support level trigger the next move?",
 "url": "https://www.livemint.com/economy/gold-prices-outlook-for-december-will-fed-rate-hikes-us-jobs-data-and-3-500-support-level-trigger-the-next-move-11796142131345.html",
 "source": "Mint Economy",
@@ -9252,28 +9455,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Startups"
-]
-},
-{
-"title": "Tata Sons to pump Rs 11,500 cr into loss-making Air India",
-"url": "https://indianexpress.com/article/business/aviation/tata-sons-11500-crore-infusion-air-india-10985474/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Top Indian trade delegation to visit Canada this week; deal talks at ‘advanced stage’",
-"url": "https://indianexpress.com/article/business/india-canada-trade-deal-talks-delegation-visit-10984739/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -9414,6 +9595,28 @@ window.NEWS = [
 ]
 },
 {
+"title": "Tata Sons to pump Rs 11,500 cr into loss-making Air India",
+"url": "https://indianexpress.com/article/business/aviation/tata-sons-11500-crore-infusion-air-india-10985474/",
+"source": "Indian Express",
+"date": "2026-11-30",
+"topics": [
+"Growth"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Top Indian trade delegation to visit Canada this week; deal talks at ‘advanced stage’",
+"url": "https://indianexpress.com/article/business/india-canada-trade-deal-talks-delegation-visit-10984739/",
+"source": "Indian Express",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
 "title": "Indian recyclers seek zero import duty on aluminium scrap amid EU export curbs",
 "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/indian-recyclers-seek-zero-import-duty-on-aluminium-scrap-amid-eu-export-curbs/articleshow/136281730.cms",
 "source": "ET Small Business",
@@ -9431,55 +9634,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Small Business"
-]
-},
-{
-"title": "Tata Sons board clears IPO plan, rejects Noel Tata’s reorganisation proposal",
-"url": "https://indianexpress.com/article/business/tata-sons-ipo-noel-tata-dissent-chandrasekaran-reappointment-10985196/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Leadership",
-"Markets"
-],
-"srcs": [
-"ET Companies",
-"Indian Express"
-]
-},
-{
-"title": "Markets surge 2% on MSCI rejig, FPI inflows; Nifty logs 6-year monthly high",
-"url": "https://indianexpress.com/article/business/market/stock-market-jump-2-percent-msci-november-rejig-10985061/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Growth",
-"Markets"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Road Ministry to introduce new vehicle safety rating standards in October 2027",
-"url": "https://indianexpress.com/article/business/new-vehicle-safety-rating-standards-october-2027-10985038/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu",
-"url": "https://indianexpress.com/article/business/madras-high-court-lakshmi-venu-sudarshan-venu-tvs-partition-suit-10984883/",
-"source": "Indian Express",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -9630,6 +9784,18 @@ window.NEWS = [
 ]
 },
 {
+"title": "GIFT City’s aircraft leases go global",
+"url": "https://www.thehindubusinessline.com/economy/logistics/gift-citys-aircraft-leases-go-global/article71758592.ece",
+"source": "BusinessLine Logistics",
+"date": "2026-11-30",
+"topics": [
+"World business"
+],
+"srcs": [
+"BusinessLine Logistics"
+]
+},
+{
 "title": "Zero growth for seaborne trade in 2026",
 "url": "https://www.thehindubusinessline.com/economy/logistics/zero-growth-for-seaborne-trade-in-2026/article71758654.ece",
 "source": "BusinessLine Logistics",
@@ -9687,25 +9853,17 @@ window.NEWS = [
 ]
 },
 {
-"title": "Samsung could debut its first humanoid robot at CES 2027",
-"url": "https://indianexpress.com/article/technology/tech-news-technology/samsung-could-debut-its-first-humanoid-robot-at-ces-2027-10984266/",
-"source": "Indian Express Tech",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Can AI agents be tempted into going rogue? Anthropic has a new test to find out",
-"url": "https://indianexpress.com/article/technology/artificial-intelligence/rogue-ai-agents-siren-test-anthropic-explained-10983924/",
-"source": "Indian Express Tech",
+"title": "Tata Sons board sets IPO plan in motion; Noel dissents, Chandra uses casting vote",
+"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-sets-ipo-plan-in-motion-noel-dissents-chandra-uses-casting-vote/articleshow/136302270.cms",
+"source": "ET Companies",
 "date": "2026-11-30",
 "topics": [
-"Tech & AI"
+"Leadership",
+"Markets"
 ],
 "srcs": [
-"Indian Express Tech"
+"ET Companies",
+"Indian Express"
 ]
 },
 {
@@ -9728,6 +9886,98 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "Entrackr"
+]
+},
+{
+"title": "Markets surge 2% on MSCI rejig, FPI inflows; Nifty logs 6-year monthly high",
+"url": "https://indianexpress.com/article/business/market/stock-market-jump-2-percent-msci-november-rejig-10985061/",
+"source": "Indian Express",
+"date": "2026-11-30",
+"topics": [
+"Growth",
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Road Ministry to introduce new vehicle safety rating standards in October 2027",
+"url": "https://indianexpress.com/article/business/new-vehicle-safety-rating-standards-october-2027-10985038/",
+"source": "Indian Express",
+"date": "2026-11-30",
+"topics": [
+"Policy"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu",
+"url": "https://indianexpress.com/article/business/madras-high-court-lakshmi-venu-sudarshan-venu-tvs-partition-suit-10984883/",
+"source": "Indian Express",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Samsung could debut its first humanoid robot at CES 2027",
+"url": "https://indianexpress.com/article/technology/tech-news-technology/samsung-could-debut-its-first-humanoid-robot-at-ces-2027-10984266/",
+"source": "Indian Express Tech",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Can AI agents be tempted into going rogue? Anthropic has a new test to find out",
+"url": "https://indianexpress.com/article/technology/artificial-intelligence/rogue-ai-agents-siren-test-anthropic-explained-10983924/",
+"source": "Indian Express Tech",
+"date": "2026-11-30",
+"topics": [
+"Tech & AI"
+],
+"srcs": [
+"Indian Express Tech"
+]
+},
+{
+"title": "Rising subsidy spending piles pressure, fiscal deficit at 56.3% of target by October",
+"url": "https://www.livemint.com/economy/fiscal-deficit-touches-56-3-of-fy27-target-by-october-as-subsidy-spending-rises-11796040019107.html",
+"source": "Mint Economy",
+"date": "2026-11-30",
+"topics": [],
+"srcs": [
+"Mint Economy"
+]
+},
+{
+"title": "India’s GDP grows 7.9% in Q2 FY27, manufacturing and services remain strong",
+"url": "https://www.livemint.com/economy/indias-gdp-grows-7-9-in-q2-fy27-manufacturing-and-services-remain-strong-11796036185417.html",
+"source": "Mint Economy",
+"date": "2026-11-30",
+"topics": [
+"Growth"
+],
+"srcs": [
+"Mint Economy"
+]
+},
+{
+"title": "RBI seen raising rates by 25 bps, but inflation risks keep bigger hike on table",
+"url": "https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html",
+"source": "Mint Economy",
+"date": "2026-11-30",
+"topics": [
+"Pricing",
+"Policy"
+],
+"srcs": [
+"Mint Economy"
 ]
 },
 {
@@ -9767,41 +10017,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Rising subsidy spending piles pressure, fiscal deficit at 56.3% of target by October",
-"url": "https://www.livemint.com/economy/fiscal-deficit-touches-56-3-of-fy27-target-by-october-as-subsidy-spending-rises-11796040019107.html",
-"source": "Mint Economy",
-"date": "2026-11-30",
-"topics": [],
-"srcs": [
-"Mint Economy"
-]
-},
-{
-"title": "India’s GDP grows 7.9% in Q2 FY27, manufacturing and services remain strong",
-"url": "https://www.livemint.com/economy/indias-gdp-grows-7-9-in-q2-fy27-manufacturing-and-services-remain-strong-11796036185417.html",
-"source": "Mint Economy",
-"date": "2026-11-30",
-"topics": [
-"Growth"
-],
-"srcs": [
-"Mint Economy"
-]
-},
-{
-"title": "RBI seen raising rates by 25 bps, but inflation risks keep bigger hike on table",
-"url": "https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html",
-"source": "Mint Economy",
-"date": "2026-11-30",
-"topics": [
-"Pricing",
-"Policy"
-],
-"srcs": [
-"Mint Economy"
-]
-},
-{
 "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
 "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/",
 "source": "Indian Express Tech",
@@ -9822,29 +10037,6 @@ window.NEWS = [
 ],
 "srcs": [
 "ET Small Business"
-]
-},
-{
-"title": "SP Group opposes capital reduction, seeks Tata Sons share buyback",
-"url": "https://indianexpress.com/article/business/sp-group-opposes-tata-sons-capital-reduction-share-buyback-10983779/",
-"source": "Indian Express",
-"date": "2026-11-29",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Crucial Tata Sons board meeting to take up Noel’s demands, listing compliance, EGM on Monday",
-"url": "https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/",
-"source": "Indian Express",
-"date": "2026-11-29",
-"topics": [
-"Leadership",
-"Markets"
-],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -10014,6 +10206,76 @@ window.NEWS = [
 ]
 },
 {
+"title": "Tata Sons' leadership crisis tests the balance between its board and controlling trusts",
+"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-leadership-crisis-tests-the-balance-between-its-board-and-controlling-trusts/articleshow/136264617.cms",
+"source": "ET Companies",
+"date": "2026-11-29",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"ET Companies"
+]
+},
+{
+"title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns",
+"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-to-tackle-controversial-listing-and-chandrasekaran-reappointment-amidst-noel-tatas-dissent/articleshow/136264239.cms",
+"source": "ET Companies",
+"date": "2026-11-29",
+"topics": [
+"Leadership",
+"Markets"
+],
+"srcs": [
+"ET Companies"
+]
+},
+{
+"title": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
+"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-meeting-set-amid-high-court-ruling-in-leadership-dispute-over-n-chandrasekarans-reappointment/articleshow/136263354.cms",
+"source": "ET Companies",
+"date": "2026-11-29",
+"topics": [
+"Leadership"
+],
+"srcs": [
+"ET Companies"
+]
+},
+{
+"title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+"url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+"source": "Entrackr",
+"date": "2026-11-29",
+"topics": [],
+"srcs": [
+"Entrackr"
+]
+},
+{
+"title": "SP Group opposes capital reduction, seeks Tata Sons share buyback",
+"url": "https://indianexpress.com/article/business/sp-group-opposes-tata-sons-capital-reduction-share-buyback-10983779/",
+"source": "Indian Express",
+"date": "2026-11-29",
+"topics": [],
+"srcs": [
+"Indian Express"
+]
+},
+{
+"title": "Crucial Tata Sons board meeting to take up Noel’s demands, listing compliance, EGM on Monday",
+"url": "https://indianexpress.com/article/business/tata-sons-board-meeting-noel-tata-demands-rbi-listing-egm-n-chandrasekaran-10983397/",
+"source": "Indian Express",
+"date": "2026-11-29",
+"topics": [
+"Leadership",
+"Markets"
+],
+"srcs": [
+"Indian Express"
+]
+},
+{
 "title": "I tested Amazon’s Alexa Plus on an Echo Show: What works and where it still slips",
 "url": "https://indianexpress.com/article/technology/tech-news-technology/i-tested-amazons-alexa-plus-on-an-echo-show-what-works-and-where-it-still-slips-10983509/",
 "source": "Indian Express Tech",
@@ -10063,54 +10325,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "Indian Express Tech"
-]
-},
-{
-"title": "Tata Sons' leadership crisis tests the balance between its board and controlling trusts",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-leadership-crisis-tests-the-balance-between-its-board-and-controlling-trusts/articleshow/136264617.cms",
-"source": "ET Companies",
-"date": "2026-11-29",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"ET Companies"
-]
-},
-{
-"title": "Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-to-tackle-controversial-listing-and-chandrasekaran-reappointment-amidst-noel-tatas-dissent/articleshow/136264239.cms",
-"source": "ET Companies",
-"date": "2026-11-29",
-"topics": [
-"Leadership",
-"Markets"
-],
-"srcs": [
-"ET Companies",
-"Indian Express"
-]
-},
-{
-"title": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-meeting-set-amid-high-court-ruling-in-leadership-dispute-over-n-chandrasekarans-reappointment/articleshow/136263354.cms",
-"source": "ET Companies",
-"date": "2026-11-29",
-"topics": [
-"Leadership"
-],
-"srcs": [
-"ET Companies"
-]
-},
-{
-"title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
-"url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
-"source": "Entrackr",
-"date": "2026-11-29",
-"topics": [],
-"srcs": [
-"Entrackr"
 ]
 },
 {
@@ -10217,8 +10431,20 @@ window.NEWS = [
 "date": "2026-11-28",
 "topics": [],
 "srcs": [
-"ET Auto",
-"Indian Express"
+"ET Auto"
+]
+},
+{
+"title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
+"url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
+"source": "Entrackr",
+"date": "2026-11-28",
+"topics": [
+"Funding",
+"Tech & AI"
+],
+"srcs": [
+"Entrackr"
 ]
 },
 {
@@ -10247,19 +10473,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
-"url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
-"source": "Entrackr",
-"date": "2026-11-28",
-"topics": [
-"Funding",
-"Tech & AI"
-],
-"srcs": [
-"Entrackr"
-]
-},
-{
 "title": "Coastal industrial corridors are unlocking a new geography for grade-A warehousing",
 "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/coastal-industrial-corridors-are-unlocking-a-new-geography-for-grade-a-warehousing/articleshow/136238425.cms",
 "source": "ET Small Business",
@@ -10267,28 +10480,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Small Business"
-]
-},
-{
-"title": "Tata Trusts row: Tata Sons moves Bombay High Court, Supreme Court with caveats ahead of meeting",
-"url": "https://indianexpress.com/article/business/tata-sons-trust-meeting-bombay-high-court-supreme-court-caveats-10982328/",
-"source": "Indian Express",
-"date": "2026-11-28",
-"topics": [
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "98% of company resolutions pass despite institutional investor dissent: Report",
-"url": "https://indianexpress.com/article/business/98-percent-resolutions-pass-despite-institutional-dissent-high-promoter-shareholding-prime-database-investors-10981931/",
-"source": "Indian Express",
-"date": "2026-11-28",
-"topics": [],
-"srcs": [
-"Indian Express"
 ]
 },
 {
@@ -10337,28 +10528,6 @@ window.NEWS = [
 ]
 },
 {
-"title": "Small particles, big potential: How nanotechnology is changing life on India’s farms",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/small-particles-big-potential-how-nanotechnology-is-changing-life-on-indias-farms/article71751459.ece",
-"source": "BusinessLine Agri",
-"date": "2026-11-28",
-"topics": [],
-"srcs": [
-"BusinessLine Agri"
-]
-},
-{
-"title": "Ethanol policy reset: What does the shift in feedstock priorities mean for sugar mills and farmers?",
-"url": "https://www.thehindubusinessline.com/economy/agri-business/ethanol-policy-reset-what-does-the-shift-in-feedstock-priorities-mean-for-sugar-mills-and-farmers/article71751156.ece",
-"source": "BusinessLine Agri",
-"date": "2026-11-28",
-"topics": [
-"Policy"
-],
-"srcs": [
-"BusinessLine Agri"
-]
-},
-{
 "title": "Labour Ministry, NHAI discuss effective implementation of Labour Codes",
 "url": "https://www.thehindubusinessline.com/economy/logistics/labour-ministry-nhai-discuss-effective-implementation-of-labour-codes/article71754080.ece",
 "source": "BusinessLine Logistics",
@@ -10400,186 +10569,6 @@ window.NEWS = [
 "topics": [],
 "srcs": [
 "ET Retail"
-]
-},
-{
-"title": "Bisleri in fresh trouble after FSSAI finds bacteria in West Bengal sample",
-"url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/bisleri-in-fresh-trouble-after-fssai-finds-bacteria-in-west-bengal-sample/articleshow/136236026.cms",
-"source": "ET Retail",
-"date": "2026-11-28",
-"topics": [],
-"srcs": [
-"ET Retail"
-]
-},
-{
-"title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
-"url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
-"source": "Indian Express Tech",
-"date": "2026-11-28",
-"topics": [],
-"srcs": [
-"Indian Express Tech"
-]
-},
-{
-"title": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
-"url": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
-"source": "Mint Economy",
-"date": "2026-11-28",
-"topics": [
-"Pricing",
-"Growth",
-"Policy"
-],
-"srcs": [
-"Mint Economy"
-]
-},
-{
-"title": "Volkswagen being singled out, rivals also paying 10% tax for parts imports, says German automaker",
-"url": "https://economictimes.indiatimes.com/industry/auto/auto-news/volkswagen-being-singled-out-rivals-also-paying-10-tax-for-parts-imports-says-german-automaker/articleshow/136232200.cms",
-"source": "ET Auto",
-"date": "2026-11-28",
-"topics": [
-"Competition",
-"Policy"
-],
-"srcs": [
-"ET Auto"
-]
-},
-{
-"title": "Dunzo cofounder Kabeer Biswas’s AI startup M raises $9 million led by RTP Global",
-"url": "https://economictimes.indiatimes.com/tech/funding/dunzo-cofounder-kabeer-biswass-ai-startup-m-raises-9-million-led-by-rtp-global/articleshow/136225468.cms",
-"source": "ET Startups",
-"date": "2026-11-27",
-"topics": [
-"Funding",
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"ET Startups"
-]
-},
-{
-"title": "What if a falling drone could save itself? How this Bengaluru start-up is making it possible",
-"url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/what-if-a-falling-drone-could-save-itself-how-this-bengaluru-start-up-is-making-it-possible/articleshow/136209262.cms",
-"source": "ET Startups",
-"date": "2026-11-27",
-"topics": [],
-"srcs": [
-"ET Startups"
-]
-},
-{
-"title": "Have asked Centre to let us invest in airlines, facilitate their development: Adani Group CFO",
-"url": "https://indianexpress.com/article/business/adani-group-cfo-jugeshinder-robbie-singh-confirms-government-request-invest-in-airlines-omda-cross-holding-rules-10981682/",
-"source": "Indian Express",
-"date": "2026-11-27",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "Adani group seeks government nod to invest in India’s airline sector",
-"url": "https://www.thehindubusinessline.com/economy/logistics/adani-group-seeks-government-nod-to-invest-in-indias-airline-sector/article71751024.ece",
-"source": "BusinessLine Logistics",
-"date": "2026-11-27",
-"topics": [
-"Policy"
-],
-"srcs": [
-"BusinessLine Logistics"
-]
-},
-{
-"title": "Why Group Bayport's CEO thinks the $200 million mark is just the beginning, and an IPO may follow",
-"url": "https://economictimes.indiatimes.com/news/company/corporate-trends/why-group-bayports-ceo-thinks-the-200-million-mark-is-just-the-beginning-and-an-ipo-may-follow/articleshow/136227408.cms",
-"source": "ET Companies",
-"date": "2026-11-27",
-"topics": [
-"Leadership",
-"Markets"
-],
-"srcs": [
-"ET Companies"
-]
-},
-{
-"title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
-"url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-"source": "Entrackr",
-"date": "2026-11-27",
-"topics": [
-"Funding"
-],
-"srcs": [
-"Entrackr"
-]
-},
-{
-"title": "US trade deal close, final path emerging: Piyush Goyal after new US tariff plan",
-"url": "https://indianexpress.com/article/business/us-trade-deal-path-piyush-goyal-us-tariff-10980874/",
-"source": "Indian Express",
-"date": "2026-11-27",
-"topics": [
-"Pricing",
-"World business"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "China courts Global South with energy security and clean tech",
-"url": "https://economictimes.indiatimes.com/small-biz/sustainability/china-courts-global-south-with-energy-security-and-clean-tech/articleshow/136208888.cms",
-"source": "ET Small Business",
-"date": "2026-11-27",
-"topics": [
-"Tech & AI",
-"World business"
-],
-"srcs": [
-"ET Small Business"
-]
-},
-{
-"title": "Bombay High Court refuses relief to Tata Trusts, allows November 30 Tata Sons board meeting",
-"url": "https://indianexpress.com/article/business/bombay-hc-tata-trusts-relief-tata-sons-board-meeting-november-30-10981533/",
-"source": "Indian Express",
-"date": "2026-11-27",
-"topics": [
-"Leadership",
-"Policy"
-],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "After Express report, number plate toll-dodging fine goes up 5 times",
-"url": "https://indianexpress.com/article/business/number-plate-tampering-five-times-toll-penalty-10981291/",
-"source": "Indian Express",
-"date": "2026-11-27",
-"topics": [],
-"srcs": [
-"Indian Express"
-]
-},
-{
-"title": "MSMEs should make the most of FTAs, adopt newer tech like AI, says RBI chief",
-"url": "https://indianexpress.com/article/business/rbi-governor-sanjay-malhotra-ai-economic-value-indian-msme-sector-productivity-fta-utilisation-mumbai-summit-10981091/",
-"source": "Indian Express",
-"date": "2026-11-27",
-"topics": [
-"Tech & AI",
-"Policy"
-],
-"srcs": [
-"Indian Express"
 ]
 }
 ];

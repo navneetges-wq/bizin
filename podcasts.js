@@ -1762,7 +1762,7 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
-"title": "How LLA team invests money? (Badly)",
+"title": "I wasn't prepared to see LLA team's Portfolio!!",
 "id": "snMExVEnm5U",
 "date": "2026-12-01",
 "dur": 2187
