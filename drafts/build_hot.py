@@ -14,6 +14,8 @@ OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else "hot.js")
 IST = timezone(timedelta(hours=5, minutes=30))
 NOISE = re.compile(r"\b(ipo|gmp|allotment|listing|sensex|nifty|share price|stocks? to buy|target price|stock market today|top gainers|top losers|horoscope|cricket)\b", re.I)
 TOP = 5
+BIZ = re.compile(r"\b(raises?|raised|funding|acquir\w*|acquisition|merger|stake|deal|launch\w*|startup|founder|ceo|appoints?|revenue|profit|loss|valuation|expands?|layoffs?|lays off|brand|retail|unicorn|invests?|partners?|plant|orders?|contract|market share|rival|users|customers|pricing|shuts? down|licen[cs]e|ban|bans)\b", re.I)
+MACRO = re.compile(r"\b(gdp|inflation|cpi|wpi|repo rate|monetary policy|fiscal deficit|forex|rupee|bond yields?|crude|gold price|monsoon|survey|pmi|trade deficit|tax collections?|gst collections?|interest rates?|federal reserve|tariffs?|election)\b", re.I)
 
 t = NEWS.read_text()
 items = json.loads(t[t.index("window.NEWS = ") + 14:t.rindex("]") + 1])
@@ -22,7 +24,8 @@ today, yday = now.strftime("%Y-%m-%d"), (now - timedelta(days=1)).strftime("%Y-%
 
 
 def pick(day):
-    pool = [x for x in items if x["date"] == day and not NOISE.search(x["title"]) and 25 <= len(x["title"]) <= 140]
+    pool = [x for x in items if x["date"] == day and not NOISE.search(x["title"]) and 25 <= len(x["title"]) <= 140
+            and x["source"] not in ("The Guardian Business", "BBC Business") and not (MACRO.search(x["title"]) and not BIZ.search(x["title"]))]
     pool.sort(key=lambda x: (-len(set(x.get("srcs") or [x["source"]])), items.index(x)))
     return pool[:TOP]
 

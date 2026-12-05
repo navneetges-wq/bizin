@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "label": "Today",
- "updated": "2026-12-04 23:00 IST",
+ "updated": "2026-12-05 09:38 IST",
  "items": [
   {
-   "title": "RBI To Expand Account Aggregator Framework To Joint Accounts",
-   "url": "https://inc42.com/buzz/rbi-to-expand-account-aggregator-framework-to-joint-legal-entity-accounts/",
-   "source": "Inc42",
-   "outlets": 2,
-   "why": "Sharing financial data across multiple accounts becomes easier for your business and customers."
+   "title": "Anthropic to set up applied AI lab in India by early 2027 with focus on focus on healthcare, agriculture and public services",
+   "url": "https://www.businesstoday.in/technology/news/story/anthropic-to-set-up-applied-ai-lab-in-india-by-early-2027-with-focus-on-healthcare-agriculture-and-public-services-571061-2026-12-03?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 3,
+   "why": ""
   },
   {
-   "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
-   "url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
-   "source": "YourStory",
+   "title": "Government notifies residency check rules for tax relief under treaties",
+   "url": "https://indianexpress.com/article/business/government-notifies-residency-check-rules-for-tax-relief-under-treaties-10992301/",
+   "source": "Indian Express",
    "outlets": 2,
-   "why": "Strategic acquisitions can help your company grow by absorbing new technology and capabilities."
+   "why": ""
   },
   {
-   "title": "FSSAI bans sale of Patanjali vanaspati batch after Kolkata sample fails safety test",
-   "url": "https://economictimes.indiatimes.com/industry/cons-products/food/fssai-bans-sale-of-patanjali-vanaspati-batch-after-kolkata-sample-fails-safety-test/articleshow/136453346.cms",
-   "source": "ET Industry",
-   "outlets": 2,
-   "why": "Strict adherence to food safety standards is essential to avoid product bans and reputational damage."
-  },
-  {
-   "title": "SpiceJet's scheduled flight operations remain uncertain",
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms",
-   "source": "ET Industry",
-   "outlets": 2,
-   "why": "Unreliable service operations can disrupt your supply chain and affect your business planning."
-  },
-  {
-   "title": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
-   "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html",
+   "title": "SpiceJet suspends operations for 5 days: Aviation expert raises doubt over airline’s survival",
+   "url": "https://www.livemint.com/companies/news/spicejet-suspends-operations-for-5-days-aviation-expert-raises-doubt-over-airline-s-survival-11796440662951.html",
    "source": "Mint",
-   "outlets": 2,
-   "why": "Corporate restructuring and license transfers require regulatory approval to ensure legal compliance."
+   "outlets": 1,
+   "why": ""
+  },
+  {
+   "title": "‘No more wafers’: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+   "url": "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html",
+   "source": "Mint",
+   "outlets": 1,
+   "why": ""
+  },
+  {
+   "title": "Jensen Huang spy scandal: Energy Secretary Chris Wright says Nvidia CEO lost security clearance, unlikely to get it back",
+   "url": "https://www.livemint.com/companies/news/jensen-huang-spy-scandal-energy-secretary-chris-wright-says-nvidia-ceo-lost-security-clearance-unlikely-to-get-it-back-11796437127966.html",
+   "source": "Mint",
+   "outlets": 1,
+   "why": ""
   }
  ]
 };

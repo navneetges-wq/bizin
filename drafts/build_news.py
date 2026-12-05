@@ -23,7 +23,6 @@ FEEDS = [
     ("BusinessLine", "https://www.thehindubusinessline.com/economy/feeder/default.rss"),
     ("Indian Express", "https://indianexpress.com/section/business/feed/"),
     ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
-    ("The Guardian Business", "https://www.theguardian.com/uk/business/rss"),
     ("Mint Technology", "https://www.livemint.com/rss/technology"),
     ("Mint Economy", "https://www.livemint.com/rss/economy"),
     ("BusinessLine Tech", "https://www.thehindubusinessline.com/info-tech/feeder/default.rss"),
@@ -36,6 +35,12 @@ FEEDS = [
     ("ET Jobs", "https://economictimes.indiatimes.com/jobs/rssfeeds/107115.cms"),
     ("Indian Express Tech", "https://indianexpress.com/section/technology/feed/"),
     ("Inc42 Startups", "https://inc42.com/buzz/feed/"),
+    ("ET Companies", "https://economictimes.indiatimes.com/news/company/rssfeeds/2143429.cms"),
+    ("The Hindu Business", "https://www.thehindu.com/business/feeder/default.rss"),
+    ("Business Today", "https://www.businesstoday.in/rssfeeds?id=home"),
+    ("Business Today", "https://www.businesstoday.in/rssfeeds?id=225346"),
+    ("Entrackr", "https://entrackr.com/rss"),
+    ("TechCrunch Startups", "https://techcrunch.com/category/startups/feed/"),
 ]
 # topic -> keywords (lowercase, matched on word boundaries)
 TOPICS = {
@@ -119,7 +124,7 @@ for item in sorted(fresh + old, key=lambda x: x["date"], reverse=True):
     seen.update([key, item["url"]])
     merged.append(item)
 OFFTOPIC = re.compile(r"\b(horoscope|astrology|zodiac|celebrity|bollywood|actor|actress|box office|web series|cricket|ipl|football|premier league|t20|test match|world cup|olympic|"
-                      r"recipe|weather|earthquake|murder|rape|accident|stabbed|arrested for|dies at|obituary|wedding|engagement|divorce|kiss|dating|fashion week|red carpet|trailer|reality show)\b", re.I)
+                      r"recipe|weather|earthquake|murder|rape|accident|stabbed|arrested for|dies at|obituary|wedding|engagement|divorce|kiss|dating|wife|husband|actor's|celebrity's|bollywood|fashion week|red carpet|trailer|reality show)\b", re.I)
 STOP = set("the a an and or of to in on for at by with from as is are was were be been it its this that these those into over after before about up down out new says say said will may could how why what who when where than more less not no vs".split())
 def keywords(t):
     t = re.sub(r"[^a-z0-9 ]", " ", t.lower().replace("'s", ""))
@@ -146,12 +151,28 @@ print(f"removed {len(merged) - len(unique)} repeated stories")
 merged = unique
 
 IPO = re.compile(r"\b(ipo|gmp|listing|drhp|allotment|sensex|nifty|stock market|share price|shares of)\b", re.I)
-capped, cnt_ipo, per_src = [], 0, {}
-for it in merged:                      # newest first; keep a balanced mix, not an IPO/stock wall
-    if IPO.search(it["title"]):
+BIZ = re.compile(r"\b(raises?|raised|funding|acquir\w*|acquisition|merger|merges?|stake|deal|launch\w*|startup|start-up|founder|ceo|cfo|appoints?|steps down|revenue|profit|loss|valuation|"
+                 r"expands?|expansion|layoffs?|lays off|brand|d2c|retail|e-?commerce|unicorn|series [a-e]|seed|pre-seed|invests?|investment|bets?|pivot|shuts? down|shutdown|"
+                 r"partners?|partnership|joint venture|plant|factory|orders?|contract|wins|market share|rival|takes on|subscribers|users|customers|pricing|price hike|price cut)\b", re.I)
+MACRO = re.compile(r"\b(gdp|inflation|cpi|wpi|repo rate|rbi policy|monetary policy|fiscal deficit|current account|forex reserves?|rupee|dollar index|bond yields?|crude|brent|"
+                   r"gold price|silver price|monsoon|survey|report says|data shows|index rises|index falls|pmi|exports rise|imports|trade deficit|budget|tax collections?|gst collections?|"
+                   r"interest rates?|bank of england|federal reserve|fed |ecb|chancellor|prime minister|tariffs?|election)\b", re.I)
+GLOBAL = {"The Guardian Business", "BBC Business", "TechCrunch Startups"}
+def score(it):
+    t = it["title"]
+    return (2 if BIZ.search(t) else 0) - (1 if MACRO.search(t) else 0)
+capped, cnt_ipo, cnt_macro, per_src = [], 0, 0, {}
+for it in sorted(merged, key=lambda x: (x["date"], score(x)), reverse=True):    # newest day first; within a day, business stories first
+    t = it["title"]
+    if IPO.search(t):
         if cnt_ipo >= KEEP * 0.06: continue
         cnt_ipo += 1
-    if per_src.get(it["source"], 0) >= KEEP * 0.14: continue
+    if it["source"] == "The Guardian Business": continue
+    if MACRO.search(t) and not BIZ.search(t):
+        if cnt_macro >= KEEP * 0.25: continue
+        cnt_macro += 1
+    cap = 0.03 if it["source"] in GLOBAL else 0.10
+    if per_src.get(it["source"], 0) >= KEEP * cap: continue
     per_src[it["source"]] = per_src.get(it["source"], 0) + 1
     capped.append(it)
 merged = capped[:KEEP]
