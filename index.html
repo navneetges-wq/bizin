@@ -57,7 +57,7 @@
   .again button:hover { color: var(--accent); border-color: var(--accent); }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=12" defer></script>
+<script src="chrome.js?v=13" defer></script>
 <meta name="description" content="Free business learning for Indian founders: real case studies, failures, a plain-English dictionary, podcasts and daily news.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -82,10 +82,10 @@
       sp.classList.add("gone");
       setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); window.dispatchEvent(new Event("bizin:ready")); }, 480);
     };
-    var start = function () { if (started) return; started = true; sp.classList.add("go"); setTimeout(finish, 1500); };   // begin once the font is ready, so the letters never swap
+    var start = function () { if (started) return; started = true; sp.classList.add("go"); setTimeout(finish, 1100); };   // begin once the font is ready, so the letters never swap
     sp.addEventListener("click", finish);
     try { document.fonts.load('700 40px "Bricolage Grotesque"').then(start, start); } catch (e) { start(); }
-    setTimeout(start, 700);
+    setTimeout(start, 450);
   })();
 </script>
 <div id="ask" role="dialog" aria-modal="true" aria-labelledby="askT"><div class="box"><h2 id="askT">What should we call you?</h2><p>Just a first name, so BizIn can say hello. It stays on this device.</p>
@@ -168,12 +168,12 @@ function forYou() {
 }
 function watch() {
   const eps = pick(EPS, 8); $("#watchBox").hidden = !eps.length;
-  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`;
+  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`;
   const once = eps.map(card).join("");
   $("#watch").innerHTML = once + once;                              // twice, so the drift loops without a jump
   $("#watch").style.animationDuration = Math.max(120, eps.length * 18) + "s";
   return;
-  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`).join("");
+  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`).join("");
 }
 function headlines() {
   const x = pick(NEWS.slice(0, 200), 4); $("#newsBox").hidden = !x.length;

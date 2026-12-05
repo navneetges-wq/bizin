@@ -102,7 +102,7 @@ addEventListener("DOMContentLoaded", () => {
   const today = () => { const d = new Date(); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   if (pushable) {
-    const sc = document.createElement("script"); sc.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; sc.defer = true; document.head.appendChild(sc);
+    setTimeout(() => { const sc = document.createElement("script"); sc.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; sc.async = true; document.head.appendChild(sc); }, 4000);
     OneSignalDeferred.push(async function (OneSignal) {
       await OneSignal.init({ appId: APP_ID, serviceWorkerPath: "bizin/OneSignalSDKWorker.js", serviceWorkerParam: { scope: "/bizin/" }, notifyButton: { enable: false } });
       const tag = () => { try { OneSignal.User.addTags({ last_open: String(today()), streak: String((window.BizStreak || {}).count || 1) }); } catch (e) {} };
@@ -131,9 +131,12 @@ addEventListener("DOMContentLoaded", () => {
 
 /* Hot news pop-up on the home page: once per edition, after the intro and the name card. The x closes it and lifts the blur. */
 (function () {
-  if (!document.getElementById("hotBox")) return;
+  const homeBox = document.getElementById("hotBox");
+  if (!homeBox || !homeBox.dataset.home) return;               // home page only
   const H = window.HOT; if (!H || !H.items || !H.items.length) return;
-  let shownFor = ""; try { shownFor = localStorage.getItem("bizin.hotpop") || ""; } catch (e) {}
+  const APPMODE = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const SHOWN = "bizin.hotpop" + (APPMODE ? ".app" : "");
+  let shownFor = ""; try { shownFor = localStorage.getItem(SHOWN) || ""; } catch (e) {}
   if (shownFor === H.date && !/[?&]hotpop/.test(location.search)) return;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   function row(x, i) {
@@ -150,7 +153,7 @@ addEventListener("DOMContentLoaded", () => {
       '<div class="hp-foot"><span>Tap a story to read it</span><a href="learn.html#latest">All news &rarr;</a></div></div>';
     document.body.appendChild(veil);
     void veil.offsetWidth; setTimeout(() => veil.classList.add("on"), 30);
-    try { localStorage.setItem("bizin.hotpop", H.date); } catch (e) {}
+    try { localStorage.setItem(SHOWN, H.date); } catch (e) {}
     const esck = e => { if (e.key === "Escape") close(); };
     function close() { veil.classList.remove("on"); setTimeout(() => veil.remove(), 380); document.removeEventListener("keydown", esck);
       try { localStorage.setItem("bizin.hotpop.closed", H.date); } catch (e) {}
@@ -159,9 +162,12 @@ addEventListener("DOMContentLoaded", () => {
     veil.addEventListener("click", e => { if (e.target === veil) close(); });
     document.addEventListener("keydown", esck);
   }
+  let tries = 0;
   function whenClear() {
-    if (document.getElementById("splash") || document.querySelector("#ask.show")) return setTimeout(whenClear, 400);
-    setTimeout(open, 500);
+    let asked = true; try { asked = localStorage.getItem("bizin.asked") === "1"; } catch (e) {}
+    const busy = document.getElementById("splash") || document.querySelector("#ask.show") || !asked;
+    if (busy && tries++ < 150) return setTimeout(whenClear, 300);   // gives up waiting after ~45 s and shows it anyway
+    setTimeout(open, 450);
   }
-  addEventListener("load", whenClear);
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", whenClear); else whenClear();
 })();

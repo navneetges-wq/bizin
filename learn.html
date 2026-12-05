@@ -64,7 +64,7 @@
   @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=12" defer></script>
+<script src="chrome.js?v=13" defer></script>
 <meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -255,7 +255,7 @@ const fmtDur = s => { const m = Math.round(s / 60); return m >= 60 ? Math.floor(
 const EPS = shuffle(SHOWS.flatMap(s => (EPI[s[1]] || []).map(e => ({ ...e, show: s[1], region: s[0], topic: s[4] }))));
 const podState = { value: "All" }; let podLimit = 24;
 const vidCard = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener">
-    <div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
+    <div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
 function renderPods() {
   const l = EPS.filter(e => podState.value === "All" || e.region === podState.value || e.topic === podState.value);
   $("#podGrid").innerHTML = l.slice(0, podLimit).map(vidCard).join("") || '<p class="empty">Episodes load daily.</p>';
