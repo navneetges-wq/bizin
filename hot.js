@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "label": "Today",
- "updated": "2026-12-05 21:24 IST",
+ "updated": "2026-12-06 13:29 IST",
  "items": [
   {
-   "title": "Anthropic to set up applied AI lab in India by early 2027 with focus on focus on healthcare, agriculture and public services",
-   "url": "https://www.businesstoday.in/technology/news/story/anthropic-to-set-up-applied-ai-lab-in-india-by-early-2027-with-focus-on-healthcare-agriculture-and-public-services-571061-2026-12-03?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 3,
-   "why": "Expanding research operations into new regions helps companies tailor advanced technology for specific essential industry sectors."
+   "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+   "source": "YourStory",
+   "outlets": 2,
+   "why": "Market activity shows how capital is raised through public offerings."
   },
   {
-   "title": "ITC in advanced talks to acquire Vahdam for ₹1,200 crore: Here’s all you need to know about the premium tea brand",
-   "url": "https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html",
+   "title": "AAIB asks DGCA to conduct audits of busiest airports to ensure adequate time margins for aircraft landings | Here’s why",
+   "url": "https://www.livemint.com/industry/aaib-asks-dgca-to-conduct-audits-of-busiest-airports-to-ensure-adequate-time-margins-for-aircraft-landings-here-s-why-11796532261554.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "Strategic brand acquisitions allow established corporations to diversify their product offerings and capture new market segments."
+   "why": "Airport safety audits highlight the need for adequate scheduling margins."
   },
   {
-   "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
-   "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
-   "source": "Entrackr",
+   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "url": "https://www.livemint.com/technology/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online-11796506012784.html",
+   "source": "Mint Technology",
    "outlets": 2,
-   "why": "Monitoring investment trends helps business owners understand the current climate for capital and growth opportunities."
+   "why": "New AI models reveal existing vulnerabilities in online data protection methods."
   },
   {
-   "title": "India hopes to resolve bulk Scotch import issue with UK soon: Finance Minister Sitharaman",
-   "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-finance-minister-sitharaman/articleshow/136482097.cms",
-   "source": "ET Industry",
-   "outlets": 2,
-   "why": "Resolving international trade disputes is essential for businesses that rely on importing goods from foreign markets."
+   "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+   "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+   "source": "Inc42",
+   "outlets": 1,
+   "why": "Executive transitions demonstrate how top leadership changes at the highest level."
   },
   {
-   "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+   "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade | What we know",
+   "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
    "source": "Mint",
-   "outlets": 2,
-   "why": "Regulatory investigations into artificial intelligence safety highlight the importance of compliance and risk management for developers."
+   "outlets": 1,
+   "why": "Major port acquisitions and planned investments indicate large scale infrastructure growth."
   }
  ]
 };
