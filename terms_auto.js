@@ -32,5 +32,38 @@ window.AUTO_TERMS = [
   "A price band is the officially declared range, consisting of a minimum floor price and a maximum cap price, within which bids must be placed during a book-built IPO.",
   "If your company sets a floor price of ₹100, the cap price cannot exceed ₹120.",
   "https://www.incredmoney.com/knowledge-center/ipo/whats-a-price-band-in-an-ipo-meaning-rules-and-how-to-bid"
+ ],
+ [
+  "IPO price band",
+  "",
+  [
+   "Funding",
+   "Pricing"
+  ],
+  "An IPO price band is the range between a minimum floor price and a maximum cap price set by a company for a book-built IPO, allowing investors to place their bids anywhere within this range.",
+  "For a price band of ₹90 – ₹100, you can place bids anywhere between ₹90 to ₹100.",
+  "https://www.finowings.com/Finance/book-building-ipo"
+ ],
+ [
+  "demat account",
+  "dematerialised account",
+  [
+   "Basics",
+   "Banking & Loans"
+  ],
+  "An Indian account that holds financial securities like shares and debt in digital, electronic form instead of physical paper certificates.",
+  "When you buy shares through your broker, those shares are credited as digital entries in your demat account within one working day.",
+  "https://www.shriramfinance.in/investments/demat-account"
+ ],
+ [
+  "Series A",
+  "Series A Funding",
+  [
+   "Startups",
+   "Funding"
+  ],
+  "Series A is the first major institutional venture financing round raised by startups that have secured seed funding, demonstrated product-market fit, and are ready to scale operations.",
+  "A growing Indian tech startup raises ₹15 crore in a Series A round from institutional venture capitalists to build its team and expand its customer base.",
+  "https://www.cashfree.com/blog/what-is-series-a-funding"
  ]
 ];
