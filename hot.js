@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "label": "Today",
- "updated": "2026-12-07 14:17 IST",
+ "updated": "2026-12-08 01:37 IST",
  "items": [
   {
-   "title": "YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund",
-   "url": "https://inc42.com/buzz/yournest-vc-launches-%e2%82%b91500-cr-deeptech-focused-fund/",
-   "source": "Inc42",
+   "title": "Adani Group to invest Rs 1 lakh crore in Telangana data centres over 5 years",
+   "url": "https://www.businesstoday.in/latest/corporate/story/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-5-years-571632-2026-12-07?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 2,
-   "why": "New deeptech funding becomes available for businesses."
+   "why": "Large investments build major new facilities in the region over time."
   },
   {
-   "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
-   "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
-   "source": "Inc42",
+   "title": "Apollo Micro Systems wins orders worth Rs 440 crore, check stock reaction",
+   "url": "https://www.businesstoday.in/markets/stocks/story/apollo-micro-systems-wins-orders-worth-rs-440-crore-check-stock-reaction-571610-2026-12-07?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 2,
-   "why": "Capital is raised to grow mobility networks."
+   "why": "Securing large new customer orders impacts share price movement."
   },
   {
-   "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
-   "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
-   "source": "Inc42",
-   "outlets": 2,
-   "why": "Funding supports global expansion for health startups."
-  },
-  {
-   "title": "Bank of America's former India CEO Kaku Nakhate is no more",
-   "url": "https://yourstory.com/2026/12/bank-of-americas-former-india-ceo-kaku-nakhate-dies",
-   "source": "YourStory",
-   "outlets": 2,
-   "why": "A former bank executive passes away."
-  },
-  {
-   "title": "Madhuri Dixit's son Ryan Nene's AI startup Interlatent gets backing from Y Combinator. Who is he?",
-   "url": "https://www.livemint.com/companies/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-gets-backing-from-y-combinator-who-is-he-11796627049047.html",
+   "title": "EQB Targets a Million New Customers After PC Financial Takeover",
+   "url": "https://www.livemint.com/companies/eqb-targets-a-million-new-customers-after-pc-financial-takeover-11796668282143.html",
    "source": "Mint",
-   "outlets": 2,
-   "why": "An AI startup receives accelerator backing."
+   "outlets": 1,
+   "why": "Acquiring another financial business aims to massively grow the customer base."
+  },
+  {
+   "title": "Mukesh Ambani’s next big bets for Reliance",
+   "url": "https://www.businesstoday.in/magazine/cover-story/story/mukesh-ambanis-next-big-bets-for-reliance-569074-2026-11-23?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 1,
+   "why": "Planning future major business investments drives company growth."
+  },
+  {
+   "title": "India's AI ambitions need more than data centres and GPUs, Gorilla's CEO flags the roadblocks",
+   "url": "https://www.businesstoday.in/technology/story/indias-ai-ambitions-need-more-than-data-centres-and-gpus-gorillas-ceo-flags-the-roadblocks-571721-2026-12-07?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 1,
+   "why": "Achieving national technology goals requires overcoming specific infrastructure challenges."
   }
  ]
 };
