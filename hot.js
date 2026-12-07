@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "label": "Today",
- "updated": "2026-12-06 21:26 IST",
+ "updated": "2026-12-07 14:17 IST",
  "items": [
   {
-   "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
-   "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
-   "source": "YourStory",
-   "outlets": 3,
-   "why": "Expanding port capacity helps your business handle more shipping volume near key markets."
+   "title": "YourNest VC Launches ₹1,500 Cr Deeptech Focused Fund",
+   "url": "https://inc42.com/buzz/yournest-vc-launches-%e2%82%b91500-cr-deeptech-focused-fund/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "New deeptech funding becomes available for businesses."
   },
   {
-   "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
-   "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
-   "source": "YourStory",
-   "outlets": 3,
-   "why": "Shifting financial licenses between partners changes how you manage lending services."
+   "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
+   "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Capital is raised to grow mobility networks."
   },
   {
-   "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
-   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+   "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
+   "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Funding supports global expansion for health startups."
+  },
+  {
+   "title": "Bank of America's former India CEO Kaku Nakhate is no more",
+   "url": "https://yourstory.com/2026/12/bank-of-americas-former-india-ceo-kaku-nakhate-dies",
    "source": "YourStory",
    "outlets": 2,
-   "why": "Multiple public offerings indicate strong market conditions for raising business capital."
+   "why": "A former bank executive passes away."
   },
   {
-   "title": "SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds",
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms",
-   "source": "ET Industry",
+   "title": "Madhuri Dixit's son Ryan Nene's AI startup Interlatent gets backing from Y Combinator. Who is he?",
+   "url": "https://www.livemint.com/companies/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-gets-backing-from-y-combinator-who-is-he-11796627049047.html",
+   "source": "Mint",
    "outlets": 2,
-   "why": "Financial losses and funding efforts show why managing cash flow is critical for survival."
-  },
-  {
-   "title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
-   "source": "BusinessLine",
-   "outlets": 2,
-   "why": "Ongoing financial losses and audit warnings highlight major risks to long-term business continuity."
+   "why": "An AI startup receives accelerator backing."
   }
  ]
 };

@@ -125,7 +125,7 @@ window.EPISODES = {
 "How I Built This": [],
 "Acquired": [
 {
-"title": "Seinfeld - Full Episode (Audio)",
+"title": "The Business of Seinfeld (Audio)",
 "id": "Wm53dMsn5dk",
 "date": "2026-10-19",
 "dur": 13819
