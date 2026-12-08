@@ -104,6 +104,7 @@ if OUT.exists():
         pass
 
 result, ok = dict(old), 0
+short_cands = []          # every recent video, including Shorts, for the Shorts feed
 for show, cid in CHANNELS.items():
     try:
         req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers={"User-Agent": "Mozilla/5.0"})
@@ -112,7 +113,11 @@ for show, cid in CHANNELS.items():
         for e in root.findall("a:entry", NS)[:15]:
             vid = e.findtext("yt:videoId", namespaces=NS)
             title = (e.findtext("a:title", namespaces=NS) or "").strip()
-            if not vid or not title or "#shorts" in title.lower():
+            if not vid or not title:
+                continue
+            short_cands.append({"title": title.replace("#shorts", "").replace("#Shorts", "").strip(), "id": vid, "show": show,
+                                "date": (e.findtext("a:published", namespaces=NS) or "")[:10]})
+            if "#shorts" in title.lower():
                 continue
             eps.append({"title": title, "id": vid, "date": (e.findtext("a:published", namespaces=NS) or "")[:10]})
         if eps:
@@ -155,6 +160,41 @@ for show in list(result):
     result[show] = keep
 print(f"removed {len(removed)} off-topic episodes")
 for sh, t in removed[:14]: print("  -", sh, "|", t[:70])
+
+# ---- Shorts feed: business videos under 3 minutes, newest first, channels mixed ----
+SHORTS_OUT = OUT.with_name("shorts.js")
+old_shorts = []
+if SHORTS_OUT.exists():
+    t = SHORTS_OUT.read_text()
+    try:
+        old_shorts = json.loads(t[t.index("["):t.rindex("]") + 1])
+    except ValueError:
+        pass
+for c in short_cands:
+    if c["id"] not in DUR:
+        d = duration(c["id"]); time.sleep(0.15)
+        if d is not None:
+            DUR[c["id"]] = d
+from datetime import date as _date, timedelta as _td
+cutoff = (_date.today() - _td(days=60)).isoformat()
+pool = {x["id"]: x for x in old_shorts}
+for c in short_cands:
+    d = DUR.get(c["id"])
+    if d and 8 <= d <= 180 and relevant(c["show"], c["title"]):
+        pool[c["id"]] = dict(c, dur=d)
+pool = [x for x in pool.values() if x["date"] >= cutoff and relevant(x["show"], x["title"])]
+pool.sort(key=lambda x: x["date"], reverse=True)
+by_show, order = {}, []
+for x in pool:
+    by_show.setdefault(x["show"], []).append(x)
+while any(by_show.values()) and len(order) < 200:        # round-robin so one channel never takes over the feed
+    for sh in list(by_show):
+        if by_show[sh]:
+            order.append(by_show[sh].pop(0))
+if order:
+    SHORTS_OUT.write_text("/* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */\n"
+                          "window.SHORTS = " + json.dumps(order, ensure_ascii=False, indent=0) + ";\n")
+print(f"shorts: {len(order)} videos from {len({x['show'] for x in order})} channels")
 
 if ok == 0 and old:
     print("All feeds failed; keeping the old file.")

@@ -53,7 +53,7 @@ jobs:
           rm -rf premortem
           git config user.name "bizin-bot"
           git config user.email "bizin-bot@users.noreply.github.com"
-          git add news.js podcasts.js shutdowns.js hot.js drafts/durations.json
+          git add news.js podcasts.js shorts.js shutdowns.js hot.js drafts/durations.json
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Daily refresh: news, hot news, podcasts, shut-downs"
           git pull --rebase --autostash -q

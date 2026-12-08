@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>html,body{background:#000}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shorts — BizIn</title>
+<meta name="description" content="Swipe through short business videos from India's and the world's best business channels.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 400 700; src: url(fonts/BricolageGrotesque-latin.woff2) format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-weight: 400 700; src: url(fonts/InstrumentSans-latin.woff2) format("woff2"); }
+:root { --ink: #ece8df; --muted: #a59f93; --accent: #d8b878; --head: "Bricolage Grotesque", -apple-system, sans-serif; --body: "Instrument Sans", -apple-system, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #000; color: var(--ink); font: 16px/1.4 var(--body); -webkit-font-smoothing: antialiased; overflow: hidden; }
+.top { position: fixed; z-index: 20; left: 0; right: 0; top: 0; height: calc(58px + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 14px 0; display: flex; align-items: center; justify-content: space-between;
+  background: #000; border-bottom: 1px solid rgba(255,255,255,.08); pointer-events: none; }
+.top > * { pointer-events: auto; }
+.ibtn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.18); background: rgba(20,18,15,.45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  color: var(--ink); display: grid; place-items: center; cursor: pointer; text-decoration: none; padding: 0; }
+.ibtn svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.top h1 { margin: 0; font: 700 18px var(--head); letter-spacing: -.01em; }
+.feed { position: fixed; left: 0; right: 0; bottom: 0; top: calc(58px + env(safe-area-inset-top)); overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.feed::-webkit-scrollbar { display: none; }
+.short { position: relative; height: calc(100vh - calc(58px + env(safe-area-inset-top))); height: calc(100dvh - calc(58px + env(safe-area-inset-top))); scroll-snap-align: start; scroll-snap-stop: always; display: grid; place-items: center; }
+.frame { position: relative; height: 100%; width: min(100vw, calc((100dvh - calc(58px + env(safe-area-inset-top))) * 9 / 16)); background: #0b0a09; overflow: hidden; }
+@media (min-width: 700px) { .frame { height: calc(100% - 24px); width: calc((100dvh - calc(58px + env(safe-area-inset-top)) - 24px) * 9 / 16); border-radius: 18px; } }
+.frame img.poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.7); }
+.frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.info { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 60px 16px calc(18px + env(safe-area-inset-bottom)); background: linear-gradient(0deg, rgba(0,0,0,.78), transparent); pointer-events: none; }
+.info b { display: block; font: 600 16px/1.35 var(--head); max-width: 92%; }
+.info small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
+.info a { pointer-events: auto; color: var(--accent); text-decoration: none; font-weight: 600; }
+.hint { position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 18px; border-radius: 999px; background: rgba(20,18,15,.6);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.2); font: 600 14px var(--body); display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.hint svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.empty { height: 100dvh; display: grid; place-items: center; text-align: center; padding: 30px; color: var(--muted); }
+.swipe { position: fixed; z-index: 21; left: 50%; top: calc(calc(58px + env(safe-area-inset-top)) + 10px); transform: translateX(-50%); font-size: 12.5px; color: var(--ink); background: rgba(20,18,15,.7); padding: 6px 12px; border-radius: 999px; animation: nudge 1.6s ease-in-out 3, fade .5s 5s forwards; pointer-events: none; transition: opacity .4s; }
+@keyframes fade { to { opacity: 0; } }
+@keyframes nudge { 50% { transform: translate(-50%, -8px); } }
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="ibtn" href="learn.html" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+  <h1>Shorts</h1>
+  <span style="display:flex;gap:8px"><a class="ibtn" id="yt" href="#" target="_blank" rel="noopener" aria-label="Open on YouTube"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+  <button class="ibtn" id="snd" aria-label="Sound off"><svg viewBox="0 0 24 24" id="sndIco"></svg></button></span>
+</div>
+<main class="feed" id="feed"></main>
+<div class="swipe" id="swipe">Swipe up for the next ↑</div>
+<script src="shorts.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ICON_OFF = '<path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/>', ICON_ON = '<path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>';
+let muted = true;
+const list = (window.SHORTS || []).slice();
+const feed = $("feed");
+if (!list.length) { feed.innerHTML = '<div class="empty">No Shorts yet. New ones arrive every morning.</div>'; return; }
+const fmt = s => s >= 60 ? Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") : s + "s";
+feed.innerHTML = list.map((x, i) => `<section class="short" data-i="${i}"><div class="frame"><img class="poster" alt="" decoding="async" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg">
+</div></section>`).join("");
+const cards = [...feed.children];
+
+function setIcon() { $("sndIco").innerHTML = muted ? ICON_OFF : ICON_ON; $("snd").setAttribute("aria-label", muted ? "Sound off" : "Sound on"); }
+setIcon();
+function post(frame, func) { try { frame.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*"); } catch (e) {} }
+
+let current = -1;
+function mount(i) {
+  const card = cards[i]; if (!card || card.querySelector("iframe")) return;
+  const x = list[i];
+  const f = document.createElement("iframe");
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.setAttribute("allowfullscreen", "");
+  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&loop=1&playlist=${encodeURIComponent(x.id)}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} });
+  card.querySelector(".frame").appendChild(f);
+  if (muted && !card.querySelector(".hint")) {
+    const h = document.createElement("button"); h.className = "hint"; h.innerHTML = '<svg viewBox="0 0 24 24">' + ICON_ON + '</svg>Tap for sound';
+    h.onclick = () => { muted = false; setIcon(); post(f, "unMute"); post(f, "playVideo"); document.querySelectorAll(".hint").forEach(n => n.remove()); };
+    card.querySelector(".frame").appendChild(h);
+  }
+}
+function unmount(i) { const f = cards[i] && cards[i].querySelector("iframe"); if (f) f.remove(); const h = cards[i] && cards[i].querySelector(".hint"); if (h) h.remove(); }
+function activate(i) {
+  if (i === current) return; current = i;
+  cards.forEach((_, k) => { if (k !== i) unmount(k); });          // only the video on screen plays
+  mount(i);
+  if (i > 0) $("swipe").style.opacity = 0;
+  $("yt").href = "https://www.youtube.com/shorts/" + encodeURIComponent(list[i].id);
+}
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) activate(+e.target.dataset.i); }), { root: feed, threshold: [.6] });
+cards.forEach(c => io.observe(c));
+
+$("snd").onclick = () => {
+  muted = !muted; setIcon();
+  const f = cards[current] && cards[current].querySelector("iframe");
+  if (f) { post(f, muted ? "mute" : "unMute"); if (!muted) post(f, "playVideo"); }
+  document.querySelectorAll(".hint").forEach(n => n.remove());
+};
+// a video its owner won't let play outside YouTube: skip to the next one
+addEventListener("message", e => {
+  if (!/youtube/.test(e.origin)) return;
+  let d; try { d = JSON.parse(e.data); } catch (x) { return; }
+  if (d && d.event === "onError" && [100, 101, 150].includes(+d.info)) {
+    const i = current; cards[i].style.display = "none";
+    const next = cards.slice(i + 1).find(c => c.style.display !== "none");
+    if (next) next.scrollIntoView({ behavior: "smooth" });
+  }
+});
+addEventListener("keydown", e => {
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); const t = cards[current + (e.key === "ArrowDown" ? 1 : -1)]; if (t) t.scrollIntoView({ behavior: "smooth" }); }
+});
+})();
+</script>
+</body>
+</html>

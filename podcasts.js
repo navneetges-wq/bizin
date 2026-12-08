@@ -20,8 +20,21 @@ window.EPISODES = {
 "dur": 8800
 }
 ],
-"WTF is…": [],
+"WTF is…": [
+{
+"title": "Could India Build Its Own Dubai? | Nikhil Kamath x Balaji Srinivasan",
+"id": "FooIE_R_SHg",
+"date": "2026-12-03",
+"dur": 7858
+}
+],
 "The Barbershop": [
+{
+"title": "Haleon India CEO on Brand Building, Gen Z Founders, India's Growth Story | Shantanu X Kedar Lele",
+"id": "6vSTGyhPaHA",
+"date": "2026-12-04",
+"dur": 4614
+},
 {
 "title": "Why Is Urban Company Building Products? | Founder’s Playbook for Building a ₹25,000 Cr Institution",
 "id": "gLFOxVeeW7E",
@@ -31,6 +44,24 @@ window.EPISODES = {
 ],
 "The Ranveer Show": [],
 "Think School": [
+{
+"title": "Why Is Dyson So Crazy? | The Engineering Genius Behind a Billion-Dollar Brand",
+"id": "XPi3rz6e7Tw",
+"date": "2026-12-07",
+"dur": 1170
+},
+{
+"title": "India's $100 Billion AI Opportunity! | 5 AI Businesses You Can Start With Just ₹10 Lakh",
+"id": "zfTUBhA0L4M",
+"date": "2026-12-05",
+"dur": 3354
+},
+{
+"title": "The Godfather of Investing! | How Warren Buffett Built a Trillion-Dollar Empire",
+"id": "VJ8gmVEjCOU",
+"date": "2026-12-05",
+"dur": 1275
+},
 {
 "title": "India’s Game of Thrones! | How the Delimitation Bill Could Change Who Rules India",
 "id": "XtvtzFF7-Ac",
@@ -76,6 +107,12 @@ window.EPISODES = {
 ],
 "The Neon Show": [
 {
+"title": "Why Companies Are Not Seeing ROI on Their Massive AI Spending | Aishwarya & Kiriti, LevelUp Labs",
+"id": "i7d3v7Uf5So",
+"date": "2026-12-04",
+"dur": 2760
+},
+{
 "title": "What I've Seen Inside the AI Labs Worries Me for Founders | Anshuman Singh, Arcfront & Scaler",
 "id": "wc3syU9DyYA",
 "date": "2026-11-26",
@@ -84,6 +121,12 @@ window.EPISODES = {
 ],
 "Ankur Warikoo": [
 {
+"title": "Play Along With 5 Choices. Which Would You Change Once You Knew the Price?",
+"id": "yAzdBz42vdk",
+"date": "2026-12-05",
+"dur": 1055
+},
+{
 "title": "Your US Stocks Gained 26%. Did You Still Lose to the Index?",
 "id": "0MjhK_4owK4",
 "date": "2026-11-28",
@@ -91,6 +134,12 @@ window.EPISODES = {
 }
 ],
 "My First Million": [
+{
+"title": "I copied Buffett's life for 27 years. Here's what I learned",
+"id": "HmUQKXMM6Nk",
+"date": "2026-12-04",
+"dur": 4846
+},
 {
 "title": "Dead dumb obvious business ideas (from a $50M investor)",
 "id": "eWVlU6zgmV8",
@@ -124,6 +173,12 @@ window.EPISODES = {
 ],
 "How I Built This": [],
 "Acquired": [
+{
+"title": "LEGO: The Greatest Toy of All Time (Audio)",
+"id": "1F9aMrQKhA0",
+"date": "2026-12-07",
+"dur": 14483
+},
 {
 "title": "The Business of Seinfeld (Audio)",
 "id": "Wm53dMsn5dk",
@@ -293,6 +348,12 @@ window.EPISODES = {
 ],
 "Lenny's Podcast": [
 {
+"title": "We’re entering the era of generalists | Inside tech’s next wave",
+"id": "Xa6rrKzNTIg",
+"date": "2026-12-06",
+"dur": 5624
+},
+{
 "title": "Coding is solved: Now what do we do? | Simon Willison",
 "id": "izuAcwXLDso",
 "date": "2026-11-29",
@@ -312,6 +373,18 @@ window.EPISODES = {
 }
 ],
 "Masters of Scale": [
+{
+"title": "How Acumen invests where markets don’t exist yet (with CEO Jacqueline Novogratz)",
+"id": "MK-IkPW0DhQ",
+"date": "2026-12-03",
+"dur": 2082
+},
+{
+"title": "Nazanin Ash: Our immigration system is broken. Americans are fixing it. | Summit 2026",
+"id": "ZyYCRnzJ6OE",
+"date": "2026-12-02",
+"dur": 664
+},
 {
 "title": "What we lose when we let AI think for us (professor Ethan Mollick) | Masters of Scale Summit 2026",
 "id": "uX-Q9vW_cGw",
@@ -357,6 +430,12 @@ window.EPISODES = {
 ],
 "Invest Like the Best": [
 {
+"title": "What Michael Dell Sees That the Market Doesn't",
+"id": "eRiXHKfFoM8",
+"date": "2026-12-03",
+"dur": 6288
+},
+{
 "title": "This Is the Dark Age for Cybersecurity",
 "id": "efoZj_7oVJs",
 "date": "2026-11-24",
@@ -401,6 +480,24 @@ window.EPISODES = {
 ],
 "20VC": [
 {
+"title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+"id": "PJl4T1vZ-nI",
+"date": "2026-12-07",
+"dur": 5435
+},
+{
+"title": "How I lost BILLIONS missing out on Cursor & why new chip companies are UNINVESTABLE | Recursive CEO",
+"id": "YjTriVKrMnI",
+"date": "2026-12-05",
+"dur": 3515
+},
+{
+"title": "Leopold's $1 TRILLION AI Revenue Prediction & a16z Targets $20BN New Fund",
+"id": "fhVLtBTbe9A",
+"date": "2026-12-03",
+"dur": 4057
+},
+{
 "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
 "id": "iwFT7xz97f0",
 "date": "2026-11-30",
@@ -433,6 +530,12 @@ window.EPISODES = {
 ],
 "The Diary of a CEO": [
 {
+"title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+"id": "H09zz0PMOIQ",
+"date": "2026-12-03",
+"dur": 7098
+},
+{
 "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
 "id": "RYn8d5hmKgw",
 "date": "2026-11-30",
@@ -454,6 +557,24 @@ window.EPISODES = {
 }
 ],
 "Y Combinator": [
+{
+"title": "Robotics Hype vs. Reality | YC Paper Club",
+"id": "JPt21ArQ8Ec",
+"date": "2026-12-07",
+"dur": 3831
+},
+{
+"title": "Inside The Startup Connecting Bluetooth To Space",
+"id": "O2NZbIlHUB4",
+"date": "2026-12-04",
+"dur": 1340
+},
+{
+"title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+"id": "78uR65ljtUU",
+"date": "2026-12-02",
+"dur": 2917
+},
 {
 "title": "How To Build The Future: Supabase",
 "id": "B73FE9Pypt0",
@@ -684,6 +805,12 @@ window.EPISODES = {
 }
 ],
 "Company Man": [
+{
+"title": "Walmart vs. Target",
+"id": "dL49ohWlfiQ",
+"date": "2026-12-02",
+"dur": 680
+},
 {
 "title": "The Decline of Big Boy...What Happened?",
 "id": "BnHcTLwUGT8",
@@ -981,6 +1108,30 @@ window.EPISODES = {
 ],
 "Stanford GSB": [
 {
+"title": "Kanishka Narayan, MBA '21, U.K. Minister for AI",
+"id": "vLfVxJVLNcI",
+"date": "2026-12-07",
+"dur": 2345
+},
+{
+"title": "MSx Career Conversations",
+"id": "3z5IxxCZTp8",
+"date": "2026-12-04",
+"dur": 3225
+},
+{
+"title": "AI at the GSB",
+"id": "okEyoWfvbgw",
+"date": "2026-12-03",
+"dur": 2592
+},
+{
+"title": "Stanford MSx: Financial Aid Webinar 2026",
+"id": "KlkT1miAlO8",
+"date": "2026-12-02",
+"dur": 1818
+},
+{
 "title": "Why Company Culture Matters and How To Manage It",
 "id": "NUHmT3nsN3s",
 "date": "2026-12-01",
@@ -1141,6 +1292,12 @@ window.EPISODES = {
 ],
 "Patrick Boyle": [
 {
+"title": "Economists Said Warren Buffett Was Just Lucky",
+"id": "7mD_ZMv9TZQ",
+"date": "2026-12-05",
+"dur": 2099
+},
+{
 "title": "\"We May Have Just Nationalized Nvidia\"",
 "id": "bUG55deqDXE",
 "date": "2026-11-28",
@@ -1232,6 +1389,12 @@ window.EPISODES = {
 }
 ],
 "Aswath Damodaran": [
+{
+"title": "Teaching in the AI Age: My Spring 2027 Class Offerings!",
+"id": "NrpMuK54RbA",
+"date": "2026-12-04",
+"dur": 2659
+},
 {
 "title": "The Value of Human Frailty: Nvidia faces a Jensen Test!",
 "id": "kldDGZ-C0MU",
@@ -1325,6 +1488,18 @@ window.EPISODES = {
 ],
 "CA Rachana Ranade": [
 {
+"title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
+"id": "DwiGPNcLV7U",
+"date": "2026-12-05",
+"dur": 918
+},
+{
+"title": "Why Defence Stocks are Rallying? | CA Rachana Ranade",
+"id": "ypk_id3Lt7s",
+"date": "2026-12-03",
+"dur": 1359
+},
+{
 "title": "Your Foreign Bank Account Can Cost You ₹10 Lakh | FAST-DS 2026 Explained | CA Rachana Ranade",
 "id": "u4Nno1EW2Wo",
 "date": "2026-11-28",
@@ -1351,6 +1526,12 @@ window.EPISODES = {
 ],
 "Zerodha Varsity": [
 {
+"title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
+"id": "UBBDSrrdFFA",
+"date": "2026-12-04",
+"dur": 2046
+},
+{
 "title": "What Happens to Your Finances If You Lose Your Job Tomorrow?",
 "id": "nJDO0PAiE6g",
 "date": "2026-11-27",
@@ -1370,6 +1551,12 @@ window.EPISODES = {
 }
 ],
 "Akshat Shrivastava": [
+{
+"title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+"id": "GB9rg0Kgvpc",
+"date": "2026-12-06",
+"dur": 1439
+},
 {
 "title": "How I pay 0% tax on my income (As an Indian) | Akshat Shrivastava",
 "id": "Sdc-tRTgCxg",
@@ -1467,8 +1654,21 @@ window.EPISODES = {
 "dur": 1268
 }
 ],
-"Simon Sinek": [],
+"Simon Sinek": [
+{
+"title": "AI Agents Are Not Your Friends & Other Hard Truths About Human Kindness | Trevor Noah + Simon Sinek",
+"id": "3DPaWyHYKE8",
+"date": "2026-12-04",
+"dur": 1163
+}
+],
 "Codie Sanchez": [
+{
+"title": "Everything I Learned from Being Around the Top 0.01%",
+"id": "_k3mY2g0cEs",
+"date": "2026-12-06",
+"dur": 1400
+},
 {
 "title": "How To Achieve More In 1 Week Than Most People Do In 12 Months",
 "id": "APWnk3M9glw",
@@ -1491,6 +1691,66 @@ window.EPISODES = {
 }
 ],
 "Shark Tank India": [
+{
+"title": "Shark Tank India S2 | Ep. 47 | 'Brevistay' को लेकर भिड़े Shark Anupam और Shark Amit | Full Episode",
+"id": "7hHz3FMGkA0",
+"date": "2026-12-07",
+"dur": 3174
+},
+{
+"title": "Shark Tank India S2 | Ep. 46 | Kya Cricketers Use Karenge 'Zsportstech' Ke Bats? | Full Episode",
+"id": "ulyDWU1Roeo",
+"date": "2026-12-07",
+"dur": 3311
+},
+{
+"title": "Shark Tank India S2 | Ep. 45 | Nutricook की High Pricing से Sharks होंगे Deal से Out? | Full Episode",
+"id": "YXefyVs_IDM",
+"date": "2026-12-07",
+"dur": 2977
+},
+{
+"title": "Shark Tank India S2 | Ep. 44 | India को Junk Free बनाना चाहता है 'Healthy Master'!  | Full Episode",
+"id": "4WK6XWzR9kE",
+"date": "2026-12-07",
+"dur": 3346
+},
+{
+"title": "Shark Tank India S2 | Ep. 43 | Shark Aman ने Try किया ‘WTF’ का Schezwan Chicken | Full Episode",
+"id": "ZXSXB3fUCfU",
+"date": "2026-12-07",
+"dur": 3318
+},
+{
+"title": "Shark Tank India S2 | Ep. 42 | Sharks को Chill करवाने आए 'Dr. Cubes'! | Full Episode",
+"id": "rUQmoTo9SKc",
+"date": "2026-12-07",
+"dur": 2362
+},
+{
+"title": "\"Business Toh Mere Khoon Mein Basa Hai\"! | Shark Tank IIndia S3 | Combined Enterpreneurs",
+"id": "QttU5fXMdo4",
+"date": "2026-12-06",
+"dur": 930
+},
+{
+"title": "Shark Tank India S2 | Ep. 40 | Amit को क्यूँ लगे Entrepreneurs Oversmart? | Full Episode",
+"id": "O7C5wd5ilJg",
+"date": "2026-12-06",
+"dur": 3341
+},
+{
+"title": "Shark Tank IndiaS2 | Ep. 39 | 'Gladful' की Packaging के Fan हुए Sharks! | Full Episode",
+"id": "NN7GJBI89WY",
+"date": "2026-12-06",
+"dur": 3220
+},
+{
+"title": "Shark Tank India S2 | Ep. 38 | 'Cremeitalia' ने की Sharks की बोलती बंद! | Full Episode",
+"id": "1aStKfFMXQU",
+"date": "2026-12-06",
+"dur": 2418
+},
 {
 "title": "India’s first Semi-Permanent Hair Color Brand | Shark Tank India Season 2 | Iconic Pitches'",
 "id": "EWOjelkeKkU",
@@ -1636,6 +1896,24 @@ window.EPISODES = {
 "Matt Abrahams": [],
 "a16z": [
 {
+"title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
+"id": "oXqDllZfe5g",
+"date": "2026-12-06",
+"dur": 2789
+},
+{
+"title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+"id": "vbLFDuAKZE0",
+"date": "2026-12-04",
+"dur": 2604
+},
+{
+"title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+"id": "2q3hhDDmgpQ",
+"date": "2026-12-03",
+"dur": 3044
+},
+{
 "title": "How Spawn Uses Claude to Build Games and Run the Company",
 "id": "5SLCzk56hb8",
 "date": "2026-12-01",
@@ -1712,6 +1990,18 @@ window.EPISODES = {
 ],
 "Asianometry": [
 {
+"title": "Sodium Ion Batteries are Here. Now What?",
+"id": "fqZ9olqIEwM",
+"date": "2026-12-06",
+"dur": 1271
+},
+{
+"title": "Austria Revolutionized Steelmaking with Pure Oxygen",
+"id": "6TW3BTOsS3U",
+"date": "2026-12-03",
+"dur": 1270
+},
+{
 "title": "Hollow Core: Breakthrough Optical Fiber",
 "id": "g6mOO3D9Mkc",
 "date": "2026-11-29",
@@ -1761,6 +2051,12 @@ window.EPISODES = {
 }
 ],
 "Labour Law Advisor": [
+{
+"title": "How to get 1cr policy without hidden conditions? Health Insurance Guide",
+"id": "0ZhGWVweNfw",
+"date": "2026-12-06",
+"dur": 3575
+},
 {
 "title": "I wasn't prepared to see LLA team's Portfolio!!",
 "id": "snMExVEnm5U",
@@ -1827,6 +2123,24 @@ window.EPISODES = {
 }
 ],
 "McKinsey & Company": [
+{
+"title": "Why Broken Hierarchies Are So Hard To Fix | Nir Halevy",
+"id": "NuE29R2c_Ls",
+"date": "2026-12-05",
+"dur": 684
+},
+{
+"title": "The future of banking: Growth, risk, and the AI disruption dividend",
+"id": "FBZwglfgNho",
+"date": "2026-12-04",
+"dur": 1984
+},
+{
+"title": "AI Is Changing the Way Consumers Shop. Are CMOs Ready?",
+"id": "ha-p9NgtH7c",
+"date": "2026-12-03",
+"dur": 1487
+},
 {
 "title": "Oil and Gas in Focus: Reflections on the Energy Outlook",
 "id": "JGng2GKmo8s",
@@ -1904,6 +2218,12 @@ window.EPISODES = {
 ],
 "MIT Sloan": [
 {
+"title": "How MIT Sloan Approaches Leadership Development",
+"id": "ARo7CSwbf8Y",
+"date": "2026-12-02",
+"dur": 2668
+},
+{
 "title": "Understanding MIT Sloan's Finance Certificate",
 "id": "CzC8b-IqLK4",
 "date": "2026-11-12",
@@ -1948,6 +2268,18 @@ window.EPISODES = {
 ],
 "Wharton School": [
 {
+"title": "The Investing Legacy of Warren Buffett – Wharton Finance Professor David Musto",
+"id": "KVQQmW5s1S4",
+"date": "2026-12-04",
+"dur": 657
+},
+{
+"title": "How Great Products Turn Customers Into Loyal Fans",
+"id": "onssLpn2N3s",
+"date": "2026-12-03",
+"dur": 1818
+},
+{
 "title": "Wharton's Jeremy Siegel: The Problem With Valuing AI Stocks",
 "id": "29ldJkx3mCw",
 "date": "2026-11-27",
@@ -1966,7 +2298,14 @@ window.EPISODES = {
 "dur": 1731
 }
 ],
-"INSEAD": [],
+"INSEAD": [
+{
+"title": "Spotlight on Europe: Europe's AI Adoption Challenge",
+"id": "q38F8GhrqF4",
+"date": "2026-12-07",
+"dur": 2520
+}
+],
 "Atlassian": [
 {
 "title": "Scaling AI Native Software Delivery | Teamwork Reinvention with Accenture and Atlassian | Atlassian",

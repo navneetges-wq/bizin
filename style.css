@@ -268,3 +268,17 @@ mark.hl { background: rgba(216,184,120,.3); color: inherit; border-radius: 3px; 
 .hotpop .hp-foot span { color: var(--muted); font-size: 12px; }
 @media (max-width: 560px) { .hotpop { padding: 18px 16px 12px; border-radius: 22px; } .hotpop b { font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { .hotpop-veil, .hotpop { transition: none; } }
+
+/* Shorts entry points */
+nav.tabs a.tablink { padding: 10px 0; margin-bottom: -1px; font-size: 14.5px; color: var(--muted); white-space: nowrap; text-decoration: none; border-bottom: 1px solid transparent; }
+nav.tabs a.tablink:hover { color: var(--text); }
+nav.tabs .new { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #14110a; background: #f0a04b; border-radius: 999px; padding: 2px 6px; margin-left: 4px; vertical-align: 2px; }
+.shortsbar { display: flex; align-items: center; gap: 14px; margin: 18px 0 14px; padding: 14px 16px; border-radius: var(--radius); text-decoration: none; color: var(--text);
+  background: linear-gradient(110deg, rgba(240,160,75,.16), rgba(216,184,120,.05) 60%), var(--panel); border: 1px solid rgba(240,160,75,.3); }
+.shortsbar:hover { border-color: rgba(240,160,75,.6); }
+.shortsbar .sb-play { width: 44px; height: 44px; border-radius: 12px; background: #f0a04b; display: grid; place-items: center; flex: none; }
+.shortsbar .sb-play svg { width: 20px; height: 20px; fill: #14110a; margin-left: 2px; }
+.shortsbar .sb-t { flex: 1; }
+.shortsbar b { display: block; font: 600 17px var(--serif); }
+.shortsbar small { color: var(--muted); font-size: 13.5px; }
+.shortsbar .sb-go { color: #f0a04b; font-weight: 600; font-size: 14px; white-space: nowrap; }
