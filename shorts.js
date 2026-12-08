@@ -1093,11 +1093,11 @@ window.SHORTS = [
 "dur": 40
 },
 {
-"title": "You're working on the wrong shit",
-"id": "sxROEACLc3A",
+"title": "The four ETFs in Sharran’s cash strategy",
+"id": "j3d0lY0R_8o",
 "show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 38
+"date": "2026-12-08",
+"dur": 81
 },
 {
 "title": "The Tradition Of Sunday Champi",
@@ -1226,11 +1226,11 @@ window.SHORTS = [
 "dur": 41
 },
 {
-"title": "Instagram is making GenZ poor",
-"id": "tkKk374YC_o",
+"title": "Why Is Gen Z Taking So Many Loans",
+"id": "RnU8MtrVafs",
 "show": "Finance With Sharan",
-"date": "2026-11-23",
-"dur": 41
+"date": "2026-11-26",
+"dur": 48
 },
 {
 "title": "History Behind Gilette!",
@@ -1269,9 +1269,9 @@ window.SHORTS = [
 },
 {
 "title": "GTA VI: Gaming's billion-dollar bet",
-"id": "E5qCMDYjdDA",
+"id": "tTvBkoTDrwo",
 "show": "CNBC Make It",
-"date": "2026-11-18",
+"date": "2026-11-25",
 "dur": 130
 },
 {
@@ -1331,11 +1331,11 @@ window.SHORTS = [
 "dur": 65
 },
 {
-"title": "People in our world",
-"id": "828UF8oAKb8",
+"title": "I had a leader in my company",
+"id": "dfp-odB9ISo",
 "show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 41
+"date": "2026-12-08",
+"dur": 48
 },
 {
 "title": "Why Authentic Local Stories Resonate",
@@ -1457,18 +1457,18 @@ window.SHORTS = [
 "dur": 73
 },
 {
-"title": "7 Habits of Highly Successful INSEAD MIM Students | Master in Management",
-"id": "vb4DYeS4dMo",
+"title": "Who's Building the Future of Finance? | INSEAD",
+"id": "hE_r81iZiBU",
 "show": "INSEAD",
-"date": "2026-09-14",
-"dur": 120
+"date": "2026-10-25",
+"dur": 100
 },
 {
-"title": "Why GenZ Wont Be Rich",
-"id": "0M4TL-B8AxU",
+"title": "Instagram is making GenZ poor",
+"id": "tkKk374YC_o",
 "show": "Finance With Sharan",
-"date": "2026-11-21",
-"dur": 65
+"date": "2026-11-23",
+"dur": 41
 },
 {
 "title": "Who Is Really Making Money in India's Stock Market?",
@@ -1499,11 +1499,11 @@ window.SHORTS = [
 "dur": 39
 },
 {
-"title": "Why investors are borrowing money to buy stocks",
-"id": "rkDiNKDv3Cg",
+"title": "GTA VI: Gaming's billion-dollar bet",
+"id": "E5qCMDYjdDA",
 "show": "CNBC Make It",
-"date": "2026-11-10",
-"dur": 68
+"date": "2026-11-18",
+"dur": 130
 },
 {
 "title": "Why Edison Lost the Battle of the Currents",
@@ -1562,11 +1562,11 @@ window.SHORTS = [
 "dur": 29
 },
 {
-"title": "Understand how a private deal pays and where you sit in its capital stack",
-"id": "1E-vHazljVs",
+"title": "If you don't have the life you want",
+"id": "iFvj0D7ARa8",
 "show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 43
+"date": "2026-12-08",
+"dur": 18
 },
 {
 "title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
@@ -1688,18 +1688,18 @@ window.SHORTS = [
 "dur": 25
 },
 {
-"title": "Nadim Nsouli on Founder Mode",
-"id": "LAGtpVJGAOY",
+"title": "India-Singapore Business Forum at INSEAD | Leaders on the Partnership",
+"id": "d13ARRZa9NE",
 "show": "INSEAD",
-"date": "2026-09-05",
+"date": "2026-10-02",
 "dur": 65
 },
 {
-"title": "From Earning ₹250 to Owning a Luxury Duplex",
-"id": "ple2AOfIpaY",
+"title": "Why GenZ Wont Be Rich",
+"id": "0M4TL-B8AxU",
 "show": "Finance With Sharan",
-"date": "2026-11-19",
-"dur": 68
+"date": "2026-11-21",
+"dur": 65
 },
 {
 "title": "Are Indian Banks Making Money at Your Expense?",
@@ -1730,11 +1730,11 @@ window.SHORTS = [
 "dur": 55
 },
 {
-"title": "Midterms raise U.S. debt ceiling risks",
-"id": "6Q08nql7vCA",
+"title": "Why investors are borrowing money to buy stocks",
+"id": "rkDiNKDv3Cg",
 "show": "CNBC Make It",
-"date": "2026-11-06",
-"dur": 62
+"date": "2026-11-10",
+"dur": 68
 },
 {
 "title": "Edison’s Half Mile Problem",
@@ -1793,11 +1793,11 @@ window.SHORTS = [
 "dur": 47
 },
 {
-"title": "52% of high school seniors believe that they",
-"id": "5eAWzxSMO_Y",
+"title": "You're working on the wrong shit",
+"id": "sxROEACLc3A",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 27
+"dur": 38
 },
 {
 "title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
@@ -1919,11 +1919,18 @@ window.SHORTS = [
 "dur": 72
 },
 {
-"title": "From Sleeping at a Railway Station to Financial Freedom",
-"id": "-vbnWYqCajI",
+"title": "7 Habits of Highly Successful INSEAD MIM Students | Master in Management",
+"id": "vb4DYeS4dMo",
+"show": "INSEAD",
+"date": "2026-09-14",
+"dur": 120
+},
+{
+"title": "From Earning ₹250 to Owning a Luxury Duplex",
+"id": "ple2AOfIpaY",
 "show": "Finance With Sharan",
-"date": "2026-11-14",
-"dur": 67
+"date": "2026-11-19",
+"dur": 68
 },
 {
 "title": "What If the AI Revolution Is Bad News for Indian Investors?",
@@ -1947,11 +1954,18 @@ window.SHORTS = [
 "dur": 42
 },
 {
-"title": "How Unimation Put Robots to Work",
-"id": "-lsjjOLTCSg",
+"title": "Midterms raise U.S. debt ceiling risks",
+"id": "6Q08nql7vCA",
+"show": "CNBC Make It",
+"date": "2026-11-06",
+"dur": 62
+},
+{
+"title": "The Million Kilometer Earthquake Detector",
+"id": "-dkjlB3slSo",
 "show": "Asianometry",
-"date": "2026-10-26",
-"dur": 123
+"date": "2026-10-27",
+"dur": 149
 },
 {
 "title": "Why Stark builds the factory before the prototype is done | Johannes Schaback",
@@ -2003,11 +2017,11 @@ window.SHORTS = [
 "dur": 36
 },
 {
-"title": "Measure retention against the original customer cohort",
-"id": "wcyvhkKRpNw",
+"title": "People in our world",
+"id": "828UF8oAKb8",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 52
+"dur": 41
 },
 {
 "title": "India's Growth Is More Visible In Snapshots",
@@ -2129,11 +2143,18 @@ window.SHORTS = [
 "dur": 29
 },
 {
-"title": "The Real Estate Secret Making The Ultra Rich Crores",
-"id": "r6DegOi0d9M",
+"title": "Nadim Nsouli on Founder Mode",
+"id": "LAGtpVJGAOY",
+"show": "INSEAD",
+"date": "2026-09-05",
+"dur": 65
+},
+{
+"title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
+"id": "0wLUN_EI-rs",
 "show": "Finance With Sharan",
-"date": "2026-11-13",
-"dur": 63
+"date": "2026-11-16",
+"dur": 50
 },
 {
 "title": "Is India Missing Out on the Next Wave of Wealth Creation?",
@@ -2157,11 +2178,11 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "How Intel Discovered Linux — and the Ketchup Business Model",
-"id": "hBOyX0lfbQs",
+"title": "How Unimation Put Robots to Work",
+"id": "-lsjjOLTCSg",
 "show": "Asianometry",
 "date": "2026-10-26",
-"dur": 112
+"dur": 123
 },
 {
 "title": "How Crusoe’s CEO Runs Welders and AI Researchers | Chase Lochmiller, Crusoe",
@@ -2213,11 +2234,11 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "Someone said to me",
-"id": "iybOjo1xsBE",
+"title": "Understand how a private deal pays and where you sit in its capital stack",
+"id": "1E-vHazljVs",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 46
+"dur": 43
 },
 {
 "title": "India Could Be The Next Destination For Global Talent",
@@ -2283,11 +2304,11 @@ window.SHORTS = [
 "dur": 59
 },
 {
-"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
-"id": "xtdq2_oVP04",
+"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
+"id": "3anAkd71M4Q",
 "show": "Shark Tank India",
-"date": "2026-11-27",
-"dur": 54
+"date": "2026-11-28",
+"dur": 55
 },
 {
 "title": "How to find the next billion-dollar game.",
@@ -2311,11 +2332,11 @@ window.SHORTS = [
 "dur": 41
 },
 {
-"title": "AI Ads Aren't One Thing. They're Three.",
-"id": "lYiGs_5VICk",
+"title": "10 Ways to Get Customers Without Referrals",
+"id": "MtyNmG1-re0",
 "show": "Neil Patel",
-"date": "2026-12-02",
-"dur": 59
+"date": "2026-12-03",
+"dur": 64
 },
 {
 "title": "Are you that guy who gifts poems?",
@@ -2339,11 +2360,11 @@ window.SHORTS = [
 "dur": 39
 },
 {
-"title": "Rich People Don’t Wait For Visa",
-"id": "YEKpcAhlaFo",
+"title": "From Sleeping at a Railway Station to Financial Freedom",
+"id": "-vbnWYqCajI",
 "show": "Finance With Sharan",
-"date": "2026-11-06",
-"dur": 63
+"date": "2026-11-14",
+"dur": 67
 },
 {
 "title": "Is India Still the Best Place for Indians to Invest?",
@@ -2365,6 +2386,13 @@ window.SHORTS = [
 "show": "Stanford GSB",
 "date": "2026-09-17",
 "dur": 98
+},
+{
+"title": "How Intel Discovered Linux — and the Ketchup Business Model",
+"id": "hBOyX0lfbQs",
+"show": "Asianometry",
+"date": "2026-10-26",
+"dur": 112
 },
 {
 "title": "The buyer is a general. The customer is a staff sergeant. | Uwe Horstmann, Stark",
@@ -2416,11 +2444,11 @@ window.SHORTS = [
 "dur": 54
 },
 {
-"title": "We met on Bumble and we went on",
-"id": "n_Dv6dpOZSw",
+"title": "52% of high school seniors believe that they",
+"id": "5eAWzxSMO_Y",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 56
+"dur": 27
 },
 {
 "title": "Building A Startup City In India",
@@ -2479,11 +2507,11 @@ window.SHORTS = [
 "dur": 50
 },
 {
-"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
-"id": "6DsP8LtCjFM",
+"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
+"id": "xtdq2_oVP04",
 "show": "Shark Tank India",
-"date": "2026-11-26",
-"dur": 60
+"date": "2026-11-27",
+"dur": 54
 },
 {
 "title": "3 Ways to Improve Cognitive Performance",
@@ -2507,11 +2535,11 @@ window.SHORTS = [
 "dur": 52
 },
 {
-"title": "SEO, Ads, Content or Email? Your Problem Decides",
-"id": "1xOqRmzGSYk",
+"title": "AI Ads Aren't One Thing. They're Three.",
+"id": "lYiGs_5VICk",
 "show": "Neil Patel",
-"date": "2026-12-01",
-"dur": 30
+"date": "2026-12-02",
+"dur": 59
 },
 {
 "title": "Having A Plan B Could Be A Superpower In Your Career",
@@ -2535,11 +2563,11 @@ window.SHORTS = [
 "dur": 91
 },
 {
-"title": "How Ultra Wealthy Indians Manage Their Finances",
-"id": "Q2kZaH3kYCc",
+"title": "The Real Estate Secret Making The Ultra Rich Crores",
+"id": "r6DegOi0d9M",
 "show": "Finance With Sharan",
-"date": "2026-11-03",
-"dur": 54
+"date": "2026-11-13",
+"dur": 63
 },
 {
 "title": "EXPECT this from EQUITY  Market or DIE in  LOSSES",
@@ -2561,6 +2589,13 @@ window.SHORTS = [
 "show": "Stanford GSB",
 "date": "2026-09-10",
 "dur": 39
+},
+{
+"title": "Y2K Created a Software Export Gold Rush",
+"id": "RMoEgchfDmg",
+"show": "Asianometry",
+"date": "2026-10-24",
+"dur": 140
 },
 {
 "title": "Why Go Is \"An Infinite Onion of Complexity\" | David Silver, Ineffable Intelligence",
@@ -2612,11 +2647,11 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "Kylie Jenner got on the cover of Forbes",
-"id": "J_p6Rd6bpzc",
+"title": "Measure retention against the original customer cohort",
+"id": "wcyvhkKRpNw",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 53
+"dur": 52
 },
 {
 "title": "How To Make India Attractive For Global Indian Talent",
@@ -2675,11 +2710,11 @@ window.SHORTS = [
 "dur": 53
 },
 {
-"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
-"id": "9mY-7wk2Xe0",
+"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
+"id": "6DsP8LtCjFM",
 "show": "Shark Tank India",
-"date": "2026-11-25",
-"dur": 48
+"date": "2026-11-26",
+"dur": 60
 },
 {
 "title": "Andrew Hubermans Best Advice He Ever Got",
@@ -2703,11 +2738,11 @@ window.SHORTS = [
 "dur": 47
 },
 {
-"title": "39 Things Killing Your Business",
-"id": "8XGusBbQg3k",
+"title": "23 Numbers Every Owner Should Know",
+"id": "pFI4z6xCB-w",
 "show": "Neil Patel",
-"date": "2026-11-30",
-"dur": 93
+"date": "2026-12-02",
+"dur": 55
 },
 {
 "title": "India's Fragrance Market",
@@ -2731,11 +2766,11 @@ window.SHORTS = [
 "dur": 37
 },
 {
-"title": "The Real Reason Rich People Buy Luxury Homes",
-"id": "-RIK64YjaR4",
+"title": "Rich People Don’t Wait For Visa",
+"id": "YEKpcAhlaFo",
 "show": "Finance With Sharan",
-"date": "2026-10-31",
-"dur": 54
+"date": "2026-11-06",
+"dur": 63
 },
 {
 "title": "How Real Estate Tricks your Brain!",
@@ -2801,11 +2836,11 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "A shoe company just became an AI company overnight",
-"id": "FqElZlOxefE",
+"title": "Someone said to me",
+"id": "iybOjo1xsBE",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 87
+"dur": 46
 },
 {
 "title": "Why Humanoid Robots Are Starting To Look Scary",
@@ -2813,6 +2848,13 @@ window.SHORTS = [
 "show": "WTF is…",
 "date": "2026-12-02",
 "dur": 37
+},
+{
+"title": "Brian Chesky on the Best Startup Advice He Ever Got",
+"id": "4HeyrawOpkI",
+"show": "Invest Like the Best",
+"date": "2026-10-02",
+"dur": 97
 },
 {
 "title": "Nvidia needs Jensen, but can he return?",
@@ -2857,11 +2899,11 @@ window.SHORTS = [
 "dur": 49
 },
 {
-"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
-"id": "F1Ko6UtuHzk",
+"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
+"id": "9mY-7wk2Xe0",
 "show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 55
+"date": "2026-11-25",
+"dur": 48
 },
 {
 "title": "What happens when you're a serial entrepreneur",
@@ -2878,18 +2920,18 @@ window.SHORTS = [
 "dur": 66
 },
 {
-"title": "The Leadership Advantage of Making Others Better",
-"id": "WU3B583dkTU",
+"title": "Stop Trying to Convince People to Change | George Couros",
+"id": "hKzFUG-4ur0",
 "show": "The Leadership Podcast",
-"date": "2026-10-22",
-"dur": 19
+"date": "2026-10-26",
+"dur": 45
 },
 {
-"title": "My Agency's 4 Rules for Ad Budgets",
-"id": "wPLsE737jiU",
+"title": "SEO, Ads, Content or Email? Your Problem Decides",
+"id": "1xOqRmzGSYk",
 "show": "Neil Patel",
-"date": "2026-11-30",
-"dur": 74
+"date": "2026-12-01",
+"dur": 30
 },
 {
 "title": "Why AR Rahman Drives A Mahindra Electric Car",
@@ -2906,18 +2948,18 @@ window.SHORTS = [
 "dur": 36
 },
 {
-"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
-"id": "ASQO1S0o-MM",
+"title": "What has being a founder taught you?",
+"id": "W1NcW9SG5WA",
 "show": "McKinsey & Company",
-"date": "2026-11-16",
-"dur": 23
+"date": "2026-11-17",
+"dur": 35
 },
 {
-"title": "How He Makes ₹4 Lakh/Month Without a Job",
-"id": "QzaAlKeN0Fc",
+"title": "How Ultra Wealthy Indians Manage Their Finances",
+"id": "Q2kZaH3kYCc",
 "show": "Finance With Sharan",
-"date": "2026-10-29",
-"dur": 55
+"date": "2026-11-03",
+"dur": 54
 },
 {
 "title": "Bonds vs Stocks vs FDs: Which Is Best in a Falling Market?",
@@ -2934,6 +2976,13 @@ window.SHORTS = [
 "dur": 59
 },
 {
+"title": "AI vs. humans: Who wins?",
+"id": "K7zC-mGl--Y",
+"show": "Stanford GSB",
+"date": "2026-08-14",
+"dur": 26
+},
+{
 "title": "What Is an AI \"Super Learner\"?  Ineffable Intelligence's David Silver Explains",
 "id": "iaBAkTYgTx4",
 "show": "Sequoia Capital",
@@ -2946,6 +2995,13 @@ window.SHORTS = [
 "show": "My First Million",
 "date": "2026-11-20",
 "dur": 53
+},
+{
+"title": "Wall Street for the Physical Buildout",
+"id": "KlHzPbZ6PNI",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 42
 },
 {
 "title": "The cost of settling is higher than the price of ambition.",
@@ -2969,11 +3025,11 @@ window.SHORTS = [
 "dur": 22
 },
 {
-"title": "When Alex and I first met",
-"id": "aW3noGYeOWo",
+"title": "We met on Bumble and we went on",
+"id": "n_Dv6dpOZSw",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 39
+"dur": 56
 },
 {
 "title": "\"You Don't Choose Who You Fall In Love With\"",
@@ -3025,11 +3081,11 @@ window.SHORTS = [
 "dur": 27
 },
 {
-"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
-"id": "f3_H-eJm0DU",
+"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
+"id": "F1Ko6UtuHzk",
 "show": "Shark Tank India",
 "date": "2026-11-24",
-"dur": 50
+"dur": 55
 },
 {
 "title": "DoorDash's first version of the company",
@@ -3046,6 +3102,20 @@ window.SHORTS = [
 "dur": 75
 },
 {
+"title": "The Leadership Advantage of Making Others Better",
+"id": "WU3B583dkTU",
+"show": "The Leadership Podcast",
+"date": "2026-10-22",
+"dur": 19
+},
+{
+"title": "39 Things Killing Your Business",
+"id": "8XGusBbQg3k",
+"show": "Neil Patel",
+"date": "2026-11-30",
+"dur": 93
+},
+{
 "title": "Coffee Over Green Tea",
 "id": "Z84RbGM3LlI",
 "show": "Nikhil Kamath",
@@ -3057,6 +3127,20 @@ window.SHORTS = [
 "id": "LXZXMB3GKFA",
 "show": "Masters of Scale",
 "date": "2026-11-18",
+"dur": 54
+},
+{
+"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
+"id": "ASQO1S0o-MM",
+"show": "McKinsey & Company",
+"date": "2026-11-16",
+"dur": 23
+},
+{
+"title": "The Real Reason Rich People Buy Luxury Homes",
+"id": "-RIK64YjaR4",
+"show": "Finance With Sharan",
+"date": "2026-10-31",
 "dur": 54
 },
 {
@@ -3102,6 +3186,13 @@ window.SHORTS = [
 "dur": 64
 },
 {
+"title": "Kylie Jenner got on the cover of Forbes",
+"id": "J_p6Rd6bpzc",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 53
+},
+{
 "title": "Could You Build A Network State In India? | Balaji Srinivasan",
 "id": "JWGjdJmV0nA",
 "show": "WTF is…",
@@ -3137,6 +3228,13 @@ window.SHORTS = [
 "dur": 25
 },
 {
+"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
+"id": "f3_H-eJm0DU",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 50
+},
+{
 "title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
 "id": "5URU94IgkAk",
 "show": "Labour Law Advisor",
@@ -3144,11 +3242,39 @@ window.SHORTS = [
 "dur": 95
 },
 {
+"title": "Why Human Stories Matter More Than Digital Content",
+"id": "cpsdVXmY1rQ",
+"show": "The Leadership Podcast",
+"date": "2026-10-19",
+"dur": 57
+},
+{
+"title": "My Agency's 4 Rules for Ad Budgets",
+"id": "wPLsE737jiU",
+"show": "Neil Patel",
+"date": "2026-11-30",
+"dur": 74
+},
+{
+"title": "Why Indians Are Not Coming Back",
+"id": "6uLKDLYHMuE",
+"show": "Nikhil Kamath",
+"date": "2026-11-17",
+"dur": 27
+},
+{
 "title": "We're Running the Social Media Playbook Again — With AI",
 "id": "tpd7snT8bF4",
 "show": "Masters of Scale",
 "date": "2026-11-17",
 "dur": 35
+},
+{
+"title": "How He Makes ₹4 Lakh/Month Without a Job",
+"id": "QzaAlKeN0Fc",
+"show": "Finance With Sharan",
+"date": "2026-10-29",
+"dur": 55
 },
 {
 "title": "Sri Lanka vs Mumbai: Where Should You Invest?",
@@ -3170,5 +3296,26 @@ window.SHORTS = [
 "show": "Sequoia Capital",
 "date": "2026-10-13",
 "dur": 97
+},
+{
+"title": "A shoe company just became an AI company overnight",
+"id": "FqElZlOxefE",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 87
+},
+{
+"title": "When Alex and I first met",
+"id": "aW3noGYeOWo",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 39
+},
+{
+"title": "The most ridiculous thing I ever splurged on",
+"id": "zhWElK4UNGg",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 41
 }
 ];

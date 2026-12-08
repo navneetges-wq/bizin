@@ -2064,7 +2064,7 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
-"title": "How to get 1cr policy without hidden conditions? Health Insurance Guide",
+"title": "I found the Best Policy from the Best Insurer | Health Insurance Guide",
 "id": "0ZhGWVweNfw",
 "date": "2026-12-06",
 "dur": 3575
