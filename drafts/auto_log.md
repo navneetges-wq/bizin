@@ -44,3 +44,4 @@
 - 2026-12-08 11:09 UTC: Chose a new company from the news: Godrej Properties
 - 2026-12-08 11:10 UTC: Gemini gemini-flash-lite-latest failed: HTTP Error 503: Service Unavailable
 - 2026-12-08 11:10 UTC: Godrej Properties: published (403 words, 3 sources, model gemini-3.5-flash-lite)
+- 2026-12-08 11:18 UTC: Brief: today's brief already exists, skipped
