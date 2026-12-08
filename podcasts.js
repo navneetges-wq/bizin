@@ -121,12 +121,6 @@ window.EPISODES = {
 ],
 "Ankur Warikoo": [
 {
-"title": "Play Along With 5 Choices. Which Would You Change Once You Knew the Price?",
-"id": "yAzdBz42vdk",
-"date": "2026-12-05",
-"dur": 1055
-},
-{
 "title": "Your US Stocks Gained 26%. Did You Still Lose to the Index?",
 "id": "0MjhK_4owK4",
 "date": "2026-11-28",
@@ -135,7 +129,7 @@ window.EPISODES = {
 ],
 "My First Million": [
 {
-"title": "I copied Buffett's life for 27 years. Here's what I learned",
+"title": "I copied Buffett's life for 27 years (here's what made me rich & happy)",
 "id": "HmUQKXMM6Nk",
 "date": "2026-12-04",
 "dur": 4846
@@ -637,6 +631,12 @@ window.EPISODES = {
 }
 ],
 "Alex Hormozi": [
+{
+"title": "Every Business Lesson That Made Me a Centi-Millionaire",
+"id": "Lrew77330hc",
+"date": "2026-12-06",
+"dur": 2714
+},
 {
 "title": "Unfortunately, Business Really Is This Simple",
 "id": "oUmxbNB6BH0",
@@ -1908,7 +1908,7 @@ window.EPISODES = {
 "Matt Abrahams": [],
 "a16z": [
 {
-"title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
+"title": "OpenAI CEO on Where AI Takes Us Next",
 "id": "oXqDllZfe5g",
 "date": "2026-12-06",
 "dur": 2789
@@ -2142,7 +2142,7 @@ window.EPISODES = {
 "dur": 684
 },
 {
-"title": "The future of banking: Growth, risk, and the AI disruption dividend",
+"title": "The future of banking: Growth, risk, and the AI disruption dividend | McKinsey Live",
 "id": "FBZwglfgNho",
 "date": "2026-12-04",
 "dur": 1984

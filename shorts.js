@@ -43,11 +43,11 @@ window.SHORTS = [
 "dur": 61
 },
 {
-"title": "Balaji Srinivasan Explains Why He Never Chased Money",
-"id": "uDVt1OQPZ5A",
+"title": "Why Dubai Refutes the Biggest Myth About Indian Cities",
+"id": "d_6rz7e4E1s",
 "show": "WTF is…",
-"date": "2026-12-07",
-"dur": 33
+"date": "2026-12-08",
+"dur": 38
 },
 {
 "title": "Hitachi's CEO Wakes Up At 4 AM To Study AI",
@@ -344,11 +344,11 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "None Of What Society Makes You Chase Actually Matters",
-"id": "g2Gpmm1WU6o",
+"title": "Balaji Srinivasan Explains Why He Never Chased Money",
+"id": "uDVt1OQPZ5A",
 "show": "WTF is…",
 "date": "2026-12-07",
-"dur": 39
+"dur": 33
 },
 {
 "title": "Selling In India Vs Selling In The US | Observe AI",
@@ -617,11 +617,11 @@ window.SHORTS = [
 "dur": 37
 },
 {
-"title": "The Game of Capitalism Has No Finish Line",
-"id": "vparGIcUn3o",
+"title": "None Of What Society Makes You Chase Actually Matters",
+"id": "g2Gpmm1WU6o",
 "show": "WTF is…",
 "date": "2026-12-07",
-"dur": 25
+"dur": 39
 },
 {
 "title": "Biggest Risk Facing AI App Startups | Anshuman Singh, Arcfront & Scaler",
@@ -862,11 +862,11 @@ window.SHORTS = [
 "dur": 45
 },
 {
-"title": "Is It Tough To Make Friends In Your Position?",
-"id": "5ptV-NiD8no",
+"title": "The Game of Capitalism Has No Finish Line",
+"id": "vparGIcUn3o",
 "show": "WTF is…",
-"date": "2026-12-06",
-"dur": 36
+"date": "2026-12-07",
+"dur": 25
 },
 {
 "title": "Why AI Cracked Coding First | Anshuman Singh, Arcfront & Scaler",
@@ -1100,11 +1100,11 @@ window.SHORTS = [
 "dur": 81
 },
 {
-"title": "The Tradition Of Sunday Champi",
-"id": "CF14i3y_4So",
+"title": "Is It Tough To Make Friends In Your Position?",
+"id": "5ptV-NiD8no",
 "show": "WTF is…",
 "date": "2026-12-06",
-"dur": 23
+"dur": 36
 },
 {
 "title": "Ex-OpenAI, AWS Founders | Aishwarya & Kiriti | Neon Show",
@@ -1338,11 +1338,11 @@ window.SHORTS = [
 "dur": 48
 },
 {
-"title": "Why Authentic Local Stories Resonate",
-"id": "cLpkgMrt6p4",
+"title": "The Tradition Of Sunday Champi",
+"id": "CF14i3y_4So",
 "show": "WTF is…",
 "date": "2026-12-06",
-"dur": 19
+"dur": 23
 },
 {
 "title": "India’s Phone Industry Changed After This Policy Intervention",
@@ -1569,11 +1569,11 @@ window.SHORTS = [
 "dur": 18
 },
 {
-"title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
-"id": "-Ri2emwiSQg",
+"title": "Why Authentic Local Stories Resonate",
+"id": "cLpkgMrt6p4",
 "show": "WTF is…",
-"date": "2026-12-04",
-"dur": 36
+"date": "2026-12-06",
+"dur": 19
 },
 {
 "title": "I Honestly Answered Everything In An Interview And Got The Job | Manav Garg",
@@ -1793,18 +1793,18 @@ window.SHORTS = [
 "dur": 47
 },
 {
-"title": "You're working on the wrong shit",
-"id": "sxROEACLc3A",
+"title": "Alex had a bunch of little things he",
+"id": "b6AwPXQXnNI",
 "show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 38
+"date": "2026-12-08",
+"dur": 32
 },
 {
-"title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
-"id": "cDlIe1vJzGU",
+"title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
+"id": "-Ri2emwiSQg",
 "show": "WTF is…",
 "date": "2026-12-04",
-"dur": 39
+"dur": 36
 },
 {
 "title": "\"I Was Part Of The Team That Built Facebook Messenger\" – Anshuman Singh | Arcfront & Scaler",
@@ -2017,18 +2017,18 @@ window.SHORTS = [
 "dur": 36
 },
 {
-"title": "People in our world",
-"id": "828UF8oAKb8",
+"title": "Preparing the night before",
+"id": "76622UhdNo0",
 "show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 41
+"date": "2026-12-08",
+"dur": 21
 },
 {
-"title": "India's Growth Is More Visible In Snapshots",
-"id": "7tqDOO5Z67Q",
+"title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
+"id": "cDlIe1vJzGU",
 "show": "WTF is…",
 "date": "2026-12-04",
-"dur": 31
+"dur": 39
 },
 {
 "title": "Why AI Models Have No Customer Loyalty | Anshuman Singh, Arcfront & Scaler",
@@ -2129,7 +2129,7 @@ window.SHORTS = [
 "dur": 31
 },
 {
-"title": "Replit's CEO on why AI agents made his office more human #ai",
+"title": "Replit's CEO on why AI agents made his office more human",
 "id": "2hWJlT0xhqI",
 "show": "Masters of Scale",
 "date": "2026-11-24",
@@ -2234,18 +2234,18 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "Understand how a private deal pays and where you sit in its capital stack",
-"id": "1E-vHazljVs",
+"title": "You're working on the wrong shit",
+"id": "sxROEACLc3A",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 43
+"dur": 38
 },
 {
-"title": "India Could Be The Next Destination For Global Talent",
-"id": "1obJ2HSoMDw",
+"title": "India's Growth Is More Visible In Snapshots",
+"id": "7tqDOO5Z67Q",
 "show": "WTF is…",
-"date": "2026-12-03",
-"dur": 25
+"date": "2026-12-04",
+"dur": 31
 },
 {
 "title": "Why Costco Customers Keep Coming Back",
@@ -2444,18 +2444,18 @@ window.SHORTS = [
 "dur": 54
 },
 {
-"title": "52% of high school seniors believe that they",
-"id": "5eAWzxSMO_Y",
+"title": "People in our world",
+"id": "828UF8oAKb8",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 27
+"dur": 41
 },
 {
-"title": "Building A Startup City In India",
-"id": "hes_6rYSuU0",
+"title": "India Could Be The Next Destination For Global Talent",
+"id": "1obJ2HSoMDw",
 "show": "WTF is…",
 "date": "2026-12-03",
-"dur": 41
+"dur": 25
 },
 {
 "title": "Andrew Huberman Says He'd Put a Chip Under His Skin",
@@ -2647,18 +2647,18 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "Measure retention against the original customer cohort",
-"id": "wcyvhkKRpNw",
+"title": "Understand how a private deal pays and where you sit in its capital stack",
+"id": "1E-vHazljVs",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 52
+"dur": 43
 },
 {
-"title": "How To Make India Attractive For Global Indian Talent",
-"id": "ptZwLWUNYdI",
+"title": "Building A Startup City In India",
+"id": "hes_6rYSuU0",
 "show": "WTF is…",
-"date": "2026-12-02",
-"dur": 24
+"date": "2026-12-03",
+"dur": 41
 },
 {
 "title": "Every AI Lab Will Be a Biotech Company",
@@ -2836,18 +2836,18 @@ window.SHORTS = [
 "dur": 26
 },
 {
-"title": "Someone said to me",
-"id": "iybOjo1xsBE",
+"title": "52% of high school seniors believe that they",
+"id": "5eAWzxSMO_Y",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 46
+"dur": 27
 },
 {
-"title": "Why Humanoid Robots Are Starting To Look Scary",
-"id": "YvFbVlLFgwY",
+"title": "How To Make India Attractive For Global Indian Talent",
+"id": "ptZwLWUNYdI",
 "show": "WTF is…",
 "date": "2026-12-02",
-"dur": 37
+"dur": 24
 },
 {
 "title": "Brian Chesky on the Best Startup Advice He Ever Got",
@@ -2913,7 +2913,7 @@ window.SHORTS = [
 "dur": 23
 },
 {
-"title": "How has Music Evolved? | #LLAShorts 1703",
+"title": "How has Music Evolved? | 1703",
 "id": "fiJP2EVK65k",
 "show": "Labour Law Advisor",
 "date": "2026-11-24",
@@ -3025,18 +3025,18 @@ window.SHORTS = [
 "dur": 22
 },
 {
-"title": "We met on Bumble and we went on",
-"id": "n_Dv6dpOZSw",
+"title": "Measure retention against the original customer cohort",
+"id": "wcyvhkKRpNw",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 56
+"dur": 52
 },
 {
-"title": "\"You Don't Choose Who You Fall In Love With\"",
-"id": "vlJwDGF9JaI",
+"title": "Why Humanoid Robots Are Starting To Look Scary",
+"id": "YvFbVlLFgwY",
 "show": "WTF is…",
-"date": "2026-12-01",
-"dur": 36
+"date": "2026-12-02",
+"dur": 37
 },
 {
 "title": "Anthropic is the biggest winner from Jensen's Exit",
@@ -3186,18 +3186,18 @@ window.SHORTS = [
 "dur": 64
 },
 {
-"title": "Kylie Jenner got on the cover of Forbes",
-"id": "J_p6Rd6bpzc",
+"title": "Someone said to me",
+"id": "iybOjo1xsBE",
 "show": "Leila Hormozi",
 "date": "2026-12-07",
-"dur": 53
+"dur": 46
 },
 {
-"title": "Could You Build A Network State In India? | Balaji Srinivasan",
-"id": "JWGjdJmV0nA",
+"title": "\"You Don't Choose Who You Fall In Love With\"",
+"id": "vlJwDGF9JaI",
 "show": "WTF is…",
 "date": "2026-12-01",
-"dur": 39
+"dur": 36
 },
 {
 "title": "Why This AI Founder Won't Hire From OpenAI",
@@ -3296,6 +3296,27 @@ window.SHORTS = [
 "show": "Sequoia Capital",
 "date": "2026-10-13",
 "dur": 97
+},
+{
+"title": "We met on Bumble and we went on",
+"id": "n_Dv6dpOZSw",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 56
+},
+{
+"title": "Could You Build A Network State In India? | Balaji Srinivasan",
+"id": "JWGjdJmV0nA",
+"show": "WTF is…",
+"date": "2026-12-01",
+"dur": 39
+},
+{
+"title": "Kylie Jenner got on the cover of Forbes",
+"id": "J_p6Rd6bpzc",
+"show": "Leila Hormozi",
+"date": "2026-12-07",
+"dur": 53
 },
 {
 "title": "A shoe company just became an AI company overnight",
