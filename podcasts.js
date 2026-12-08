@@ -1752,6 +1752,18 @@ window.EPISODES = {
 "dur": 2418
 },
 {
+"title": "Shark Tank India S2 | Ep. 41 | 'Makino' पर Invest करने से क्यों पीछे हटे Sharks? | Full Episode",
+"id": "1dYR3lKBDbs",
+"date": "2026-12-06",
+"dur": 3426
+},
+{
+"title": "Shark Tank India S2 | Ep. 37 | 'Zoe' को Taste करके Sharks ने कहा 'ये क्या है'?  | Full Episode",
+"id": "SyNok6M0HqQ",
+"date": "2026-12-06",
+"dur": 3282
+},
+{
 "title": "India’s first Semi-Permanent Hair Color Brand | Shark Tank India Season 2 | Iconic Pitches'",
 "id": "EWOjelkeKkU",
 "date": "2026-12-02",
@@ -1902,7 +1914,7 @@ window.EPISODES = {
 "dur": 2789
 },
 {
-"title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+"title": "Why Cheaper Missiles Could Help Prevent the Next War",
 "id": "vbLFDuAKZE0",
 "date": "2026-12-04",
 "dur": 2604

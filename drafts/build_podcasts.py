@@ -93,6 +93,14 @@ def duration(vid):
     return None
 
 
+SHORTS_ONLY = {
+    "Neil Patel": "UCl-Zrl0QhF66lu1aGXaTbfw",
+    "Leila Hormozi": "UCZuY75gOI808Rqyr6LgxVww",
+    "Finance With Sharan": "UCBI57iTXtmJoaI6Ht7MgcfA",
+    "Nikhil Kamath": "UCRv4waLxgUN0Z-yb2I1Fq4A",
+    "CNBC Make It": "UCvJJ_dzjViJCoLf5uKUTwoA",
+    "Business Insider": "UCHJuQZuzapBh-CuhRYxIZrg",
+}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 old = {}
@@ -149,7 +157,7 @@ ALLOW = re.compile(r"\b(business|businesses|company|companies|startup|startups|f
 CORE = {"Alex Hormozi", "April Dunford", "Chris Voss", "Jeremy Miner", "Modern MBA", "Company Man", "Harvard Business Review", "Wendover Productions", "ColdFusion",
         "Stanford GSB", "The Plain Bagel", "Patrick Boyle", "Aswath Damodaran", "CA Rachana Ranade", "Zerodha Varsity", "Akshat Shrivastava", "Codie Sanchez", "Dan Martell",
         "Shark Tank India", "a16z", "Sequoia Capital", "Asianometry", "Labour Law Advisor", "Y Combinator", "20VC", "My First Million", "Acquired", "Think School", "How I Built This",
-        "McKinsey & Company", "The Leadership Podcast", "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
+        "Neil Patel", "Leila Hormozi", "Finance With Sharan", "Nikhil Kamath", "McKinsey & Company", "The Leadership Podcast", "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
 def relevant(show, title):
     if BLOCK.search(title): return False
     return True if show in CORE else bool(ALLOW.search(title))
@@ -162,6 +170,22 @@ print(f"removed {len(removed)} off-topic episodes")
 for sh, t in removed[:14]: print("  -", sh, "|", t[:70])
 
 # ---- Shorts feed: business videos under 3 minutes, newest first, channels mixed ----
+seen_ids = {c["id"] for c in short_cands}
+for show, cid in list(CHANNELS.items()) + list(SHORTS_ONLY.items()):
+    try:
+        req = urllib.request.Request("https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH" + cid[2:], headers={"User-Agent": "Mozilla/5.0"})
+        root = ET.fromstring(urllib.request.urlopen(req, timeout=25).read())
+        n = 0
+        for e in root.findall("a:entry", NS):
+            vid = e.findtext("yt:videoId", namespaces=NS); title = (e.findtext("a:title", namespaces=NS) or "").strip()
+            if not vid or not title or vid in seen_ids:
+                continue
+            seen_ids.add(vid); n += 1
+            short_cands.append({"title": re.sub(r"\s*#\w+", "", title).strip() or title, "id": vid, "show": show,
+                                "date": (e.findtext("a:published", namespaces=NS) or "")[:10]})
+        print(f"shorts list {show:24} +{n}")
+    except Exception as ex:
+        print(f"shorts list {show:24} none ({str(ex)[:30]})")
 SHORTS_OUT = OUT.with_name("shorts.js")
 old_shorts = []
 if SHORTS_OUT.exists():
@@ -176,7 +200,7 @@ for c in short_cands:
         if d is not None:
             DUR[c["id"]] = d
 from datetime import date as _date, timedelta as _td
-cutoff = (_date.today() - _td(days=60)).isoformat()
+cutoff = (_date.today() - _td(days=120)).isoformat()
 pool = {x["id"]: x for x in old_shorts}
 for c in short_cands:
     d = DUR.get(c["id"])
@@ -187,7 +211,7 @@ pool.sort(key=lambda x: x["date"], reverse=True)
 by_show, order = {}, []
 for x in pool:
     by_show.setdefault(x["show"], []).append(x)
-while any(by_show.values()) and len(order) < 200:        # round-robin so one channel never takes over the feed
+while any(by_show.values()) and len(order) < 900:        # round-robin so one channel never takes over the feed
     for sh in list(by_show):
         if by_show[sh]:
             order.append(by_show[sh].pop(0))
