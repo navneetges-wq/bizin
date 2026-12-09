@@ -1,1 +1,126 @@
-{"queue":[],"approved":[],"rejected":[]}
+{
+ "queue": [
+  {
+   "id": "1SRFCOAjToA",
+   "start": 622,
+   "end": 718,
+   "title": "Focusing on donor needs instead of community needs",
+   "why": "Founders must focus on solving real customer problems rather than pandering to investor requirements.",
+   "show": "The Leadership Podcast",
+   "episode": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "1SRFCOAjToA",
+   "start": 2728,
+   "end": 2820,
+   "title": "The danger of over-constraining your team with guardrails",
+   "why": "Excessive rules and micro-management stifle team creativity and risk-taking.",
+   "show": "The Leadership Podcast",
+   "episode": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "jrb8kR-Uw7c",
+   "start": 530,
+   "end": 622,
+   "title": "A business can grow without getting stronger",
+   "why": "Massive user growth without revenue creates an unsustainable business model.",
+   "show": "Figuring Out",
+   "episode": "Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha | FO598 Raj Shamani",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "jrb8kR-Uw7c",
+   "start": 740,
+   "end": 810,
+   "title": "The danger of vanity metrics",
+   "why": "High app downloads can be misleading if users only utilize a single feature.",
+   "show": "Figuring Out",
+   "episode": "Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha | FO598 Raj Shamani",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "jrb8kR-Uw7c",
+   "start": 1050,
+   "end": 1133,
+   "title": "Transitioning from free to paid users",
+   "why": "Bundling various services into a single package can drastically increase paying subscribers.",
+   "show": "Figuring Out",
+   "episode": "Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha | FO598 Raj Shamani",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "03I663gDKk0",
+   "start": 530,
+   "end": 580,
+   "title": "The danger of chasing vanity metrics",
+   "why": "The speaker explains how focusing on revenue growth without profitability can lead to a business's downfall.",
+   "show": "Think School",
+   "episode": "WTF Is Wrong With SpiceJet? | How an Airline Bought for ₹2 Is on the Verge of Collapse Again",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "03I663gDKk0",
+   "start": 727,
+   "end": 794,
+   "title": "Three steps to a financial turnaround",
+   "why": "The speaker outlines three actionable strategies for turning a loss-making business into a profitable one.",
+   "show": "Think School",
+   "episode": "WTF Is Wrong With SpiceJet? | How an Airline Bought for ₹2 Is on the Verge of Collapse Again",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "kVrbqGu1NQM",
+   "start": 121,
+   "end": 175,
+   "title": "Ollama's origin story",
+   "why": "The founder explains how Ollama pivoted from infrastructure to AI developer tools.",
+   "show": "Y Combinator",
+   "episode": "How Ollama Stays Lean While Serving 10 Million Developers",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "kVrbqGu1NQM",
+   "start": 625,
+   "end": 655,
+   "title": "Small teams can build big things",
+   "why": "Ollama serves 10 million developers with just 16 people total.",
+   "show": "Y Combinator",
+   "episode": "How Ollama Stays Lean While Serving 10 Million Developers",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "TJq5x1Lg8no",
+   "start": 44,
+   "end": 125,
+   "title": "Social Cues in the First Seconds",
+   "why": "Explains how prospects judge your tone and body language instantly, impacting whether they trust you.",
+   "show": "Jeremy Miner",
+   "episode": "How To Start A Sales Call... (Complete Guide)",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "TJq5x1Lg8no",
+   "start": 305,
+   "end": 371,
+   "title": "Using Connection Questions to Disarm Prospects",
+   "why": "Teaches how to shift focus to the prospect and drop their guard using NEPQ questions.",
+   "show": "Jeremy Miner",
+   "episode": "How To Start A Sales Call... (Complete Guide)",
+   "suggested": "2026-12-09"
+  },
+  {
+   "id": "TJq5x1Lg8no",
+   "start": 1738,
+   "end": 1813,
+   "title": "Situation Questions Around the Three-Minute Mark",
+   "why": "Demonstrates when and why to ask situation questions to uncover the prospect's real problems.",
+   "show": "Jeremy Miner",
+   "episode": "How To Start A Sales Call... (Complete Guide)",
+   "suggested": "2026-12-09"
+  }
+ ],
+ "approved": [],
+ "rejected": []
+}
