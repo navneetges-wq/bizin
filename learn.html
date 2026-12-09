@@ -298,7 +298,21 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 </script>
 <script src="highlights.js" defer></script>
 <!-- Zoho SalesIQ chat -->
-<style>@media (max-width: 900px) { .zsiq_floatmain, #zsiq_float, .zsiq-float { bottom: calc(84px + env(safe-area-inset-bottom)) !important; } }</style>
-<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq0360e7da6f7deaacbb51e2442acc912e90c65b458d98a91ca4ba221cb684f1b8" defer></script>
+<style>
+@media (max-width: 900px) { #zsiq_float, .zsiq-float { bottom: calc(84px + env(safe-area-inset-bottom)) !important; } }
+@media (max-width: 600px) {   /* keep the chat's close button below the iPhone status bar */
+  #zsiq_chat_wrap.chat-iframe-open { top: env(safe-area-inset-top) !important; height: calc(100% - env(safe-area-inset-top)) !important; max-height: none !important; bottom: auto !important; }
+}
+</style>
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){
+  var z=$zoho.salesiq, t=function(f){try{f()}catch(e){}};
+  t(function(){z.chat.theme("#f0a04b")});
+  t(function(){z.floatwindow.defaultview("chat")});             // straight to chat, skip the generic FAQ home
+  t(function(){z.floatwindow.onlinetitle("Ask Biz/n")});
+  t(function(){z.floatwindow.offlinetitle("Leave a note for Biz/n")});
+  t(function(){z.chat.title("Biz/n · Ask anything about business")});
+  t(function(){z.chat.messagehint("Ask about a story, a term, or the app…")});
+  t(function(){z.chatbutton.texts([["Ask Biz/n","Questions about a story or the app?"],["Leave a note","We'll reply by email"]])});
+}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq0360e7da6f7deaacbb51e2442acc912e90c65b458d98a91ca4ba221cb684f1b8" defer></script>
 </body>
 </html>
