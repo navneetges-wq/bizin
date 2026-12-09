@@ -7,7 +7,7 @@
 <link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -182,8 +182,26 @@ function headlines() {
 }
 const all = () => { forYou(); watch(); headlines(); };
 $("#shuffle").onclick = () => { all(); window.scrollTo({ top: 0, behavior: "smooth" }); };
-const m = $("#marq"); ["pointerdown", "touchstart"].forEach(ev => m.addEventListener(ev, () => m.classList.add("hold"), { passive: true }));
-["pointerup", "touchend", "touchcancel"].forEach(ev => addEventListener(ev, () => setTimeout(() => m.classList.remove("hold"), 1500), { passive: true }));
+// rows drift on their own, and can be swiped by hand; auto-drift resumes 2.5s after you let go
+function drifter(box, pxPerSec) {
+  let hold = false, t0 = 0, resume = 0, acc = 0;
+  const stop = () => { hold = true; clearTimeout(resume); };
+  const go = () => { clearTimeout(resume); resume = setTimeout(() => { hold = false; }, 2500); };
+  box.addEventListener("pointerdown", stop, { passive: true }); box.addEventListener("touchstart", stop, { passive: true });
+  box.addEventListener("wheel", () => { stop(); go(); }, { passive: true });
+  ["pointerup", "pointercancel", "touchend", "touchcancel", "mouseleave"].forEach(ev => box.addEventListener(ev, go, { passive: true }));
+  box.addEventListener("mouseenter", stop);
+  box.addEventListener("scroll", () => {                                  // seamless loop over the doubled track
+    const half = box.scrollWidth / 2; if (half <= box.clientWidth) return;
+    if (box.scrollLeft >= half) box.scrollLeft -= half; else if (box.scrollLeft <= 0 && hold) box.scrollLeft += half;
+  }, { passive: true });
+  const step = t => {
+    if (t0 && !hold && !document.hidden) { acc += (t - t0) / 1000 * pxPerSec; const n = Math.floor(acc); if (n) { box.scrollLeft += n; acc -= n; } }
+    t0 = t; requestAnimationFrame(step);
+  };
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(step);
+}
+drifter($("#marq"), 22); drifter($("#marqW"), 26);
 all();
 </script>
 <script src="highlights.js" defer></script>
