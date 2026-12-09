@@ -87,9 +87,10 @@ function markSeen(id) {
   try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
 }
 const fmt = s => s >= 60 ? Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") : s + "s";
-const CATS = ["All", "Founders", "Money", "Sales & marketing", "Negotiation", "Startups & AI", "Leadership", "India"];
+const CATS = ["All", "Podcast clips", "Founders", "Money", "Sales & marketing", "Negotiation", "Startups & AI", "Leadership", "India"];
 let cat = "All"; try { cat = sessionStorage.getItem("bizin.shorts.cat") || "All"; } catch (e) {}
-function unseenIn(c) { return all.filter(x => !seenSet.has(x.id) && (c === "All" || (x.cats || []).includes(c))); }
+const K = x => x.k || x.id;
+function unseenIn(c) { return all.filter(x => !seenSet.has(K(x)) && (c === "All" || (x.cats || []).includes(c))); }
 function paintChips() {
   $("cats").innerHTML = CATS.map(c => { const n = unseenIn(c).length; return (c === "All" || n) ? `<button aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<small>${n}</small></button>` : ""; }).join("");
   $("cats").querySelectorAll("button").forEach(b => b.onclick = () => { cat = b.dataset.c; try { sessionStorage.setItem("bizin.shorts.cat", cat); } catch (e) {} build(); });
@@ -105,6 +106,10 @@ function build() {
   if (io) cards.forEach(c => io.observe(c));
   paintChips();
 }
+fetch("clips.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(d => {
+  const c = ((d && d.approved) || []).slice().reverse().map(x => ({ ...x, k: x.id + "@" + x.start, cats: ["Podcast clips"], people: [x.show] }));
+  if (c.length) { all.unshift(...c); build(); }
+}).catch(() => {});
 function setIcon() { $("sndIco").innerHTML = muted ? ICON_OFF : ICON_ON; $("snd").setAttribute("aria-label", muted ? "Sound off" : "Sound on"); }
 setIcon();
 function post(frame, func) { try { frame.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*"); } catch (e) {} }
@@ -116,7 +121,7 @@ function mount(i) {
   const f = document.createElement("iframe");
   f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.setAttribute("allowfullscreen", "");
-  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&loop=1&playlist=${encodeURIComponent(x.id)}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&${x.k ? `start=${x.start}&end=${x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} });
   card.querySelector(".frame").appendChild(f);
   if (muted && !card.querySelector(".hint")) {
@@ -130,9 +135,9 @@ function activate(i) {
   if (i === current) return; current = i;
   cards.forEach((_, k) => { if (k !== i) unmount(k); });          // only the video on screen plays
   mount(i);
-  clearTimeout(window.__seenT); window.__seenT = setTimeout(() => { markSeen(list[i].id); }, 3000);
+  clearTimeout(window.__seenT); window.__seenT = setTimeout(() => { markSeen(K(list[i])); }, 3000);
   if (i > 0) $("swipe").style.opacity = 0;
-  $("yt").href = "https://www.youtube.com/shorts/" + encodeURIComponent(list[i].id);
+  $("yt").href = list[i].k ? `https://youtu.be/${encodeURIComponent(list[i].id)}?t=${list[i].start}` : "https://www.youtube.com/shorts/" + encodeURIComponent(list[i].id);
 }
 io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) activate(+e.target.dataset.i); }), { root: feed, threshold: [.6] });
 build();

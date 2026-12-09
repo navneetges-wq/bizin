@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Clip approvals · Biz/n</title>
+<style>
+:root { --bg:#0e0e0e; --card:#1a1a1a; --ink:#f4f1ea; --mute:#9a968e; --acc:#f0a04b; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; padding:calc(14px + env(safe-area-inset-top)) 14px 40px; }
+h1 { font-size:20px; margin:0 0 2px; } .sub { color:var(--mute); font-size:13px; margin-bottom:16px; }
+.card { background:var(--card); border-radius:14px; overflow:hidden; margin-bottom:16px; }
+.vid { position:relative; aspect-ratio:16/9; background:#000; }
+.vid iframe, .vid img { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
+.vid button { position:absolute; inset:0; background:none; border:0; color:#fff; font-size:15px; cursor:pointer; }
+.vid button span { background:rgba(0,0,0,.65); padding:8px 14px; border-radius:99px; }
+.body { padding:12px 14px 14px; }
+.t { font-weight:650; font-size:16px; } .why { margin:4px 0 6px; } .meta { color:var(--mute); font-size:12.5px; }
+.row { display:flex; gap:10px; margin-top:12px; }
+.row button { flex:1; padding:12px; border-radius:10px; border:0; font-size:15px; font-weight:600; cursor:pointer; }
+.yes { background:var(--acc); color:#111; } .no { background:#2b2b2b; color:var(--ink); }
+.setup { background:var(--card); border-radius:14px; padding:14px; }
+.setup input { width:100%; padding:11px; border-radius:9px; border:1px solid #333; background:#111; color:var(--ink); font-size:14px; margin:8px 0; }
+.setup ol { padding-left:18px; color:var(--mute); font-size:13.5px; }
+.empty { color:var(--mute); text-align:center; padding:40px 0; }
+.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#fff; color:#111; padding:9px 16px; border-radius:99px; font-size:14px; opacity:0; transition:opacity .2s; }
+.toast.on { opacity:1; }
+a { color:var(--acc); }
+</style>
+</head>
+<body>
+<h1>Clip approvals</h1>
+<div class="sub" id="sub">Only approved clips appear in Shorts.</div>
+<div id="app"></div>
+<div class="toast" id="toast"></div>
+<script>
+const REPO = "navneetges-wq/bizin", PATH = "clips.json", TK = "bizin.ghtoken";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const mmss = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 1800); };
+let token = localStorage.getItem(TK) || "", db = null, sha = null;
+
+const api = (path, opt = {}) => fetch("https://api.github.com/repos/" + REPO + "/contents/" + path, {
+  ...opt, headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", ...(opt.headers || {}) } });
+const decode = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g, "")), c => c.charCodeAt(0)));
+const encode = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+
+async function load() {
+  const r = await api(PATH + "?ref=main&t=" + Date.now());
+  if (r.status === 401 || r.status === 403) { localStorage.removeItem(TK); token = ""; return setup("That token didn't work. Paste a new one."); }
+  if (r.status === 404) { db = { queue: [], approved: [], rejected: [] }; sha = null; return render(); }
+  const j = await r.json(); sha = j.sha; db = JSON.parse(decode(j.content)); render();
+}
+
+async function decide(i, ok) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const c = db.queue[i];
+    const next = { ...db, queue: db.queue.filter((_, k) => k !== i) };
+    next[ok ? "approved" : "rejected"] = [...(db[ok ? "approved" : "rejected"] || []), { ...c, decided: new Date().toISOString().slice(0, 10) }];
+    const r = await api(PATH, { method: "PUT", body: JSON.stringify({ message: (ok ? "Approve" : "Reject") + " clip: " + c.title, content: encode(JSON.stringify(next, null, 1)), sha, branch: "main" }) });
+    if (r.ok) { const j = await r.json(); sha = j.content.sha; db = next; toast(ok ? "Approved, live in ~10 min" : "Rejected"); return render(); }
+    if (r.status === 409 || r.status === 422) { await load(); const k = db.queue.findIndex(x => x.id === c.id && x.start === c.start); if (k < 0) return render(); i = k; continue; }
+    return toast("Couldn't save (" + r.status + ")");
+  }
+}
+
+function setup(msg) {
+  $("app").innerHTML = `<div class="setup"><b>${esc(msg || "One-time setup on this phone")}</b>
+  <ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
+  <li>Repository access: <b>Only select repositories → bizin</b>.</li>
+  <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
+  <li>Generate, copy, paste below. It stays on this device only.</li></ol>
+  <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off"><div class="row"><button class="yes" id="save">Save</button></div></div>`;
+  $("save").onclick = () => { const v = $("tok").value.trim(); if (!v) return; token = v; localStorage.setItem(TK, v); load(); };
+}
+
+function render() {
+  const q = db.queue || [];
+  $("sub").textContent = `${q.length} waiting · ${(db.approved || []).length} live · ${(db.rejected || []).length} rejected`;
+  if (!q.length) { $("app").innerHTML = `<div class="empty">Nothing to review. New suggestions arrive every Monday.</div>`; return; }
+  $("app").innerHTML = q.map((c, i) => `<div class="card">
+    <div class="vid" data-i="${i}"><img src="https://i.ytimg.com/vi/${esc(c.id)}/hqdefault.jpg" alt=""><button><span>▶ Play ${mmss(c.start)}–${mmss(c.end)}</span></button></div>
+    <div class="body"><div class="t">${esc(c.title)}</div><div class="why">${esc(c.why)}</div>
+    <div class="meta">${esc(c.show)} · ${c.end - c.start}s · <a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
+    <div class="row"><button class="no" data-no="${i}">✗ Reject</button><button class="yes" data-yes="${i}">✓ Approve</button></div></div></div>`).join("");
+  document.querySelectorAll(".vid").forEach(v => v.querySelector("button").onclick = () => {
+    const c = q[+v.dataset.i];
+    v.innerHTML = `<iframe allow="autoplay; encrypted-media" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.id)}?start=${c.start}&end=${c.end}&autoplay=1&playsinline=1&rel=0"></iframe>`;
+  });
+  document.querySelectorAll("[data-yes]").forEach(b => b.onclick = () => { b.disabled = true; decide(+b.dataset.yes, true); });
+  document.querySelectorAll("[data-no]").forEach(b => b.onclick = () => { b.disabled = true; decide(+b.dataset.no, false); });
+}
+
+token ? load() : setup();
+</script>
+</body>
