@@ -6,34 +6,57 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Clip approvals · Biz/n</title>
 <style>
-:root { --bg:#0e0e0e; --card:#1a1a1a; --ink:#f4f1ea; --mute:#9a968e; --acc:#f0a04b; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; padding:calc(14px + env(safe-area-inset-top)) 14px 40px; }
+:root { --bg:#0e0e0e; --card:#1a1a1a; --ink:#f4f1ea; --mute:#9a968e; --acc:#f0a04b; --line:#2b2b2b; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; padding:calc(14px + env(safe-area-inset-top)) 14px 40px; max-width:640px; margin:0 auto; }
 h1 { font-size:20px; margin:0 0 2px; } .sub { color:var(--mute); font-size:13px; margin-bottom:16px; }
-.card { background:var(--card); border-radius:14px; overflow:hidden; margin-bottom:16px; }
+.card { background:var(--card); border-radius:14px; overflow:hidden; margin-bottom:18px; }
 .vid { position:relative; aspect-ratio:16/9; background:#000; }
 .vid iframe, .vid img { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
-.vid button { position:absolute; inset:0; background:none; border:0; color:#fff; font-size:15px; cursor:pointer; }
-.vid button span { background:rgba(0,0,0,.65); padding:8px 14px; border-radius:99px; }
+.vid .cover { position:absolute; inset:0; background:none; border:0; color:#fff; font-size:15px; cursor:pointer; }
+.vid .cover span { background:rgba(0,0,0,.7); padding:8px 14px; border-radius:99px; }
 .body { padding:12px 14px 14px; }
 .t { font-weight:650; font-size:16px; } .why { margin:4px 0 6px; } .meta { color:var(--mute); font-size:12.5px; }
+a { color:var(--acc); }
+
+/* timeline */
+.tl { margin-top:14px; }
+.tlhead { display:flex; justify-content:space-between; font-size:12px; color:var(--mute); margin-bottom:6px; }
+.bar { position:relative; height:44px; background:#121212; border:1px solid var(--line); border-radius:8px; touch-action:none; user-select:none; }
+.seg { position:absolute; top:6px; bottom:6px; background:rgba(240,160,75,.28); border:2px solid var(--acc); border-radius:6px; }
+.seg i { position:absolute; top:-2px; bottom:-2px; width:22px; cursor:ew-resize; }
+.seg i::after { content:""; position:absolute; top:8px; bottom:8px; left:9px; width:4px; border-radius:2px; background:var(--acc); }
+.seg i.l { left:-12px; } .seg i.r { right:-12px; }
+.seg b { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:11px; color:#fff; pointer-events:none; }
+.ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; pointer-events:none; display:none; }
+.ticks { display:flex; justify-content:space-between; font-size:11px; color:#666; margin-top:3px; font-variant-numeric:tabular-nums; }
+
+.parts { margin-top:12px; display:grid; gap:8px; }
+.part { background:#121212; border-radius:10px; padding:10px; }
+.ptop { display:flex; align-items:center; gap:8px; }
+.pnum { width:22px; height:22px; border-radius:50%; background:var(--acc); color:#111; font-size:12px; font-weight:700; display:grid; place-items:center; flex:none; }
+.range { font-size:17px; font-weight:700; font-variant-numeric:tabular-nums; }
+.range span { color:var(--mute); font-weight:500; margin:0 6px; }
+.plen { margin-left:auto; color:var(--mute); font-size:12.5px; }
+.pbtns { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:8px; }
+.edge { display:flex; align-items:center; gap:4px; }
+.edge small { color:var(--mute); font-size:11.5px; width:34px; }
+.edge button, .pact button { padding:6px 0; flex:1; border-radius:7px; border:0; background:var(--line); color:var(--ink); font-size:12.5px; cursor:pointer; }
+.edge button.now { background:#3a2c1a; color:var(--acc); flex:1.6; }
+.pact { display:flex; gap:6px; margin-top:8px; }
+.add { width:100%; padding:10px; border-radius:10px; border:1px dashed #444; background:none; color:var(--acc); font-size:14px; cursor:pointer; }
+.total { font-size:13px; color:var(--mute); margin-top:8px; }
+.total b { color:var(--ink); }
+
 .row { display:flex; gap:10px; margin-top:12px; }
 .row button { flex:1; padding:12px; border-radius:10px; border:0; font-size:15px; font-weight:600; cursor:pointer; }
-.yes { background:var(--acc); color:#111; } .no { background:#2b2b2b; color:var(--ink); }
+.yes { background:var(--acc); color:#111; } .no { background:var(--line); color:var(--ink); }
 .setup { background:var(--card); border-radius:14px; padding:14px; }
 .setup input { width:100%; padding:11px; border-radius:9px; border:1px solid #333; background:#111; color:var(--ink); font-size:14px; margin:8px 0; }
 .setup ol { padding-left:18px; color:var(--mute); font-size:13.5px; }
 .empty { color:var(--mute); text-align:center; padding:40px 0; }
-.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#fff; color:#111; padding:9px 16px; border-radius:99px; font-size:14px; opacity:0; transition:opacity .2s; }
+.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#fff; color:#111; padding:9px 16px; border-radius:99px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
 .toast.on { opacity:1; }
-a { color:var(--acc); }
-.trim { margin-top:12px; background:#121212; border-radius:10px; padding:10px; display:grid; gap:8px; }
-.tr { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
-.tr b { width:40px; font-size:13px; color:var(--mute); font-weight:600; }
-.tr .v { min-width:52px; font-variant-numeric:tabular-nums; font-weight:650; }
-.tr button { padding:7px 9px; border-radius:8px; border:0; background:#2b2b2b; color:var(--ink); font-size:13px; cursor:pointer; }
-.tr button.now { background:#3a2c1a; color:var(--acc); }
-.len { font-size:12.5px; color:var(--mute); }
 </style>
 </head>
 <body>
@@ -45,15 +68,16 @@ a { color:var(--acc); }
 const REPO = "navneetges-wq/bizin", PATH = "clips.json", TK = "bizin.ghtoken";
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const mmss = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
-const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 1800); };
-let edits = {}; const curT = {};
+const mmss = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+const len = s => s >= 60 ? `${Math.floor(s / 60)}m ${s % 60}s` : `${s}s`;
+const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 1900); };
 let token = localStorage.getItem(TK) || "", db = null, sha = null;
+const parts = {}, curT = {}, playing = {};      // per card index: [{s,e}], player time, which part is previewing
 
 const api = (path, opt = {}) => fetch("https://api.github.com/repos/" + REPO + "/contents/" + path, {
   ...opt, headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", ...(opt.headers || {}) } });
 const decode = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g, "")), c => c.charCodeAt(0)));
-const encode = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+const encode = s => { const b = new TextEncoder().encode(s); let o = ""; for (let i = 0; i < b.length; i += 8192) o += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(o); };
 
 async function load() {
   const r = await api(PATH + "?ref=main&t=" + Date.now());
@@ -62,80 +86,135 @@ async function load() {
   const j = await r.json(); sha = j.sha; db = JSON.parse(decode(j.content)); render();
 }
 
-async function decide(i, ok) {
+async function decide(c, ok) {
+  const p = (parts[c._i] || []).map(x => ({ s: Math.round(x.s), e: Math.round(x.e) })).sort((a, b) => a.s - b.s);
+  const { _i, ...clip } = c;
+  const out = { ...clip, start: p[0].s, end: p[p.length - 1].e, parts: p, k0: c.id + "@" + c.start, decided: new Date().toISOString().slice(0, 10) };
   for (let attempt = 0; attempt < 3; attempt++) {
-    const c = { ...db.queue[i], ...(edits[db.queue[i].id + "@" + db.queue[i].start] || {}) };
-    const next = { ...db, queue: db.queue.filter((_, k) => k !== i) };
-    next[ok ? "approved" : "rejected"] = [...(db[ok ? "approved" : "rejected"] || []), { ...c, decided: new Date().toISOString().slice(0, 10) }];
+    const rest = db.queue.filter(x => !(x.id === c.id && x.start === c.start));
+    const next = { ...db, queue: rest };
+    next[ok ? "approved" : "rejected"] = [...(db[ok ? "approved" : "rejected"] || []), ok ? out : { ...clip, decided: out.decided }];
     const r = await api(PATH, { method: "PUT", body: JSON.stringify({ message: (ok ? "Approve" : "Reject") + " clip: " + c.title, content: encode(JSON.stringify(next, null, 1)), sha, branch: "main" }) });
     if (r.ok) { const j = await r.json(); sha = j.content.sha; db = next; toast(ok ? "Approved, live in ~10 min" : "Rejected"); return render(); }
-    if (r.status === 409 || r.status === 422) { await load(); const o = db.queue[i]; const k = db.queue.findIndex(x => x.id === o.id && x.start === o.start); if (k < 0) return render(); i = k; continue; }
+    if (r.status === 409 || r.status === 422) { const keep = { ...parts }; await load(); Object.assign(parts, keep); continue; }
     return toast("Couldn't save (" + r.status + ")");
   }
+  toast("Couldn't save, try again");
 }
 
 function setup(msg) {
   $("app").innerHTML = `<div class="setup"><b>${esc(msg || "One-time setup on this phone")}</b>
   <ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
   <li>Repository access: <b>Only select repositories → bizin</b>.</li>
-  <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
+  <li>Add permissions → <b>Contents: Read and write</b>. Nothing else.</li>
   <li>Generate, copy, paste below. It stays on this device only.</li></ol>
   <input id="tok" type="password" placeholder="github_pat_…" autocomplete="off"><div class="row"><button class="yes" id="save">Save</button></div></div>`;
   $("save").onclick = () => { const v = $("tok").value.trim(); if (!v) return; token = v; localStorage.setItem(TK, v); load(); };
+}
+
+/* ---------- one card ---------- */
+function windowOf(i) {                 // the stretch of the episode the timeline shows
+  const p = parts[i], lo = Math.min(...p.map(x => x.s)), hi = Math.max(...p.map(x => x.e));
+  const pad = Math.max(60, (hi - lo) * 0.5);
+  return { a: Math.max(0, Math.floor((lo - pad) / 10) * 10), b: Math.ceil((hi + pad) / 10) * 10 };
+}
+function play(i, from, upto) {
+  const c = db.queue[i], v = document.querySelector(`.vid[data-i="${i}"]`);
+  playing[i] = upto;
+  v.innerHTML = `<iframe allow="autoplay; encrypted-media" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.id)}?start=${Math.floor(from)}${upto ? "&end=" + Math.ceil(upto) : ""}&autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
+  const f = v.querySelector("iframe"); f.dataset.i = i;
+  f.onload = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} };
+}
+function paint(i) {
+  const card = document.querySelector(`.card[data-i="${i}"]`), p = parts[i], w = card._win || (card._win = windowOf(i));
+  const pct = t => ((t - w.a) / (w.b - w.a)) * 100;
+  const bar = card.querySelector(".bar");
+  bar.querySelectorAll(".seg").forEach(n => n.remove());
+  p.forEach((x, k) => {
+    const d = document.createElement("div"); d.className = "seg"; d.dataset.k = k;
+    d.style.left = pct(x.s) + "%"; d.style.width = (pct(x.e) - pct(x.s)) + "%";
+    d.innerHTML = `<i class="l" data-h="s"></i><b>${p.length > 1 ? k + 1 : ""}</b><i class="r" data-h="e"></i>`;
+    bar.appendChild(d);
+  });
+  card.querySelector(".ticks").innerHTML = [0, 1, 2, 3, 4].map(n => `<span>${mmss(w.a + (w.b - w.a) * n / 4)}</span>`).join("");
+  card.querySelector(".parts").innerHTML = p.map((x, k) => `<div class="part" data-k="${k}">
+    <div class="ptop"><div class="pnum">${k + 1}</div><div class="range">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div></div>
+    <div class="pbtns">
+      <div class="edge"><small>Start</small><button data-n="s:-5">−5</button><button data-n="s:-1">−1</button><button data-n="s:1">+1</button><button data-n="s:5">+5</button></div>
+      <div class="edge"><small>End</small><button data-n="e:-5">−5</button><button data-n="e:-1">−1</button><button data-n="e:1">+1</button><button data-n="e:5">+5</button></div>
+    </div>
+    <div class="pact"><button data-pl>▶ Play this part</button><button class="now" data-now="s">Start = now</button><button class="now" data-now="e">End = now</button>${p.length > 1 ? `<button data-rm>Remove</button>` : ""}</div>
+  </div>`).join("");
+  const tot = p.reduce((n, x) => n + Math.round(x.e - x.s), 0);
+  card.querySelector(".total").innerHTML = `${p.length > 1 ? `${p.length} parts play back to back · ` : ""}Total <b>${len(tot)}</b>${tot > 180 ? " · long for a Short" : ""}`;
+  card.querySelectorAll(".part").forEach(el => {
+    const k = +el.dataset.k;
+    el.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { const [h, d] = b.dataset.n.split(":"); setEdge(i, k, h, p[k][h] + +d, true); });
+    el.querySelectorAll("[data-now]").forEach(b => b.onclick = () => { if (curT[i] == null) return toast("Play the video, pause at the spot, then tap this"); setEdge(i, k, b.dataset.now, curT[i], false); });
+    el.querySelector("[data-pl]").onclick = () => play(i, p[k].s, p[k].e);
+    const rm = el.querySelector("[data-rm]"); if (rm) rm.onclick = () => { p.splice(k, 1); card._win = null; paint(i); };
+  });
+}
+function setEdge(i, k, h, t, preview) {
+  const x = parts[i][k]; t = Math.max(0, Math.round(t));
+  if (h === "s") x.s = Math.min(t, x.e - 3); else x.e = Math.max(t, x.s + 3);
+  const card = document.querySelector(`.card[data-i="${i}"]`); const w = card._win;
+  if (x.s < w.a || x.e > w.b) card._win = null;
+  paint(i);
+  if (preview) play(i, h === "s" ? x.s : Math.max(x.s, x.e - 4), x.e);
+}
+function drag(i, bar) {
+  bar.onpointerdown = ev => {
+    const h = ev.target.dataset.h, seg = ev.target.closest(".seg"); if (!h || !seg) return;
+    const k = +seg.dataset.k, card = bar.closest(".card"), w = card._win, r = bar.getBoundingClientRect();
+    bar.setPointerCapture(ev.pointerId);
+    const move = e => { const t = w.a + (Math.min(Math.max(e.clientX - r.left, 0), r.width) / r.width) * (w.b - w.a); const x = parts[i][k];
+      if (h === "s") x.s = Math.min(Math.round(t), x.e - 3); else x.e = Math.max(Math.round(t), x.s + 3); paint(i); };
+    bar.onpointermove = move;
+    bar.onpointerup = () => { bar.onpointermove = bar.onpointerup = null; const x = parts[i][k]; play(i, h === "s" ? x.s : Math.max(x.s, x.e - 4), x.e); };
+  };
 }
 
 function render() {
   const q = db.queue || [];
   $("sub").textContent = `${q.length} waiting · ${(db.approved || []).length} live · ${(db.rejected || []).length} rejected`;
   if (!q.length) { $("app").innerHTML = `<div class="empty">Nothing to review. New suggestions arrive every Monday.</div>`; return; }
-  $("app").innerHTML = q.map((c, i) => `<div class="card">
-    <div class="vid" data-i="${i}"><img src="https://i.ytimg.com/vi/${esc(c.id)}/hqdefault.jpg" alt=""><button><span>▶ Play ${mmss(c.start)}–${mmss(c.end)}</span></button></div>
+  q.forEach((c, i) => { if (!parts[i] || parts[i]._key !== c.id + "@" + c.start) { parts[i] = (c.parts || [{ s: c.start, e: c.end }]).map(x => ({ ...x })); parts[i]._key = c.id + "@" + c.start; } });
+  $("app").innerHTML = q.map((c, i) => `<div class="card" data-i="${i}">
+    <div class="vid" data-i="${i}"><img src="https://i.ytimg.com/vi/${esc(c.id)}/hqdefault.jpg" alt=""><button class="cover"><span>▶ Preview the clip</span></button></div>
     <div class="body"><div class="t">${esc(c.title)}</div><div class="why">${esc(c.why)}</div>
-    <div class="meta">${esc(c.show)} · ${c.end - c.start}s · <a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
-    <div class="trim" data-t="${i}">
-      ${["start","end"].map(w => `<div class="tr"><b>${w === "start" ? "Start" : "End"}</b><span class="v" data-v="${w}"></span>
-      <button data-d="${w}:-5">−5s</button><button data-d="${w}:-1">−1s</button><button data-d="${w}:1">+1s</button><button data-d="${w}:5">+5s</button>
-      <button class="now" data-now="${w}">Set to now</button></div>`).join("")}
-      <div class="len" data-len></div></div>
-    <div class="row"><button class="no" data-no="${i}">✗ Reject</button><button class="yes" data-yes="${i}">✓ Approve</button></div></div></div>`).join("");
-  const key = c => c.id + "@" + c.start;
-  const cur = i => ({ start: q[i].start, end: q[i].end, ...(edits[key(q[i])] || {}) });
-  const play = (i, from) => {
-    const v = document.querySelector(`.vid[data-i="${i}"]`), t = cur(i), c = q[i];
-    v.innerHTML = `<iframe allow="autoplay; encrypted-media" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.id)}?start=${from ?? t.start}&end=${t.end}&autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
-    const f = v.querySelector("iframe"); f.dataset.i = i;
-    f.onload = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} };
-  };
-  const paint = i => {
-    const box = document.querySelector(`.trim[data-t="${i}"]`), t = cur(i);
-    box.querySelector('[data-v="start"]').textContent = mmss(t.start);
-    box.querySelector('[data-v="end"]').textContent = mmss(t.end);
-    const n = t.end - t.start; box.querySelector("[data-len]").textContent = `Length ${n}s` + (n < 10 ? " · too short" : n > 180 ? " · long for a clip" : "") + (edits[key(q[i])] ? " · edited" : "");
-  };
-  const set = (i, w, val) => {
-    const t = cur(i); t[w] = Math.max(0, Math.round(val));
-    if (t.end <= t.start + 5) { if (w === "start") t.end = t.start + 5; else t.start = Math.max(0, t.end - 5); }
-    edits[key(q[i])] = t; paint(i);
-    play(i, w === "end" ? Math.max(t.start, t.end - 5) : t.start);   // replay so you can hear the cut
-  };
-  q.forEach((_, i) => paint(i));
-  document.querySelectorAll(".vid").forEach(v => v.querySelector("button").onclick = () => play(+v.dataset.i));
-  document.querySelectorAll(".trim").forEach(box => {
-    const i = +box.dataset.t;
-    box.querySelectorAll("[data-d]").forEach(b => b.onclick = () => { const [w, d] = b.dataset.d.split(":"); set(i, w, cur(i)[w] + +d); });
-    box.querySelectorAll("[data-now]").forEach(b => b.onclick = () => {
-      if (curT[i] == null) return toast("Play the clip first, pause where you want it");
-      set(i, b.dataset.now, curT[i]);
-    });
+    <div class="meta">${esc(c.show)} · <a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
+    <div class="tl"><div class="tlhead"><span>Drag the orange edges to change where it starts and ends</span></div>
+      <div class="bar"><div class="ph"></div></div><div class="ticks"></div></div>
+    <div class="parts"></div>
+    <button class="add" data-add>+ Add another part from this episode</button>
+    <div class="total"></div>
+    <div class="row"><button class="no" data-no>✗ Reject</button><button class="yes" data-yes>✓ Approve</button></div></div></div>`).join("");
+  document.querySelectorAll(".card").forEach(card => {
+    const i = +card.dataset.i, c = q[i];
+    paint(i); drag(i, card.querySelector(".bar"));
+    card.querySelector(".cover").onclick = () => play(i, parts[i][0].s, parts[i].length === 1 ? parts[i][0].e : 0);
+    card.querySelector("[data-add]").onclick = () => {
+      const p = parts[i], from = curT[i] != null && !p.some(x => curT[i] >= x.s && curT[i] <= x.e) ? Math.round(curT[i]) : Math.max(...p.map(x => x.e)) + 30;
+      p.push({ s: from, e: from + 30 }); p.sort((a, b) => a.s - b.s); card._win = null; paint(i);
+      toast("Part added. Adjust its start and end.");
+    };
+    card.querySelector("[data-yes]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, true); };
+    card.querySelector("[data-no]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, false); };
   });
-  document.querySelectorAll("[data-yes]").forEach(b => b.onclick = () => { b.disabled = true; decide(+b.dataset.yes, true); });
-  document.querySelectorAll("[data-no]").forEach(b => b.onclick = () => { b.disabled = true; decide(+b.dataset.no, false); });
 }
 
+/* live playhead on the timeline */
 addEventListener("message", e => {
   if (!/youtube/.test(e.origin)) return;
-  try { const d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; const t = d && d.info && d.info.currentTime;
-    if (t != null) { const f = [...document.querySelectorAll(".vid iframe")].find(x => x.contentWindow === e.source); if (f) curT[+f.dataset.i] = t; } } catch (_) {}
+  try {
+    const d = typeof e.data === "string" ? JSON.parse(e.data) : e.data, t = d && d.info && d.info.currentTime;
+    if (t == null) return;
+    const f = [...document.querySelectorAll(".vid iframe")].find(x => x.contentWindow === e.source); if (!f) return;
+    const i = +f.dataset.i; curT[i] = t;
+    const card = document.querySelector(`.card[data-i="${i}"]`), w = card && card._win; if (!w) return;
+    const ph = card.querySelector(".ph"); ph.style.display = t >= w.a && t <= w.b ? "block" : "none"; ph.style.left = ((t - w.a) / (w.b - w.a)) * 100 + "%";
+  } catch (_) {}
 });
 token ? load() : setup();
 </script>

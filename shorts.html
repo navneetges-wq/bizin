@@ -121,7 +121,7 @@ function mount(i) {
   const f = document.createElement("iframe");
   f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.setAttribute("allowfullscreen", "");
-  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&${x.k ? `start=${x.start}&end=${x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&${x.k ? `start=${x.start}${(x.parts || []).length > 1 ? "" : "&end=" + x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} });
   card.querySelector(".frame").appendChild(f);
   if (muted && !card.querySelector(".hint")) {
@@ -149,6 +149,16 @@ $("snd").onclick = () => {
   document.querySelectorAll(".hint").forEach(n => n.remove());
 };
 // a video its owner won't let play outside YouTube: skip to the next one
+addEventListener("message", e => {      // multi-part clips: jump to the next part, stop after the last
+  if (!/youtube/.test(e.origin)) return;
+  let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (_) { return; }
+  const t = d && d.info && d.info.currentTime, x = list[current], f = cards[current] && cards[current].querySelector("iframe");
+  if (t == null || !x || !f || f.contentWindow !== e.source || (x.parts || []).length < 2) return;
+  const k = x.parts.findIndex(p => t < p.e - 0.3);
+  const seek = s => f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "seekTo", args: [s, true] }), "*");
+  if (k < 0) { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*"); return; }
+  if (t < x.parts[k].s - 0.5) seek(x.parts[k].s);
+});
 addEventListener("message", e => {
   if (!/youtube/.test(e.origin)) return;
   let d; try { d = JSON.parse(e.data); } catch (x) { return; }
