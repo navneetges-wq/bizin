@@ -171,3 +171,24 @@ addEventListener("DOMContentLoaded", () => {
   }
   if (document.readyState === "loading") addEventListener("DOMContentLoaded", whenClear); else whenClear();
 })();
+
+/* Zoho SalesIQ chat bubble on every app page (sits above the tab bar) */
+(function () {
+  if (document.getElementById("zsiqscript")) return;
+  var st = document.createElement("style");
+  st.textContent = "@media (max-width:900px){#zsiq_float,.zsiq-float{bottom:calc(84px + env(safe-area-inset-bottom))!important}}" +
+    "@media (max-width:600px){#zsiq_chat_wrap.chat-iframe-open{top:env(safe-area-inset-top)!important;height:calc(100% - env(safe-area-inset-top))!important;max-height:none!important;bottom:auto!important}}";
+  document.head.appendChild(st);
+  window.$zoho = window.$zoho || {};
+  $zoho.salesiq = $zoho.salesiq || { ready: function () {
+    var z = $zoho.salesiq, t = function (f) { try { f(); } catch (e) {} };
+    t(function () { z.chat.theme("#f0a04b"); });
+    t(function () { z.floatwindow.onlinetitle("Ask BizIn"); });
+    t(function () { z.floatwindow.offlinetitle("Leave a note for BizIn"); });
+    t(function () { z.chat.messagehint("Ask about a story, a term, or the app…"); });
+  } };
+  var s = document.createElement("script");
+  s.id = "zsiqscript"; s.defer = true;
+  s.src = "https://salesiq.zohopublic.in/widget?wc=siq0360e7da6f7deaacbb51e2442acc912e90c65b458d98a91ca4ba221cb684f1b8";
+  setTimeout(function () { document.body.appendChild(s); }, 2500);   // after the page is up, so opening stays fast
+})();
