@@ -31,23 +31,21 @@ a { color:var(--acc); }
 .ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; pointer-events:none; display:none; }
 .ticks { display:flex; justify-content:space-between; font-size:11px; color:#666; margin-top:3px; font-variant-numeric:tabular-nums; }
 
-.parts { margin-top:12px; display:grid; gap:8px; }
-.part { background:#121212; border-radius:10px; padding:10px; }
-.ptop { display:flex; align-items:center; gap:8px; }
-.pnum { width:22px; height:22px; border-radius:50%; background:var(--acc); color:#111; font-size:12px; font-weight:700; display:grid; place-items:center; flex:none; }
-.range { font-size:17px; font-weight:700; font-variant-numeric:tabular-nums; }
-.range span { color:var(--mute); font-weight:500; margin:0 6px; }
+.parts { margin-top:10px; display:grid; gap:6px; }
+.part { display:flex; align-items:center; gap:10px; background:#121212; border:2px solid transparent; border-radius:10px; padding:8px 10px; cursor:pointer; }
+.part.sel { border-color:var(--acc); }
+.pnum { width:22px; height:22px; border-radius:50%; background:#333; color:var(--ink); font-size:12px; font-weight:700; display:grid; place-items:center; flex:none; }
+.part.sel .pnum { background:var(--acc); color:#111; }
+.range { font-size:16px; font-weight:700; font-variant-numeric:tabular-nums; }
+.range span { color:var(--mute); font-weight:500; margin:0 5px; }
 .plen { margin-left:auto; color:var(--mute); font-size:12.5px; }
-.pbtns { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:8px; }
-.edge { display:flex; align-items:center; gap:4px; }
-.edge small { color:var(--mute); font-size:11.5px; width:34px; }
-.edge button, .pact button { padding:6px 0; flex:1; border-radius:7px; border:0; background:var(--line); color:var(--ink); font-size:12.5px; cursor:pointer; }
-.edge button.now { background:#3a2c1a; color:var(--acc); flex:1.6; }
-.pact { display:flex; gap:6px; margin-top:8px; }
-.add { width:100%; padding:10px; border-radius:10px; border:1px dashed #444; background:none; color:var(--acc); font-size:14px; cursor:pointer; }
+.ib { width:32px; height:32px; border-radius:8px; border:0; background:var(--line); color:var(--ink); font-size:14px; cursor:pointer; flex:none; }
+.marks { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:10px; }
+.marks button { padding:10px 4px; border-radius:9px; border:0; background:#3a2c1a; color:var(--acc); font-size:13.5px; font-weight:600; cursor:pointer; }
+.hint2 { font-size:12px; color:var(--mute); margin-top:6px; }
+.seg.sel { background:rgba(240,160,75,.55); }
 .total { font-size:13px; color:var(--mute); margin-top:8px; }
 .total b { color:var(--ink); }
-
 .row { display:flex; gap:10px; margin-top:12px; }
 .row button { flex:1; padding:12px; border-radius:10px; border:0; font-size:15px; font-weight:600; cursor:pointer; }
 .yes { background:var(--acc); color:#111; } .no { background:var(--line); color:var(--ink); }
@@ -72,7 +70,7 @@ const mmss = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 360
 const len = s => s >= 60 ? `${Math.floor(s / 60)}m ${s % 60}s` : `${s}s`;
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 1900); };
 let token = localStorage.getItem(TK) || "", db = null, sha = null;
-const parts = {}, curT = {}, playing = {};      // per card index: [{s,e}], player time, which part is previewing
+const sel = {}, parts = {}, curT = {}, playing = {};      // per card index: [{s,e}], player time, which part is previewing
 
 const api = (path, opt = {}) => fetch("https://api.github.com/repos/" + REPO + "/contents/" + path, {
   ...opt, headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", ...(opt.headers || {}) } });
@@ -137,22 +135,18 @@ function paint(i) {
     bar.appendChild(d);
   });
   card.querySelector(".ticks").innerHTML = [0, 1, 2, 3, 4].map(n => `<span>${mmss(w.a + (w.b - w.a) * n / 4)}</span>`).join("");
-  card.querySelector(".parts").innerHTML = p.map((x, k) => `<div class="part" data-k="${k}">
-    <div class="ptop"><div class="pnum">${k + 1}</div><div class="range">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div></div>
-    <div class="pbtns">
-      <div class="edge"><small>Start</small><button data-n="s:-5">−5</button><button data-n="s:-1">−1</button><button data-n="s:1">+1</button><button data-n="s:5">+5</button></div>
-      <div class="edge"><small>End</small><button data-n="e:-5">−5</button><button data-n="e:-1">−1</button><button data-n="e:1">+1</button><button data-n="e:5">+5</button></div>
-    </div>
-    <div class="pact"><button data-pl>▶ Play this part</button><button class="now" data-now="s">Start = now</button><button class="now" data-now="e">End = now</button>${p.length > 1 ? `<button data-rm>Remove</button>` : ""}</div>
-  </div>`).join("");
+  const sl = sel[i] = Math.min(sel[i] || 0, p.length - 1);
+  bar.querySelectorAll(".seg").forEach(n => n.classList.toggle("sel", +n.dataset.k === sl));
+  card.querySelector(".parts").innerHTML = p.map((x, k) => `<div class="part${k === sl ? " sel" : ""}" data-k="${k}">
+    <div class="pnum">${k + 1}</div><div class="range">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div>
+    <button class="ib" data-pl aria-label="Play part">▶</button>${p.length > 1 ? `<button class="ib" data-rm aria-label="Remove part">✕</button>` : ""}</div>`).join("");
   const tot = p.reduce((n, x) => n + Math.round(x.e - x.s), 0);
-  card.querySelector(".total").innerHTML = `${p.length > 1 ? `${p.length} parts play back to back · ` : ""}Total <b>${len(tot)}</b>${tot > 180 ? " · long for a Short" : ""}`;
+  card.querySelector(".total").innerHTML = `${p.length > 1 ? `${p.length} parts, played back to back · ` : ""}Total <b>${len(tot)}</b>${tot > 180 ? " · long for a Short" : ""}`;
   card.querySelectorAll(".part").forEach(el => {
     const k = +el.dataset.k;
-    el.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { const [h, d] = b.dataset.n.split(":"); setEdge(i, k, h, p[k][h] + +d, true); });
-    el.querySelectorAll("[data-now]").forEach(b => b.onclick = () => { if (curT[i] == null) return toast("Play the video, pause at the spot, then tap this"); setEdge(i, k, b.dataset.now, curT[i], false); });
-    el.querySelector("[data-pl]").onclick = () => play(i, p[k].s, p[k].e);
-    const rm = el.querySelector("[data-rm]"); if (rm) rm.onclick = () => { p.splice(k, 1); card._win = null; paint(i); };
+    el.onclick = () => { sel[i] = k; paint(i); };
+    el.querySelector("[data-pl]").onclick = e => { e.stopPropagation(); sel[i] = k; paint(i); play(i, p[k].s, p[k].e); };
+    const rm = el.querySelector("[data-rm]"); if (rm) rm.onclick = e => { e.stopPropagation(); p.splice(k, 1); card._win = null; paint(i); };
   });
 }
 function setEdge(i, k, h, t, preview) {
@@ -165,8 +159,8 @@ function setEdge(i, k, h, t, preview) {
 }
 function drag(i, bar) {
   bar.onpointerdown = ev => {
-    const h = ev.target.dataset.h, seg = ev.target.closest(".seg"); if (!h || !seg) return;
-    const k = +seg.dataset.k, card = bar.closest(".card"), w = card._win, r = bar.getBoundingClientRect();
+    const h = ev.target.dataset.h, seg = ev.target.closest(".seg"); if (seg && !h) { sel[i] = +seg.dataset.k; return paint(i); } if (!h || !seg) return;
+    const k = sel[i] = +seg.dataset.k, card = bar.closest(".card"), w = card._win, r = bar.getBoundingClientRect();
     bar.setPointerCapture(ev.pointerId);
     const move = e => { const t = w.a + (Math.min(Math.max(e.clientX - r.left, 0), r.width) / r.width) * (w.b - w.a); const x = parts[i][k];
       if (h === "s") x.s = Math.min(Math.round(t), x.e - 3); else x.e = Math.max(Math.round(t), x.s + 3); paint(i); };
@@ -184,20 +178,26 @@ function render() {
     <div class="vid" data-i="${i}"><img src="https://i.ytimg.com/vi/${esc(c.id)}/hqdefault.jpg" alt=""><button class="cover"><span>▶ Preview the clip</span></button></div>
     <div class="body"><div class="t">${esc(c.title)}</div><div class="why">${esc(c.why)}</div>
     <div class="meta">${esc(c.show)} · <a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
-    <div class="tl"><div class="tlhead"><span>Drag the orange edges to change where it starts and ends</span></div>
+    <div class="tl"><div class="tlhead"><span>Drag the edges, or play and mark</span></div>
       <div class="bar"><div class="ph"></div></div><div class="ticks"></div></div>
     <div class="parts"></div>
-    <button class="add" data-add>+ Add another part from this episode</button>
+    <div class="marks"><button data-mk="s">[ Start here</button><button data-mk="e">End here ]</button><button data-add>+ New part here</button></div>
+    <div class="hint2">Play the video, pause at the moment, then tap. Marks apply to the highlighted part.</div>
     <div class="total"></div>
     <div class="row"><button class="no" data-no>✗ Reject</button><button class="yes" data-yes>✓ Approve</button></div></div></div>`).join("");
   document.querySelectorAll(".card").forEach(card => {
     const i = +card.dataset.i, c = q[i];
     paint(i); drag(i, card.querySelector(".bar"));
     card.querySelector(".cover").onclick = () => play(i, parts[i][0].s, parts[i].length === 1 ? parts[i][0].e : 0);
+    card.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => {
+      if (curT[i] == null) return toast("Play the video first, pause at the moment");
+      setEdge(i, sel[i] || 0, b.dataset.mk, curT[i], false);
+      toast((b.dataset.mk === "s" ? "Start" : "End") + " set to " + mmss(curT[i]));
+    });
     card.querySelector("[data-add]").onclick = () => {
-      const p = parts[i], from = curT[i] != null && !p.some(x => curT[i] >= x.s && curT[i] <= x.e) ? Math.round(curT[i]) : Math.max(...p.map(x => x.e)) + 30;
-      p.push({ s: from, e: from + 30 }); p.sort((a, b) => a.s - b.s); card._win = null; paint(i);
-      toast("Part added. Adjust its start and end.");
+      const p = parts[i], from = curT[i] != null ? Math.round(curT[i]) : Math.max(...p.map(x => x.e)) + 30;
+      p.push({ s: from, e: from + 30 }); p.sort((a, b) => a.s - b.s); sel[i] = p.findIndex(x => x.s === from);
+      card._win = null; paint(i); toast("New part at " + mmss(from) + ". Now play and tap End here.");
     };
     card.querySelector("[data-yes]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, true); };
     card.querySelector("[data-no]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, false); };
