@@ -48,6 +48,18 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Anupam Ne Har Product Ko Bareeki Se Parkha! | Pitcher Moment |",
+"id": "8H-Z_E-gMGg",
+"show": "Shark Tank India",
+"date": "2026-12-09",
+"dur": 45,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
 "title": "The Side of Warren Buffett You Never Heard Of",
 "id": "9LOdZHkd2IY",
 "show": "My First Million",
@@ -136,17 +148,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
-"id": "BnFoixAel2Y",
-"show": "Shark Tank India",
-"date": "2026-12-08",
-"dur": 32,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "Mark Hyman rarely snacks.",
 "id": "HqgS4PBNJdY",
 "show": "a16z",
@@ -231,6 +232,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Marathon, Memories & Milestones | CA Rachana Ranade |",
+"id": "4iQFqfo8z-4",
+"show": "CA Rachana Ranade",
+"date": "2026-12-08",
+"dur": 47,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Dell in the classroom",
 "id": "WsZj2aJ-eyc",
 "show": "Invest Like the Best",
@@ -252,18 +264,6 @@ window.SHORTS = [
 ],
 "people": [
 "Warren Buffett"
-]
-},
-{
-"title": "SEBI's Revised Closing Auction Session (CAS) Rules: Key Things to Know | CA Rachana Ranade |",
-"id": "R3lWE6hUL7k",
-"show": "CA Rachana Ranade",
-"date": "2026-12-07",
-"dur": 82,
-"cats": [
-"Money",
-"Sales & marketing",
-"India"
 ]
 },
 {
@@ -586,6 +586,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
+"id": "BnFoixAel2Y",
+"show": "Shark Tank India",
+"date": "2026-12-08",
+"dur": 32,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Airbnb didn't really Invent Anything",
 "id": "t-DYsFPs4F8",
 "show": "My First Million",
@@ -666,24 +677,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ranking the best use cases for AI in business",
-"id": "ngRlq-VJ_zY",
+"title": "You should hire young go getters for your business, no experience needed",
+"id": "yb_3paHZ00A",
 "show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 47,
+"date": "2026-12-08",
+"dur": 34,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
-"id": "Xh49RZKxfM8",
-"show": "Shark Tank India",
-"date": "2026-12-07",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
+"Leadership"
 ]
 },
 {
@@ -772,6 +772,18 @@ window.SHORTS = [
 ]
 },
 {
+"title": "SEBI's Revised Closing Auction Session (CAS) Rules: Key Things to Know | CA Rachana Ranade |",
+"id": "R3lWE6hUL7k",
+"show": "CA Rachana Ranade",
+"date": "2026-12-07",
+"dur": 82,
+"cats": [
+"Money",
+"Sales & marketing",
+"India"
+]
+},
+{
 "title": "The New Competitor",
 "id": "6GWAFcFO_Ls",
 "show": "Invest Like the Best",
@@ -789,18 +801,6 @@ window.SHORTS = [
 "dur": 56,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Swiggy at its lowest price, Why? | CA Rachana Ranade |",
-"id": "_2R-CPyqI_Y",
-"show": "CA Rachana Ranade",
-"date": "2026-12-05",
-"dur": 116,
-"cats": [
-"Money",
-"Sales & marketing",
-"India"
 ]
 },
 {
@@ -1077,6 +1077,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
+"id": "Xh49RZKxfM8",
+"show": "Shark Tank India",
+"date": "2026-12-07",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Warren Buffett's First Business at 15",
 "id": "ohQzAozy9qc",
 "show": "My First Million",
@@ -1156,24 +1167,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "GrokBot can run your whole business",
-"id": "H8ezCVwm-C4",
+"title": "Ranking the best use cases for AI in business",
+"id": "ngRlq-VJ_zY",
 "show": "Dan Martell",
 "date": "2026-12-07",
-"dur": 66,
+"dur": 47,
 "cats": [
-"Business"
-]
-},
-{
-"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
-"id": "KuRw3X4Byd0",
-"show": "Shark Tank India",
-"date": "2026-12-06",
-"dur": 39,
-"cats": [
-"Founders",
-"India"
+"Startups & AI"
 ]
 },
 {
@@ -1262,6 +1262,18 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Swiggy at its lowest price, Why? | CA Rachana Ranade |",
+"id": "_2R-CPyqI_Y",
+"show": "CA Rachana Ranade",
+"date": "2026-12-05",
+"dur": 116,
+"cats": [
+"Money",
+"Sales & marketing",
+"India"
+]
+},
+{
 "title": "Driverless cars and cancer",
 "id": "mxxnPjriIyU",
 "show": "Invest Like the Best",
@@ -1279,17 +1291,6 @@ window.SHORTS = [
 "dur": 111,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Why Defence stocks are back in the spotlight? | CA Rachana Ranade |",
-"id": "U4ANBPLtbFs",
-"show": "CA Rachana Ranade",
-"date": "2026-12-04",
-"dur": 155,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -1489,14 +1490,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
+"date": "2026-12-08",
+"dur": 82,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
@@ -1522,6 +1524,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
+"id": "KuRw3X4Byd0",
+"show": "Shark Tank India",
+"date": "2026-12-06",
+"dur": 39,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -1605,24 +1618,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You won't get replaced by AI (if you build these skills)",
-"id": "4xdU8spRc_A",
+"title": "GrokBot can run your whole business",
+"id": "H8ezCVwm-C4",
 "show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 63,
+"date": "2026-12-07",
+"dur": 66,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
-"id": "JhVRZuEB0io",
-"show": "Shark Tank India",
-"date": "2026-12-05",
-"dur": 45,
-"cats": [
-"Founders",
-"India"
+"Business"
 ]
 },
 {
@@ -1710,6 +1712,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why Defence stocks are back in the spotlight? | CA Rachana Ranade |",
+"id": "U4ANBPLtbFs",
+"show": "CA Rachana Ranade",
+"date": "2026-12-04",
+"dur": 155,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Why healthcare GDP should be higher, not lower",
 "id": "SNnbpKAOHps",
 "show": "Invest Like the Best",
@@ -1727,18 +1740,6 @@ window.SHORTS = [
 "dur": 134,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Jio & Accenture’s $480 Million AI Deal: Global AI Ambitions! | CA Rachana Ranade |",
-"id": "Wdnu8WwwVTk",
-"show": "CA Rachana Ranade",
-"date": "2026-12-03",
-"dur": 101,
-"cats": [
-"Money",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -1920,11 +1921,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
 "show": "Alex Hormozi",
 "date": "2026-12-07",
-"dur": 31,
+"dur": 39,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -1934,14 +1935,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Ask For A 40% Raise!",
-"id": "6ucImmoR5qc",
+"title": "Most People FAIL At This 60% Of The Time",
+"id": "maSwXoT-MzE",
 "show": "Chris Voss",
-"date": "2026-12-07",
-"dur": 58,
+"date": "2026-12-08",
+"dur": 48,
 "cats": [
-"Negotiation",
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
@@ -1953,6 +1953,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
+"id": "JhVRZuEB0io",
+"show": "Shark Tank India",
+"date": "2026-12-05",
+"dur": 45,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -2036,24 +2047,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI just killed Virtual Assistants",
-"id": "dfhvdYvgV5k",
+"title": "You won't get replaced by AI (if you build these skills)",
+"id": "4xdU8spRc_A",
 "show": "Dan Martell",
 "date": "2026-12-06",
-"dur": 32,
+"dur": 63,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
-"id": "JMEpVfl9Qk8",
-"show": "Shark Tank India",
-"date": "2026-12-04",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -2141,6 +2141,18 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Jio & Accenture’s $480 Million AI Deal: Global AI Ambitions! | CA Rachana Ranade |",
+"id": "Wdnu8WwwVTk",
+"show": "CA Rachana Ranade",
+"date": "2026-12-03",
+"dur": 101,
+"cats": [
+"Money",
+"Startups & AI",
+"India"
+]
+},
+{
 "title": "AI's long tail of retention",
 "id": "yxJABG1_F3Q",
 "show": "Invest Like the Best",
@@ -2158,17 +2170,6 @@ window.SHORTS = [
 "dur": 70,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Why Are Textile Stocks Rallying? | India's Big Export Opportunity! | CA Rachana Ranade |",
-"id": "Y-bO91nem10",
-"show": "CA Rachana Ranade",
-"date": "2026-12-01",
-"dur": 119,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -2351,11 +2352,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
+"date": "2026-12-07",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -2365,13 +2366,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
-"id": "5OsB0hOTuj4",
+"title": "How To Ask For A 40% Raise!",
+"id": "6ucImmoR5qc",
 "show": "Chris Voss",
-"date": "2026-12-05",
-"dur": 38,
+"date": "2026-12-07",
+"dur": 58,
 "cats": [
-"Negotiation"
+"Negotiation",
+"Startups & AI"
 ]
 },
 {
@@ -2383,6 +2385,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
+"id": "JMEpVfl9Qk8",
+"show": "Shark Tank India",
+"date": "2026-12-04",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -2465,24 +2478,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "ADHD actually makes you more money (if you do this)",
-"id": "4nX-iRBfRf4",
+"title": "AI just killed Virtual Assistants",
+"id": "dfhvdYvgV5k",
 "show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 46,
+"date": "2026-12-06",
+"dur": 32,
 "cats": [
-"Money"
-]
-},
-{
-"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
-"id": "1KV8H86IQ10",
-"show": "Shark Tank India",
-"date": "2026-12-03",
-"dur": 34,
-"cats": [
-"Founders",
-"India"
+"Startups & AI"
 ]
 },
 {
@@ -2555,6 +2557,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why Are Textile Stocks Rallying? | India's Big Export Opportunity! | CA Rachana Ranade |",
+"id": "Y-bO91nem10",
+"show": "CA Rachana Ranade",
+"date": "2026-12-01",
+"dur": 119,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "AI lets you throw money at the problem",
 "id": "04ZBFM-cc64",
 "show": "Invest Like the Best",
@@ -2573,17 +2586,6 @@ window.SHORTS = [
 "dur": 67,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Where Creativity Meets Inspiration | YouTube Summit 2026 | CA Rachana Ranade |",
-"id": "RtWX-tn3IiU",
-"show": "CA Rachana Ranade",
-"date": "2026-11-30",
-"dur": 63,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -2666,12 +2668,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ready For Takeoff | An Astronaut Lands at the GSB",
-"id": "J7REDOfPGBc",
+"title": "Why the Venture Capital Mindset Matters Now",
+"id": "Gr1IrVkilis",
 "show": "Stanford GSB",
-"date": "2026-10-15",
-"dur": 85,
+"date": "2026-11-09",
+"dur": 41,
 "cats": [
+"Startups & AI",
 "Leadership"
 ]
 },
@@ -2740,11 +2743,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do only one thing + do it for a very long time = getting whatever you want",
-"id": "o-hKd8TCnOE",
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 35,
+"dur": 84,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -2754,11 +2757,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Capitalism Is Great!",
-"id": "kPMu8zTbitY",
+"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
+"id": "5OsB0hOTuj4",
 "show": "Chris Voss",
-"date": "2026-12-04",
-"dur": 41,
+"date": "2026-12-05",
+"dur": 38,
 "cats": [
 "Negotiation"
 ]
@@ -2772,6 +2775,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
+"id": "1KV8H86IQ10",
+"show": "Shark Tank India",
+"date": "2026-12-03",
+"dur": 34,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -2851,25 +2865,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "3 Prompts that find you money",
-"id": "og7Pdm7k0YM",
+"title": "ADHD actually makes you more money (if you do this)",
+"id": "4nX-iRBfRf4",
 "show": "Dan Martell",
 "date": "2026-12-05",
-"dur": 57,
+"dur": 46,
 "cats": [
 "Money"
-]
-},
-{
-"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
-"id": "6ZFor7Fncys",
-"show": "Shark Tank India",
-"date": "2026-12-02",
-"dur": 37,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -2942,6 +2944,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Where Creativity Meets Inspiration | YouTube Summit 2026 | CA Rachana Ranade |",
+"id": "RtWX-tn3IiU",
+"show": "CA Rachana Ranade",
+"date": "2026-11-30",
+"dur": 63,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Why AI Will Never Become God",
 "id": "pV6BoiGTBL4",
 "show": "Invest Like the Best",
@@ -2959,17 +2972,6 @@ window.SHORTS = [
 "dur": 57,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Nifty India Defence Rally: What's Behind It? | CA Rachana Ranade |",
-"id": "z_EB66DvShA",
-"show": "CA Rachana Ranade",
-"date": "2026-11-27",
-"dur": 93,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -3052,13 +3054,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What is Impact Investing?",
-"id": "5SaMri6d0Io",
+"title": "Ready For Takeoff | An Astronaut Lands at the GSB",
+"id": "J7REDOfPGBc",
 "show": "Stanford GSB",
-"date": "2026-10-09",
-"dur": 64,
+"date": "2026-10-15",
+"dur": 85,
 "cats": [
-"Money",
 "Leadership"
 ]
 },
@@ -3129,11 +3130,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns.",
-"id": "whrC1TA46Ok",
+"title": "Do only one thing + do it for a very long time = getting whatever you want",
+"id": "o-hKd8TCnOE",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 33,
+"dur": 35,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3143,11 +3144,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Worst Lyft Ride In My Life 😭",
-"id": "z28rKGyWWUY",
+"title": "Why Capitalism Is Great!",
+"id": "kPMu8zTbitY",
 "show": "Chris Voss",
-"date": "2026-12-03",
-"dur": 47,
+"date": "2026-12-04",
+"dur": 41,
 "cats": [
 "Negotiation"
 ]
@@ -3161,6 +3162,18 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
+"id": "6ZFor7Fncys",
+"show": "Shark Tank India",
+"date": "2026-12-02",
+"dur": 37,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
 ]
 },
 {
@@ -3239,24 +3252,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Is A Man's Greatest Flex",
-"id": "_VC8gi9UBIw",
+"title": "3 Prompts that find you money",
+"id": "og7Pdm7k0YM",
 "show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 41,
+"date": "2026-12-05",
+"dur": 57,
 "cats": [
-"Business"
-]
-},
-{
-"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
-"id": "o--SNnPjteM",
-"show": "Shark Tank India",
-"date": "2026-12-01",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
+"Money"
 ]
 },
 {
@@ -3330,6 +3332,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nifty India Defence Rally: What's Behind It? | CA Rachana Ranade |",
+"id": "z_EB66DvShA",
+"show": "CA Rachana Ranade",
+"date": "2026-11-27",
+"dur": 93,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "AI Should Make School Harder. Not Easier",
 "id": "dFUVsXsSp-M",
 "show": "Invest Like the Best",
@@ -3347,17 +3360,6 @@ window.SHORTS = [
 "dur": 66,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Why is NSE rallying? | CA Rachana Ranade |",
-"id": "Kljo02u3CVE",
-"show": "CA Rachana Ranade",
-"date": "2026-11-27",
-"dur": 95,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -3446,8 +3448,8 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What I Learned about Impact Investing through the GSB Impact Fund.",
-"id": "WJUBIgGm7CM",
+"title": "What is Impact Investing?",
+"id": "5SaMri6d0Io",
 "show": "Stanford GSB",
 "date": "2026-10-09",
 "dur": 64,
@@ -3523,11 +3525,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky.",
-"id": "F4LitbfStNM",
+"title": "Diminishing returns are still returns.",
+"id": "whrC1TA46Ok",
 "show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 69,
+"date": "2026-12-06",
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3537,11 +3539,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Control Peoples Emotions.....",
-"id": "6zEZ0RDx-dM",
+"title": "The Worst Lyft Ride In My Life 😭",
+"id": "z28rKGyWWUY",
 "show": "Chris Voss",
-"date": "2026-12-02",
-"dur": 53,
+"date": "2026-12-03",
+"dur": 47,
 "cats": [
 "Negotiation"
 ]
@@ -3555,6 +3557,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
+"id": "o--SNnPjteM",
+"show": "Shark Tank India",
+"date": "2026-12-01",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -3633,24 +3646,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "3 AI Tools to make $1M",
-"id": "W8yQlc83Eh8",
+"title": "What Is A Man's Greatest Flex",
+"id": "_VC8gi9UBIw",
 "show": "Dan Martell",
 "date": "2026-12-04",
-"dur": 42,
+"dur": 41,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
-"id": "gUN2SInvLiM",
-"show": "Shark Tank India",
-"date": "2026-11-30",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
+"Business"
 ]
 },
 {
@@ -3714,6 +3716,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why is NSE rallying? | CA Rachana Ranade |",
+"id": "Kljo02u3CVE",
+"show": "CA Rachana Ranade",
+"date": "2026-11-27",
+"dur": 95,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Why French Tech Companies Are Switching to Chinese AI",
 "id": "X3nJLNNYB-A",
 "show": "Invest Like the Best",
@@ -3732,17 +3745,6 @@ window.SHORTS = [
 "cats": [
 "Startups & AI",
 "Leadership"
-]
-},
-{
-"title": "RBI and Fed Meetings What They Could Mean for Gold and Silver | CA Rachana Ranade |",
-"id": "_vl7SCxAXXs",
-"show": "CA Rachana Ranade",
-"date": "2026-11-25",
-"dur": 110,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -3826,12 +3828,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Challenges of Change at Scale",
-"id": "lV8uKhScdyM",
+"title": "What I Learned about Impact Investing through the GSB Impact Fund.",
+"id": "WJUBIgGm7CM",
 "show": "Stanford GSB",
-"date": "2026-10-08",
-"dur": 42,
+"date": "2026-10-09",
+"dur": 64,
 "cats": [
+"Money",
 "Leadership"
 ]
 },
@@ -3891,11 +3894,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do so much volume it would be unreasonable for you to fail.",
-"id": "k6QnyQh-WN8",
+"title": "Make prepaying faster, easier, or less risky.",
+"id": "F4LitbfStNM",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 100,
+"dur": 69,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3905,11 +3908,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Got Into Harvard Law 💀",
-"id": "LsLxDbkGRsA",
+"title": "How To Control Peoples Emotions.....",
+"id": "6zEZ0RDx-dM",
 "show": "Chris Voss",
-"date": "2026-12-01",
-"dur": 85,
+"date": "2026-12-02",
+"dur": 53,
 "cats": [
 "Negotiation"
 ]
@@ -3923,6 +3926,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
+"id": "gUN2SInvLiM",
+"show": "Shark Tank India",
+"date": "2026-11-30",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -4002,24 +4016,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Should you keep these tasks or delegate them?",
-"id": "UOJOvFRXkeE",
+"title": "3 AI Tools to make $1M",
+"id": "W8yQlc83Eh8",
 "show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 38,
+"date": "2026-12-04",
+"dur": 42,
 "cats": [
-"Business"
-]
-},
-{
-"title": "Self-Publishing at your fingertips | Pitcher Moment |",
-"id": "5Rxk7f_x41I",
-"show": "Shark Tank India",
-"date": "2026-11-29",
-"dur": 47,
-"cats": [
-"Founders",
-"India"
+"Startups & AI"
 ]
 },
 {
@@ -4083,6 +4086,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "RBI and Fed Meetings What They Could Mean for Gold and Silver | CA Rachana Ranade |",
+"id": "_vl7SCxAXXs",
+"show": "CA Rachana Ranade",
+"date": "2026-11-25",
+"dur": 110,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Why the World Could End Up with Just 10 Currencies",
 "id": "mdO2ObUWQbc",
 "show": "Invest Like the Best",
@@ -4101,17 +4115,6 @@ window.SHORTS = [
 "cats": [
 "Startups & AI",
 "Leadership"
-]
-},
-{
-"title": "Tata Steel and APL Apollo Deal Key Things to Know | CA Rachana Ranade |",
-"id": "v14zCEeTi0E",
-"show": "CA Rachana Ranade",
-"date": "2026-11-23",
-"dur": 107,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -4194,11 +4197,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Leaders Bring Teams Together to Solve Complex Problems",
-"id": "GmrdyKdy5VM",
+"title": "The Challenges of Change at Scale",
+"id": "lV8uKhScdyM",
 "show": "Stanford GSB",
-"date": "2026-09-30",
-"dur": 26,
+"date": "2026-10-08",
+"dur": 42,
 "cats": [
 "Leadership"
 ]
@@ -4246,11 +4249,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Industry averages are a great way to be average.",
-"id": "zHh-2XQ5U6k",
+"title": "Do so much volume it would be unreasonable for you to fail.",
+"id": "k6QnyQh-WN8",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 86,
+"dur": 100,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4260,11 +4263,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The PERFECT Icebreaker To Ask Strangers",
-"id": "_-7coZfZOjs",
+"title": "How I Got Into Harvard Law 💀",
+"id": "LsLxDbkGRsA",
 "show": "Chris Voss",
-"date": "2026-11-30",
-"dur": 47,
+"date": "2026-12-01",
+"dur": 85,
 "cats": [
 "Negotiation"
 ]
@@ -4278,6 +4281,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Self-Publishing at your fingertips | Pitcher Moment |",
+"id": "5Rxk7f_x41I",
+"show": "Shark Tank India",
+"date": "2026-11-29",
+"dur": 47,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -4363,24 +4377,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "End of the year AI Tools ranked",
-"id": "I2ZZGSctU7U",
+"title": "Should you keep these tasks or delegate them?",
+"id": "UOJOvFRXkeE",
 "show": "Dan Martell",
 "date": "2026-12-03",
-"dur": 59,
+"dur": 38,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
-"id": "3anAkd71M4Q",
-"show": "Shark Tank India",
-"date": "2026-11-28",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
+"Business"
 ]
 },
 {
@@ -4433,6 +4436,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Tata Steel and APL Apollo Deal Key Things to Know | CA Rachana Ranade |",
+"id": "v14zCEeTi0E",
+"show": "CA Rachana Ranade",
+"date": "2026-11-23",
+"dur": 107,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Andrew Huberman Says He'd Put a Chip Under His Skin",
 "id": "sucjkVOPOP8",
 "show": "Invest Like the Best",
@@ -4451,17 +4465,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "Why Are FIIs and DIIs Buying this stock? Q2 FY27 Results Decoded | CA Rachana Ranade |",
-"id": "6NS3M1-bv-U",
-"show": "CA Rachana Ranade",
-"date": "2026-11-21",
-"dur": 130,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -4542,11 +4545,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "First Day of 2026",
-"id": "-82RAYkHO5g",
+"title": "Leaders Bring Teams Together to Solve Complex Problems",
+"id": "GmrdyKdy5VM",
 "show": "Stanford GSB",
-"date": "2026-09-23",
-"dur": 25,
+"date": "2026-09-30",
+"dur": 26,
 "cats": [
 "Leadership"
 ]
@@ -4592,11 +4595,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Compare the profit per click, not just the commission.",
-"id": "LxI-rEu4HDA",
+"title": "Industry averages are a great way to be average.",
+"id": "zHh-2XQ5U6k",
 "show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 42,
+"date": "2026-12-05",
+"dur": 86,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4606,11 +4609,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Got Into The FBI",
-"id": "1VAV5GUeN3M",
+"title": "The PERFECT Icebreaker To Ask Strangers",
+"id": "_-7coZfZOjs",
 "show": "Chris Voss",
-"date": "2026-11-29",
-"dur": 43,
+"date": "2026-11-30",
+"dur": 47,
 "cats": [
 "Negotiation"
 ]
@@ -4624,6 +4627,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
+"id": "3anAkd71M4Q",
+"show": "Shark Tank India",
+"date": "2026-11-28",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -4706,24 +4720,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
-"id": "5h52RqgQsHM",
+"title": "End of the year AI Tools ranked",
+"id": "I2ZZGSctU7U",
 "show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 50,
+"date": "2026-12-03",
+"dur": 59,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
-"id": "xtdq2_oVP04",
-"show": "Shark Tank India",
-"date": "2026-11-27",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
+"Startups & AI"
 ]
 },
 {
@@ -4777,6 +4780,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why Are FIIs and DIIs Buying this stock? Q2 FY27 Results Decoded | CA Rachana Ranade |",
+"id": "6NS3M1-bv-U",
+"show": "CA Rachana Ranade",
+"date": "2026-11-21",
+"dur": 130,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Andrew Huberman: Stop Chasing Success. Follow Your Curiosity.",
 "id": "MgN02to8F1I",
 "show": "Invest Like the Best",
@@ -4794,17 +4808,6 @@ window.SHORTS = [
 "dur": 110,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Two companies: Loss to Profit in Q2 FY27. But How?",
-"id": "DFWiTr6lNVc",
-"show": "CA Rachana Ranade",
-"date": "2026-11-20",
-"dur": 88,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -4884,11 +4887,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We Have Time to Adopt Responsibly",
-"id": "TsnsfDFbN6M",
+"title": "First Day of 2026",
+"id": "-82RAYkHO5g",
 "show": "Stanford GSB",
-"date": "2026-09-17",
-"dur": 98,
+"date": "2026-09-23",
+"dur": 25,
 "cats": [
 "Leadership"
 ]
@@ -4924,11 +4927,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "10,000 cold calls will teach you more about sales than any book will.",
-"id": "ayRJUnJR3Uc",
+"title": "Compare the profit per click, not just the commission.",
+"id": "LxI-rEu4HDA",
 "show": "Alex Hormozi",
 "date": "2026-12-04",
-"dur": 75,
+"dur": 42,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4938,11 +4941,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why I Left The NYPD For The FBI....",
-"id": "vxNJuRJ7XMc",
+"title": "How I Got Into The FBI",
+"id": "1VAV5GUeN3M",
 "show": "Chris Voss",
-"date": "2026-11-28",
-"dur": 35,
+"date": "2026-11-29",
+"dur": 43,
 "cats": [
 "Negotiation"
 ]
@@ -4956,6 +4959,17 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
+"id": "xtdq2_oVP04",
+"show": "Shark Tank India",
+"date": "2026-11-27",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -5025,25 +5039,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You NEED to set these Grok Bots up",
-"id": "zBjv4LE_XwI",
+"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+"id": "5h52RqgQsHM",
 "show": "Dan Martell",
 "date": "2026-12-02",
-"dur": 53,
+"dur": 50,
 "cats": [
-"Business"
-]
-},
-{
-"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
-"id": "6DsP8LtCjFM",
-"show": "Shark Tank India",
-"date": "2026-11-26",
-"dur": 60,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
+"Leadership"
 ]
 },
 {
@@ -5097,6 +5099,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Two companies: Loss to Profit in Q2 FY27. But How?",
+"id": "DFWiTr6lNVc",
+"show": "CA Rachana Ranade",
+"date": "2026-11-20",
+"dur": 88,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Every AI Lab Will Be a Biotech Company",
 "id": "Pe3t7xOudzQ",
 "show": "Invest Like the Best",
@@ -5114,17 +5127,6 @@ window.SHORTS = [
 "dur": 67,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Mahanadi Coalfields IPO What You Need to Know | CA Rachana Ranade |",
-"id": "dE5ofdBDi4M",
-"show": "CA Rachana Ranade",
-"date": "2026-11-20",
-"dur": 106,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -5206,11 +5208,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Politics of Trade Wars",
-"id": "F3e6GUgsYt4",
+"title": "We Have Time to Adopt Responsibly",
+"id": "TsnsfDFbN6M",
 "show": "Stanford GSB",
-"date": "2026-09-10",
-"dur": 39,
+"date": "2026-09-17",
+"dur": 98,
 "cats": [
 "Leadership"
 ]
@@ -5236,11 +5238,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
+"title": "10,000 cold calls will teach you more about sales than any book will.",
+"id": "ayRJUnJR3Uc",
 "show": "Alex Hormozi",
 "date": "2026-12-04",
-"dur": 61,
+"dur": 75,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5250,11 +5252,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Some Countries Don't Like The Police 🚨",
-"id": "RXd0sG7lnZ4",
+"title": "Why I Left The NYPD For The FBI....",
+"id": "vxNJuRJ7XMc",
 "show": "Chris Voss",
-"date": "2026-11-27",
-"dur": 23,
+"date": "2026-11-28",
+"dur": 35,
 "cats": [
 "Negotiation"
 ]
@@ -5268,6 +5270,18 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
+"id": "6DsP8LtCjFM",
+"show": "Shark Tank India",
+"date": "2026-11-26",
+"dur": 60,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
 ]
 },
 {
@@ -5335,24 +5349,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Would you train or fire these employees?",
-"id": "Ev7_yDn0uzI",
+"title": "You NEED to set these Grok Bots up",
+"id": "zBjv4LE_XwI",
 "show": "Dan Martell",
-"date": "2026-12-01",
-"dur": 49,
+"date": "2026-12-02",
+"dur": 53,
 "cats": [
 "Business"
-]
-},
-{
-"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
-"id": "9mY-7wk2Xe0",
-"show": "Shark Tank India",
-"date": "2026-11-25",
-"dur": 48,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -5405,6 +5408,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Mahanadi Coalfields IPO What You Need to Know | CA Rachana Ranade |",
+"id": "dE5ofdBDi4M",
+"show": "CA Rachana Ranade",
+"date": "2026-11-20",
+"dur": 106,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "How Brian Chesky Wants to Reinvent Airbnb",
 "id": "9yfJ5CnR20I",
 "show": "Invest Like the Best",
@@ -5422,17 +5436,6 @@ window.SHORTS = [
 "dur": 70,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Anthropic's $81 Billion IPOWhat It Means for India's IT Industry | CA Rachana Ranade |",
-"id": "r1d8GhiufZo",
-"show": "CA Rachana Ranade",
-"date": "2026-11-19",
-"dur": 95,
-"cats": [
-"Money",
-"India"
 ]
 },
 {
@@ -5516,11 +5519,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Define Your Fear to Move Forward",
-"id": "MTjm-vLvyd0",
+"title": "The Politics of Trade Wars",
+"id": "F3e6GUgsYt4",
 "show": "Stanford GSB",
-"date": "2026-08-18",
-"dur": 47,
+"date": "2026-09-10",
+"dur": 39,
 "cats": [
 "Leadership"
 ]
@@ -5546,11 +5549,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 52,
+"date": "2026-12-04",
+"dur": 61,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5560,13 +5563,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A Good CEO Is HARD To Negotiate With 😭",
-"id": "KVvITj1FmGQ",
+"title": "Why Some Countries Don't Like The Police 🚨",
+"id": "RXd0sG7lnZ4",
 "show": "Chris Voss",
-"date": "2026-11-26",
-"dur": 21,
+"date": "2026-11-27",
+"dur": 23,
 "cats": [
-"Founders",
 "Negotiation"
 ]
 },
@@ -5582,6 +5584,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
+"id": "9mY-7wk2Xe0",
+"show": "Shark Tank India",
+"date": "2026-11-25",
+"dur": 48,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "The $15M founder who went to work at McDonald’s",
 "id": "p3JLhym3iE0",
 "show": "My First Million",
@@ -5589,6 +5602,16 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Founders"
+]
+},
+{
+"title": "Plaid for Government Benefits",
+"id": "3CDvfm9DYjw",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 69,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -5636,24 +5659,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Stop using AI to do dumb things faster",
-"id": "-rqe3kT6w-Y",
+"title": "Would you train or fire these employees?",
+"id": "Ev7_yDn0uzI",
 "show": "Dan Martell",
 "date": "2026-12-01",
-"dur": 27,
+"dur": 49,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
-"id": "F1Ko6UtuHzk",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
+"Business"
 ]
 },
 {
@@ -5706,6 +5718,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Anthropic's $81 Billion IPOWhat It Means for India's IT Industry | CA Rachana Ranade |",
+"id": "r1d8GhiufZo",
+"show": "CA Rachana Ranade",
+"date": "2026-11-19",
+"dur": 95,
+"cats": [
+"Money",
+"India"
+]
+},
+{
 "title": "Brian Chesky on the Best Startup Advice He Ever Got",
 "id": "4HeyrawOpkI",
 "show": "Invest Like the Best",
@@ -5723,18 +5746,6 @@ window.SHORTS = [
 "dur": 85,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "The Stock You Refuse to Sell | CA Rachana Ranade |",
-"id": "taVNHqBnOug",
-"show": "CA Rachana Ranade",
-"date": "2026-11-18",
-"dur": 133,
-"cats": [
-"Money",
-"Sales & marketing",
-"India"
 ]
 },
 {
@@ -5807,13 +5818,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI vs. humans: Who wins?",
-"id": "K7zC-mGl--Y",
+"title": "Define Your Fear to Move Forward",
+"id": "MTjm-vLvyd0",
 "show": "Stanford GSB",
-"date": "2026-08-14",
-"dur": 26,
+"date": "2026-08-18",
+"dur": 47,
 "cats": [
-"Startups & AI",
 "Leadership"
 ]
 },
@@ -5838,11 +5848,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 38,
+"dur": 52,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5852,12 +5862,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The CRAZY Way I Met My Fiancé ❤️",
-"id": "UPOutLt-tjs",
+"title": "A Good CEO Is HARD To Negotiate With 😭",
+"id": "KVvITj1FmGQ",
 "show": "Chris Voss",
-"date": "2026-11-25",
-"dur": 46,
+"date": "2026-11-26",
+"dur": 21,
 "cats": [
+"Founders",
 "Negotiation"
 ]
 },
@@ -5871,6 +5882,17 @@ window.SHORTS = [
 "Founders",
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
+"id": "F1Ko6UtuHzk",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -5920,24 +5942,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I don't care if you work 40 hours a week",
-"id": "eskEBAbOalY",
+"title": "Stop using AI to do dumb things faster",
+"id": "-rqe3kT6w-Y",
 "show": "Dan Martell",
-"date": "2026-11-30",
-"dur": 25,
+"date": "2026-12-01",
+"dur": 27,
 "cats": [
-"Business"
-]
-},
-{
-"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
-"id": "f3_H-eJm0DU",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 50,
-"cats": [
-"Founders",
-"India"
+"Startups & AI"
 ]
 },
 {
@@ -5965,6 +5976,85 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The Stock You Refuse to Sell | CA Rachana Ranade |",
+"id": "taVNHqBnOug",
+"show": "CA Rachana Ranade",
+"date": "2026-11-18",
+"dur": 133,
+"cats": [
+"Money",
+"Sales & marketing",
+"India"
+]
+},
+{
+"title": "AI vs. humans: Who wins?",
+"id": "K7zC-mGl--Y",
+"show": "Stanford GSB",
+"date": "2026-08-14",
+"dur": 26,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "The CRAZY Way I Met My Fiancé ❤️",
+"id": "UPOutLt-tjs",
+"show": "Chris Voss",
+"date": "2026-11-25",
+"dur": 46,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "If you don't have the life you want",
+"id": "iFvj0D7ARa8",
+"show": "Leila Hormozi",
+"date": "2026-12-08",
+"dur": 18,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
+"id": "f3_H-eJm0DU",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 50,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "I don't care if you work 40 hours a week",
+"id": "eskEBAbOalY",
+"show": "Dan Martell",
+"date": "2026-11-30",
+"dur": 25,
+"cats": [
+"Business"
+]
+},
+{
 "title": "Your net margins cannot exceed your gross margins.",
 "id": "nKo8cXjOzkE",
 "show": "Alex Hormozi",
@@ -5989,11 +6079,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you don't have the life you want",
-"id": "iFvj0D7ARa8",
+"title": "Alex had a bunch of little things he",
+"id": "b6AwPXQXnNI",
 "show": "Leila Hormozi",
 "date": "2026-12-08",
-"dur": 18,
+"dur": 32,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -6007,17 +6097,6 @@ window.SHORTS = [
 "dur": 56,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Alex had a bunch of little things he",
-"id": "b6AwPXQXnNI",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 32,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
