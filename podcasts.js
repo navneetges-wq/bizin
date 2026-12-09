@@ -2,6 +2,12 @@
 window.EPISODES = {
 "Figuring Out": [
 {
+"title": "Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha | FO598 Raj Shamani",
+"id": "jrb8kR-Uw7c",
+"date": "2026-12-08",
+"dur": 8757
+},
+{
 "title": "Corporate Is Becoming The Villain For The Youth | Sandeep Das | FO595 Raj Shamani",
 "id": "R3a6Ds5fjbw",
 "date": "2026-12-01",
@@ -44,6 +50,12 @@ window.EPISODES = {
 ],
 "The Ranveer Show": [],
 "Think School": [
+{
+"title": "WTF Is Wrong With SpiceJet? | How an Airline Bought for ₹2 Is on the Verge of Collapse Again",
+"id": "03I663gDKk0",
+"date": "2026-12-08",
+"dur": 1035
+},
 {
 "title": "Why Is Dyson So Crazy? | The Engineering Genius Behind a Billion-Dollar Brand",
 "id": "XPi3rz6e7Tw",
@@ -368,6 +380,12 @@ window.EPISODES = {
 ],
 "Masters of Scale": [
 {
+"title": "Healthcare failed her patient. So she set out to fix the system (Cityblock CEO) | Summit 2026",
+"id": "WJywKN7u3_I",
+"date": "2026-12-08",
+"dur": 684
+},
+{
 "title": "How Acumen invests where markets don’t exist yet (with CEO Jacqueline Novogratz)",
 "id": "MK-IkPW0DhQ",
 "date": "2026-12-03",
@@ -552,6 +570,12 @@ window.EPISODES = {
 ],
 "Y Combinator": [
 {
+"title": "How Ollama Stays Lean While Serving 10 Million Developers",
+"id": "kVrbqGu1NQM",
+"date": "2026-12-08",
+"dur": 1431
+},
+{
 "title": "Robotics Hype vs. Reality | YC Paper Club",
 "id": "JPt21ArQ8Ec",
 "date": "2026-12-07",
@@ -632,7 +656,7 @@ window.EPISODES = {
 ],
 "Alex Hormozi": [
 {
-"title": "Every Business Lesson That Made Me a Centi-Millionaire",
+"title": "15 Brutal Business Lessons I Learned in 2026",
 "id": "Lrew77330hc",
 "date": "2026-12-06",
 "dur": 2714
@@ -704,6 +728,12 @@ window.EPISODES = {
 }
 ],
 "Jeremy Miner": [
+{
+"title": "How To Start A Sales Call... (Complete Guide)",
+"id": "TJq5x1Lg8no",
+"date": "2026-12-08",
+"dur": 1842
+},
 {
 "title": "Watch This If You're New To Sales...",
 "id": "biqzmhZpu-o",
@@ -1107,6 +1137,12 @@ window.EPISODES = {
 }
 ],
 "Stanford GSB": [
+{
+"title": "AI@GSB: Peter Steinberger on Personal AI Agents",
+"id": "0qr8Ir_ySsw",
+"date": "2026-12-08",
+"dur": 4844
+},
 {
 "title": "Kanishka Narayan, MBA '21, U.K. Minister for AI",
 "id": "vLfVxJVLNcI",
@@ -1692,6 +1728,42 @@ window.EPISODES = {
 ],
 "Shark Tank India": [
 {
+"title": "'Spice Story' की चटपटी Pitch का लिया Sharks ने स्वाद | Shark Tank India Season 2 | Iconic Pitches'",
+"id": "lW1x1zBvWA0",
+"date": "2026-12-08",
+"dur": 981
+},
+{
+"title": "'Licksters' की Branding से Satisfied नहीं हैं Sharks! | Shark Tank India Season 2 | Iconic Pitches'",
+"id": "3v7_npnnLWI",
+"date": "2026-12-08",
+"dur": 841
+},
+{
+"title": "इन 2 Sharks ने 'HoneyVeda' को दिया एक Bumper Offer! | Shark Tank India S2 | Iconic Pitches'",
+"id": "hExLQMPgqqw",
+"date": "2026-12-08",
+"dur": 931
+},
+{
+"title": "Shark Tank India S2 | Ep. 50 | 'Nish Hair' Ki Parul Gulati Ne Jeeta Sharks Ka Dil! | Full Episode",
+"id": "xhsavmRYLlQ",
+"date": "2026-12-08",
+"dur": 3455
+},
+{
+"title": "Shark Tank India S2 | Ep.49 | 'Forever Modest' के एक Expression से Impress हुए Sharks | Full Episode",
+"id": "hPeNrv8weWk",
+"date": "2026-12-08",
+"dur": 3537
+},
+{
+"title": "Shark Tank India S2 | Ep. 48 | 'Rubans' Ke Earrings Pe Aaya Dil! | Full Episode",
+"id": "tQtDKjHMhNE",
+"date": "2026-12-08",
+"dur": 3616
+},
+{
 "title": "Shark Tank India S2 | Ep. 47 | 'Brevistay' को लेकर भिड़े Shark Anupam और Shark Amit | Full Episode",
 "id": "7hHz3FMGkA0",
 "date": "2026-12-07",
@@ -2136,6 +2208,12 @@ window.EPISODES = {
 ],
 "McKinsey & Company": [
 {
+"title": "Oil and Gas in Focus: Preparing for the Next Energy Shock",
+"id": "HDGP_Nu5N7w",
+"date": "2026-12-08",
+"dur": 755
+},
+{
 "title": "Why Broken Hierarchies Are So Hard To Fix | Nir Halevy",
 "id": "NuE29R2c_Ls",
 "date": "2026-12-05",
@@ -2191,6 +2269,12 @@ window.EPISODES = {
 }
 ],
 "The Leadership Podcast": [
+{
+"title": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
+"id": "1SRFCOAjToA",
+"date": "2026-12-09",
+"dur": 2899
+},
 {
 "title": "TLP540: Are You Listening to the Person or the Accent? with Valerie Fridland",
 "id": "aW2b-tN_-AI",
@@ -2279,6 +2363,12 @@ window.EPISODES = {
 }
 ],
 "Wharton School": [
+{
+"title": "The Insider Advantage: Why Staying Put Could Help Your Career",
+"id": "NL30Gx0S-sg",
+"date": "2026-12-08",
+"dur": 802
+},
 {
 "title": "The Investing Legacy of Warren Buffett – Wharton Finance Professor David Musto",
 "id": "KVQQmW5s1S4",

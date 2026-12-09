@@ -100,6 +100,11 @@ SHORTS_ONLY = {
     "Nikhil Kamath": "UCRv4waLxgUN0Z-yb2I1Fq4A",
     "CNBC Make It": "UCvJJ_dzjViJCoLf5uKUTwoA",
     "Business Insider": "UCHJuQZuzapBh-CuhRYxIZrg",
+    "Varun Mayya": "UCsQoiOrh7jzKmE8NBofhTnQ",
+    "Ali Abdaal": "UChfo46ZNOV-vtehDc25A1Ug",
+    "Dan Koe": "UCWXYDYv5STLk-zoxMP2I1Lw",
+    "Pranjal Kamra": "UCNXapAc8mXTwW82MTncdfzQ",
+    "GaryVee": "UCctXZhXmG-kf3tlIXgVZUlw",
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -157,7 +162,7 @@ ALLOW = re.compile(r"\b(business|businesses|company|companies|startup|startups|f
 CORE = {"Alex Hormozi", "April Dunford", "Chris Voss", "Jeremy Miner", "Modern MBA", "Company Man", "Harvard Business Review", "Wendover Productions", "ColdFusion",
         "Stanford GSB", "The Plain Bagel", "Patrick Boyle", "Aswath Damodaran", "CA Rachana Ranade", "Zerodha Varsity", "Akshat Shrivastava", "Codie Sanchez", "Dan Martell",
         "Shark Tank India", "a16z", "Sequoia Capital", "Asianometry", "Labour Law Advisor", "Y Combinator", "20VC", "My First Million", "Acquired", "Think School", "How I Built This",
-        "Neil Patel", "Leila Hormozi", "Finance With Sharan", "Nikhil Kamath", "McKinsey & Company", "The Leadership Podcast", "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
+        "Varun Mayya", "Dan Koe", "Neil Patel", "Leila Hormozi", "Finance With Sharan", "Nikhil Kamath", "McKinsey & Company", "The Leadership Podcast", "Masters of Scale", "Lenny's Podcast", "Invest Like the Best", "Business Wars", "Founders", "WTF is…"}
 def relevant(show, title):
     if BLOCK.search(title): return False
     return True if show in CORE else bool(ALLOW.search(title))
@@ -215,6 +220,43 @@ while any(by_show.values()) and len(order) < 900:        # round-robin so one ch
     for sh in list(by_show):
         if by_show[sh]:
             order.append(by_show[sh].pop(0))
+PEOPLE = {   # founders and creators to tag when a title mentions them
+    "Nikhil Kamath": ["nikhil kamath"], "Nithin Kamath": ["nithin kamath"], "Kunal Shah": ["kunal shah"], "Deepinder Goyal": ["deepinder"], "Ashneer Grover": ["ashneer"],
+    "Ritesh Agarwal": ["ritesh agarwal"], "Aman Gupta": ["aman gupta"], "Bhavish Aggarwal": ["bhavish"], "Peyush Bansal": ["peyush"], "Anupam Mittal": ["anupam mittal"],
+    "Sridhar Vembu": ["vembu"], "Sachin Bansal": ["sachin bansal"], "Mukesh Bansal": ["mukesh bansal"], "Ronnie Screwvala": ["screwvala"], "Vijay Shekhar Sharma": ["vijay shekhar"],
+    "Harshil Mathur": ["harshil mathur"], "Varun Mayya": ["varun mayya"], "Shantanu Deshpande": ["shantanu deshpande"], "Ghazal Alagh": ["ghazal alagh"], "Naveen Tewari": ["naveen tewari"],
+    "Sanjeev Bikhchandani": ["bikhchandani"], "Nandan Nilekani": ["nilekani"], "Ratan Tata": ["ratan tata"], "Kiran Mazumdar-Shaw": ["mazumdar"], "Falguni Nayar": ["falguni"],
+    "Vineeta Singh": ["vineeta singh"], "Narayana Murthy": ["narayana murthy"], "Rajiv Bajaj": ["rajiv bajaj"], "Harsh Mariwala": ["mariwala"], "Raj Shamani": ["raj shamani"],
+    "Ankur Warikoo": ["warikoo"], "Ranveer Allahbadia": ["ranveer allahbadia", "beerbiceps"], "Ishan Sharma": ["ishan sharma"], "Sharan Hegde": ["sharan hegde"],
+    "Pranjal Kamra": ["pranjal kamra"], "Akshat Shrivastava": ["akshat shrivastava"], "Sahil Bloom": ["sahil bloom"], "Alex Hormozi": ["hormozi"], "Gary Vaynerchuk": ["gary vee", "garyvee", "vaynerchuk"],
+    "Steven Bartlett": ["steven bartlett"], "Codie Sanchez": ["codie sanchez"], "Justin Welsh": ["justin welsh"], "Ali Abdaal": ["ali abdaal"], "Dan Koe": ["dan koe"],
+    "Mukesh Ambani": ["mukesh ambani", "ambani"], "Elon Musk": ["elon musk"], "Warren Buffett": ["buffett"],
+}
+CHANNEL_PERSON = {"Nikhil Kamath": "Nikhil Kamath", "Varun Mayya": "Varun Mayya", "Alex Hormozi": "Alex Hormozi", "Codie Sanchez": "Codie Sanchez", "Ankur Warikoo": "Ankur Warikoo",
+                  "Akshat Shrivastava": "Akshat Shrivastava", "Finance With Sharan": "Sharan Hegde", "Ali Abdaal": "Ali Abdaal", "Dan Koe": "Dan Koe", "Pranjal Kamra": "Pranjal Kamra",
+                  "GaryVee": "Gary Vaynerchuk", "The Diary of a CEO": "Steven Bartlett", "Figuring Out": "Raj Shamani", "The Ranveer Show": "Ranveer Allahbadia"}
+CATS = [
+    ("Founders", r"\b(founder|co-founder|ceo|built|started|startup story|my company)\b", {"WTF is…", "Figuring Out", "The Barbershop", "The Neon Show", "Nikhil Kamath", "Shark Tank India", "Founders", "How I Built This", "Masters of Scale"}),
+    ("Money", r"\b(money|invest\w*|salary|wealth|rich|stock|stocks|sip|mutual fund|tax|crore|lakh|rupee|loan|debt|savings?|portfolio|finance|financial|retire\w*)\b",
+     {"Finance With Sharan", "Akshat Shrivastava", "CA Rachana Ranade", "Zerodha Varsity", "The Plain Bagel", "Patrick Boyle", "Aswath Damodaran", "Pranjal Kamra", "Ankur Warikoo"}),
+    ("Sales & marketing", r"\b(sales|sell|selling|marketing|brand\w*|customers?|pricing|price|ads?|advertis\w*|content|viral|offer|leads?|close|closing)\b",
+     {"Alex Hormozi", "Jeremy Miner", "Neil Patel", "April Dunford", "GaryVee", "Leila Hormozi"}),
+    ("Negotiation", r"\b(negotiat\w*|persuad\w*|conversation|communicat\w*|ask for|say no|objection)\b", {"Chris Voss", "Jefferson Fisher", "Vinh Giang", "Matt Abrahams"}),
+    ("Startups & AI", r"\b(startups?|vc|venture|funding|raise|unicorn|ai|chatgpt|tech|saas|product)\b",
+     {"Y Combinator", "a16z", "Sequoia Capital", "20VC", "Lenny's Podcast", "Varun Mayya", "Invest Like the Best"}),
+    ("Leadership", r"\b(leader\w*|team|hire|hiring|manager|culture|habit\w*|productiv\w*|discipline|mindset|focus)\b",
+     {"Harvard Business Review", "The Leadership Podcast", "McKinsey & Company", "Simon Sinek", "Ali Abdaal", "Dan Koe", "Leila Hormozi", "Stanford GSB"}),
+]
+INDIAN = {"Figuring Out", "WTF is…", "The Barbershop", "The Ranveer Show", "Think School", "The Neon Show", "Ankur Warikoo", "Akshat Shrivastava", "CA Rachana Ranade", "Zerodha Varsity",
+          "Shark Tank India", "Labour Law Advisor", "Dostcast", "Backstage with Millionaires", "Finance With Sharan", "Nikhil Kamath", "Varun Mayya", "Pranjal Kamra"}
+for x in order:
+    t = x["title"].lower()
+    people = sorted({name for name, keys in PEOPLE.items() if any(k in t for k in keys)} | ({CHANNEL_PERSON[x["show"]]} if x["show"] in CHANNEL_PERSON else set()))
+    cats = [c for c, rx, chans in CATS if x["show"] in chans or re.search(rx, t)]
+    if people and "Founders" not in cats: cats.insert(0, "Founders")
+    if x["show"] in INDIAN or re.search(r"\b(india|indian|crore|lakh|₹|rupee)\b", t): cats.append("India")
+    x["cats"] = cats or ["Business"]
+    if people: x["people"] = people
 if order:
     SHORTS_OUT.write_text("/* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */\n"
                           "window.SHORTS = " + json.dumps(order, ensure_ascii=False, indent=0) + ";\n")

@@ -2,7 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<style>html,body{background:#000}</style>
+<style>html,body{background:#000}
+.cats { position: fixed; z-index: 19; left: 0; right: 0; top: calc(58px + env(safe-area-inset-top)); height: 46px; display: flex; gap: 8px; align-items: center; padding: 0 14px; overflow-x: auto; scrollbar-width: none; background: #000; border-bottom: 1px solid rgba(255,255,255,.08); }
+.cats::-webkit-scrollbar { display: none; }
+.cats button { flex: none; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); color: var(--muted); font: 600 13px var(--body); padding: 7px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.cats button[aria-pressed="true"] { background: var(--ink); color: #000; border-color: var(--ink); }
+.cats button small { font-weight: 500; opacity: .7; margin-left: 3px; }
+.who { position: absolute; z-index: 3; left: 12px; bottom: 74px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+.who span { font: 600 11.5px var(--body); background: rgba(240,160,75,.9); color: #14110a; padding: 4px 9px; border-radius: 999px; }
+</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shorts — BizIn</title>
 <meta name="description" content="Swipe through short business videos from India's and the world's best business channels.">
@@ -52,6 +60,7 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--ink); font:
   <span style="display:flex;gap:8px"><a class="ibtn" id="yt" href="#" target="_blank" rel="noopener" aria-label="Open on YouTube"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
   <button class="ibtn" id="snd" aria-label="Sound off"><svg viewBox="0 0 24 24" id="sndIco"></svg></button></span>
 </div>
+<nav class="cats" id="cats" aria-label="Categories"></nav>
 <main class="feed" id="feed"></main>
 <div class="swipe" id="swipe">Swipe up for the next ↑</div>
 <script src="shorts.js"></script>
@@ -66,11 +75,11 @@ const SEEN_KEY = "bizin.shorts.seen";
 let seen = []; try { seen = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]"); } catch (e) {}
 const seenSet = new Set(seen);
 const all = (window.SHORTS || []).slice();
-const list = all.filter(x => !seenSet.has(x.id));            // never show a Short you've already watched
+let list = [], cards = [];
 const feed = $("feed");
 const caughtUp = '<section class="short done"><div class="empty"><div><div style="font:700 26px var(--head);color:var(--ink);margin-bottom:8px">You\'re all caught up</div>' +
-  'You\'ve watched every Short so far. New ones arrive every morning.<br><br><a class="ibtn" style="width:auto;padding:0 16px;border-radius:999px;display:inline-flex" href="learn.html">Back to Learn</a></div></div></section>';
-if (!list.length) { feed.innerHTML = all.length ? caughtUp : '<div class="empty">No Shorts yet. New ones arrive every morning.</div>'; return; }
+  'You\'ve watched every Short here. New ones arrive every morning.<br><br><a class="ibtn" style="width:auto;padding:0 16px;border-radius:999px;display:inline-flex" href="learn.html">Back to Learn</a></div></div></section>';
+if (!all.length) { feed.innerHTML = '<div class="empty">No Shorts yet. New ones arrive every morning.</div>'; return; }
 function markSeen(id) {
   if (seenSet.has(id)) return;
   seenSet.add(id); seen.push(id);
@@ -78,15 +87,29 @@ function markSeen(id) {
   try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
 }
 const fmt = s => s >= 60 ? Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") : s + "s";
-feed.innerHTML = list.map((x, i) => `<section class="short" data-i="${i}"><div class="frame"><img class="poster" alt="" decoding="async" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg">
-</div></section>`).join("") + caughtUp;
-const cards = [...feed.children].filter(c => !c.classList.contains("done"));
-
+const CATS = ["All", "Founders", "Money", "Sales & marketing", "Negotiation", "Startups & AI", "Leadership", "India"];
+let cat = "All"; try { cat = sessionStorage.getItem("bizin.shorts.cat") || "All"; } catch (e) {}
+function unseenIn(c) { return all.filter(x => !seenSet.has(x.id) && (c === "All" || (x.cats || []).includes(c))); }
+function paintChips() {
+  $("cats").innerHTML = CATS.map(c => { const n = unseenIn(c).length; return (c === "All" || n) ? `<button aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<small>${n}</small></button>` : ""; }).join("");
+  $("cats").querySelectorAll("button").forEach(b => b.onclick = () => { cat = b.dataset.c; try { sessionStorage.setItem("bizin.shorts.cat", cat); } catch (e) {} build(); });
+}
+function build() {
+  if (io) cards.forEach(c => io.unobserve(c));
+  list = unseenIn(cat);                                     // never show a Short you've already watched
+  current = -1;
+  feed.innerHTML = list.map((x, i) => `<section class="short" data-i="${i}"><div class="frame"><img class="poster" alt="" decoding="async" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg">` +
+    ((x.people || []).length ? `<div class="who">${x.people.slice(0, 2).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : "") + `</div></section>`).join("") + caughtUp;
+  cards = [...feed.children].filter(c => !c.classList.contains("done"));
+  feed.scrollTop = 0;
+  if (io) cards.forEach(c => io.observe(c));
+  paintChips();
+}
 function setIcon() { $("sndIco").innerHTML = muted ? ICON_OFF : ICON_ON; $("snd").setAttribute("aria-label", muted ? "Sound off" : "Sound on"); }
 setIcon();
 function post(frame, func) { try { frame.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*"); } catch (e) {} }
 
-let current = -1;
+let current = -1, io = null;
 function mount(i) {
   const card = cards[i]; if (!card || card.querySelector("iframe")) return;
   const x = list[i];
@@ -107,12 +130,12 @@ function activate(i) {
   if (i === current) return; current = i;
   cards.forEach((_, k) => { if (k !== i) unmount(k); });          // only the video on screen plays
   mount(i);
-  clearTimeout(window.__seenT); window.__seenT = setTimeout(() => markSeen(list[i].id), 3000);
+  clearTimeout(window.__seenT); window.__seenT = setTimeout(() => { markSeen(list[i].id); }, 3000);
   if (i > 0) $("swipe").style.opacity = 0;
   $("yt").href = "https://www.youtube.com/shorts/" + encodeURIComponent(list[i].id);
 }
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) activate(+e.target.dataset.i); }), { root: feed, threshold: [.6] });
-cards.forEach(c => io.observe(c));
+io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) activate(+e.target.dataset.i); }), { root: feed, threshold: [.6] });
+build();
 
 $("snd").onclick = () => {
   muted = !muted; setIcon();
