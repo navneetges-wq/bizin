@@ -5,8 +5,11 @@ import json, os, re, sys, time, urllib.request, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "clips.json"
-EPISODES_PER_RUN = int(os.environ.get("CLIP_EPISODES", "5"))
+EPISODES_PER_RUN = int(os.environ.get("CLIP_EPISODES", "10"))
 PER_EPISODE = 3
+INDIA = {"Figuring Out", "WTF is…", "The Barbershop", "The Ranveer Show", "Think School", "The Neon Show", "Ankur Warikoo",
+         "Akshat Shrivastava", "CA Rachana Ranade", "Zerodha Varsity", "Shark Tank India", "Labour Law Advisor", "Dostcast", "Backstage with Millionaires"}
+INDIA_SHARE = 6   # of each run's episodes, this many come from Indian shows first
 
 def load_episodes():
     s = (ROOT / "podcasts.js").read_text()
@@ -50,7 +53,9 @@ def main():
         sys.exit("GEMINI_API_KEY missing")
     db = json.loads(OUT.read_text()) if OUT.exists() else {"queue": [], "approved": [], "rejected": []}
     done = {c["id"] for k in ("queue", "approved", "rejected") for c in db[k]}
-    eps = [e for e in load_episodes() if e["id"] not in done][:EPISODES_PER_RUN]
+    fresh = [e for e in load_episodes() if e["id"] not in done]
+    ind = [e for e in fresh if e["show"] in INDIA][:INDIA_SHARE]
+    eps = ind + [e for e in fresh if e not in ind][:EPISODES_PER_RUN - len(ind)]
     ms = models(key)
     added = 0
     for ep in eps:
