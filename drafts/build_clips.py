@@ -83,6 +83,10 @@ def main():
     ms = models(key)
     pool = [e for e in fresh if e.get("date", "") >= time.strftime("%Y-%m-%d", time.localtime(time.time() - 60 * 86400))][:80] or fresh[:80]
     best = pick_best(key, ms, pool)
+    per, capped = {}, []
+    for e in best:                                   # at most 2 episodes per show each week
+        if per.get(e["show"], 0) < 2: capped.append(e); per[e["show"]] = per.get(e["show"], 0) + 1
+    best = capped
     ind = [e for e in best if e["show"] in INDIA][:INDIA_SHARE]
     eps = ind + [e for e in best if e not in ind][:EPISODES_PER_RUN - len(ind)]
     added = 0
