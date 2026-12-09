@@ -47,6 +47,32 @@ def ask(key, m, ep):
     res = json.loads(urllib.request.urlopen(r, timeout=600).read())
     return json.loads(res["candidates"][0]["content"]["parts"][0]["text"]).get("clips", [])
 
+PICK = ("You choose podcast episodes for Biz/n, a business-learning app for Indian founders.\n"
+        "From the numbered list, rank the episodes a founder would LEARN the most from: real founders or operators "
+        "sharing how they built, sold, priced, hired, raised money, turned around or failed; concrete tactics and numbers.\n"
+        "Rank low: celebrity chat, motivation, politics, news reaction, health, relationships, spirituality, general tech news.\n"
+        "Return JSON: {\"ranked\": [numbers, best first]} with the best 20 only.\n\n")
+
+def pick_best(key, ms, pool):
+    """Gemini reads the titles and keeps the most useful business episodes. Falls back to newest first."""
+    listing = "\n".join(f"{i + 1}. [{e['show']}] {e['title']}" for i, e in enumerate(pool))
+    for m in ms:
+        try:
+            body = json.dumps({"contents": [{"parts": [{"text": PICK + listing}]}],
+                               "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}).encode()
+            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=body,
+                                       headers={"Content-Type": "application/json", "x-goog-api-key": key})
+            res = json.loads(urllib.request.urlopen(r, timeout=120).read())
+            nums = json.loads(res["candidates"][0]["content"]["parts"][0]["text"]).get("ranked", [])
+            out = [pool[int(n) - 1] for n in nums if str(n).isdigit() and 0 < int(n) <= len(pool)]
+            out = list({e["id"]: e for e in out}.values())
+            if out:
+                print("picked:", *[f"  [{e['show']}] {e['title'][:70]}" for e in out[:EPISODES_PER_RUN + 4]], sep="\n")
+                return out
+        except Exception as e:
+            print("pick", m, "failed:", str(e)[:120])
+    return pool
+
 def main():
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
@@ -54,9 +80,11 @@ def main():
     db = json.loads(OUT.read_text()) if OUT.exists() else {"queue": [], "approved": [], "rejected": []}
     done = {c["id"] for k in ("queue", "approved", "rejected") for c in db[k]}
     fresh = [e for e in load_episodes() if e["id"] not in done]
-    ind = [e for e in fresh if e["show"] in INDIA][:INDIA_SHARE]
-    eps = ind + [e for e in fresh if e not in ind][:EPISODES_PER_RUN - len(ind)]
     ms = models(key)
+    pool = [e for e in fresh if e.get("date", "") >= time.strftime("%Y-%m-%d", time.localtime(time.time() - 60 * 86400))][:80] or fresh[:80]
+    best = pick_best(key, ms, pool)
+    ind = [e for e in best if e["show"] in INDIA][:INDIA_SHARE]
+    eps = ind + [e for e in best if e not in ind][:EPISODES_PER_RUN - len(ind)]
     added = 0
     for ep in eps:
         for m in ms:
