@@ -2,16 +2,6 @@
  "queue": [
   {
    "id": "1SRFCOAjToA",
-   "start": 622,
-   "end": 718,
-   "title": "Focusing on donor needs instead of community needs",
-   "why": "Founders must focus on solving real customer problems rather than pandering to investor requirements.",
-   "show": "The Leadership Podcast",
-   "episode": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
-   "suggested": "2026-12-09"
-  },
-  {
-   "id": "1SRFCOAjToA",
    "start": 2728,
    "end": 2820,
    "title": "The danger of over-constraining your team with guardrails",
@@ -122,5 +112,17 @@
   }
  ],
  "approved": [],
- "rejected": []
+ "rejected": [
+  {
+   "id": "1SRFCOAjToA",
+   "start": 622,
+   "end": 718,
+   "title": "Focusing on donor needs instead of community needs",
+   "why": "Founders must focus on solving real customer problems rather than pandering to investor requirements.",
+   "show": "The Leadership Podcast",
+   "episode": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
+   "suggested": "2026-12-09",
+   "decided": "2026-12-09"
+  }
+ ]
 }
