@@ -80,7 +80,9 @@ function list() {
 $("add").onclick = async () => {
   const raw = $("url").value, id = ytId(raw); if (!id) return toast("That doesn't look like a YouTube link");
   const s = ytStart(raw), info = await ytInfo(id); $("url").value = "";
-  openEditor({ id, title: info.title.slice(0, 80), show: info.show, parts: [{ s, e: s + 60 }] });
+  const q = new URLSearchParams(location.search), d = +q.get("d"), e2 = +q.get("e");
+  const e = e2 > s ? e2 : d ? Math.min(s + 60, d) : s + 60;      // a Short: whole video; a podcast clip: its own length
+  openEditor({ id, title: info.title.slice(0, 80), show: info.show, parts: [{ s, e }] });
   toast("Play it, then mark your favourite part");
 };
 const shared = new URLSearchParams(location.search).get("url");     // from a "share to" or a link
