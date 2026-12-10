@@ -42,7 +42,7 @@ h2 { font-size:12.5px; color:var(--mute); text-transform:uppercase; letter-spaci
   <div class="info"><h1 id="title"></h1><div class="meta" id="meta"></div><div class="resume" id="resume" hidden></div></div>
   <div class="acts">
     <a class="clip" id="clip" href="#">✂ Clip a moment</a>
-    <button id="save" type="button">🔖 Save</button>
+    <button id="save" type="button">Save</button>
     <a id="yt" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
   </div>
   <h2 id="nextH">Up next</h2>
@@ -88,7 +88,7 @@ else {
   $("clip").onclick = e => { e.preventDefault();             // clip starts at the moment you're watching
     location.href = "myclips.html?url=" + encodeURIComponent(`https://youtu.be/${id}?t=${Math.floor(now)}`) + (ep.dur ? "&d=" + ep.dur : "") + "&src=podcast"; };
   $("yt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}&t=${from}s`;
-  const paintSave = () => { const on = !!read(SAVE_KEY)[id]; $("save").textContent = on ? "🔖 Saved" : "🔖 Save"; $("save").classList.toggle("on", on); };
+  const paintSave = () => { const on = !!read(SAVE_KEY)[id]; $("save").innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>${on ? "Saved" : "Save"}`; $("save").classList.toggle("on", on); };
   $("save").onclick = () => { const s = read(SAVE_KEY); if (s[id]) delete s[id]; else s[id] = { ...ep, saved: Date.now() }; localStorage.setItem(SAVE_KEY, JSON.stringify(s)); paintSave(); };
   paintSave();
   // up next: more from this show, then the same topic
