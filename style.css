@@ -283,3 +283,5 @@ nav.tabs .new { font-size: 10px; letter-spacing: .08em; text-transform: uppercas
 .shortsbar b { display: block; font: 600 17px var(--serif); }
 .shortsbar small { color: var(--muted); font-size: 13.5px; }
 .shortsbar .sb-go { color: #f0a04b; font-weight: 600; font-size: 14px; white-space: nowrap; }
+
+nav.tabs a.tablink.mine { color: #e9c9a0; background: rgba(240,160,75,.08); border-radius: 999px; padding: 6px 12px; align-self: center; margin-bottom: 0; }
