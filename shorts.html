@@ -32,6 +32,8 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--ink); font:
 .ibtn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.18); background: rgba(20,18,15,.45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
   color: var(--ink); display: grid; place-items: center; cursor: pointer; text-decoration: none; padding: 0; }
 .ibtn svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.ttl { flex: 1; min-width: 0; padding-left: 4px; } .ttl small { display: block; font: 500 11px var(--body); color: var(--muted, #9a968e); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.who span.pick { background: #fff4e6; color: #8a4b0b; }
 .top h1 { margin: 0; font: 700 18px var(--head); letter-spacing: -.01em; }
 .feed { position: fixed; left: 0; right: 0; bottom: 0; top: calc(58px + env(safe-area-inset-top)); overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
 .feed::-webkit-scrollbar { display: none; }
@@ -55,8 +57,8 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--ink); font:
 </head>
 <body>
 <div class="top">
-  <a class="ibtn" href="learn.html" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
-  <h1>Shorts</h1>
+  <a class="ibtn" href="index.html" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+  <div class="ttl"><h1>Shorts</h1><small>Learns your taste as you watch</small></div>
   <span style="display:flex;gap:8px"><a class="ibtn" href="myclips.html" aria-label="Make a clip" title="Make your own clip"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></a><button class="ibtn" id="sv" aria-label="Save this Short"><svg viewBox="0 0 24 24"><path id="svIco" d="M6 3h12v18l-6-4-6 4z"/></svg></button><a class="ibtn" id="yt" href="#" target="_blank" rel="noopener" aria-label="Open on YouTube"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
   <button class="ibtn" id="snd" aria-label="Sound off"><svg viewBox="0 0 24 24" id="sndIco"></svg></button></span>
 </div>
@@ -94,10 +96,31 @@ const SAVED_KEY = "bizin.shorts.saved";
 let saved = []; try { saved = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch (e) {}
 let mine = []; try { mine = JSON.parse(localStorage.getItem("bizin.myclips") || "[]").map(x => ({ ...x, cats: ["My clips"], people: x.show ? [x.show] : [] })); } catch (e) {}
 const isSaved = x => saved.some(y => K(y) === K(x));
+/* Taste: learns from how long you watch, what you skip and what you save. Stored only on this device. */
+const TASTE_KEY = "bizin.shorts.taste";
+let taste = { cat: {}, ch: {} }; try { taste = JSON.parse(localStorage.getItem(TASTE_KEY)) || taste; } catch (e) {}
+function learn(x, pts) {
+  if (!x) return;
+  (x.cats || []).forEach(c => { if (c !== "Podcast clips") taste.cat[c] = Math.max(-6, Math.min(30, (taste.cat[c] || 0) + pts)); });
+  if (x.show) taste.ch[x.show] = Math.max(-6, Math.min(30, (taste.ch[x.show] || 0) + pts));
+  try { localStorage.setItem(TASTE_KEY, JSON.stringify(taste)); } catch (e) {}
+}
+function forYou(arr) {                                       // best matches first, but 1 in 4 is a surprise so you discover new things
+  const day = Date.now() / 864e5;
+  const score = x => (x.pick ? 4 : 0) + (x.cats || []).reduce((n, c) => n + (taste.cat[c] || 0), 0) / Math.max(1, (x.cats || []).length)
+    + 1.5 * (taste.ch[x.show] || 0) - Math.max(0, day - Date.parse(x.date || 0) / 864e5) / 30 + Math.random() * 2.5;
+  const ranked = arr.map(x => [score(x), x]).sort((a, b) => b[0] - a[0]).map(p => p[1]);
+  const rest = ranked.slice(); const out = [];
+  while (rest.length) out.push(out.length % 4 === 3 ? rest.splice(Math.floor(Math.random() * rest.length), 1)[0] : rest.shift());
+  return out;
+}
 function unseenIn(c) {
   if (c === "Saved") return saved.slice();                  // your saved Shorts and clips, always shown
   if (c === "My clips") return mine.slice();
   return all.filter(x => !seenSet.has(K(x)) && (c === "All" || (x.cats || []).includes(c)));
+}
+function feedFor(c) {
+  const a = unseenIn(c); return c === "Saved" || c === "My clips" ? a : forYou(a);
 }
 function paintSave() {
   const x = list[current], on = !!(x && isSaved(x));
@@ -113,22 +136,22 @@ const endMine = () => '<section class="short done"><div class="empty"><div><div 
   '<br><br><a class="ibtn" style="width:auto;padding:0 16px;border-radius:999px;display:inline-flex" href="' + (cat === "Saved" ? "shorts.html?cat=All" : "myclips.html") + '">' + (cat === "Saved" ? "Back to all Shorts" : "Make a clip") + '</a></div></div></section>';
 function build() {
   if (io) cards.forEach(c => io.unobserve(c));
-  list = unseenIn(cat);                                     // never show a Short you've already watched
+  list = feedFor(cat);                                     // never show a Short you've already watched
   current = -1;
   feed.innerHTML = list.map((x, i) => `<section class="short" data-i="${i}"><div class="frame"><img class="poster" alt="" decoding="async" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg">` +
-    ((x.people || []).length ? `<div class="who">${x.people.slice(0, 2).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : "") + `</div></section>`).join("") + (cat === "Saved" || cat === "My clips" ? endMine() : caughtUp);
+    ((x.pick || (x.people || []).length) ? `<div class="who">${x.pick ? `<span class="pick">⭐ Navneet's pick</span>` : ""}${(x.people || []).slice(0, x.pick ? 1 : 2).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : "") + `</div></section>`).join("") + (cat === "Saved" || cat === "My clips" ? endMine() : caughtUp);
   cards = [...feed.children].filter(c => !c.classList.contains("done"));
   feed.scrollTop = 0;
   if (io) cards.forEach(c => io.observe(c));
   paintChips();
 }
 fetch("clips.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(d => {
-  const c = ((d && d.approved) || []).slice().reverse().map(x => ({ ...x, k: x.id + "@" + x.start, cats: ["Podcast clips"], people: [x.show] }));
+  const c = ((d && d.approved) || []).slice().reverse().map(x => ({ ...x, k: x.id + "@" + x.start, cats: ["Podcast clips"], people: [x.show], pick: true }));
   if (c.length) { all.unshift(...c); build(); }
 }).catch(() => {});
 $("sv").onclick = () => {
   const x = list[current]; if (!x) return;
-  if (isSaved(x)) saved = saved.filter(y => K(y) !== K(x)); else saved.unshift({ ...x });
+  if (isSaved(x)) saved = saved.filter(y => K(y) !== K(x)); else { saved.unshift({ ...x }); learn(x, 3); }
   try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved.slice(0, 500))); } catch (e) {}
   paintSave(); paintChips();
 };
@@ -153,8 +176,14 @@ function mount(i) {
   }
 }
 function unmount(i) { const f = cards[i] && cards[i].querySelector("iframe"); if (f) f.remove(); const h = cards[i] && cards[i].querySelector(".hint"); if (h) h.remove(); }
+let watchStart = 0;
 function activate(i) {
-  if (i === current) return; current = i;
+  if (i === current) return;
+  if (current >= 0 && list[current] && watchStart) {           // how long did you stay on the last one?
+    const sec = (Date.now() - watchStart) / 1000;
+    learn(list[current], sec < 3 ? -1 : sec < 10 ? 0.5 : sec < 25 ? 1.5 : 2.5);
+  }
+  watchStart = Date.now(); current = i;
   cards.forEach((_, k) => { if (k !== i) unmount(k); });          // only the video on screen plays
   mount(i);
   clearTimeout(window.__seenT); window.__seenT = setTimeout(() => { markSeen(K(list[i])); }, 3000);

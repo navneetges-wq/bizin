@@ -4,11 +4,11 @@
   const items = [
     ["index.html", "Home", '<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>'],
     ["learn.html", "Learn", '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/>'],
-    ["reports.html", "Reports", '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>'],
+    ["shorts.html", "Shorts", '<rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/>'],
     ["jargon.html", "Words", '<path d="M4 18l5-12 5 12M5.8 14h6.4"/><path d="M16 18v-5a2.5 2.5 0 0 1 5 0v5M16 15.5h5"/>'],
     ["notes.html", "Notes", '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>']
   ];
-  const cur = f => (f === page || (page === "" && f === "index.html")) ? ' aria-current="page"' : "";
+  const cur = f => (f === page || (page === "" && f === "index.html") || (page === "reports.html" && f === "learn.html")) ? ' aria-current="page"' : "";
   const top = document.createElement("div");
   top.className = "topbar";
   const LINES = ["All of business. One place.", "Business, decoded.", "Wins, flops and everything between.", "Where business gets interesting.", "Learn it the way it really happened.", "Stories. Words. Signals. One place.", "Every business lesson, minus the boring."];
