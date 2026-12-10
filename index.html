@@ -7,7 +7,7 @@
 <link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -57,7 +57,7 @@
   .again button:hover { color: var(--accent); border-color: var(--accent); }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=16" defer></script>
+<script src="chrome.js?v=17" defer></script>
 <meta name="description" content="Free business learning for Indian founders: real case studies, failures, a plain-English dictionary, podcasts and daily news.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -169,12 +169,12 @@ function forYou() {
 }
 function watch() {
   const eps = pick(EPS, 8); $("#watchBox").hidden = !eps.length;
-  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`;
+  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`;
   const once = eps.map(card).join("");
   $("#watch").innerHTML = once + once;                              // twice, so the drift loops without a jump
   $("#watch").style.animationDuration = Math.max(120, eps.length * 18) + "s";
   return;
-  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span></div><h4>${esc(e.title)}</h4></a>`).join("");
+  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`).join("");
 }
 function headlines() {
   const x = pick(NEWS.slice(0, 200), 4); $("#newsBox").hidden = !x.length;

@@ -33,7 +33,7 @@ h2 { font-size:13px; color:var(--mute); text-transform:uppercase; letter-spacing
 </style>
 </head>
 <body>
-<div class="top"><a href="shorts.html" aria-label="Back">‹</a><h1>My clips</h1><a class="go" href="shorts.html?cat=My%20clips">▶ Watch</a></div>
+<div class="top"><a href="shorts.html" aria-label="Back" onclick="if(history.length>1){history.back();return false}">‹</a><h1>My clips</h1><a class="go" href="shorts.html?cat=My%20clips">▶ Watch</a></div>
 <div class="card">
   <div class="sub">Paste any YouTube podcast or video, cut your favourite part, and save it. It plays in Shorts under <b>My clips</b>.</div>
   <div class="addbox"><input id="url" placeholder="Paste a YouTube link" inputmode="url"><button id="add">Add</button></div>

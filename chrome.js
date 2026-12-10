@@ -204,3 +204,10 @@ document.addEventListener("click", e => {
   try { z.floatwindow.visible("show"); } catch (_) {}
   try { z.chat.start(); } catch (_) {}
 });
+
+/* "Clip" on any podcast episode opens the clipper with that episode ready */
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-clip]"); if (!c) return;
+  e.preventDefault(); e.stopPropagation();
+  location.href = "myclips.html?url=" + encodeURIComponent("https://youtu.be/" + c.dataset.clip) + (+c.dataset.d ? "&d=" + c.dataset.d : "");
+}, true);
