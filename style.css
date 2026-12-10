@@ -63,12 +63,12 @@ a { color: var(--accent); }
 
 /* ---- panels: dark, hairline, barely-there glass ---- */
 .glass, .card, .tile, .term, .note-box, .fy, .vid .th { background: var(--panel); border: 1px solid var(--line); }
-.topbar, .tabbar, dialog, #hl-bar, #hl-toast, .tile { -webkit-backdrop-filter: blur(18px) saturate(120%); backdrop-filter: blur(18px) saturate(120%); }
+.topbar, .tabbar, dialog, #hl-bar, #hl-toast { -webkit-backdrop-filter: blur(18px) saturate(120%); backdrop-filter: blur(18px) saturate(120%); }
 
 /* ---- top bar / tab bar ---- */
 .topbar { position: sticky; top: 0; z-index: 30; background: rgba(11,10,9,.62); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; }
-.brand { font-family: var(--serif); font-weight: 600; font-size: 25px; font-style: normal; letter-spacing: -.02em; color: var(--text); text-decoration: none; padding: 0 2px; }
+.brand { font-family: var(--serif); font-weight: 700; font-size: 21px; font-style: normal; letter-spacing: -.02em; color: #14110a; background: #f0a04b; text-decoration: none; width: 34px; height: 34px; border-radius: 9px; display: inline-grid; place-items: center; line-height: 1; flex: none; }
 .brandwrap { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .tagline { font-family: var(--serif); font-style: normal; font-size: 15.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-left: 14px; border-left: 1px solid var(--line); line-height: 1.2; }
 @media (max-width: 420px) { .tagline { font-size: 14px; } }
@@ -295,3 +295,5 @@ nav.tabs > * { flex: none; }
     -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
   nav.tabs::after { content: ""; flex: none; width: 8px; }
 }
+
+.tile { background: #161513; -webkit-backdrop-filter: none; backdrop-filter: none; }   /* solid: the blur showed as stripes on phones */
