@@ -22,7 +22,7 @@
   if (slot) { slot.replaceWith(top); } else { document.body.prepend(top); }
   const foot = document.createElement("footer");
   foot.className = "sitefoot";
-  foot.innerHTML = '<div class="wrap"><span>BizIn · for learning, not advice</span><span><a href="about.html">About</a> · <a href="about.html#report">Report a mistake</a></span></div>';
+  foot.innerHTML = '<div class="wrap"><span>BizIn · for learning, not advice</span><span><a href="about.html">About</a> · <a href="about.html#report" data-report>Report a mistake</a></span></div>';
   document.body.appendChild(foot);
   document.body.appendChild(bar);
 })();
@@ -192,3 +192,15 @@ addEventListener("DOMContentLoaded", () => {
   s.src = "https://salesiq.zohopublic.in/widget?wc=siq0360e7da6f7deaacbb51e2442acc912e90c65b458d98a91ca4ba221cb684f1b8";
   setTimeout(function () { document.body.appendChild(s); }, 2500);   // after the page is up, so opening stays fast
 })();
+
+/* "Report a mistake" opens the SalesIQ chat with the page already named */
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-report]"); if (!a) return;
+  const z = window.$zoho && $zoho.salesiq; if (!z || !z.floatwindow) return;     // chat not loaded yet: fall back to the About page
+  e.preventDefault();
+  const page = (document.querySelector("h1") || {}).textContent || document.title;
+  const msg = "Mistake report — Page: " + page.trim().slice(0, 80) + " (" + location.pathname.split("/").pop() + "). What's wrong: ";
+  try { z.visitor.question(msg); } catch (_) {}
+  try { z.floatwindow.visible("show"); } catch (_) {}
+  try { z.chat.start(); } catch (_) {}
+});
