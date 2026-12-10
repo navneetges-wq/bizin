@@ -1,11 +1,11 @@
 /* BizIn service worker.
-   - Pages and data files: network first, so new content always shows when online;
-     the last copy is used when offline.
+   - Pages: network, falling back to the saved copy after 1.5s or offline.
+   - Data/scripts/styles: saved copy shown instantly, refreshed in the background (new content shows on the next open).
    - Icons: cache first.
    - Anything from other sites (news links, YouTube) is never touched.
    Bump VERSION only if you change this file's strategy. */
-const VERSION = "bizin-v34";
-const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "reports.html", "reports.js", "reports2.js", "reports_a.js", "reports_b.js", "reports_c.js", "reports_d.js", "reports_e.js", "reports_f.js", "reports_g.js", "about.html", "streak.html", "style.css?v=16", "chrome.js?v=12", "highlights.js", "manifest.webmanifest",
+const VERSION = "bizin-v35";
+const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "reports.html", "reports.js", "reports2.js", "reports_a.js", "reports_b.js", "reports_c.js", "reports_d.js", "reports_e.js", "reports_f.js", "reports_g.js", "about.html", "streak.html", "style.css?v=17", "chrome.js?v=14", "highlights.js", "manifest.webmanifest",
   "articles.js", "catalog.js", "shutdowns.js", "news.js", "podcasts.js", "shows.js", "effects.js", "effects_more.js", "terms_base.js", "terms_more.js",
   "terms_auto.js", "hot.js", "shorts.js", "shorts.html", "fonts/BricolageGrotesque-latin.woff2", "fonts/InstrumentSans-latin.woff2", "icons/icon-192.png", "icons/icon-512.png"];
 
@@ -24,9 +24,25 @@ self.addEventListener("fetch", e => {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => save(req, res))));
     return;
   }
-  e.respondWith(fetch(req, { cache: "no-cache" }).then(res => save(req, res)).catch(() =>   // everything else: network first, always re-checked with the server
-    caches.match(req, { ignoreSearch: false }).then(hit => hit || caches.match(req, { ignoreSearch: true })).then(hit =>
-      hit || (req.mode === "navigate" ? caches.match("index.html") : Response.error()))));
+  if (req.mode === "navigate") {                                  // pages: network, but never wait more than 1.5s
+    const net = fetch(req, { cache: "no-cache" }).then(res => save(req, res));
+    e.respondWith(Promise.race([net, new Promise(r => setTimeout(r, 1500))]).then(res => res ||
+      caches.match(req, { ignoreSearch: true }).then(hit => hit || net)).catch(() =>
+      caches.match(req, { ignoreSearch: true }).then(hit => hit || caches.match("index.html"))));
+    return;
+  }
+  if (/\/(hot\.js|shorts\.js|clips\.json)$/.test(url.pathname)) {   // daily data: fresh if the network answers within 1.2s
+    const net = fetch(req, { cache: "no-cache" }).then(res => save(req, res));
+    e.respondWith(Promise.race([net.catch(() => null), new Promise(r => setTimeout(r, 1200))]).then(res => res ||
+      caches.match(req, { ignoreSearch: true }).then(hit => hit || net)));
+    return;
+  }
+  // scripts, data, styles: show the saved copy instantly, refresh it in the background for next time
+  const net = fetch(req, { cache: "no-cache" }).then(res => save(req, res));
+  e.respondWith(caches.match(req).then(hit => {
+    if (hit) { e.waitUntil(net.catch(() => null)); return hit; }
+    return net.catch(() => caches.match(req, { ignoreSearch: true }).then(h => h || Response.error()));
+  }));
 });
 
 function save(req, res) {

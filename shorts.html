@@ -121,7 +121,7 @@ function mount(i) {
   const f = document.createElement("iframe");
   f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.setAttribute("allowfullscreen", "");
-  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=${muted ? 1 : 0}&playsinline=1&${x.k ? `start=${x.start}${(x.parts || []).length > 1 ? "" : "&end=" + x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=1&playsinline=1&${x.k ? `start=${x.start}${(x.parts || []).length > 1 ? "" : "&end=" + x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} });
   card.querySelector(".frame").appendChild(f);
   if (muted && !card.querySelector(".hint")) {
@@ -149,6 +149,19 @@ $("snd").onclick = () => {
   document.querySelectorAll(".hint").forEach(n => n.remove());
 };
 // a video its owner won't let play outside YouTube: skip to the next one
+addEventListener("message", e => {      // autoplay: once a player is ready, press play and restore sound if it was on
+  if (!/youtube/.test(e.origin)) return;
+  let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (_) { return; }
+  const f = cards[current] && cards[current].querySelector("iframe");
+  if (!d || !f || f.contentWindow !== e.source) return;
+  if (d.event === "onReady" || (d.event === "infoDelivery" && !f.dataset.go)) {
+    f.dataset.go = 1; post(f, "playVideo");
+    if (!muted) { post(f, "unMute"); setTimeout(() => post(f, "playVideo"), 150); }
+  }
+  if (d.event === "infoDelivery" && d.info && d.info.muted === true && !muted && !f.dataset.nudged && f.dataset.go) {
+    f.dataset.nudged = 1; setTimeout(() => post(f, "unMute"), 300);
+  }
+});
 addEventListener("message", e => {      // multi-part clips: jump to the next part, stop after the last
   if (!/youtube/.test(e.origin)) return;
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (_) { return; }
