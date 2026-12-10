@@ -4,78 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Clip approvals · Biz/n</title>
+<title>Clip approvals · BizIn</title>
 <style>
 :root { --bg:#0e0e0e; --card:#1a1a1a; --ink:#f4f1ea; --mute:#9a968e; --acc:#f0a04b; --line:#2b2b2b; }
 * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; padding:calc(14px + env(safe-area-inset-top)) 14px 40px; max-width:640px; margin:0 auto; }
+body { background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; padding:calc(14px + env(safe-area-inset-top)) 14px 40px; max-width:640px; margin:0 auto; }
 h1 { font-size:20px; margin:0 0 2px; } .sub { color:var(--mute); font-size:13px; margin-bottom:16px; }
-.card { background:var(--card); border-radius:14px; overflow:hidden; margin-bottom:18px; }
-.vid { position:relative; aspect-ratio:16/9; background:#000; }
-.vid iframe, .vid img { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
-.vid .cover { position:absolute; inset:0; background:none; border:0; color:#fff; font-size:15px; cursor:pointer; }
-.vid .cover span { background:rgba(0,0,0,.7); padding:8px 14px; border-radius:99px; }
-.body { padding:12px 14px 14px; }
-.t { font-weight:650; font-size:16px; } .why { margin:4px 0 6px; } .meta { color:var(--mute); font-size:12.5px; }
-a { color:var(--acc); }
-
-/* timeline */
-.tl { margin-top:14px; }
-.tlhead { display:flex; justify-content:space-between; font-size:12px; color:var(--mute); margin-bottom:6px; }
-.bar { position:relative; height:44px; background:#121212; border:1px solid var(--line); border-radius:8px; touch-action:none; user-select:none; }
-.seg { position:absolute; top:6px; bottom:6px; background:rgba(240,160,75,.28); border:2px solid var(--acc); border-radius:6px; }
-.seg i { position:absolute; top:-2px; bottom:-2px; width:22px; cursor:ew-resize; }
-.seg i::after { content:""; position:absolute; top:8px; bottom:8px; left:9px; width:4px; border-radius:2px; background:var(--acc); }
-.seg i.l { left:-12px; } .seg i.r { right:-12px; }
-.seg b { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:11px; color:#fff; pointer-events:none; }
-.ph { position:absolute; top:0; bottom:0; width:2px; background:#fff; pointer-events:none; display:none; }
-.ticks { display:flex; justify-content:space-between; font-size:11px; color:#666; margin-top:3px; font-variant-numeric:tabular-nums; }
-
-.parts { margin-top:10px; display:grid; gap:6px; }
-.part { display:flex; align-items:center; gap:10px; background:#121212; border:2px solid transparent; border-radius:10px; padding:8px 10px; cursor:pointer; }
-.part.sel { border-color:var(--acc); }
-.pnum { width:22px; height:22px; border-radius:50%; background:#333; color:var(--ink); font-size:12px; font-weight:700; display:grid; place-items:center; flex:none; }
-.part.sel .pnum { background:var(--acc); color:#111; }
-.range { font-size:16px; font-weight:700; font-variant-numeric:tabular-nums; }
-.range span { color:var(--mute); font-weight:500; margin:0 5px; }
-.plen { margin-left:auto; color:var(--mute); font-size:12.5px; }
-.ib { width:32px; height:32px; border-radius:8px; border:0; background:var(--line); color:var(--ink); font-size:14px; cursor:pointer; flex:none; }
-.marks { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:10px; }
-.marks button { padding:10px 4px; border-radius:9px; border:0; background:#3a2c1a; color:var(--acc); font-size:13.5px; font-weight:600; cursor:pointer; }
-.hint2 { font-size:12px; color:var(--mute); margin-top:6px; }
-.seg.sel { background:rgba(240,160,75,.55); }
-.total { font-size:13px; color:var(--mute); margin-top:8px; }
-.total b { color:var(--ink); }
+h2 { font-size:15px; margin:22px 0 10px; color:var(--mute); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
+.card { background:var(--card); border-radius:14px; padding:12px; margin-bottom:18px; }
+input, textarea { width:100%; padding:10px 11px; border-radius:9px; border:1px solid #333; background:#111; color:var(--ink); font:inherit; font-size:14px; }
+textarea { resize:vertical; min-height:42px; }
+.lbl { font-size:12px; color:var(--mute); margin:10px 0 4px; }
+.meta { color:var(--mute); font-size:12.5px; margin:8px 0 2px; } a { color:var(--acc); }
 .row { display:flex; gap:10px; margin-top:12px; }
 .row button { flex:1; padding:12px; border-radius:10px; border:0; font-size:15px; font-weight:600; cursor:pointer; }
 .yes { background:var(--acc); color:#111; } .no { background:var(--line); color:var(--ink); }
-.setup { background:var(--card); border-radius:14px; padding:14px; }
-.setup input { width:100%; padding:11px; border-radius:9px; border:1px solid #333; background:#111; color:var(--ink); font-size:14px; margin:8px 0; }
+.addbox { display:flex; gap:8px; } .addbox button { flex:none; padding:0 16px; border-radius:9px; border:0; background:var(--acc); color:#111; font-weight:700; cursor:pointer; }
 .setup ol { padding-left:18px; color:var(--mute); font-size:13.5px; }
-.empty { color:var(--mute); text-align:center; padding:40px 0; }
-.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#fff; color:#111; padding:9px 16px; border-radius:99px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
-.toast.on { opacity:1; }
+.empty { color:var(--mute); text-align:center; padding:24px 0; }
 </style>
 </head>
 <body>
 <h1>Clip approvals</h1>
 <div class="sub" id="sub">Only approved clips appear in Shorts.</div>
 <div id="app"></div>
-<div class="toast" id="toast"></div>
+<script src="clipeditor.js"></script>
 <script>
 const REPO = "navneetges-wq/bizin", PATH = "clips.json", TK = "bizin.ghtoken";
+const { esc, toast, ytId, ytStart, ytInfo } = ClipEditor;
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const mmss = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
-const len = s => s >= 60 ? `${Math.floor(s / 60)}m ${s % 60}s` : `${s}s`;
-const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 1900); };
 let token = localStorage.getItem(TK) || "", db = null, sha = null;
-const sel = {}, parts = {}, curT = {}, playing = {};      // per card index: [{s,e}], player time, which part is previewing
+const eds = {};                      // key -> editor
+let drafts = [];                     // podcasts you added yourself, not saved yet
 
 const api = (path, opt = {}) => fetch("https://api.github.com/repos/" + REPO + "/contents/" + path, {
   ...opt, headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", ...(opt.headers || {}) } });
 const decode = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g, "")), c => c.charCodeAt(0)));
 const encode = s => { const b = new TextEncoder().encode(s); let o = ""; for (let i = 0; i < b.length; i += 8192) o += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(o); };
+const keyOf = c => c.id + "@" + c.start;
 
 async function load() {
   const r = await api(PATH + "?ref=main&t=" + Date.now());
@@ -84,24 +50,44 @@ async function load() {
   const j = await r.json(); sha = j.sha; db = JSON.parse(decode(j.content)); render();
 }
 
-async function decide(c, ok) {
-  const p = (parts[c._i] || []).map(x => ({ s: Math.round(x.s), e: Math.round(x.e) })).sort((a, b) => a.s - b.s);
-  const { _i, ...clip } = c;
-  const out = { ...clip, start: p[0].s, end: p[p.length - 1].e, parts: p, k0: c.id + "@" + c.start, decided: new Date().toISOString().slice(0, 10) };
+/* write clips.json: change(db) returns the new db; retried if someone else saved in between */
+async function commit(msg, change) {
   for (let attempt = 0; attempt < 3; attempt++) {
-    const rest = db.queue.filter(x => !(x.id === c.id && x.start === c.start));
-    const next = { ...db, queue: rest };
-    next[ok ? "approved" : "rejected"] = [...(db[ok ? "approved" : "rejected"] || []), ok ? out : { ...clip, decided: out.decided }];
-    const r = await api(PATH, { method: "PUT", body: JSON.stringify({ message: (ok ? "Approve" : "Reject") + " clip: " + c.title, content: encode(JSON.stringify(next, null, 1)), sha, branch: "main" }) });
-    if (r.ok) { const j = await r.json(); sha = j.content.sha; db = next; toast(ok ? "Approved, live in ~10 min" : "Rejected"); return render(); }
-    if (r.status === 409 || r.status === 422) { const keep = { ...parts }; await load(); Object.assign(parts, keep); continue; }
-    return toast("Couldn't save (" + r.status + ")");
+    const next = change(JSON.parse(JSON.stringify(db)));
+    const r = await api(PATH, { method: "PUT", body: JSON.stringify({ message: msg, content: encode(JSON.stringify(next, null, 1)), ...(sha ? { sha } : {}), branch: "main" }) });
+    if (r.ok) { const j = await r.json(); sha = j.content.sha; db = next; return true; }
+    if (r.status === 409 || r.status === 422) { const r2 = await api(PATH + "?ref=main&t=" + Date.now()); const j = await r2.json(); sha = j.sha; db = JSON.parse(decode(j.content)); continue; }
+    toast("Couldn't save (" + r.status + ")"); return false;
   }
-  toast("Couldn't save, try again");
+  toast("Couldn't save, try again"); return false;
+}
+
+function packed(c, k) {
+  const p = eds[k].parts(), card = document.querySelector(`[data-key="${CSS.escape(k)}"]`);
+  return { ...c, title: card.querySelector("[data-title]").value.trim() || c.title || "Clip", why: card.querySelector("[data-why]").value.trim(),
+           start: p[0].s, end: p[p.length - 1].e, parts: p, k0: k, decided: new Date().toISOString().slice(0, 10) };
+}
+async function decide(c, ok) {
+  const k = keyOf(c), out = packed(c, k);
+  const done = await commit((ok ? "Approve" : "Reject") + " clip: " + out.title, d => {
+    d.queue = d.queue.filter(x => keyOf(x) !== k);
+    (d[ok ? "approved" : "rejected"] = d[ok ? "approved" : "rejected"] || []).push(ok ? out : { ...c, decided: out.decided });
+    return d; });
+  if (done) { toast(ok ? "Approved, live in ~10 min" : "Rejected"); render(); }
+}
+async function publishDraft(c) {
+  const k = keyOf(c), out = packed(c, k); out.source = "admin";
+  const done = await commit("Add clip: " + out.title, d => { (d.approved = d.approved || []).push(out); return d; });
+  if (done) { drafts = drafts.filter(x => keyOf(x) !== k); toast("Published, live in ~10 min"); render(); }
+}
+async function removeLive(c) {
+  if (!confirm("Remove this clip from Shorts?")) return;
+  const done = await commit("Remove clip: " + c.title, d => { d.approved = d.approved.filter(x => !(x.id === c.id && x.start === c.start)); return d; });
+  if (done) { toast("Removed"); render(); }
 }
 
 function setup(msg) {
-  $("app").innerHTML = `<div class="setup"><b>${esc(msg || "One-time setup on this phone")}</b>
+  $("app").innerHTML = `<div class="card setup"><b>${esc(msg || "One-time setup on this phone")}</b>
   <ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
   <li>Repository access: <b>Only select repositories → bizin</b>.</li>
   <li>Add permissions → <b>Contents: Read and write</b>. Nothing else.</li>
@@ -110,112 +96,47 @@ function setup(msg) {
   $("save").onclick = () => { const v = $("tok").value.trim(); if (!v) return; token = v; localStorage.setItem(TK, v); load(); };
 }
 
-/* ---------- one card ---------- */
-function windowOf(i) {                 // the stretch of the episode the timeline shows
-  const p = parts[i], lo = Math.min(...p.map(x => x.s)), hi = Math.max(...p.map(x => x.e));
-  const pad = Math.max(60, (hi - lo) * 0.5);
-  return { a: Math.max(0, Math.floor((lo - pad) / 10) * 10), b: Math.ceil((hi + pad) / 10) * 10 };
-}
-function play(i, from, upto) {
-  const c = db.queue[i], v = document.querySelector(`.vid[data-i="${i}"]`);
-  playing[i] = upto;
-  v.innerHTML = `<iframe allow="autoplay; encrypted-media" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.id)}?start=${Math.floor(from)}${upto ? "&end=" + Math.ceil(upto) : ""}&autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
-  const f = v.querySelector("iframe"); f.dataset.i = i;
-  f.onload = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} };
-}
-function paint(i) {
-  const card = document.querySelector(`.card[data-i="${i}"]`), p = parts[i], w = card._win || (card._win = windowOf(i));
-  const pct = t => ((t - w.a) / (w.b - w.a)) * 100;
-  const bar = card.querySelector(".bar");
-  bar.querySelectorAll(".seg").forEach(n => n.remove());
-  p.forEach((x, k) => {
-    const d = document.createElement("div"); d.className = "seg"; d.dataset.k = k;
-    d.style.left = pct(x.s) + "%"; d.style.width = (pct(x.e) - pct(x.s)) + "%";
-    d.innerHTML = `<i class="l" data-h="s"></i><b>${p.length > 1 ? k + 1 : ""}</b><i class="r" data-h="e"></i>`;
-    bar.appendChild(d);
+const cardHTML = (c, kind) => `<div class="card" data-key="${esc(keyOf(c))}">
+  <div data-ed></div>
+  <div class="lbl">Title</div><input data-title value="${esc(c.title)}" maxlength="80" placeholder="What is this clip about?">
+  <div class="lbl">Why watch (one line)</div><textarea data-why maxlength="160" placeholder="What the viewer learns">${esc(c.why)}</textarea>
+  <div class="meta">${esc(c.show || "")}${c.show ? " · " : ""}<a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
+  <div class="row">${kind === "draft" ? `<button class="no" data-drop>Discard</button><button class="yes" data-pub>✓ Publish to Shorts</button>`
+                                      : `<button class="no" data-no>✗ Reject</button><button class="yes" data-yes>✓ Approve</button>`}</div></div>`;
+
+const stash = {};                    // keeps unsaved trims and text when the list redraws
+function render() {
+  for (const k in eds) { const card = document.querySelector(`[data-key="${CSS.escape(k)}"]`);
+    if (card) stash[k] = { parts: eds[k].parts(), title: card.querySelector("[data-title]").value, why: card.querySelector("[data-why]").value }; }
+  const q = db.queue || [], live = db.approved || [];
+  $("sub").textContent = `${q.length} waiting · ${live.length} live · ${(db.rejected || []).length} rejected`;
+  $("app").innerHTML = `
+    <h2>Add a podcast</h2>
+    <div class="card"><div class="addbox"><input id="url" placeholder="Paste a YouTube link" inputmode="url"><button id="add">Add</button></div>
+      <div class="meta">Any YouTube video or podcast. Clip it, then publish.</div></div>
+    <div id="drafts">${drafts.map(c => cardHTML(c, "draft")).join("")}</div>
+    <h2>Suggested for you (${q.length})</h2>
+    ${q.length ? q.map(c => cardHTML(c, "queue")).join("") : `<div class="empty">Nothing to review. New suggestions arrive every Monday.</div>`}
+    <h2>Live in Shorts (${live.length})</h2>
+    ${live.slice().reverse().map(c => `<div class="card"><b>${esc(c.title)}</b><div class="meta">${esc(c.show || "")} · ${(c.parts || [c]).length} part(s)</div>
+      <div class="row"><button class="no" data-rmlive="${esc(c.id)}@${c.start}">Remove from Shorts</button></div></div>`).join("") || `<div class="empty">None yet.</div>`}`;
+  for (const k in eds) delete eds[k];
+  [...drafts, ...q].forEach(c => { const k = keyOf(c), card = document.querySelector(`[data-key="${CSS.escape(k)}"]`);
+    const sv = stash[k]; if (sv) { card.querySelector("[data-title]").value = sv.title; card.querySelector("[data-why]").value = sv.why; }
+    eds[k] = ClipEditor.mount(card.querySelector("[data-ed]"), { id: c.id, parts: (sv && sv.parts) || c.parts || [{ s: c.start, e: c.end }] });
+    const by = s => card.querySelector(s);
+    if (by("[data-yes]")) { by("[data-yes]").onclick = e => { e.target.disabled = true; decide(c, true); }; by("[data-no]").onclick = e => { e.target.disabled = true; decide(c, false); }; }
+    if (by("[data-pub]")) { by("[data-pub]").onclick = e => { e.target.disabled = true; publishDraft(c); }; by("[data-drop]").onclick = () => { drafts = drafts.filter(x => x !== c); render(); }; }
   });
-  card.querySelector(".ticks").innerHTML = [0, 1, 2, 3, 4].map(n => `<span>${mmss(w.a + (w.b - w.a) * n / 4)}</span>`).join("");
-  const sl = sel[i] = Math.min(sel[i] || 0, p.length - 1);
-  bar.querySelectorAll(".seg").forEach(n => n.classList.toggle("sel", +n.dataset.k === sl));
-  card.querySelector(".parts").innerHTML = p.map((x, k) => `<div class="part${k === sl ? " sel" : ""}" data-k="${k}">
-    <div class="pnum">${k + 1}</div><div class="range">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div>
-    <button class="ib" data-pl aria-label="Play part">▶</button>${p.length > 1 ? `<button class="ib" data-rm aria-label="Remove part">✕</button>` : ""}</div>`).join("");
-  const tot = p.reduce((n, x) => n + Math.round(x.e - x.s), 0);
-  card.querySelector(".total").innerHTML = `${p.length > 1 ? `${p.length} parts, played back to back · ` : ""}Total <b>${len(tot)}</b>${tot > 180 ? " · long for a Short" : ""}`;
-  card.querySelectorAll(".part").forEach(el => {
-    const k = +el.dataset.k;
-    el.onclick = () => { sel[i] = k; paint(i); };
-    el.querySelector("[data-pl]").onclick = e => { e.stopPropagation(); sel[i] = k; paint(i); play(i, p[k].s, p[k].e); };
-    const rm = el.querySelector("[data-rm]"); if (rm) rm.onclick = e => { e.stopPropagation(); p.splice(k, 1); card._win = null; paint(i); };
-  });
-}
-function setEdge(i, k, h, t, preview) {
-  const x = parts[i][k]; t = Math.max(0, Math.round(t));
-  if (h === "s") x.s = Math.min(t, x.e - 3); else x.e = Math.max(t, x.s + 3);
-  const card = document.querySelector(`.card[data-i="${i}"]`); const w = card._win;
-  if (x.s < w.a || x.e > w.b) card._win = null;
-  paint(i);
-  if (preview) play(i, h === "s" ? x.s : Math.max(x.s, x.e - 4), x.e);
-}
-function drag(i, bar) {
-  bar.onpointerdown = ev => {
-    const h = ev.target.dataset.h, seg = ev.target.closest(".seg"); if (seg && !h) { sel[i] = +seg.dataset.k; return paint(i); } if (!h || !seg) return;
-    const k = sel[i] = +seg.dataset.k, card = bar.closest(".card"), w = card._win, r = bar.getBoundingClientRect();
-    bar.setPointerCapture(ev.pointerId);
-    const move = e => { const t = w.a + (Math.min(Math.max(e.clientX - r.left, 0), r.width) / r.width) * (w.b - w.a); const x = parts[i][k];
-      if (h === "s") x.s = Math.min(Math.round(t), x.e - 3); else x.e = Math.max(Math.round(t), x.s + 3); paint(i); };
-    bar.onpointermove = move;
-    bar.onpointerup = () => { bar.onpointermove = bar.onpointerup = null; const x = parts[i][k]; play(i, h === "s" ? x.s : Math.max(x.s, x.e - 4), x.e); };
+  document.querySelectorAll("[data-rmlive]").forEach(b => b.onclick = () => removeLive(live.find(c => c.id + "@" + c.start === b.dataset.rmlive)));
+  $("add").onclick = async () => {
+    const raw = $("url").value, id = ytId(raw); if (!id) return toast("That doesn't look like a YouTube link");
+    const s = ytStart(raw), info = await ytInfo(id);
+    drafts.unshift({ id, start: s, end: s + 60, title: info.title.slice(0, 80), why: "", show: info.show, episode: info.title });
+    render(); toast("Added. Play it and mark your clip.");
   };
 }
-
-function render() {
-  const q = db.queue || [];
-  $("sub").textContent = `${q.length} waiting · ${(db.approved || []).length} live · ${(db.rejected || []).length} rejected`;
-  if (!q.length) { $("app").innerHTML = `<div class="empty">Nothing to review. New suggestions arrive every Monday.</div>`; return; }
-  q.forEach((c, i) => { if (!parts[i] || parts[i]._key !== c.id + "@" + c.start) { parts[i] = (c.parts || [{ s: c.start, e: c.end }]).map(x => ({ ...x })); parts[i]._key = c.id + "@" + c.start; } });
-  $("app").innerHTML = q.map((c, i) => `<div class="card" data-i="${i}">
-    <div class="vid" data-i="${i}"><img src="https://i.ytimg.com/vi/${esc(c.id)}/hqdefault.jpg" alt=""><button class="cover"><span>▶ Preview the clip</span></button></div>
-    <div class="body"><div class="t">${esc(c.title)}</div><div class="why">${esc(c.why)}</div>
-    <div class="meta">${esc(c.show)} · <a href="https://youtu.be/${esc(c.id)}?t=${c.start}" target="_blank" rel="noopener">open on YouTube</a></div>
-    <div class="tl"><div class="tlhead"><span>Drag the edges, or play and mark</span></div>
-      <div class="bar"><div class="ph"></div></div><div class="ticks"></div></div>
-    <div class="parts"></div>
-    <div class="marks"><button data-mk="s">[ Start here</button><button data-mk="e">End here ]</button><button data-add>+ New part here</button></div>
-    <div class="hint2">Play the video, pause at the moment, then tap. Marks apply to the highlighted part.</div>
-    <div class="total"></div>
-    <div class="row"><button class="no" data-no>✗ Reject</button><button class="yes" data-yes>✓ Approve</button></div></div></div>`).join("");
-  document.querySelectorAll(".card").forEach(card => {
-    const i = +card.dataset.i, c = q[i];
-    paint(i); drag(i, card.querySelector(".bar"));
-    card.querySelector(".cover").onclick = () => play(i, parts[i][0].s, parts[i].length === 1 ? parts[i][0].e : 0);
-    card.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => {
-      if (curT[i] == null) return toast("Play the video first, pause at the moment");
-      setEdge(i, sel[i] || 0, b.dataset.mk, curT[i], false);
-      toast((b.dataset.mk === "s" ? "Start" : "End") + " set to " + mmss(curT[i]));
-    });
-    card.querySelector("[data-add]").onclick = () => {
-      const p = parts[i], from = curT[i] != null ? Math.round(curT[i]) : Math.max(...p.map(x => x.e)) + 30;
-      p.push({ s: from, e: from + 30 }); p.sort((a, b) => a.s - b.s); sel[i] = p.findIndex(x => x.s === from);
-      card._win = null; paint(i); toast("New part at " + mmss(from) + ". Now play and tap End here.");
-    };
-    card.querySelector("[data-yes]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, true); };
-    card.querySelector("[data-no]").onclick = e => { e.target.disabled = true; decide({ ...c, _i: i }, false); };
-  });
-}
-
-/* live playhead on the timeline */
-addEventListener("message", e => {
-  if (!/youtube/.test(e.origin)) return;
-  try {
-    const d = typeof e.data === "string" ? JSON.parse(e.data) : e.data, t = d && d.info && d.info.currentTime;
-    if (t == null) return;
-    const f = [...document.querySelectorAll(".vid iframe")].find(x => x.contentWindow === e.source); if (!f) return;
-    const i = +f.dataset.i; curT[i] = t;
-    const card = document.querySelector(`.card[data-i="${i}"]`), w = card && card._win; if (!w) return;
-    const ph = card.querySelector(".ph"); ph.style.display = t >= w.a && t <= w.b ? "block" : "none"; ph.style.left = ((t - w.a) / (w.b - w.a)) * 100 + "%";
-  } catch (_) {}
-});
 token ? load() : setup();
 </script>
 </body>
+</html>

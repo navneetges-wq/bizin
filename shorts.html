@@ -57,7 +57,7 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--ink); font:
 <div class="top">
   <a class="ibtn" href="learn.html" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
   <h1>Shorts</h1>
-  <span style="display:flex;gap:8px"><a class="ibtn" id="yt" href="#" target="_blank" rel="noopener" aria-label="Open on YouTube"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+  <span style="display:flex;gap:8px"><a class="ibtn" href="myclips.html" aria-label="Make a clip" title="Make your own clip"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></a><button class="ibtn" id="sv" aria-label="Save this Short"><svg viewBox="0 0 24 24"><path id="svIco" d="M6 3h12v18l-6-4-6 4z"/></svg></button><a class="ibtn" id="yt" href="#" target="_blank" rel="noopener" aria-label="Open on YouTube"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
   <button class="ibtn" id="snd" aria-label="Sound off"><svg viewBox="0 0 24 24" id="sndIco"></svg></button></span>
 </div>
 <nav class="cats" id="cats" aria-label="Categories"></nav>
@@ -87,20 +87,36 @@ function markSeen(id) {
   try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
 }
 const fmt = s => s >= 60 ? Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") : s + "s";
-const CATS = ["All", "Podcast clips", "Founders", "Money", "Sales & marketing", "Negotiation", "Startups & AI", "Leadership", "India"];
-let cat = "All"; try { cat = sessionStorage.getItem("bizin.shorts.cat") || "All"; } catch (e) {}
+const CATS = ["All", "Saved", "My clips", "Podcast clips", "Founders", "Money", "Sales & marketing", "Negotiation", "Startups & AI", "Leadership", "India"];
+let cat = "All"; try { cat = new URLSearchParams(location.search).get("cat") || sessionStorage.getItem("bizin.shorts.cat") || "All"; } catch (e) {}
 const K = x => x.k || x.id;
-function unseenIn(c) { return all.filter(x => !seenSet.has(K(x)) && (c === "All" || (x.cats || []).includes(c))); }
+const SAVED_KEY = "bizin.shorts.saved";
+let saved = []; try { saved = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch (e) {}
+let mine = []; try { mine = JSON.parse(localStorage.getItem("bizin.myclips") || "[]").map(x => ({ ...x, cats: ["My clips"], people: x.show ? [x.show] : [] })); } catch (e) {}
+const isSaved = x => saved.some(y => K(y) === K(x));
+function unseenIn(c) {
+  if (c === "Saved") return saved.slice();                  // your saved Shorts and clips, always shown
+  if (c === "My clips") return mine.slice();
+  return all.filter(x => !seenSet.has(K(x)) && (c === "All" || (x.cats || []).includes(c)));
+}
+function paintSave() {
+  const x = list[current], on = !!(x && isSaved(x));
+  $("svIco").setAttribute("fill", on ? "currentColor" : "none"); $("sv").setAttribute("aria-label", on ? "Saved" : "Save this Short");
+}
 function paintChips() {
-  $("cats").innerHTML = CATS.map(c => { const n = unseenIn(c).length; return (c === "All" || n) ? `<button aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<small>${n}</small></button>` : ""; }).join("");
+  $("cats").innerHTML = CATS.map(c => { const n = unseenIn(c).length; return (c === "All" || c === cat || n) ? `<button aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<small>${n}</small></button>` : ""; }).join("");
   $("cats").querySelectorAll("button").forEach(b => b.onclick = () => { cat = b.dataset.c; try { sessionStorage.setItem("bizin.shorts.cat", cat); } catch (e) {} build(); });
 }
+const endMine = () => '<section class="short done"><div class="empty"><div><div style="font:700 24px var(--head);color:var(--ink);margin-bottom:8px">' +
+  (cat === "Saved" ? (saved.length ? "That's all you've saved" : "Nothing saved yet") : (mine.length ? "That's all your clips" : "No clips yet")) + '</div>' +
+  (cat === "Saved" ? "Tap the bookmark on any Short to keep it here." : "Cut your favourite part of any podcast.") +
+  '<br><br><a class="ibtn" style="width:auto;padding:0 16px;border-radius:999px;display:inline-flex" href="' + (cat === "Saved" ? "shorts.html?cat=All" : "myclips.html") + '">' + (cat === "Saved" ? "Back to all Shorts" : "Make a clip") + '</a></div></div></section>';
 function build() {
   if (io) cards.forEach(c => io.unobserve(c));
   list = unseenIn(cat);                                     // never show a Short you've already watched
   current = -1;
   feed.innerHTML = list.map((x, i) => `<section class="short" data-i="${i}"><div class="frame"><img class="poster" alt="" decoding="async" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg">` +
-    ((x.people || []).length ? `<div class="who">${x.people.slice(0, 2).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : "") + `</div></section>`).join("") + caughtUp;
+    ((x.people || []).length ? `<div class="who">${x.people.slice(0, 2).map(p => `<span>${esc(p)}</span>`).join("")}</div>` : "") + `</div></section>`).join("") + (cat === "Saved" || cat === "My clips" ? endMine() : caughtUp);
   cards = [...feed.children].filter(c => !c.classList.contains("done"));
   feed.scrollTop = 0;
   if (io) cards.forEach(c => io.observe(c));
@@ -110,6 +126,12 @@ fetch("clips.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(d => 
   const c = ((d && d.approved) || []).slice().reverse().map(x => ({ ...x, k: x.id + "@" + x.start, cats: ["Podcast clips"], people: [x.show] }));
   if (c.length) { all.unshift(...c); build(); }
 }).catch(() => {});
+$("sv").onclick = () => {
+  const x = list[current]; if (!x) return;
+  if (isSaved(x)) saved = saved.filter(y => K(y) !== K(x)); else saved.unshift({ ...x });
+  try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved.slice(0, 500))); } catch (e) {}
+  paintSave(); paintChips();
+};
 function setIcon() { $("sndIco").innerHTML = muted ? ICON_OFF : ICON_ON; $("snd").setAttribute("aria-label", muted ? "Sound off" : "Sound on"); }
 setIcon();
 function post(frame, func) { try { frame.contentWindow.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*"); } catch (e) {} }
@@ -136,6 +158,7 @@ function activate(i) {
   cards.forEach((_, k) => { if (k !== i) unmount(k); });          // only the video on screen plays
   mount(i);
   clearTimeout(window.__seenT); window.__seenT = setTimeout(() => { markSeen(K(list[i])); }, 3000);
+  paintSave();
   if (i > 0) $("swipe").style.opacity = 0;
   $("yt").href = list[i].k ? `https://youtu.be/${encodeURIComponent(list[i].id)}?t=${list[i].start}` : "https://www.youtube.com/shorts/" + encodeURIComponent(list[i].id);
 }
