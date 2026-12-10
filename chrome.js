@@ -1,3 +1,9 @@
+/* One private random ID per phone, shared with SalesIQ (chat) and OneSignal (notifications)
+   so a chat reply or missed call can reach this phone as a notification. No name or number is shared. */
+window.BIZIN_UID = (function () {
+  try { let u = localStorage.getItem("bizin.uid"); if (!u) { u = "bz-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); localStorage.setItem("bizin.uid", u); } return u; }
+  catch (e) { return ""; }
+})();
 /* BizIn shared chrome: top bar (desktop/tablet) and bottom tab bar (phones). */
 (function () {
   const page = location.pathname.split("/").pop() || "index.html";
@@ -105,6 +111,7 @@ addEventListener("DOMContentLoaded", () => {
     setTimeout(() => { const sc = document.createElement("script"); sc.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; sc.async = true; document.head.appendChild(sc); }, 4000);
     OneSignalDeferred.push(async function (OneSignal) {
       await OneSignal.init({ appId: APP_ID, serviceWorkerPath: "bizin/OneSignalSDKWorker.js", serviceWorkerParam: { scope: "/bizin/" }, notifyButton: { enable: false } });
+      try { if (window.BIZIN_UID) await OneSignal.login(window.BIZIN_UID); } catch (e) {}
       const tag = () => { try { OneSignal.User.addTags({ last_open: String(today()), streak: String((window.BizStreak || {}).count || 1) }); } catch (e) {} };
       if (OneSignal.Notifications.permission) tag();
       OneSignal.Notifications.addEventListener("permissionChange", granted => { if (granted) { tag(); try { navigator.setAppBadge && navigator.setAppBadge((window.BizStreak || {}).count || 1); } catch (e) {} } paint(); });
@@ -183,6 +190,7 @@ addEventListener("DOMContentLoaded", () => {
   $zoho.salesiq = $zoho.salesiq || { ready: function () {
     var z = $zoho.salesiq, t = function (f) { try { f(); } catch (e) {} };
     t(function () { z.chat.theme("#f0a04b"); });
+    t(function () { if (window.BIZIN_UID) z.visitor.info({ "BizIn ID": window.BIZIN_UID }); });
     t(function () { z.floatwindow.onlinetitle("Ask BizIn"); });
     t(function () { z.floatwindow.offlinetitle("Leave a note for BizIn"); });
     t(function () { z.chat.messagehint("Ask about a story, a term, or the app…"); });
