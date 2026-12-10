@@ -75,7 +75,7 @@
     <div id="list"></div>
   </section>
 
-  <div class="tools"><button class="btn ghost" id="dl">Download everything</button><span class="spacer"></span><button class="btn ghost" id="clear" style="color:var(--muted)">Clear all</button></div>
+  <div class="tools"><button class="btn ghost" id="bk">Back up</button><button class="btn ghost" id="rs">Restore</button><button class="btn ghost" id="dl">Download notes</button><span class="spacer"></span><button class="btn ghost" id="clear" style="color:var(--muted)">Clear all</button></div>
 </main>
 
 <script>
@@ -163,6 +163,11 @@ if (location.hash === "#marks") document.querySelector('[data-tab="marks"]').cli
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
   addEventListener("load", () => navigator.serviceWorker.register("OneSignalSDKWorker.js", { scope: "/bizin/" }).catch(() => {}));
 }
+</script>
+<script src="backup.js"></script>
+<script>
+document.getElementById("bk").onclick = async () => { const c = await BizInBackup.backup(); if (c) alert("Backup saved. It has your notes, highlights, streak, clips and saves."); };
+document.getElementById("rs").onclick = async () => { const c = await BizInBackup.restore(); if (c) location.reload(); };
 </script>
 </body>
 </html>

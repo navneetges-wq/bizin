@@ -40,6 +40,7 @@ h2 { font-size:13px; color:var(--mute); text-transform:uppercase; letter-spacing
 .import .addbox input { padding:13px; font-size:15px; } .import .addbox button { padding:0 18px; font-size:15px; }
 .steps { display:flex; gap:6px; margin-top:10px; flex-wrap:wrap; } .steps span { font-size:11.5px; color:var(--mute); background:#111; border:1px solid var(--line); padding:4px 9px; border-radius:99px; }
 .src { display:inline-block; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--acc); margin-bottom:2px; }
+.bk { margin-top:26px; border:1px dashed #3a3a3a; background:transparent; }
 .empty { color:var(--mute); text-align:center; padding:20px 0; font-size:14px; }
 </style>
 </head>
@@ -57,7 +58,13 @@ h2 { font-size:13px; color:var(--mute); text-transform:uppercase; letter-spacing
 <div id="list"></div>
 <h2 id="savedShortsH" hidden>Saved Shorts</h2>
 <div id="savedShorts"></div>
+<div class="card bk">
+  <b>Keep your clips safe</b>
+  <div class="sub" style="margin:4px 0 10px">Your clips live only on this phone. Save a backup file, and restore it on a new phone anytime.</div>
+  <div class="row" style="margin-top:0"><button class="no" id="restore" type="button">Restore</button><button class="yes" id="backup" type="button">Back up</button></div>
+</div>
 <script src="clipeditor.js"></script>
+<script src="backup.js"></script>
 <script>
 const KEY = "bizin.myclips";
 const Q = new URLSearchParams(location.search);
@@ -110,6 +117,8 @@ function savedShorts() {                                    // Shorts saved with
   });
 }
 savedShorts();
+$("backup").onclick = async () => { const c = await BizInBackup.backup(); if (c) toast(`Backup saved: ${c.clips} clips, ${c.shorts} Shorts`); };
+$("restore").onclick = async () => { const c = await BizInBackup.restore(); if (c) { list(); savedShorts(); toast("Restored. Welcome back"); } };
 $("add").onclick = async () => {
   const raw = $("url").value, id = ytId(raw); if (!id) return toast("That doesn't look like a YouTube link");
   const s = ytStart(raw), info = await ytInfo(id); $("url").value = "";
