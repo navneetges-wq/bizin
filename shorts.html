@@ -126,7 +126,9 @@ function unseenIn(c) {
   return all.filter(x => !seenSet.has(K(x)) && (c === "All" || (x.cats || []).includes(c)));
 }
 function feedFor(c) {
-  const a = unseenIn(c); return c === "Saved" || c === "My clips" ? a : forYou(a);
+  const a = unseenIn(c), want = new URLSearchParams(location.search).get("k");
+  if (want && (c === "Saved" || c === "My clips")) { const i = a.findIndex(x => K(x) === want); if (i > 0) a.unshift(a.splice(i, 1)[0]); }   // start with the clip you tapped
+  return c === "Saved" || c === "My clips" ? a : forYou(a);
 }
 function paintSave() {
   const x = list[current], on = !!(x && isSaved(x));
