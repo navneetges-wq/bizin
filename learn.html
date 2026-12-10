@@ -293,6 +293,23 @@ function showTab(tab) {
   document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== tab);
   try { history.replaceState(null, "", location.pathname + location.search + "#" + tab); } catch {}
 }
+/* Show that the tabs scroll: glide Stories → Saved and back, two rounds, then stop. Any touch stops it. */
+(function tabsHint() {
+  const n = document.querySelector("nav.tabs"); if (!n) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let stop = false; const halt = () => { stop = true; n.style.scrollBehavior = ""; };
+  ["pointerdown", "touchstart", "wheel"].forEach(ev => n.addEventListener(ev, halt, { passive: true, once: true }));
+  const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  const glide = (from, to, ms) => new Promise(done => { const t0 = performance.now();
+    const step = () => { if (stop) return done(); const k = Math.min(1, (performance.now() - t0) / ms); n.scrollLeft = from + (to - from) * ease(k); k < 1 ? setTimeout(step, 16) : done(); };
+    step(); });
+  setTimeout(async () => {
+    const max = n.scrollWidth - n.clientWidth; if (max < 20) return;
+    n.style.scrollBehavior = "auto";
+    for (let r = 0; r < 2 && !stop; r++) { await glide(0, max, 1600); if (!stop) await new Promise(x => setTimeout(x, 250)); await glide(max, 0, 1600); }
+    halt();
+  }, 700);
+})();
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => { showTab(b.dataset.tab); window.scrollTo(0, 0); });
 newRound(); renderAll(); renderGame(); showTab(location.hash.slice(1) || "reading");
 const openId = new URLSearchParams(location.search).get("read"); if (openId) openReader(openId);
