@@ -48,6 +48,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 -u drafts/build_hot.py news.js hot.js || true
 
+      - name: Schedule the 8 AM reminder (with today's top hot story)
+        env:
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        run: python3 -u drafts/send_reminder.py || true
+
       - name: Publish if anything changed
         run: |
           rm -rf premortem
