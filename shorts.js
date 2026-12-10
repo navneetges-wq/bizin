@@ -27,6 +27,38 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to free up your time with AI in 2027",
+"id": "0lQVR7voOyg",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 68,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Founder Ke Product Par Sabhi Sharks Ne Rakha Apna POV! | Pitcher Moment |",
+"id": "PukqnuatBPk",
+"show": "Shark Tank India",
+"date": "2026-12-10",
+"dur": 41,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "RBI Ne Band Baja Di? | #LLAShorts 1718",
+"id": "Gs3adnyJcdE",
+"show": "Labour Law Advisor",
+"date": "2026-12-10",
+"dur": 96,
+"cats": [
+"India"
+]
+},
+{
 "title": "Why Is Everyone Hiring An FDE?",
 "id": "9RrGhiJ6XQc",
 "show": "Lenny's Podcast",
@@ -45,18 +77,6 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Anupam Ne Har Product Ko Bareeki Se Parkha! | Pitcher Moment |",
-"id": "8H-Z_E-gMGg",
-"show": "Shark Tank India",
-"date": "2026-12-09",
-"dur": 45,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -106,16 +126,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Judicial Custody VS Police Custody | #LLAShorts 1717",
-"id": "6vLr_Of_wbY",
-"show": "Labour Law Advisor",
-"date": "2026-12-09",
-"dur": 102,
-"cats": [
-"India"
-]
-},
-{
 "title": "Bill Gates Was Half Right About AI Shopping",
 "id": "nrNawHIog8I",
 "show": "Neil Patel",
@@ -151,16 +161,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Side of Warren Buffett You Never Heard Of",
-"id": "9LOdZHkd2IY",
+"title": "The Business That Pays You to Play Games",
+"id": "HFw3kwzGLB4",
 "show": "My First Million",
-"date": "2026-12-08",
-"dur": 36,
+"date": "2026-12-09",
+"dur": 32,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Business"
 ]
 },
 {
@@ -192,16 +199,6 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Who are you giving back to this Christmas?",
-"id": "8yDaXY0nMo8",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 63,
-"cats": [
-"Business"
 ]
 },
 {
@@ -542,29 +539,60 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The team that gets better the fastest wins.",
-"id": "3EgsWKDlHNk",
+"title": "It's the stack of skills that creates exceptional outcomes.",
+"id": "vXUXeUyKHEo",
 "show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 37,
+"date": "2026-12-10",
+"dur": 30,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
+"title": "An LLC needs separate business records",
+"id": "o-AwZd0tmWM",
 "show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
+"date": "2026-12-10",
+"dur": 63,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Who are you giving back to this Christmas?",
+"id": "8yDaXY0nMo8",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 63,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Anupam Ne Har Product Ko Bareeki Se Parkha! | Pitcher Moment |",
+"id": "8H-Z_E-gMGg",
+"show": "Shark Tank India",
+"date": "2026-12-09",
+"dur": 45,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "Judicial Custody VS Police Custody | #LLAShorts 1717",
+"id": "6vLr_Of_wbY",
+"show": "Labour Law Advisor",
+"date": "2026-12-09",
+"dur": 102,
+"cats": [
+"India"
 ]
 },
 {
@@ -585,17 +613,6 @@ window.SHORTS = [
 "dur": 28,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
-"id": "BnFoixAel2Y",
-"show": "Shark Tank India",
-"date": "2026-12-08",
-"dur": 32,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -644,16 +661,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We Need your Help... | #LLAShorts 1716",
-"id": "qn-1gYWKXuQ",
-"show": "Labour Law Advisor",
-"date": "2026-12-08",
-"dur": 69,
-"cats": [
-"India"
-]
-},
-{
 "title": "The Best AI Marketing Tactic for 2027 Is Free",
 "id": "FXrhyk4rq-k",
 "show": "Neil Patel",
@@ -689,13 +696,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Airbnb didn't really Invent Anything",
-"id": "t-DYsFPs4F8",
+"title": "Investing in software? Watch this first.",
+"id": "H57maAGM_4c",
 "show": "My First Million",
-"date": "2026-12-08",
-"dur": 39,
+"date": "2026-12-09",
+"dur": 70,
 "cats": [
-"Business"
+"Money"
 ]
 },
 {
@@ -731,16 +738,6 @@ window.SHORTS = [
 ],
 "people": [
 "Elon Musk"
-]
-},
-{
-"title": "You should hire young go getters for your business, no experience needed",
-"id": "yb_3paHZ00A",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 34,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -1033,29 +1030,60 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I will not get into a business with less than 80% gross margins.",
-"id": "6h8m7BmoHiE",
+"title": "The team that gets better the fastest wins.",
+"id": "3EgsWKDlHNk",
 "show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 40,
+"date": "2026-12-09",
+"dur": 37,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "Use AI for your monthly P&L review",
-"id": "WNVYv2IuXuk",
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 67,
+"dur": 54,
 "cats": [
 "Sales & marketing",
-"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "You should hire young go getters for your business, no experience needed",
+"id": "yb_3paHZ00A",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 34,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
+"id": "BnFoixAel2Y",
+"show": "Shark Tank India",
+"date": "2026-12-08",
+"dur": 32,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "We Need your Help... | #LLAShorts 1716",
+"id": "qn-1gYWKXuQ",
+"show": "Labour Law Advisor",
+"date": "2026-12-08",
+"dur": 69,
+"cats": [
+"India"
 ]
 },
 {
@@ -1076,17 +1104,6 @@ window.SHORTS = [
 "dur": 43,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
-"id": "Xh49RZKxfM8",
-"show": "Shark Tank India",
-"date": "2026-12-07",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -1134,16 +1151,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Unboxing Jagruk Journal 2027 | #LLAShorts 1715",
-"id": "LT7qMvBpq4k",
-"show": "Labour Law Advisor",
-"date": "2026-12-07",
-"dur": 173,
-"cats": [
-"India"
-]
-},
-{
 "title": "When You Close But Your Team Doesn't",
 "id": "5U4cbbCg6oM",
 "show": "Neil Patel",
@@ -1179,11 +1186,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Warren Buffett's First Business at 15",
-"id": "ohQzAozy9qc",
+"title": "The Side of Warren Buffett You Never Heard Of",
+"id": "9LOdZHkd2IY",
 "show": "My First Million",
-"date": "2026-12-06",
-"dur": 153,
+"date": "2026-12-08",
+"dur": 36,
 "cats": [
 "Founders"
 ],
@@ -1219,16 +1226,6 @@ window.SHORTS = [
 "show": "20VC",
 "date": "2026-12-04",
 "dur": 24,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Ranking the best use cases for AI in business",
-"id": "ngRlq-VJ_zY",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 47,
 "cats": [
 "Startups & AI"
 ]
@@ -1482,11 +1479,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The key to everything:",
-"id": "zuC92A9c_mc",
+"title": "I will not get into a business with less than 80% gross margins.",
+"id": "6h8m7BmoHiE",
 "show": "Alex Hormozi",
 "date": "2026-12-08",
-"dur": 45,
+"dur": 40,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -1496,14 +1493,46 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I remember the story",
-"id": "viAIIoDbPok",
+"title": "Use AI for your monthly P&L review",
+"id": "WNVYv2IuXuk",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 45,
+"dur": 67,
 "cats": [
 "Sales & marketing",
+"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "Ranking the best use cases for AI in business",
+"id": "ngRlq-VJ_zY",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 47,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
+"id": "Xh49RZKxfM8",
+"show": "Shark Tank India",
+"date": "2026-12-07",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Unboxing Jagruk Journal 2027 | #LLAShorts 1715",
+"id": "LT7qMvBpq4k",
+"show": "Labour Law Advisor",
+"date": "2026-12-07",
+"dur": 173,
+"cats": [
+"India"
 ]
 },
 {
@@ -1524,17 +1553,6 @@ window.SHORTS = [
 "dur": 40,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
-"id": "KuRw3X4Byd0",
-"show": "Shark Tank India",
-"date": "2026-12-06",
-"dur": 39,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -1583,16 +1601,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Delimitation Explained: Part 2 | #LLAShorts 1714",
-"id": "YpxqbGANF3Y",
-"show": "Labour Law Advisor",
-"date": "2026-12-05",
-"dur": 93,
-"cats": [
-"India"
-]
-},
-{
 "title": "Search Your Own Company Name",
 "id": "haP1V_YVAk0",
 "show": "Neil Patel",
@@ -1627,16 +1635,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Warren Buffett's wife left him. Here's what she did next",
-"id": "C_F99x5yL4o",
+"title": "Airbnb didn't really Invent Anything",
+"id": "t-DYsFPs4F8",
 "show": "My First Million",
-"date": "2026-12-06",
-"dur": 47,
+"date": "2026-12-08",
+"dur": 39,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Business"
 ]
 },
 {
@@ -1670,16 +1675,6 @@ window.SHORTS = [
 "dur": 34,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "GrokBot can run your whole business",
-"id": "H8ezCVwm-C4",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 66,
-"cats": [
-"Business"
 ]
 },
 {
@@ -1910,29 +1905,59 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Focus first on what people do, not why you think they do it.",
-"id": "oFdDKBZXDPU",
+"title": "The key to everything:",
+"id": "zuC92A9c_mc",
 "show": "Alex Hormozi",
 "date": "2026-12-08",
-"dur": 82,
+"dur": 45,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "We'll do $2 million this year",
-"id": "3j0ifmGtKKU",
+"title": "I remember the story",
+"id": "viAIIoDbPok",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 49,
+"dur": 45,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "GrokBot can run your whole business",
+"id": "H8ezCVwm-C4",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 66,
+"cats": [
+"Business"
+]
+},
+{
+"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
+"id": "KuRw3X4Byd0",
+"show": "Shark Tank India",
+"date": "2026-12-06",
+"dur": 39,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Delimitation Explained: Part 2 | #LLAShorts 1714",
+"id": "YpxqbGANF3Y",
+"show": "Labour Law Advisor",
+"date": "2026-12-05",
+"dur": 93,
+"cats": [
+"India"
 ]
 },
 {
@@ -1954,17 +1979,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Negotiation"
-]
-},
-{
-"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
-"id": "JhVRZuEB0io",
-"show": "Shark Tank India",
-"date": "2026-12-05",
-"dur": 45,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -2013,16 +2027,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "850 Seats, Who lost? | #LLAShorts 1713",
-"id": "spNwFAlqThA",
-"show": "Labour Law Advisor",
-"date": "2026-12-05",
-"dur": 146,
-"cats": [
-"India"
-]
-},
-{
 "title": "Every Line on Your Site Has One Job",
 "id": "7JZJfvIAVcE",
 "show": "Neil Patel",
@@ -2058,16 +2062,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Vanessa Van Edwards says that Elon Musk is actually a warm person. Here's why.",
-"id": "N3BUEgfz_qY",
+"title": "Warren Buffett's First Business at 15",
+"id": "ohQzAozy9qc",
 "show": "My First Million",
-"date": "2026-12-03",
-"dur": 76,
+"date": "2026-12-06",
+"dur": 153,
 "cats": [
 "Founders"
 ],
 "people": [
-"Elon Musk"
+"Warren Buffett"
 ]
 },
 {
@@ -2098,16 +2102,6 @@ window.SHORTS = [
 "show": "20VC",
 "date": "2026-11-30",
 "dur": 53,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "You won't get replaced by AI (if you build these skills)",
-"id": "4xdU8spRc_A",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 63,
 "cats": [
 "Startups & AI"
 ]
@@ -2341,28 +2335,60 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
+"date": "2026-12-08",
+"dur": 82,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "Combining boring service businesses",
-"id": "3b3EX70YND8",
+"title": "We'll do $2 million this year",
+"id": "3j0ifmGtKKU",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 121,
+"dur": 49,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "You won't get replaced by AI (if you build these skills)",
+"id": "4xdU8spRc_A",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 63,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
+"id": "JhVRZuEB0io",
+"show": "Shark Tank India",
+"date": "2026-12-05",
+"dur": 45,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "850 Seats, Who lost? | #LLAShorts 1713",
+"id": "spNwFAlqThA",
+"show": "Labour Law Advisor",
+"date": "2026-12-05",
+"dur": 146,
+"cats": [
+"India"
 ]
 },
 {
@@ -2384,17 +2410,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Negotiation"
-]
-},
-{
-"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
-"id": "JMEpVfl9Qk8",
-"show": "Shark Tank India",
-"date": "2026-12-04",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -2444,16 +2459,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Avoid these Mistakes in Sarkari Naukri | #LLAShorts 1712",
-"id": "kW0BoIbYAPs",
-"show": "Labour Law Advisor",
-"date": "2026-12-04",
-"dur": 104,
-"cats": [
-"India"
-]
-},
-{
 "title": "Your Lost Sales Might Be Hiding in Direct Traffic",
 "id": "Z8okLaD1Sgg",
 "show": "Neil Patel",
@@ -2489,11 +2494,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Partnership That Shaped Warren Buffett's Thinking",
-"id": "d-VBkVnGjGo",
+"title": "Warren Buffett's wife left him. Here's what she did next",
+"id": "C_F99x5yL4o",
 "show": "My First Million",
-"date": "2026-12-03",
-"dur": 40,
+"date": "2026-12-06",
+"dur": 47,
 "cats": [
 "Founders"
 ],
@@ -2529,16 +2534,6 @@ window.SHORTS = [
 "show": "20VC",
 "date": "2026-11-27",
 "dur": 40,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "AI just killed Virtual Assistants",
-"id": "dfhvdYvgV5k",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 32,
 "cats": [
 "Startups & AI"
 ]
@@ -2748,11 +2743,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
 "show": "Alex Hormozi",
 "date": "2026-12-07",
-"dur": 31,
+"dur": 39,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -2762,14 +2757,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How on earth did you go from being",
-"id": "eTsC5uzyO6Q",
+"title": "Combining boring service businesses",
+"id": "3b3EX70YND8",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 28,
+"dur": 121,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "AI just killed Virtual Assistants",
+"id": "dfhvdYvgV5k",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 32,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
+"id": "JMEpVfl9Qk8",
+"show": "Shark Tank India",
+"date": "2026-12-04",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Avoid these Mistakes in Sarkari Naukri | #LLAShorts 1712",
+"id": "kW0BoIbYAPs",
+"show": "Labour Law Advisor",
+"date": "2026-12-04",
+"dur": 104,
+"cats": [
+"India"
 ]
 },
 {
@@ -2790,17 +2816,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
-"id": "1KV8H86IQ10",
-"show": "Shark Tank India",
-"date": "2026-12-03",
-"dur": 34,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -2850,16 +2865,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Delimitation ki Picture abhi baaki hai, dosto | #LLAShorts 1711",
-"id": "7G0bZ-sC3zo",
-"show": "Labour Law Advisor",
-"date": "2026-12-03",
-"dur": 98,
-"cats": [
-"India"
-]
-},
-{
 "title": "The Darkest Marketing Trick Is the One You Can't See",
 "id": "FCu-XcMMYxw",
 "show": "Neil Patel",
@@ -2880,13 +2885,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Software Is About to Become Worthless?",
-"id": "_x9hDMwHdsg",
+"title": "Vanessa Van Edwards says that Elon Musk is actually a warm person. Here's why.",
+"id": "N3BUEgfz_qY",
 "show": "My First Million",
-"date": "2026-12-02",
-"dur": 40,
+"date": "2026-12-03",
+"dur": 76,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Elon Musk"
 ]
 },
 {
@@ -2918,16 +2926,6 @@ window.SHORTS = [
 "dur": 31,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "ADHD actually makes you more money (if you do this)",
-"id": "4nX-iRBfRf4",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 46,
-"cats": [
-"Money"
 ]
 },
 {
@@ -3136,11 +3134,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
+"date": "2026-12-07",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3150,14 +3148,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ask your CPA how existing losses may affect a future taxable gain",
-"id": "8o8FmHrxvGM",
+"title": "How on earth did you go from being",
+"id": "eTsC5uzyO6Q",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 23,
+"dur": 28,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "ADHD actually makes you more money (if you do this)",
+"id": "4nX-iRBfRf4",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 46,
+"cats": [
+"Money"
+]
+},
+{
+"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
+"id": "1KV8H86IQ10",
+"show": "Shark Tank India",
+"date": "2026-12-03",
+"dur": 34,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Delimitation ki Picture abhi baaki hai, dosto | #LLAShorts 1711",
+"id": "7G0bZ-sC3zo",
+"show": "Labour Law Advisor",
+"date": "2026-12-03",
+"dur": 98,
+"cats": [
+"India"
 ]
 },
 {
@@ -3179,18 +3208,6 @@ window.SHORTS = [
 "cats": [
 "Negotiation",
 "Startups & AI"
-]
-},
-{
-"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
-"id": "6ZFor7Fncys",
-"show": "Shark Tank India",
-"date": "2026-12-02",
-"dur": 37,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -3240,16 +3257,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Earn 12% interest on new EV | #LLAShorts 1710",
-"id": "Tk4-j4l7uYc",
-"show": "Labour Law Advisor",
-"date": "2026-12-02",
-"dur": 111,
-"cats": [
-"India"
-]
-},
-{
 "title": "Ask Your Customers These 2 Questions",
 "id": "Tqm_ZgJXq6U",
 "show": "Neil Patel",
@@ -3270,13 +3277,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Moving Fast is the Secret",
-"id": "7V3BRBVhvUo",
+"title": "The Partnership That Shaped Warren Buffett's Thinking",
+"id": "d-VBkVnGjGo",
 "show": "My First Million",
-"date": "2026-11-30",
-"dur": 45,
+"date": "2026-12-03",
+"dur": 40,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -3308,16 +3318,6 @@ window.SHORTS = [
 "dur": 26,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "3 Prompts that find you money",
-"id": "og7Pdm7k0YM",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 57,
-"cats": [
-"Money"
 ]
 },
 {
@@ -3530,11 +3530,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do only one thing + do it for a very long time = getting whatever you want",
-"id": "o-hKd8TCnOE",
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 35,
+"dur": 84,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3544,14 +3544,46 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Lazy people don't know how to start",
-"id": "PUKevgYz3Ko",
+"title": "Ask your CPA how existing losses may affect a future taxable gain",
+"id": "8o8FmHrxvGM",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 23,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "3 Prompts that find you money",
+"id": "og7Pdm7k0YM",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 57,
+"cats": [
+"Money"
+]
+},
+{
+"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
+"id": "6ZFor7Fncys",
+"show": "Shark Tank India",
+"date": "2026-12-02",
+"dur": 37,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "Earn 12% interest on new EV | #LLAShorts 1710",
+"id": "Tk4-j4l7uYc",
+"show": "Labour Law Advisor",
+"date": "2026-12-02",
+"dur": 111,
+"cats": [
+"India"
 ]
 },
 {
@@ -3572,17 +3604,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
-"id": "o--SNnPjteM",
-"show": "Shark Tank India",
-"date": "2026-12-01",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -3630,16 +3651,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Jail yaa 5 Star Hotel? | #LLAShorts 1709",
-"id": "xWS5ocUf1VY",
-"show": "Labour Law Advisor",
-"date": "2026-12-01",
-"dur": 98,
-"cats": [
-"India"
-]
-},
-{
 "title": "10 Ways to Turn Customers Into Salespeople",
 "id": "wdSMemUoFLA",
 "show": "Neil Patel",
@@ -3660,11 +3671,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "if SpaceX and Tesla both died, this is what Elon would do.",
-"id": "aeQhobXQbig",
+"title": "Software Is About to Become Worthless?",
+"id": "_x9hDMwHdsg",
 "show": "My First Million",
-"date": "2026-11-30",
-"dur": 87,
+"date": "2026-12-02",
+"dur": 40,
 "cats": [
 "Business"
 ]
@@ -3698,16 +3709,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "What Is A Man's Greatest Flex",
-"id": "_VC8gi9UBIw",
-"show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 41,
-"cats": [
-"Business"
 ]
 },
 {
@@ -3897,11 +3898,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns.",
-"id": "whrC1TA46Ok",
+"title": "Do only one thing + do it for a very long time = getting whatever you want",
+"id": "o-hKd8TCnOE",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 33,
+"dur": 35,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3911,14 +3912,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Connect an interview answer to business",
-"id": "CFdnn5zJync",
+"title": "Lazy people don't know how to start",
+"id": "PUKevgYz3Ko",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 38,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "What Is A Man's Greatest Flex",
+"id": "_VC8gi9UBIw",
+"show": "Dan Martell",
+"date": "2026-12-04",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
+"id": "o--SNnPjteM",
+"show": "Shark Tank India",
+"date": "2026-12-01",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Jail yaa 5 Star Hotel? | #LLAShorts 1709",
+"id": "xWS5ocUf1VY",
+"show": "Labour Law Advisor",
+"date": "2026-12-01",
+"dur": 98,
+"cats": [
+"India"
 ]
 },
 {
@@ -3939,17 +3971,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
-"id": "gUN2SInvLiM",
-"show": "Shark Tank India",
-"date": "2026-11-30",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4000,16 +4021,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Songs are Okay, Shows are Not | #LLAShorts 1708",
-"id": "ppqoPDrXsUo",
-"show": "Labour Law Advisor",
-"date": "2026-11-30",
-"dur": 79,
-"cats": [
-"India"
-]
-},
-{
 "title": "AI Is Eating Your \"What Is\" Clicks",
 "id": "PZR43a1JCsA",
 "show": "Neil Patel",
@@ -4031,13 +4042,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The dark side of AI nobody talks about",
-"id": "8WP_oW4IrWU",
+"title": "Why Moving Fast is the Secret",
+"id": "7V3BRBVhvUo",
 "show": "My First Million",
-"date": "2026-11-27",
-"dur": 51,
+"date": "2026-11-30",
+"dur": 45,
 "cats": [
-"Startups & AI"
+"Business"
 ]
 },
 {
@@ -4068,16 +4079,6 @@ window.SHORTS = [
 "show": "20VC",
 "date": "2026-11-25",
 "dur": 41,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "3 AI Tools to make $1M",
-"id": "W8yQlc83Eh8",
-"show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 42,
 "cats": [
 "Startups & AI"
 ]
@@ -4254,11 +4255,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky.",
-"id": "F4LitbfStNM",
+"title": "Diminishing returns are still returns.",
+"id": "whrC1TA46Ok",
 "show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 69,
+"date": "2026-12-06",
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4268,14 +4269,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns",
-"id": "Wc5CNkfmQwE",
+"title": "Connect an interview answer to business",
+"id": "CFdnn5zJync",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 33,
+"dur": 38,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "3 AI Tools to make $1M",
+"id": "W8yQlc83Eh8",
+"show": "Dan Martell",
+"date": "2026-12-04",
+"dur": 42,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
+"id": "gUN2SInvLiM",
+"show": "Shark Tank India",
+"date": "2026-11-30",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Songs are Okay, Shows are Not | #LLAShorts 1708",
+"id": "ppqoPDrXsUo",
+"show": "Labour Law Advisor",
+"date": "2026-11-30",
+"dur": 79,
+"cats": [
+"India"
 ]
 },
 {
@@ -4296,17 +4328,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Self-Publishing at your fingertips | Pitcher Moment |",
-"id": "5Rxk7f_x41I",
-"show": "Shark Tank India",
-"date": "2026-11-29",
-"dur": 47,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4355,16 +4376,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Left vs Right Wing | #LLAShorts 1707",
-"id": "X-DpuMzTRNo",
-"show": "Labour Law Advisor",
-"date": "2026-11-28",
-"dur": 111,
-"cats": [
-"India"
-]
-},
-{
 "title": "Google's AI Is Taking Your Clicks",
 "id": "2fwcdSl4m1g",
 "show": "Neil Patel",
@@ -4386,16 +4397,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Elon Musk caught a company leaker",
-"id": "yBZQ_GdpQOY",
+"title": "if SpaceX and Tesla both died, this is what Elon would do.",
+"id": "aeQhobXQbig",
 "show": "My First Million",
-"date": "2026-11-26",
-"dur": 33,
+"date": "2026-11-30",
+"dur": 87,
 "cats": [
-"Founders"
-],
-"people": [
-"Elon Musk"
+"Business"
 ]
 },
 {
@@ -4429,16 +4437,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Should you keep these tasks or delegate them?",
-"id": "UOJOvFRXkeE",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 38,
-"cats": [
-"Business"
 ]
 },
 {
@@ -4599,11 +4597,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do so much volume it would be unreasonable for you to fail.",
-"id": "k6QnyQh-WN8",
+"title": "Make prepaying faster, easier, or less risky.",
+"id": "F4LitbfStNM",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 100,
+"dur": 69,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4613,14 +4611,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "My parents had gotten divorced",
-"id": "MBGR-m6hAVk",
+"title": "Diminishing returns are still returns",
+"id": "Wc5CNkfmQwE",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 72,
+"dur": 33,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Should you keep these tasks or delegate them?",
+"id": "UOJOvFRXkeE",
+"show": "Dan Martell",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Self-Publishing at your fingertips | Pitcher Moment |",
+"id": "5Rxk7f_x41I",
+"show": "Shark Tank India",
+"date": "2026-11-29",
+"dur": 47,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Left vs Right Wing | #LLAShorts 1707",
+"id": "X-DpuMzTRNo",
+"show": "Labour Law Advisor",
+"date": "2026-11-28",
+"dur": 111,
+"cats": [
+"India"
 ]
 },
 {
@@ -4641,17 +4670,6 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
-"id": "3anAkd71M4Q",
-"show": "Shark Tank India",
-"date": "2026-11-28",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4702,16 +4720,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Mummy ka Sona Gaya | #LLAShorts 1706",
-"id": "90B7s0YRDTU",
-"show": "Labour Law Advisor",
-"date": "2026-11-27",
-"dur": 80,
-"cats": [
-"India"
-]
-},
-{
 "title": "10 Ways to Get Customers Without Referrals",
 "id": "MtyNmG1-re0",
 "show": "Neil Patel",
@@ -4732,13 +4740,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From fringe to mainstream.",
-"id": "PAZB_WRNLM0",
+"title": "The dark side of AI nobody talks about",
+"id": "8WP_oW4IrWU",
 "show": "My First Million",
-"date": "2026-11-24",
-"dur": 94,
+"date": "2026-11-27",
+"dur": 51,
 "cats": [
-"Business"
+"Startups & AI"
 ]
 },
 {
@@ -4769,16 +4777,6 @@ window.SHORTS = [
 "show": "20VC",
 "date": "2026-11-23",
 "dur": 38,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "End of the year AI Tools ranked",
-"id": "I2ZZGSctU7U",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 59,
 "cats": [
 "Startups & AI"
 ]
@@ -4930,11 +4928,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Industry averages are a great way to be average.",
-"id": "zHh-2XQ5U6k",
+"title": "Do so much volume it would be unreasonable for you to fail.",
+"id": "k6QnyQh-WN8",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 86,
+"dur": 100,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4944,14 +4942,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How a family lending pool works",
-"id": "lmssQp5xvmQ",
+"title": "My parents had gotten divorced",
+"id": "MBGR-m6hAVk",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 72,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "End of the year AI Tools ranked",
+"id": "I2ZZGSctU7U",
+"show": "Dan Martell",
+"date": "2026-12-03",
+"dur": 59,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
+"id": "3anAkd71M4Q",
+"show": "Shark Tank India",
+"date": "2026-11-28",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Mummy ka Sona Gaya | #LLAShorts 1706",
+"id": "90B7s0YRDTU",
+"show": "Labour Law Advisor",
+"date": "2026-11-27",
+"dur": 80,
+"cats": [
+"India"
 ]
 },
 {
@@ -4972,17 +5001,6 @@ window.SHORTS = [
 "dur": 85,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
-"id": "xtdq2_oVP04",
-"show": "Shark Tank India",
-"date": "2026-11-27",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -5032,16 +5050,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Coal Gasification EXPLAINED | 1705",
-"id": "0rS7fOCUtcs",
-"show": "Labour Law Advisor",
-"date": "2026-11-26",
-"dur": 108,
-"cats": [
-"India"
-]
-},
-{
 "title": "AI Ads Aren't One Thing. They're Three.",
 "id": "lYiGs_5VICk",
 "show": "Neil Patel",
@@ -5064,13 +5072,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Inside China’s $400/month fat-loss camps",
-"id": "IO7aBlyyVjg",
+"title": "How Elon Musk caught a company leaker",
+"id": "yBZQ_GdpQOY",
 "show": "My First Million",
-"date": "2026-11-24",
-"dur": 42,
+"date": "2026-11-26",
+"dur": 33,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Elon Musk"
 ]
 },
 {
@@ -5092,16 +5103,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Startups & AI"
-]
-},
-{
-"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
-"id": "5h52RqgQsHM",
-"show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 50,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -5244,11 +5245,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Compare the profit per click, not just the commission.",
-"id": "LxI-rEu4HDA",
+"title": "Industry averages are a great way to be average.",
+"id": "zHh-2XQ5U6k",
 "show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 42,
+"date": "2026-12-05",
+"dur": 86,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5258,14 +5259,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too",
-"id": "GdHXfYxao50",
+"title": "How a family lending pool works",
+"id": "lmssQp5xvmQ",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 31,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+"id": "5h52RqgQsHM",
+"show": "Dan Martell",
+"date": "2026-12-02",
+"dur": 50,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
+"id": "xtdq2_oVP04",
+"show": "Shark Tank India",
+"date": "2026-11-27",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Coal Gasification EXPLAINED | 1705",
+"id": "0rS7fOCUtcs",
+"show": "Labour Law Advisor",
+"date": "2026-11-26",
+"dur": 108,
+"cats": [
+"India"
 ]
 },
 {
@@ -5286,18 +5318,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
-"id": "6DsP8LtCjFM",
-"show": "Shark Tank India",
-"date": "2026-11-26",
-"dur": 60,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -5346,16 +5366,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We Indian’s Do Not Deserve Clean Cities | 1704",
-"id": "YAkQEcQgURU",
-"show": "Labour Law Advisor",
-"date": "2026-11-25",
-"dur": 36,
-"cats": [
-"India"
-]
-},
-{
 "title": "23 Numbers Every Owner Should Know",
 "id": "pFI4z6xCB-w",
 "show": "Neil Patel",
@@ -5377,13 +5387,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The $40K/month business built for influencers",
-"id": "lnyMGkTyfZ8",
+"title": "From fringe to mainstream.",
+"id": "PAZB_WRNLM0",
 "show": "My First Million",
-"date": "2026-11-23",
-"dur": 36,
+"date": "2026-11-24",
+"dur": 94,
 "cats": [
-"Founders"
+"Business"
 ]
 },
 {
@@ -5404,16 +5414,6 @@ window.SHORTS = [
 "dur": 19,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "You NEED to set these Grok Bots up",
-"id": "zBjv4LE_XwI",
-"show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 53,
-"cats": [
-"Business"
 ]
 },
 {
@@ -5556,11 +5556,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "10,000 cold calls will teach you more about sales than any book will.",
-"id": "ayRJUnJR3Uc",
+"title": "Compare the profit per click, not just the commission.",
+"id": "LxI-rEu4HDA",
 "show": "Alex Hormozi",
 "date": "2026-12-04",
-"dur": 75,
+"dur": 42,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5570,14 +5570,46 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Sharran watches the Treasury yield",
-"id": "zOIOBbnuayo",
+"title": "Squeeze your pipeline when the calendar is full, too",
+"id": "GdHXfYxao50",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 39,
+"dur": 31,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "You NEED to set these Grok Bots up",
+"id": "zBjv4LE_XwI",
+"show": "Dan Martell",
+"date": "2026-12-02",
+"dur": 53,
+"cats": [
+"Business"
+]
+},
+{
+"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
+"id": "6DsP8LtCjFM",
+"show": "Shark Tank India",
+"date": "2026-11-26",
+"dur": 60,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "We Indian’s Do Not Deserve Clean Cities | 1704",
+"id": "YAkQEcQgURU",
+"show": "Labour Law Advisor",
+"date": "2026-11-25",
+"dur": 36,
+"cats": [
+"India"
 ]
 },
 {
@@ -5598,17 +5630,6 @@ window.SHORTS = [
 "dur": 43,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
-"id": "9mY-7wk2Xe0",
-"show": "Shark Tank India",
-"date": "2026-11-25",
-"dur": 48,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -5656,16 +5677,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How has Music Evolved? | 1703",
-"id": "fiJP2EVK65k",
-"show": "Labour Law Advisor",
-"date": "2026-11-24",
-"dur": 66,
-"cats": [
-"India"
-]
-},
-{
 "title": "SEO, Ads, Content or Email? Your Problem Decides",
 "id": "1xOqRmzGSYk",
 "show": "Neil Patel",
@@ -5686,13 +5697,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The $15M founder who went to work at McDonald’s",
-"id": "p3JLhym3iE0",
+"title": "Inside China’s $400/month fat-loss camps",
+"id": "IO7aBlyyVjg",
 "show": "My First Million",
-"date": "2026-11-20",
-"dur": 53,
+"date": "2026-11-24",
+"dur": 42,
 "cats": [
-"Founders"
+"Business"
 ]
 },
 {
@@ -5713,16 +5724,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Would you train or fire these employees?",
-"id": "Ev7_yDn0uzI",
-"show": "Dan Martell",
-"date": "2026-12-01",
-"dur": 49,
-"cats": [
-"Business"
 ]
 },
 {
@@ -5854,11 +5855,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
+"title": "10,000 cold calls will teach you more about sales than any book will.",
+"id": "ayRJUnJR3Uc",
 "show": "Alex Hormozi",
 "date": "2026-12-04",
-"dur": 61,
+"dur": 75,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5868,14 +5869,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We have to hire people now",
-"id": "dv3wQPHr8V8",
+"title": "Why Sharran watches the Treasury yield",
+"id": "zOIOBbnuayo",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 67,
+"dur": 39,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Would you train or fire these employees?",
+"id": "Ev7_yDn0uzI",
+"show": "Dan Martell",
+"date": "2026-12-01",
+"dur": 49,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
+"id": "9mY-7wk2Xe0",
+"show": "Shark Tank India",
+"date": "2026-11-25",
+"dur": 48,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "How has Music Evolved? | 1703",
+"id": "fiJP2EVK65k",
+"show": "Labour Law Advisor",
+"date": "2026-11-24",
+"dur": 66,
+"cats": [
+"India"
 ]
 },
 {
@@ -5896,17 +5928,6 @@ window.SHORTS = [
 "dur": 35,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
-"id": "F1Ko6UtuHzk",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -5954,17 +5975,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "My Father's Portfolio is beating Nifty 50 | 1702",
-"id": "YTvylC4hsCM",
-"show": "Labour Law Advisor",
-"date": "2026-11-23",
-"dur": 75,
-"cats": [
-"Money",
-"India"
-]
-},
-{
 "title": "39 Things Killing Your Business",
 "id": "8XGusBbQg3k",
 "show": "Neil Patel",
@@ -5985,6 +5995,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The $40K/month business built for influencers",
+"id": "lnyMGkTyfZ8",
+"show": "My First Million",
+"date": "2026-11-23",
+"dur": 36,
+"cats": [
+"Founders"
+]
+},
+{
 "title": "Why This AI Founder Won't Hire From OpenAI",
 "id": "Qopc3Q6LuV0",
 "show": "20VC",
@@ -5994,16 +6014,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "Leadership"
-]
-},
-{
-"title": "Stop using AI to do dumb things faster",
-"id": "-rqe3kT6w-Y",
-"show": "Dan Martell",
-"date": "2026-12-01",
-"dur": 27,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6044,11 +6054,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 52,
+"date": "2026-12-04",
+"dur": 61,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -6058,14 +6068,46 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it",
-"id": "L8qMH7NL8jQ",
+"title": "We have to hire people now",
+"id": "dv3wQPHr8V8",
 "show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 61,
+"date": "2026-12-09",
+"dur": 67,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Stop using AI to do dumb things faster",
+"id": "-rqe3kT6w-Y",
+"show": "Dan Martell",
+"date": "2026-12-01",
+"dur": 27,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
+"id": "F1Ko6UtuHzk",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "My Father's Portfolio is beating Nifty 50 | 1702",
+"id": "YTvylC4hsCM",
+"show": "Labour Law Advisor",
+"date": "2026-11-23",
+"dur": 75,
+"cats": [
+"Money",
+"India"
 ]
 },
 {
@@ -6086,17 +6128,6 @@ window.SHORTS = [
 "dur": 23,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
-"id": "f3_H-eJm0DU",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 50,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6135,16 +6166,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
-"id": "5URU94IgkAk",
-"show": "Labour Law Advisor",
-"date": "2026-11-21",
-"dur": 95,
-"cats": [
-"India"
-]
-},
-{
 "title": "My Agency's 4 Rules for Ad Budgets",
 "id": "wPLsE737jiU",
 "show": "Neil Patel",
@@ -6165,6 +6186,41 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The $15M founder who went to work at McDonald’s",
+"id": "p3JLhym3iE0",
+"show": "My First Million",
+"date": "2026-11-20",
+"dur": 53,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 52,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "The faster they pay, the faster they get it",
+"id": "L8qMH7NL8jQ",
+"show": "Leila Hormozi",
+"date": "2026-12-08",
+"dur": 61,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "I don't care if you work 40 hours a week",
 "id": "eskEBAbOalY",
 "show": "Dan Martell",
@@ -6172,6 +6228,49 @@ window.SHORTS = [
 "dur": 25,
 "cats": [
 "Business"
+]
+},
+{
+"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
+"id": "f3_H-eJm0DU",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 50,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
+"id": "5URU94IgkAk",
+"show": "Labour Law Advisor",
+"date": "2026-11-21",
+"dur": 95,
+"cats": [
+"India"
+]
+},
+{
+"title": "A Good CEO Is HARD To Negotiate With 😭",
+"id": "KVvITj1FmGQ",
+"show": "Chris Voss",
+"date": "2026-11-26",
+"dur": 21,
+"cats": [
+"Founders",
+"Negotiation"
+]
+},
+{
+"title": "Could You Build A Network State In India? | Balaji Srinivasan",
+"id": "JWGjdJmV0nA",
+"show": "WTF is…",
+"date": "2026-12-01",
+"dur": 39,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -6200,25 +6299,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A Good CEO Is HARD To Negotiate With 😭",
-"id": "KVvITj1FmGQ",
+"title": "The CRAZY Way I Met My Fiancé ❤️",
+"id": "UPOutLt-tjs",
 "show": "Chris Voss",
-"date": "2026-11-26",
-"dur": 21,
+"date": "2026-11-25",
+"dur": 46,
 "cats": [
-"Founders",
 "Negotiation"
-]
-},
-{
-"title": "Could You Build A Network State In India? | Balaji Srinivasan",
-"id": "JWGjdJmV0nA",
-"show": "WTF is…",
-"date": "2026-12-01",
-"dur": 39,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6247,11 +6334,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The CRAZY Way I Met My Fiancé ❤️",
-"id": "UPOutLt-tjs",
+"title": "Why Tiger Woods Was The GOAT ⛳",
+"id": "-ql55ZlnD00",
 "show": "Chris Voss",
-"date": "2026-11-25",
-"dur": 46,
+"date": "2026-11-24",
+"dur": 45,
 "cats": [
 "Negotiation"
 ]
@@ -6268,11 +6355,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Tiger Woods Was The GOAT ⛳",
-"id": "-ql55ZlnD00",
+"title": "STOP Telling People Your Last Name!",
+"id": "o-2cFSLYrx8",
 "show": "Chris Voss",
-"date": "2026-11-24",
-"dur": 45,
+"date": "2026-11-23",
+"dur": 56,
 "cats": [
 "Negotiation"
 ]
@@ -6286,16 +6373,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "STOP Telling People Your Last Name!",
-"id": "o-2cFSLYrx8",
-"show": "Chris Voss",
-"date": "2026-11-23",
-"dur": 56,
-"cats": [
-"Negotiation"
 ]
 },
 {
