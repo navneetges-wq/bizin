@@ -169,12 +169,12 @@ function forYou() {
 }
 function watch() {
   const eps = pick(EPS, 8); $("#watchBox").hidden = !eps.length;
-  const card = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`;
+  const card = e => `<a class="vid" href="watch.html?v=${encodeURIComponent(e.id)}"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">▶</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`;
   const once = eps.map(card).join("");
   $("#watch").innerHTML = once + once;                              // twice, so the drift loops without a jump
   $("#watch").style.animationDuration = Math.max(120, eps.length * 18) + "s";
   return;
-  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`).join("");
+  $("#watch").innerHTML = eps.map(e => `<a class="vid" href="watch.html?v=${encodeURIComponent(e.id)}"><div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">▶</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4></a>`).join("");
 }
 function headlines() {
   const x = pick(NEWS.slice(0, 200), 4); $("#newsBox").hidden = !x.length;

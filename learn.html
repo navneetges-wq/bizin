@@ -256,8 +256,8 @@ const SHOWS = window.SHOWS || [], EPI = window.EPISODES || {};
 const fmtDur = s => { const m = Math.round(s / 60); return m >= 60 ? Math.floor(m / 60) + "h " + (m % 60 ? (m % 60) + "m" : "").trim() : m + " min"; };
 const EPS = shuffle(SHOWS.flatMap(s => (EPI[s[1]] || []).map(e => ({ ...e, show: s[1], region: s[0], topic: s[4] }))));
 const podState = { value: "All" }; let podLimit = 24;
-const vidCard = e => `<a class="vid" href="https://www.youtube.com/watch?v=${esc(e.id)}" target="_blank" rel="noopener">
-    <div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">↗</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
+const vidCard = e => `<a class="vid" href="watch.html?v=${encodeURIComponent(e.id)}">
+    <div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">▶</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
 function renderPods() {
   const l = EPS.filter(e => podState.value === "All" || e.region === podState.value || e.topic === podState.value);
   $("#podGrid").innerHTML = l.slice(0, podLimit).map(vidCard).join("") || '<p class="empty">Episodes load daily.</p>';
@@ -272,8 +272,10 @@ function renderSaved() {
   [...saved].forEach(id => { const [t, ...r] = id.split(":"), k = r.join(":");
     if (t === "a") { const a = ARTICLES.find(x => x.id === k); a && arts.push(a); }
     if (t === "e") { const e = FX.find(x => x[0] === k); e && fx.push(e); } });
-  $("#savedBody").innerHTML = arts.length || fx.length
+  let pods = []; try { pods = Object.values(JSON.parse(localStorage.getItem("bizin.watch.saved") || "{}")).sort((a, b) => b.saved - a.saved); } catch (e) {}
+  $("#savedBody").innerHTML = arts.length || fx.length || pods.length
     ? (arts.length ? `<div class="grid">${arts.map(articleCard).join("")}</div>` : "") + (fx.length ? `<h2 class="section-head">Psychology</h2><div class="grid">${fx.map(fxCard).join("")}</div>` : "")
+      + (pods.length ? `<h2 class="section-head">Podcasts</h2><div class="grid">${pods.map(vidCard).join("")}</div>` : "")
     : '<p class="empty">Tap the bookmark on anything to keep it here.</p>';
 }
 

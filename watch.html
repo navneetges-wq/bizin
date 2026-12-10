@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0e0e">
+<title>Watch · BizIn</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png">
+<style>
+:root { --bg:#0e0e0e; --card:#1a1a1a; --ink:#f4f1ea; --mute:#9a968e; --acc:#f0a04b; --line:#2b2b2b; }
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, -apple-system, sans-serif; margin:0; }
+.wrap { max-width:900px; margin:0 auto; }
+.top { display:flex; align-items:center; gap:10px; padding:calc(8px + env(safe-area-inset-top)) 12px 8px; position:sticky; top:0; background:var(--bg); z-index:5; }
+.top a.back { width:38px; height:38px; border-radius:50%; background:var(--card); display:grid; place-items:center; color:var(--ink); text-decoration:none; font-size:20px; flex:none; }
+.top .t { font-weight:700; font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; }
+.player { position:sticky; top:calc(54px + env(safe-area-inset-top)); z-index:4; background:#000; aspect-ratio:16/9; width:100%; }
+.player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.info { padding:12px 14px 4px; }
+h1 { font-size:18px; line-height:1.3; margin:0 0 4px; }
+.meta { color:var(--mute); font-size:13px; }
+.resume { margin-top:6px; font-size:12.5px; color:var(--acc); }
+.acts { display:flex; gap:8px; padding:10px 14px; overflow-x:auto; scrollbar-width:none; }
+.acts a, .acts button { flex:none; height:38px; padding:0 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:600 13.5px system-ui, sans-serif; display:inline-flex; align-items:center; gap:6px; text-decoration:none; cursor:pointer; }
+.acts .clip { background:var(--acc); color:#14110a; border-color:var(--acc); }
+.acts .on { color:var(--acc); }
+h2 { font-size:12.5px; color:var(--mute); text-transform:uppercase; letter-spacing:.06em; margin:16px 14px 8px; }
+.list { padding:0 14px 40px; display:grid; gap:10px; }
+.ep { display:flex; gap:10px; text-decoration:none; color:var(--ink); }
+.ep img { width:150px; aspect-ratio:16/9; object-fit:cover; border-radius:10px; flex:none; background:#151412; }
+.ep b { font-size:14px; line-height:1.3; font-weight:600; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.ep small { display:block; color:var(--mute); font-size:12px; margin-top:3px; }
+.bar { height:3px; background:#333; border-radius:2px; margin-top:6px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--acc); }
+.empty { color:var(--mute); padding:40px 16px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="back" href="learn.html#podcasts" aria-label="Back" onclick="if(history.length>1){history.back();return false}">‹</a><div class="t" id="tt">Podcast</div></div>
+  <div class="player" id="player"></div>
+  <div class="info"><h1 id="title"></h1><div class="meta" id="meta"></div><div class="resume" id="resume" hidden></div></div>
+  <div class="acts">
+    <a class="clip" id="clip" href="#">✂ Clip a moment</a>
+    <button id="save" type="button">🔖 Save</button>
+    <a id="yt" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
+  </div>
+  <h2 id="nextH">Up next</h2>
+  <div class="list" id="next"></div>
+</div>
+<script src="shows.js"></script>
+<script src="podcasts.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = s => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+const dur = s => { const m = Math.round(s / 60); return m >= 60 ? Math.floor(m / 60) + "h " + (m % 60 ? m % 60 + "m" : "") : m + " min"; };
+const POS_KEY = "bizin.watch.pos", SAVE_KEY = "bizin.watch.saved";
+const read = k => { try { return JSON.parse(localStorage.getItem(k) || "{}"); } catch (e) { return {}; } };
+const SHOWS = window.SHOWS || [], EPI = window.EPISODES || {};
+const ALL = Object.entries(EPI).flatMap(([show, l]) => l.map(e => ({ ...e, show, topic: (SHOWS.find(s => s[1] === show) || [])[4] })));
+
+const q = new URLSearchParams(location.search), id = q.get("v");
+const ep = ALL.find(e => e.id === id) || (id ? { id, title: q.get("t") || "Podcast episode", show: q.get("s") || "" } : null);
+if (!ep) { document.querySelector(".wrap").innerHTML += '<div class="empty">Episode not found. <a href="learn.html#podcasts" style="color:#f0a04b">Back to podcasts</a></div>'; }
+else {
+  document.title = ep.title + " · BizIn";
+  $("tt").textContent = ep.show || "Podcast"; $("title").textContent = ep.title;
+  $("meta").textContent = [ep.show, ep.dur ? dur(ep.dur) : "", ep.date || ""].filter(Boolean).join(" · ");
+  const pos = read(POS_KEY), from = +q.get("at") || (pos[id] && pos[id] < (ep.dur || 1e9) - 30 ? Math.floor(pos[id]) : 0);
+  if (from > 30 && !q.get("at")) { $("resume").hidden = false; $("resume").textContent = "Resuming from " + fmt(from) + " · "; const r = document.createElement("a"); r.href = "#"; r.textContent = "start over"; r.style.color = "inherit";
+    r.onclick = e => { e.preventDefault(); mount(0); $("resume").hidden = true; }; $("resume").appendChild(r); }
+  let frame;
+  function mount(at) {
+    $("player").innerHTML = `<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0&modestbranding=1&start=${at}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
+    frame = $("player").querySelector("iframe");
+    frame.onload = () => { try { frame.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
+  }
+  mount(from);
+  let now = from, lastSave = 0;
+  addEventListener("message", e => {                       // remember where you are, so you can pick up later
+    if (!/youtube/.test(e.origin) || !frame || e.source !== frame.contentWindow) return;
+    try { const d = typeof e.data === "string" ? JSON.parse(e.data) : e.data, t = d && d.info && d.info.currentTime;
+      if (t == null) return; now = t;
+      if (Date.now() - lastSave > 5000) { lastSave = Date.now(); const p = read(POS_KEY); p[id] = Math.floor(t);
+        const keys = Object.keys(p); if (keys.length > 300) delete p[keys[0]]; localStorage.setItem(POS_KEY, JSON.stringify(p)); } } catch (_) {}
+  });
+  $("clip").onclick = e => { e.preventDefault();             // clip starts at the moment you're watching
+    location.href = "myclips.html?url=" + encodeURIComponent(`https://youtu.be/${id}?t=${Math.floor(now)}`) + (ep.dur ? "&d=" + ep.dur : "") + "&src=podcast"; };
+  $("yt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}&t=${from}s`;
+  const paintSave = () => { const on = !!read(SAVE_KEY)[id]; $("save").textContent = on ? "🔖 Saved" : "🔖 Save"; $("save").classList.toggle("on", on); };
+  $("save").onclick = () => { const s = read(SAVE_KEY); if (s[id]) delete s[id]; else s[id] = { ...ep, saved: Date.now() }; localStorage.setItem(SAVE_KEY, JSON.stringify(s)); paintSave(); };
+  paintSave();
+  // up next: more from this show, then the same topic
+  const same = ALL.filter(e => e.show === ep.show && e.id !== id), topic = ALL.filter(e => e.show !== ep.show && e.topic && e.topic === ep.topic);
+  const next = [...same.slice(0, 6), ...topic.sort(() => Math.random() - .5).slice(0, 8)];
+  const P = read(POS_KEY);
+  $("next").innerHTML = next.map(e => `<a class="ep" href="watch.html?v=${encodeURIComponent(e.id)}"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(e.id)}/mqdefault.jpg" alt="">
+    <div><b>${esc(e.title)}</b><small>${esc(e.show)}${e.dur ? " · " + dur(e.dur) : ""}</small>${P[e.id] && e.dur ? `<div class="bar"><i style="width:${Math.min(100, P[e.id] / e.dur * 100)}%"></i></div>` : ""}</div></a>`).join("");
+  if (!next.length) $("nextH").hidden = true;
+}
+</script>
+</body>
+</html>
