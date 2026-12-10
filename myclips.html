@@ -55,6 +55,8 @@ h2 { font-size:13px; color:var(--mute); text-transform:uppercase; letter-spacing
 <div id="edit"></div>
 <h2 id="savedh">Your clips</h2><div class="sub" style="margin-top:-4px">Everything you clip, from podcasts, Shorts and your own imports, lives here.</div>
 <div id="list"></div>
+<h2 id="savedShortsH" hidden>Saved Shorts</h2>
+<div id="savedShorts"></div>
 <script src="clipeditor.js"></script>
 <script>
 const KEY = "bizin.myclips";
@@ -94,6 +96,20 @@ function list() {
     el.querySelector("[data-ed]").onclick = () => openEditor({ ...c });
     el.querySelector("[data-rm]").onclick = () => { if (confirm("Delete this clip?")) { store(load().filter(x => x.k !== c.k)); list(); } }; });
 }
+function savedShorts() {                                    // Shorts saved with the bookmark in Shorts
+  let a = []; try { a = JSON.parse(localStorage.getItem("bizin.shorts.saved") || "[]"); } catch (e) {}
+  $("savedShortsH").hidden = !a.length;
+  $("savedShorts").innerHTML = a.map(x => { const k = x.k || x.id; return `<div class="card mine" data-sk="${esc(k)}">
+    <a class="thumb" href="shorts.html?cat=Saved&k=${encodeURIComponent(k)}" aria-label="Play"><img src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt=""><span class="pl"></span></a>
+    <div class="txt"><span class="src">${x.k ? "Podcast clip" : "Short"}</span><b>${esc(x.title || "Saved video")}</b><small>${x.show ? "From " + esc(x.show) : ""}</small></div>
+    <div class="acts"><button data-unsave aria-label="Remove">✕</button></div></div>`; }).join("");
+  document.querySelectorAll("[data-sk]").forEach(el => {
+    el.onclick = e => { if (!e.target.closest("button")) location.href = "shorts.html?cat=Saved&k=" + encodeURIComponent(el.dataset.sk); };
+    el.querySelector("[data-unsave]").onclick = () => { let a = JSON.parse(localStorage.getItem("bizin.shorts.saved") || "[]");
+      a = a.filter(x => (x.k || x.id) !== el.dataset.sk); localStorage.setItem("bizin.shorts.saved", JSON.stringify(a)); savedShorts(); };
+  });
+}
+savedShorts();
 $("add").onclick = async () => {
   const raw = $("url").value, id = ytId(raw); if (!id) return toast("That doesn't look like a YouTube link");
   const s = ytStart(raw), info = await ytInfo(id); $("url").value = "";

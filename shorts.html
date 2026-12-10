@@ -157,11 +157,17 @@ fetch("clips.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(d => 
   const c = ((d && d.approved) || []).slice().reverse().map(x => ({ ...x, k: x.id + "@" + x.start, cats: ["Podcast clips"], people: [x.show], pick: true }));
   if (c.length) { all.unshift(...c); build(); }
 }).catch(() => {});
+function flash(m) {                                            // small confirmation message
+  let t = document.getElementById("flash");
+  if (!t) { t = document.createElement("div"); t.id = "flash"; t.style.cssText = "position:fixed;left:50%;top:calc(120px + env(safe-area-inset-top));transform:translateX(-50%);background:#fff;color:#14110a;font:600 14px var(--body);padding:9px 16px;border-radius:999px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:opacity .25s;pointer-events:none"; document.body.appendChild(t); }
+  t.textContent = m; t.style.opacity = 1; clearTimeout(flash.t); flash.t = setTimeout(() => t.style.opacity = 0, 1800);
+}
 $("sv").onclick = () => {
   const x = list[current]; if (!x) return;
   if (isSaved(x)) saved = saved.filter(y => K(y) !== K(x)); else { saved.unshift({ ...x }); learn(x, 3); }
   try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved.slice(0, 500))); } catch (e) {}
   paintSave(); paintChips();
+  flash(isSaved(x) ? "Saved. Find it in My clips" : "Removed from saved");
 };
 (function clipTip() {                                          // shown once, the first time Shorts opens
   try { if (localStorage.getItem("bizin.tip.clip")) return; } catch (e) { return; }
