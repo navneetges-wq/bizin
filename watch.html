@@ -69,13 +69,14 @@ else {
   $("meta").textContent = [ep.show, ep.dur ? dur(ep.dur) : "", ep.date || ""].filter(Boolean).join(" · ");
   const pos = read(POS_KEY), from = +q.get("at") || (pos[id] && pos[id] < (ep.dur || 1e9) - 30 ? Math.floor(pos[id]) : 0);
   if (from > 30 && !q.get("at")) { $("resume").hidden = false; $("resume").textContent = "Resuming from " + fmt(from) + " · "; const r = document.createElement("a"); r.href = "#"; r.textContent = "start over"; r.style.color = "inherit";
-    r.onclick = e => { e.preventDefault(); mount(0); $("resume").hidden = true; }; $("resume").appendChild(r); }
+    r.onclick = e => { e.preventDefault(); seek(0); $("resume").hidden = true; };   // jump back without reloading (a reload can bring another ad) $("resume").appendChild(r); }
   let frame;
   function mount(at) {
-    $("player").innerHTML = `<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0&modestbranding=1&start=${at}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
+    $("player").innerHTML = `<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0&modestbranding=1&start=${at}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>`;
     frame = $("player").querySelector("iframe");
     frame.onload = () => { try { frame.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} };
   }
+  const seek = t => { try { frame.contentWindow.postMessage(JSON.stringify({ event: "command", func: "seekTo", args: [t, true] }), "*"); } catch (e) {} };
   mount(from);
   let now = from, lastSave = 0;
   addEventListener("message", e => {                       // remember where you are, so you can pick up later
