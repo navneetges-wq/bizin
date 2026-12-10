@@ -209,5 +209,5 @@ document.addEventListener("click", e => {
 document.addEventListener("click", e => {
   const c = e.target.closest("[data-clip]"); if (!c) return;
   e.preventDefault(); e.stopPropagation();
-  location.href = "myclips.html?url=" + encodeURIComponent("https://youtu.be/" + c.dataset.clip) + (+c.dataset.d ? "&d=" + c.dataset.d : "");
+  location.href = "myclips.html?url=" + encodeURIComponent("https://youtu.be/" + c.dataset.clip) + (+c.dataset.d ? "&d=" + c.dataset.d : "") + "&src=podcast";
 }, true);

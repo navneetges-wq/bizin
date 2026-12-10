@@ -29,21 +29,32 @@ h2 { font-size:13px; color:var(--mute); text-transform:uppercase; letter-spacing
 .mine b { display:block; font-size:14.5px; line-height:1.3; } .mine small { color:var(--mute); font-size:12px; }
 .mine .acts { margin-left:auto; display:flex; gap:6px; }
 .mine .acts button { width:34px; height:34px; border-radius:8px; border:0; background:var(--line); color:var(--ink); }
+.import { border:1px solid rgba(240,160,75,.35); background:linear-gradient(160deg, #241a0f, #1a1a1a 60%); padding:16px 14px; }
+.itag { display:inline-block; font-size:12px; font-weight:700; color:#14110a; background:var(--acc); padding:4px 10px; border-radius:99px; }
+.ih { font-size:21px; margin:10px 0 4px; text-transform:none; letter-spacing:0; color:var(--ink); }
+.import .addbox input { padding:13px; font-size:15px; } .import .addbox button { padding:0 18px; font-size:15px; }
+.steps { display:flex; gap:6px; margin-top:10px; flex-wrap:wrap; } .steps span { font-size:11.5px; color:var(--mute); background:#111; border:1px solid var(--line); padding:4px 9px; border-radius:99px; }
+.src { display:inline-block; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--acc); margin-bottom:2px; }
 .empty { color:var(--mute); text-align:center; padding:20px 0; font-size:14px; }
 </style>
 </head>
 <body>
 <div class="top"><a href="shorts.html" aria-label="Back" onclick="if(history.length>1){history.back();return false}">‹</a><h1>My clips</h1><a class="go" href="shorts.html?cat=My%20clips">▶ Watch</a></div>
-<div class="card">
-  <div class="sub">Paste any YouTube podcast or video, cut your favourite part, and save it. It plays in Shorts under <b>My clips</b>.</div>
-  <div class="addbox"><input id="url" placeholder="Paste a YouTube link" inputmode="url"><button id="add">Add</button></div>
+<div class="card import">
+  <div class="itag">✂ Import a video</div>
+  <h2 class="ih">Clip the part you love</h2>
+  <div class="sub">Paste any YouTube link: a podcast, an interview, a talk. Cut your favourite moments and keep them here.</div>
+  <div class="addbox"><input id="url" placeholder="Paste a YouTube link" inputmode="url" autocomplete="off"><button id="add">Import</button></div>
+  <div class="steps"><span>1 Paste</span><span>2 Mark start & end</span><span>3 Save</span></div>
 </div>
 <div id="edit"></div>
-<h2>Saved</h2>
+<h2 id="savedh">Your clips</h2><div class="sub" style="margin-top:-4px">Everything you clip, from podcasts, Shorts and your own imports, lives here.</div>
 <div id="list"></div>
 <script src="clipeditor.js"></script>
 <script>
 const KEY = "bizin.myclips";
+const Q = new URLSearchParams(location.search);
+const SRC = { podcast: "Podcast", short: "Short", import: "Imported" };
 const { esc, toast, ytId, ytStart, ytInfo, len } = ClipEditor;
 const $ = id => document.getElementById(id);
 const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { return []; } };
@@ -60,9 +71,9 @@ function openEditor(c) {
   $("save").onclick = () => {
     const p = ed.parts(), a = load().filter(x => x.k !== cur.k);
     const k = cur.k || cur.id + "@" + p[0].s + "@" + Date.now().toString(36);
-    a.unshift({ k, id: cur.id, title: $("title").value.trim() || cur.title || "My clip", show: cur.show, parts: p, start: p[0].s, end: p[p.length - 1].e, saved: Date.now() });
+    a.unshift({ k, src: cur.src || "import", id: cur.id, title: $("title").value.trim() || cur.title || "My clip", show: cur.show, parts: p, start: p[0].s, end: p[p.length - 1].e, saved: Date.now() });
     store(a); $("edit").innerHTML = ""; ed = cur = null; list(); toast("Saved to My clips");
-    window.scrollTo({ top: document.querySelector("h2").offsetTop - 10, behavior: "smooth" });
+    window.scrollTo({ top: $("savedh").offsetTop - 10, behavior: "smooth" });
   };
   $("edit").scrollIntoView({ behavior: "smooth" });
 }
@@ -70,7 +81,7 @@ function list() {
   const a = load();
   $("list").innerHTML = a.length ? a.map(c => `<div class="card mine" data-k="${esc(c.k)}">
     <img src="https://i.ytimg.com/vi/${esc(c.id)}/mqdefault.jpg" alt="">
-    <div><b>${esc(c.title)}</b><small>${esc(c.show || "")}${c.show ? " · " : ""}${len(c.parts.reduce((n, x) => n + x.e - x.s, 0))}${c.parts.length > 1 ? ` · ${c.parts.length} parts` : ""}</small></div>
+    <div><span class="src">${SRC[c.src] || "Imported"}</span><b>${esc(c.title)}</b><small>${esc(c.show || "")}${c.show ? " · " : ""}${len(c.parts.reduce((n, x) => n + x.e - x.s, 0))}${c.parts.length > 1 ? ` · ${c.parts.length} parts` : ""}</small></div>
     <div class="acts"><button data-ed aria-label="Edit">✎</button><button data-rm aria-label="Delete">✕</button></div></div>`).join("")
     : `<div class="empty">No clips yet. Paste a link above to make your first one.</div>`;
   document.querySelectorAll(".mine").forEach(el => { const c = a.find(x => x.k === el.dataset.k);
@@ -82,11 +93,13 @@ $("add").onclick = async () => {
   const s = ytStart(raw), info = await ytInfo(id); $("url").value = "";
   const q = new URLSearchParams(location.search), d = +q.get("d"), e2 = +q.get("e");
   const e = e2 > s ? e2 : d ? Math.min(s + 60, d) : s + 60;      // a Short: whole video; a podcast clip: its own length
-  openEditor({ id, title: info.title.slice(0, 80), show: info.show, parts: [{ s, e }] });
+  const src = q.get("src") && raw === shared ? q.get("src") : /\/shorts\//.test(raw) ? "short" : "import";
+  openEditor({ id, src, title: info.title.slice(0, 80), show: info.show, parts: [{ s, e }] });
   toast("Play it, then mark your favourite part");
 };
 const shared = new URLSearchParams(location.search).get("url");     // from a "share to" or a link
 if (shared) { $("url").value = shared; $("add").click(); }
+else if (Q.get("import")) setTimeout(() => $("url").focus(), 300);
 list();
 </script>
 </body>
