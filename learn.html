@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=20">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -257,7 +257,7 @@ const fmtDur = s => { const m = Math.round(s / 60); return m >= 60 ? Math.floor(
 const EPS = shuffle(SHOWS.flatMap(s => (EPI[s[1]] || []).map(e => ({ ...e, show: s[1], region: s[0], topic: s[4] }))));
 const podState = { value: "All" }; let podLimit = 24;
 const vidCard = e => `<a class="vid" href="watch.html?v=${encodeURIComponent(e.id)}">
-    <div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">▶</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">✂ Clip</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
+    <div class="th"><img decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/${esc(e.id)}/hqdefault.jpg" alt=""><span class="go">▶</span><span class="clip" data-clip="${esc(e.id)}" data-d="${e.dur || 0}" role="button" aria-label="Clip this episode">Clip</span></div><h4>${esc(e.title)}</h4><small>${esc(e.show)}${e.dur ? " · " + fmtDur(e.dur) : ""}</small></a>`;
 function renderPods() {
   const l = EPS.filter(e => podState.value === "All" || e.region === podState.value || e.topic === podState.value);
   $("#podGrid").innerHTML = l.slice(0, podLimit).map(vidCard).join("") || '<p class="empty">Episodes load daily.</p>';
@@ -289,6 +289,7 @@ document.addEventListener("click", e => {
 function showTab(tab) {
   if (!document.getElementById(tab)) tab = "reading";
   document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === tab));
+  const sel = document.querySelector(`nav.tabs button[data-tab="${tab}"]`); if (sel) sel.scrollIntoView({ inline: "center", block: "nearest" });
   document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== tab);
   try { history.replaceState(null, "", location.pathname + location.search + "#" + tab); } catch {}
 }

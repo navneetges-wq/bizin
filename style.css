@@ -285,3 +285,12 @@ nav.tabs .new { font-size: 10px; letter-spacing: .08em; text-transform: uppercas
 .shortsbar .sb-go { color: #f0a04b; font-weight: 600; font-size: 14px; white-space: nowrap; }
 
 nav.tabs a.tablink.mine { color: #e9c9a0; background: rgba(240,160,75,.08); border-radius: 999px; padding: 6px 12px; align-self: center; margin-bottom: 0; }
+
+/* Learn tabs: always one swipeable row on phones */
+nav.tabs { flex-wrap: nowrap; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; touch-action: pan-x pan-y; scroll-behavior: smooth; }
+nav.tabs > * { flex: none; }
+@media (max-width: 760px) {
+  nav.tabs { gap: 22px; margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px;
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  nav.tabs::after { content: ""; flex: none; width: 8px; }
+}
