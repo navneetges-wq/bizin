@@ -86,7 +86,7 @@ function list() {
   const a = load();
   $("list").innerHTML = a.length ? a.map(c => `<div class="card mine" data-k="${esc(c.k)}">
     <a class="thumb" href="shorts.html?cat=My%20clips&k=${encodeURIComponent(c.k)}" aria-label="Play clip"><img src="https://i.ytimg.com/vi/${esc(c.id)}/mqdefault.jpg" alt=""><span class="pl"></span></a>
-    <div class="txt"><span class="src">${SRC[c.src] || "Imported"}</span><b>${esc(c.title)}</b><small>${esc(c.show || "")}${c.show ? " · " : ""}${len(c.parts.reduce((n, x) => n + x.e - x.s, 0))}${c.parts.length > 1 ? ` · ${c.parts.length} parts` : ""}</small></div>
+    <div class="txt"><span class="src">${SRC[c.src] || "Imported"}</span><b>${esc(c.title)}</b><small>${c.show ? "From " + esc(c.show) + " · " : ""}${len(c.parts.reduce((n, x) => n + x.e - x.s, 0))}${c.parts.length > 1 ? ` · ${c.parts.length} parts` : ""}</small></div>
     <div class="acts"><button data-ed aria-label="Edit">✎</button><button data-rm aria-label="Delete">✕</button></div></div>`).join("")
     : `<div class="empty">No clips yet. Paste a link above to make your first one.</div>`;
   document.querySelectorAll(".mine").forEach(el => { const c = a.find(x => x.k === el.dataset.k);

@@ -28,6 +28,12 @@
 .ce .ib { width:32px; height:32px; border-radius:8px; border:0; background:#2b2b2b; color:#f4f1ea; font-size:14px; cursor:pointer; flex:none; }
 .ce .marks { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:10px; }
 .ce .marks button { padding:10px 4px; border-radius:9px; border:0; background:#3a2c1a; color:#f0a04b; font-size:13.5px; font-weight:600; cursor:pointer; }
+.ce .guide { margin-top:12px; background:#121212; border:1px solid #2b2b2b; border-radius:10px; padding:10px 12px; font-size:13px; color:#cfcac0; }
+.ce .guide b { color:#f4f1ea; } .ce .guide ol { margin:6px 0 0; padding-left:18px; } .ce .guide li { margin:2px 0; }
+.ce .marks2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+.ce .marks2 .big { padding:13px 6px; border-radius:10px; border:0; background:#f0a04b; color:#14110a; font-size:15px; font-weight:700; cursor:pointer; }
+.ce .marks { grid-template-columns:1fr 1fr !important; }
+.ce .marks .ghost { background:none; border:1px dashed #555; color:#cfcac0; }
 .ce .hint2 { font-size:12px; color:#9a968e; margin-top:6px; }
 .ce .total { font-size:13px; color:#9a968e; margin-top:8px; } .ce .total b { color:#f4f1ea; }
 .ce-toast { position:fixed; left:50%; bottom:90px; transform:translateX(-50%); background:#fff; color:#111; padding:9px 16px; border-radius:99px; font:14px system-ui,sans-serif; opacity:0; transition:opacity .2s; pointer-events:none; z-index:99; }
@@ -46,11 +52,12 @@
     let sel = 0, win = null, curT = null;
     root.classList.add("ce");
     root.innerHTML = `<div class="vid"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><button class="cover" type="button"><span>▶ Play the video</span></button></div>
-      <div class="tlhead">Drag the orange edges, or play and mark</div>
+      <div class="guide"><b>How to clip</b><ol><li>Tap play and watch.</li><li>Pause where your clip should begin, then tap <b>Set start</b>.</li><li>Pause where it should end, then tap <b>Set end</b>.</li></ol></div>
+      <div class="marks2"><button type="button" class="big" data-mk="s">Set start</button><button type="button" class="big" data-mk="e">Set end</button></div>
+      <div class="tlhead">Your clip is the orange part. Drag its edges to fine-tune.</div>
       <div class="bar"><div class="ph"></div></div><div class="ticks"></div>
       <div class="parts"></div>
-      <div class="marks"><button type="button" data-mk="s">[ Start here</button><button type="button" data-mk="e">End here ]</button><button type="button" data-add>+ New part here</button></div>
-      <div class="hint2">Play, pause at the moment, then tap. Marks apply to the highlighted part.</div>
+      <div class="marks"><button type="button" data-playsel>Play my clip</button><button type="button" class="ghost" data-add>Add another part</button></div>
       <div class="total"></div>`;
     const vid = root.querySelector(".vid"), bar = root.querySelector(".bar");
     const ed = { root, frame: null, setT(t) { curT = t; const w = win; if (!w) return; const ph = root.querySelector(".ph"); ph.style.display = t >= w.a && t <= w.b ? "block" : "none"; ph.style.left = ((t - w.a) / (w.b - w.a)) * 100 + "%"; } };
@@ -72,7 +79,7 @@
         d.innerHTML = `<i class="l" data-h="s"></i><b>${p.length > 1 ? k + 1 : ""}</b><i class="r" data-h="e"></i>`; bar.appendChild(d); });
       root.querySelector(".ticks").innerHTML = [0, 1, 2, 3, 4].map(n => `<span>${mmss(w.a + (w.b - w.a) * n / 4)}</span>`).join("");
       root.querySelector(".parts").innerHTML = p.map((x, k) => `<div class="part${k === sel ? " sel" : ""}" data-k="${k}">
-        <div class="pnum">${k + 1}</div><div class="range">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div>
+        <div class="pnum">${k + 1}</div><div class="range" title="Part ${k + 1}">${mmss(x.s)}<span>→</span>${mmss(x.e)}</div><div class="plen">${len(Math.round(x.e - x.s))}</div>
         <button type="button" class="ib" data-pl aria-label="Play part">▶</button>${p.length > 1 ? `<button type="button" class="ib" data-rm aria-label="Remove part">✕</button>` : ""}</div>`).join("");
       const tot = p.reduce((n, x) => n + Math.round(x.e - x.s), 0);
       root.querySelector(".total").innerHTML = `${p.length > 1 ? `${p.length} parts, played back to back · ` : ""}Total <b>${len(tot)}</b>${tot > 180 ? " · long for a Short" : ""}`;
@@ -95,12 +102,13 @@
     };
     root.querySelector(".cover").onclick = () => play(p[0].s, 0);
     root.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => {
-      if (curT == null) return toast("Play the video first, pause at the moment");
+      if (curT == null) return toast("Tap play on the video first, then pause at your moment");
       setEdge(sel, b.dataset.mk, curT); toast((b.dataset.mk === "s" ? "Start" : "End") + " set to " + mmss(curT)); });
+    root.querySelector("[data-playsel]").onclick = () => play(p[sel].s, p[sel].e);
     root.querySelector("[data-add]").onclick = () => {
       const from = curT != null ? Math.round(curT) : Math.max(...p.map(x => x.e)) + 30;
       p.push({ s: from, e: from + 30 }); p.sort((a, b) => a.s - b.s); sel = p.findIndex(x => x.s === from); win = null; paint();
-      toast("New part at " + mmss(from) + ". Play on and tap End here."); };
+      toast("Part " + (sel + 1) + " starts at " + mmss(from) + ". Now pause where it ends and tap Set end."); };
     paint();
     return { parts: () => p.map(x => ({ s: Math.round(x.s), e: Math.round(x.e) })).sort((a, b) => a.s - b.s),
              total: () => p.reduce((n, x) => n + Math.round(x.e - x.s), 0), play };
