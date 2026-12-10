@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-10",
  "label": "Today",
- "updated": "2026-12-10 03:04 IST",
+ "updated": "2026-12-10 20:15 IST",
  "items": [
+  {
+   "title": "Tata Sons to tell RBI it will list within 6 months of shareholder approval",
+   "url": "https://www.business-standard.com/companies/news/tata-sons-to-tell-rbi-it-will-list-within-6-months-of-shareholder-approval-126120900974_1.html",
+   "source": "Business Standard",
+   "outlets": 5,
+   "why": "You must inform the regulator about your timeline for public listing after approval."
+  },
+  {
+   "title": "Signature Global wins bid to buy 190-acre land parcels in Delhi for Rs 1,284 crore, eyes Rs 22k crore revenue",
+   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/signature-global-wins-bid-to-buy-190-acre-land-parcels-in-delhi-for-rs-1284-crore-eyes-rs-22k-crore-revenue/articleshow/136619475.cms",
+   "source": "ET Industry",
+   "outlets": 3,
+   "why": "Major land acquisitions can unlock massive future revenue opportunities for your firm."
+  },
+  {
+   "title": "Nvidia cuts CEO Jensen Huang’s salary to $1 amid governance crisis, export probe risks",
+   "url": "https://www.livemint.com/companies/news/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-amid-governance-crisis-export-probe-risks-11796900728471.html",
+   "source": "Mint",
+   "outlets": 3,
+   "why": "Internal leadership governance issues and export investigations can directly impact executive compensation."
+  },
   {
    "title": "Centre to sell up to 7% stake in SAIL, sets OFS floor price at Rs 148 per share",
    "url": "https://www.businesstoday.in/markets/story/centre-to-sell-up-to-7-stake-in-sail-sets-ofs-floor-price-at-rs-148-per-share-572236-2026-12-09?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Selling a portion of government ownership helps raise funds by offering shares to the public."
+   "why": "The government plans to sell a portion of its equity shares at a set minimum price."
   },
   {
-   "title": "Tata Sons plans to go public within six months of shareholder approval, to inform RBI this week",
-   "url": "https://www.businesstoday.in/markets/ipo-corner/story/tata-sons-plans-to-go-public-within-six-months-of-shareholder-approval-to-inform-rbi-this-week-572221-2026-12-09?utm_source=rssfeed",
-   "source": "Business Today",
+   "title": "TVS family dispute deepens: Why Madras HC may freeze Venu Srinivasan and Sudarshan Venu's shares",
+   "url": "https://www.livemint.com/companies/news/tvs-family-dispute-deepens-why-madras-hc-may-freeze-venu-srinivasan-and-sudarshan-venus-shares-11796903582747.html",
+   "source": "Mint",
    "outlets": 3,
-   "why": "Preparing for a public stock offering requires official notification to stakeholders and regulators."
-  },
-  {
-   "title": "ADB raises India's FY27 GDP forecast to 7.1%, but flags higher inflation: What's driving the economy?",
-   "url": "https://www.businesstoday.in/latest/economy/story/adb-raises-indias-fy27-gdp-forecast-to-7-1-but-flags-higher-inflation-whats-driving-the-economy-572118-2026-12-09?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Economic growth projections are increasing while potential price increases are being highlighted."
-  },
-  {
-   "title": "Vedanta Aluminium eyes world's largest billet producer tag outside China, targets 12.5 lakh tonnes",
-   "url": "https://www.businesstoday.in/latest/corporate/story/vedanta-aluminium-eyes-worlds-largest-billet-producer-tag-outside-china-targets-12-5-lakh-tonnes-572158-2026-12-09?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Expanding production capacity aims to achieve global leadership status in output."
-  },
-  {
-   "title": "Retailers Seek ₹1,000 Minimum Order Rule For Quick Commerce Apps",
-   "url": "https://inc42.com/buzz/retailers-seek-%e2%82%b91000-minimum-order-rule-for-quick-commerce-apps/",
-   "source": "Inc42",
-   "outlets": 1,
-   "why": "Businesses selling goods online want to establish a price threshold for small purchases."
+   "why": "Internal family disputes can lead court authorities to freeze key stakeholder shares."
   }
  ]
 };

@@ -1,6 +1,32 @@
 /* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */
 window.SHORTS = [
 {
+"title": "You can’t wish for both growth and comfort.",
+"id": "ELeTUVOpels",
+"show": "Alex Hormozi",
+"date": "2026-12-10",
+"dur": 71,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Make privacy part of the conversation when setting up your trust",
+"id": "WDnZfhtKX_w",
+"show": "Leila Hormozi",
+"date": "2026-12-10",
+"dur": 32,
+"cats": [
+"Sales & marketing",
+"Negotiation",
+"Leadership"
+]
+},
+{
 "title": "Why Is Everyone Hiring An FDE?",
 "id": "9RrGhiJ6XQc",
 "show": "Lenny's Podcast",
@@ -12,21 +38,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The team that gets better the fastest wins.",
-"id": "3EgsWKDlHNk",
-"show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "NEVER answer \"How are you?\" like this",
 "id": "-PMAswMu9us",
 "show": "Chris Voss",
@@ -34,17 +45,6 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -141,6 +141,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Your script sucks... try this one instead.",
+"id": "bnrGsRQBldo",
+"show": "Jeremy Miner",
+"date": "2026-12-09",
+"dur": 66,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "The Side of Warren Buffett You Never Heard Of",
 "id": "9LOdZHkd2IY",
 "show": "My First Million",
@@ -161,16 +171,6 @@ window.SHORTS = [
 "dur": 63,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Competitor is cheaper than you... now what?",
-"id": "ai9Zuhv65Fk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 46,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -542,6 +542,32 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The team that gets better the fastest wins.",
+"id": "3EgsWKDlHNk",
+"show": "Alex Hormozi",
+"date": "2026-12-09",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Leadership"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 54,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Hardest FDE Skill Is Product Sense",
 "id": "wlxIqjlcIBo",
 "show": "Lenny's Podcast",
@@ -552,20 +578,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I will not get into a business with less than 80% gross margins.",
-"id": "6h8m7BmoHiE",
-"show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 40,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "How To Be MORE Emotionally Intelligent",
 "id": "3Z7KI_-lLCs",
 "show": "Chris Voss",
@@ -573,18 +585,6 @@ window.SHORTS = [
 "dur": 28,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Use AI for your monthly P&L review",
-"id": "WNVYv2IuXuk",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 67,
-"cats": [
-"Sales & marketing",
-"Startups & AI",
-"Leadership"
 ]
 },
 {
@@ -679,6 +679,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Competitor is cheaper than you... now what?",
+"id": "ai9Zuhv65Fk",
+"show": "Jeremy Miner",
+"date": "2026-12-08",
+"dur": 46,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Airbnb didn't really Invent Anything",
 "id": "t-DYsFPs4F8",
 "show": "My First Million",
@@ -696,16 +706,6 @@ window.SHORTS = [
 "dur": 117,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "5 core tonalities to master...",
-"id": "h3QzfxGqSBk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 58,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -1033,6 +1033,32 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I will not get into a business with less than 80% gross margins.",
+"id": "6h8m7BmoHiE",
+"show": "Alex Hormozi",
+"date": "2026-12-08",
+"dur": 40,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Use AI for your monthly P&L review",
+"id": "WNVYv2IuXuk",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 67,
+"cats": [
+"Sales & marketing",
+"Startups & AI",
+"Leadership"
+]
+},
+{
 "title": "Are You Suffering From AI Mania?",
 "id": "Y-Gr-wmp9G4",
 "show": "Lenny's Podcast",
@@ -1043,20 +1069,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The key to everything:",
-"id": "zuC92A9c_mc",
-"show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 45,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "Your emails have NO tone. That's the problem",
 "id": "0gAsTBxy6ec",
 "show": "Chris Voss",
@@ -1064,17 +1076,6 @@ window.SHORTS = [
 "dur": 43,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "I remember the story",
-"id": "viAIIoDbPok",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 45,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -1168,6 +1169,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "5 core tonalities to master...",
+"id": "h3QzfxGqSBk",
+"show": "Jeremy Miner",
+"date": "2026-12-08",
+"dur": 58,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Warren Buffett's First Business at 15",
 "id": "ohQzAozy9qc",
 "show": "My First Million",
@@ -1188,16 +1199,6 @@ window.SHORTS = [
 "dur": 116,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Most people lose the deal here...",
-"id": "P_DZVpqtWhw",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 47,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -1481,6 +1482,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The key to everything:",
+"id": "zuC92A9c_mc",
+"show": "Alex Hormozi",
+"date": "2026-12-08",
+"dur": 45,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "I remember the story",
+"id": "viAIIoDbPok",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 45,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Tables Have Turned For Engineers",
 "id": "oRzpme1oMng",
 "show": "Lenny's Podcast",
@@ -1491,21 +1517,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Focus first on what people do, not why you think they do it.",
-"id": "oFdDKBZXDPU",
-"show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 82,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "The 3-word question that gets a \"no\" to turn into a yes",
 "id": "WBZ4YfahrLI",
 "show": "Chris Voss",
@@ -1513,17 +1524,6 @@ window.SHORTS = [
 "dur": 40,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "We'll do $2 million this year",
-"id": "3j0ifmGtKKU",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 49,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -1617,6 +1617,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Most people lose the deal here...",
+"id": "P_DZVpqtWhw",
+"show": "Jeremy Miner",
+"date": "2026-12-07",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Warren Buffett's wife left him. Here's what she did next",
 "id": "C_F99x5yL4o",
 "show": "My First Million",
@@ -1637,16 +1647,6 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "4 Deadly sales phrases...",
-"id": "cYFCrBTZrKI",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 40,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -1910,6 +1910,32 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
+"show": "Alex Hormozi",
+"date": "2026-12-08",
+"dur": 82,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Leadership"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "We'll do $2 million this year",
+"id": "3j0ifmGtKKU",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 49,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "AI Models Just Solved This Impossible Problem",
 "id": "NCLFx6cEHbI",
 "show": "Lenny's Podcast",
@@ -1917,20 +1943,6 @@ window.SHORTS = [
 "dur": 58,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
-"show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -1942,17 +1954,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Negotiation"
-]
-},
-{
-"title": "Combining boring service businesses",
-"id": "3b3EX70YND8",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 121,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -2047,6 +2048,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "4 Deadly sales phrases...",
+"id": "cYFCrBTZrKI",
+"show": "Jeremy Miner",
+"date": "2026-12-07",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Vanessa Van Edwards says that Elon Musk is actually a warm person. Here's why.",
 "id": "N3BUEgfz_qY",
 "show": "My First Million",
@@ -2067,16 +2078,6 @@ window.SHORTS = [
 "dur": 27,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "How to sound less boring...",
-"id": "2gI7zIsSDYk",
-"show": "Jeremy Miner",
-"date": "2026-12-04",
-"dur": 31,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -2340,6 +2341,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
+"show": "Alex Hormozi",
+"date": "2026-12-07",
+"dur": 39,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Combining boring service businesses",
+"id": "3b3EX70YND8",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 121,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "\"It Doesn't Get Easier, You Just Get Faster\"",
 "id": "f2GM8C1s0ew",
 "show": "Lenny's Podcast",
@@ -2347,20 +2373,6 @@ window.SHORTS = [
 "dur": 59,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
-"show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 31,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -2372,17 +2384,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Negotiation"
-]
-},
-{
-"title": "How on earth did you go from being",
-"id": "eTsC5uzyO6Q",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 28,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -2478,6 +2479,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to sound less boring...",
+"id": "2gI7zIsSDYk",
+"show": "Jeremy Miner",
+"date": "2026-12-04",
+"dur": 31,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "The Partnership That Shaped Warren Buffett's Thinking",
 "id": "d-VBkVnGjGo",
 "show": "My First Million",
@@ -2498,16 +2509,6 @@ window.SHORTS = [
 "dur": 32,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Try this on your next cold call...",
-"id": "6ONbIKGX4AY",
-"show": "Jeremy Miner",
-"date": "2026-12-03",
-"dur": 40,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -2747,6 +2748,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
+"show": "Alex Hormozi",
+"date": "2026-12-07",
+"dur": 31,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "How on earth did you go from being",
+"id": "eTsC5uzyO6Q",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 28,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Surprising Winners Of AI Coding",
 "id": "teNenCF-q_E",
 "show": "Lenny's Podcast",
@@ -2757,20 +2783,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
-"show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "Most People FAIL At This 60% Of The Time",
 "id": "maSwXoT-MzE",
 "show": "Chris Voss",
@@ -2778,17 +2790,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Ask your CPA how existing losses may affect a future taxable gain",
-"id": "8o8FmHrxvGM",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 23,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -2869,6 +2870,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Try this on your next cold call...",
+"id": "6ONbIKGX4AY",
+"show": "Jeremy Miner",
+"date": "2026-12-03",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Software Is About to Become Worthless?",
 "id": "_x9hDMwHdsg",
 "show": "My First Million",
@@ -2886,16 +2897,6 @@ window.SHORTS = [
 "dur": 159,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "What makes a salesperson pushy...",
-"id": "diRxa4cO8f8",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 65,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -3135,6 +3136,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
+"show": "Alex Hormozi",
+"date": "2026-12-06",
+"dur": 84,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Ask your CPA how existing losses may affect a future taxable gain",
+"id": "8o8FmHrxvGM",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 23,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Paradox Of AI Coding",
 "id": "QT_0SA-8EtQ",
 "show": "Lenny's Podcast",
@@ -3142,20 +3168,6 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Do only one thing + do it for a very long time = getting whatever you want",
-"id": "o-hKd8TCnOE",
-"show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 35,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -3167,17 +3179,6 @@ window.SHORTS = [
 "cats": [
 "Negotiation",
 "Startups & AI"
-]
-},
-{
-"title": "Lazy people don't know how to start",
-"id": "PUKevgYz3Ko",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 74,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -3259,6 +3260,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What makes a salesperson pushy...",
+"id": "diRxa4cO8f8",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 65,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Why Moving Fast is the Secret",
 "id": "7V3BRBVhvUo",
 "show": "My First Million",
@@ -3276,16 +3287,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Salespeople shouldn't sound like this...",
-"id": "UxkEgPbZubQ",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 29,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -3529,6 +3530,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Do only one thing + do it for a very long time = getting whatever you want",
+"id": "o-hKd8TCnOE",
+"show": "Alex Hormozi",
+"date": "2026-12-06",
+"dur": 35,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Lazy people don't know how to start",
+"id": "PUKevgYz3Ko",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 74,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Most Important Task A PM Can Do",
 "id": "VsfzasDVzgQ",
 "show": "Lenny's Podcast",
@@ -3539,20 +3565,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns.",
-"id": "whrC1TA46Ok",
-"show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 33,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "He Tried FBI Negotiation Tactics On His Wife 😭",
 "id": "5OsB0hOTuj4",
 "show": "Chris Voss",
@@ -3560,17 +3572,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Connect an interview answer to business",
-"id": "CFdnn5zJync",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 38,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -3649,6 +3650,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Salespeople shouldn't sound like this...",
+"id": "UxkEgPbZubQ",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 29,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "if SpaceX and Tesla both died, this is what Elon would do.",
 "id": "aeQhobXQbig",
 "show": "My First Million",
@@ -3666,16 +3677,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Don't sound like an amateur...",
-"id": "mPfCgPUXAM4",
-"show": "Jeremy Miner",
-"date": "2026-12-01",
-"dur": 47,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -3896,6 +3897,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Diminishing returns are still returns.",
+"id": "whrC1TA46Ok",
+"show": "Alex Hormozi",
+"date": "2026-12-06",
+"dur": 33,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Connect an interview answer to business",
+"id": "CFdnn5zJync",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 38,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Why \"Everyone's An AI Builder\" Is A Myth",
 "id": "H1gRkTkEo7I",
 "show": "Lenny's Podcast",
@@ -3906,20 +3932,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky.",
-"id": "F4LitbfStNM",
-"show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 69,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "Why Capitalism Is Great!",
 "id": "kPMu8zTbitY",
 "show": "Chris Voss",
@@ -3927,17 +3939,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Diminishing returns are still returns",
-"id": "Wc5CNkfmQwE",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 33,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -4020,6 +4021,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Don't sound like an amateur...",
+"id": "mPfCgPUXAM4",
+"show": "Jeremy Miner",
+"date": "2026-12-01",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "The dark side of AI nobody talks about",
 "id": "8WP_oW4IrWU",
 "show": "My First Million",
@@ -4037,16 +4048,6 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Quit saying this...",
-"id": "LqABxE0MmIo",
-"show": "Jeremy Miner",
-"date": "2026-11-30",
-"dur": 36,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -4253,6 +4254,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Make prepaying faster, easier, or less risky.",
+"id": "F4LitbfStNM",
+"show": "Alex Hormozi",
+"date": "2026-12-05",
+"dur": 69,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Diminishing returns are still returns",
+"id": "Wc5CNkfmQwE",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 33,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Why Muse Has Jolly",
 "id": "lTOV04EGkOA",
 "show": "Lenny's Podcast",
@@ -4263,20 +4289,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do so much volume it would be unreasonable for you to fail.",
-"id": "k6QnyQh-WN8",
-"show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 100,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "The Worst Lyft Ride In My Life 😭",
 "id": "z28rKGyWWUY",
 "show": "Chris Voss",
@@ -4284,17 +4296,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "My parents had gotten divorced",
-"id": "MBGR-m6hAVk",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 72,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -4375,6 +4376,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Quit saying this...",
+"id": "LqABxE0MmIo",
+"show": "Jeremy Miner",
+"date": "2026-11-30",
+"dur": 36,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "How Elon Musk caught a company leaker",
 "id": "yBZQ_GdpQOY",
 "show": "My First Million",
@@ -4395,16 +4406,6 @@ window.SHORTS = [
 "dur": 65,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Personal brand advice (they didn't listen)",
-"id": "_7ApLNzPD9U",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 26,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -4598,6 +4599,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Do so much volume it would be unreasonable for you to fail.",
+"id": "k6QnyQh-WN8",
+"show": "Alex Hormozi",
+"date": "2026-12-05",
+"dur": 100,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "My parents had gotten divorced",
+"id": "MBGR-m6hAVk",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 72,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "How To Build For Future Models",
 "id": "iYwlU_nVg-M",
 "show": "Lenny's Podcast",
@@ -4608,20 +4634,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Industry averages are a great way to be average.",
-"id": "zHh-2XQ5U6k",
-"show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 86,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "How To Control Peoples Emotions.....",
 "id": "6zEZ0RDx-dM",
 "show": "Chris Voss",
@@ -4629,17 +4641,6 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "How a family lending pool works",
-"id": "lmssQp5xvmQ",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 74,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -4721,6 +4722,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Personal brand advice (they didn't listen)",
+"id": "_7ApLNzPD9U",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "From fringe to mainstream.",
 "id": "PAZB_WRNLM0",
 "show": "My First Million",
@@ -4738,17 +4749,6 @@ window.SHORTS = [
 "dur": 89,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "How it all started",
-"id": "WDEc2t3FkVo",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
 ]
 },
 {
@@ -4930,6 +4930,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Industry averages are a great way to be average.",
+"id": "zHh-2XQ5U6k",
+"show": "Alex Hormozi",
+"date": "2026-12-05",
+"dur": 86,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "How a family lending pool works",
+"id": "lmssQp5xvmQ",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 74,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Why Teams Still Need Junior Workers",
 "id": "HGG7dgmcWHg",
 "show": "Lenny's Podcast",
@@ -4940,20 +4965,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Compare the profit per click, not just the commission.",
-"id": "LxI-rEu4HDA",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 42,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "How I Got Into Harvard Law 💀",
 "id": "LsLxDbkGRsA",
 "show": "Chris Voss",
@@ -4961,17 +4972,6 @@ window.SHORTS = [
 "dur": 85,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Squeeze your pipeline when the calendar is full, too",
-"id": "GdHXfYxao50",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 31,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -5032,7 +5032,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Coal Gasification EXPLAINED | #LLAShorts 1705",
+"title": "Coal Gasification EXPLAINED | 1705",
 "id": "0rS7fOCUtcs",
 "show": "Labour Law Advisor",
 "date": "2026-11-26",
@@ -5053,6 +5053,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How it all started",
+"id": "WDEc2t3FkVo",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+]
+},
+{
 "title": "Inside China’s $400/month fat-loss camps",
 "id": "IO7aBlyyVjg",
 "show": "My First Million",
@@ -5070,17 +5081,6 @@ window.SHORTS = [
 "dur": 49,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Rich VS Poor salespeople....",
-"id": "9sgX8f5oJY8",
-"show": "Jeremy Miner",
-"date": "2026-11-26",
-"dur": 26,
-"cats": [
-"Money",
-"Sales & marketing"
 ]
 },
 {
@@ -5244,6 +5244,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Compare the profit per click, not just the commission.",
+"id": "LxI-rEu4HDA",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 42,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Squeeze your pipeline when the calendar is full, too",
+"id": "GdHXfYxao50",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 31,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Surprising Muse Use Case",
 "id": "ivjraoHQb4o",
 "show": "Lenny's Podcast",
@@ -5254,20 +5279,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "10,000 cold calls will teach you more about sales than any book will.",
-"id": "ayRJUnJR3Uc",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 75,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "The PERFECT Icebreaker To Ask Strangers",
 "id": "_-7coZfZOjs",
 "show": "Chris Voss",
@@ -5275,17 +5286,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Why Sharran watches the Treasury yield",
-"id": "zOIOBbnuayo",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 39,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -5366,6 +5366,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Rich VS Poor salespeople....",
+"id": "9sgX8f5oJY8",
+"show": "Jeremy Miner",
+"date": "2026-11-26",
+"dur": 26,
+"cats": [
+"Money",
+"Sales & marketing"
+]
+},
+{
 "title": "The $40K/month business built for influencers",
 "id": "lnyMGkTyfZ8",
 "show": "My First Million",
@@ -5383,16 +5394,6 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Pain is needed in sales...",
-"id": "ars3KWD9BoQ",
-"show": "Jeremy Miner",
-"date": "2026-11-24",
-"dur": 26,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5555,6 +5556,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "10,000 cold calls will teach you more about sales than any book will.",
+"id": "ayRJUnJR3Uc",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 75,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Why Sharran watches the Treasury yield",
+"id": "zOIOBbnuayo",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 39,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Best Marketers Are Allergic To AI",
 "id": "52zX-vp0Ags",
 "show": "Lenny's Podcast",
@@ -5565,20 +5591,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 61,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "How I Got Into The FBI",
 "id": "1VAV5GUeN3M",
 "show": "Chris Voss",
@@ -5586,17 +5598,6 @@ window.SHORTS = [
 "dur": 43,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "We have to hire people now",
-"id": "dv3wQPHr8V8",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 67,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -5675,6 +5676,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Pain is needed in sales...",
+"id": "ars3KWD9BoQ",
+"show": "Jeremy Miner",
+"date": "2026-11-24",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "The $15M founder who went to work at McDonald’s",
 "id": "p3JLhym3iE0",
 "show": "My First Million",
@@ -5692,16 +5703,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Partying is losing you sales...",
-"id": "xs-e1P1AsI0",
-"show": "Jeremy Miner",
-"date": "2026-11-24",
-"dur": 22,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5853,6 +5854,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 61,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "We have to hire people now",
+"id": "dv3wQPHr8V8",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 67,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Genius Of Wispr Flow's UGC Model",
 "id": "c41UFN4GXRY",
 "show": "Lenny's Podcast",
@@ -5863,20 +5889,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
-"show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 52,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "Why I Left The NYPD For The FBI....",
 "id": "vxNJuRJ7XMc",
 "show": "Chris Voss",
@@ -5884,17 +5896,6 @@ window.SHORTS = [
 "dur": 35,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "The faster they pay, the faster they get it",
-"id": "L8qMH7NL8jQ",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 61,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -5974,11 +5975,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "D2D Horror story...",
-"id": "BLM6B4M42H8",
+"title": "Partying is losing you sales...",
+"id": "xs-e1P1AsI0",
 "show": "Jeremy Miner",
-"date": "2026-11-21",
-"dur": 64,
+"date": "2026-11-24",
+"dur": 22,
 "cats": [
 "Sales & marketing"
 ]
@@ -6043,6 +6044,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 52,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "The faster they pay, the faster they get it",
+"id": "L8qMH7NL8jQ",
+"show": "Leila Hormozi",
+"date": "2026-12-08",
+"dur": 61,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The Story Of How Muse Began",
 "id": "IFrrJHGnee8",
 "show": "Lenny's Podcast",
@@ -6053,20 +6079,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
-"show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 38,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
 "title": "Why Some Countries Don't Like The Police 🚨",
 "id": "RXd0sG7lnZ4",
 "show": "Chris Voss",
@@ -6074,17 +6086,6 @@ window.SHORTS = [
 "dur": 23,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "There's nothing more frustrating for an entrepreneur than",
-"id": "1PQDN_M0BuY",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 26,
-"cats": [
-"Sales & marketing",
-"Leadership"
 ]
 },
 {
@@ -6154,6 +6155,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "D2D Horror story...",
+"id": "BLM6B4M42H8",
+"show": "Jeremy Miner",
+"date": "2026-11-21",
+"dur": 64,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "I don't care if you work 40 hours a week",
 "id": "eskEBAbOalY",
 "show": "Dan Martell",
@@ -6161,6 +6172,53 @@ window.SHORTS = [
 "dur": 25,
 "cats": [
 "Business"
+]
+},
+{
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "There's nothing more frustrating for an entrepreneur than",
+"id": "1PQDN_M0BuY",
+"show": "Leila Hormozi",
+"date": "2026-12-08",
+"dur": 26,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "A Good CEO Is HARD To Negotiate With 😭",
+"id": "KVvITj1FmGQ",
+"show": "Chris Voss",
+"date": "2026-11-26",
+"dur": 21,
+"cats": [
+"Founders",
+"Negotiation"
+]
+},
+{
+"title": "Could You Build A Network State In India? | Balaji Srinivasan",
+"id": "JWGjdJmV0nA",
+"show": "WTF is…",
+"date": "2026-12-01",
+"dur": 39,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -6178,17 +6236,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A Good CEO Is HARD To Negotiate With 😭",
-"id": "KVvITj1FmGQ",
-"show": "Chris Voss",
-"date": "2026-11-26",
-"dur": 21,
-"cats": [
-"Founders",
-"Negotiation"
-]
-},
-{
 "title": "Don't look for the next opportunity until you've",
 "id": "43tKK_k_HZk",
 "show": "Leila Hormozi",
@@ -6197,17 +6244,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "Could You Build A Network State In India? | Balaji Srinivasan",
-"id": "JWGjdJmV0nA",
-"show": "WTF is…",
-"date": "2026-12-01",
-"dur": 39,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {

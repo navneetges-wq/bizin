@@ -2,7 +2,7 @@
 window.EPISODES = {
 "Figuring Out": [
 {
-"title": "Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha | FO598 Raj Shamani",
+"title": "The Business Lessons I Learned From Scaling Major Startups | Varun Jha | FO598 Raj Shamani",
 "id": "jrb8kR-Uw7c",
 "date": "2026-12-08",
 "dur": 8757
@@ -1691,6 +1691,12 @@ window.EPISODES = {
 }
 ],
 "Simon Sinek": [
+{
+"title": "The Leadership Habit That Keeps Teams Calm | Former 911 Dispatcher Chela Cottrell",
+"id": "bFIR7s_TNzI",
+"date": "2026-12-08",
+"dur": 3946
+},
 {
 "title": "AI Agents Are Not Your Friends & Other Hard Truths About Human Kindness | Trevor Noah + Simon Sinek",
 "id": "3DPaWyHYKE8",
