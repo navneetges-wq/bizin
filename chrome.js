@@ -191,6 +191,12 @@ addEventListener("DOMContentLoaded", () => {
     var z = $zoho.salesiq, t = function (f) { try { f(); } catch (e) {} };
     t(function () { z.chat.theme("#f0a04b"); });
     t(function () { if (window.BIZIN_UID) z.visitor.info({ "BizIn ID": window.BIZIN_UID }); });
+    t(function () {                                              // a hidden email carries the private ID into every chat event, so a reply can reach this phone
+      if (!window.BIZIN_UID) return;
+      z.visitor.email(window.BIZIN_UID + "@bizin.app");
+      var n = ""; try { n = (localStorage.getItem("bizin.name") || "").trim().slice(0, 30); } catch (e) {}
+      if (n) z.visitor.name(n);
+    });
     t(function () { z.floatwindow.onlinetitle("Ask BizIn"); });
     t(function () { z.floatwindow.offlinetitle("Leave a note for BizIn"); });
     t(function () { z.chat.messagehint("Ask about a story, a term, or the app…"); });
