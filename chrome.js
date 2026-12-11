@@ -219,3 +219,16 @@ document.addEventListener("click", e => {
   e.preventDefault(); e.stopPropagation();
   location.href = "myclips.html?url=" + encodeURIComponent("https://youtu.be/" + c.dataset.clip) + (+c.dataset.d ? "&d=" + c.dataset.d : "") + "&src=podcast";
 }, true);
+
+/* Back-to-top button: appears after scrolling down a page, one tap glides to the top */
+(function () {
+  if (/shorts\.html/.test(location.pathname)) return;
+  const b = document.createElement("button");
+  b.className = "totop"; b.setAttribute("aria-label", "Back to top");
+  b.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+  b.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+  const add = () => document.body.appendChild(b);
+  document.body ? add() : addEventListener("DOMContentLoaded", add);
+  let tick = false;
+  addEventListener("scroll", () => { if (tick) return; tick = true; requestAnimationFrame(() => { b.classList.toggle("on", scrollY > 700); tick = false; }); }, { passive: true });
+})();

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -21,7 +21,16 @@
   .reader h3.sec { font-size: 20px; margin: 34px 0 8px; line-height: 1.35; letter-spacing: -0.015em; }
   .reader p { font-size: 17px; margin: 0 0 15px; color: #e4e4ea; }
   .reader h4 { margin: 0 0 8px; font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
-  .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .topbtns { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 3; background: rgba(16,15,13,.96); margin: -8px -6px 0; padding: 8px 6px; }
+  .topbtns .ibtn { width: 42px; height: 42px; background: #26231f; border-color: #3a362f; }
+  .rtop { position: fixed; right: 18px; bottom: calc(24px + env(safe-area-inset-bottom)); width: 46px; height: 46px; border-radius: 50%; border: 0; background: #f0a04b; color: #14110a; display: grid; place-items: center; box-shadow: 0 8px 22px rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; transform: translateY(8px); cursor: pointer; z-index: 3; }
+  .rtop.on { opacity: 1; pointer-events: auto; transform: none; }
+  .rtop svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  @media (max-width: 760px) {
+    dialog.article { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; inset: 0; border: 0; border-radius: 0; background: #100f0d; }
+    dialog.article .reader { max-height: 100dvh; height: 100dvh; padding-top: calc(10px + env(safe-area-inset-top)); padding-bottom: calc(30px + env(safe-area-inset-bottom)); -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    .topbtns { top: calc(-10px - env(safe-area-inset-top)); padding-top: calc(10px + env(safe-area-inset-top)); margin-top: calc(-10px - env(safe-area-inset-top)); }
+  }
   .topbtns .icons { display: flex; gap: 8px; flex: none; }
   .ibtn { width: 38px; height: 38px; display: grid; place-items: center; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
   .ibtn:hover { border-color: var(--accent); color: var(--accent); }
@@ -64,7 +73,7 @@
   @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=19" defer></script>
+<script src="chrome.js?v=20" defer></script>
 <meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -192,11 +201,13 @@ function openReader(id) {
     ${premortemBlock(a)}
     <h4 style="margin-top:28px">Sources</h4><ul class="sources">${(a.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
     ${a.auto ? `<p class="hint"><strong>AI-researched</strong> on ${esc(a.researched || "")} from the sources above and checked automatically; not reviewed by a person.</p>` : ""}
-    <p class="hint">Original summary of the sources above; figures are as they reported them.</p>`;
+    <p class="hint">Original summary of the sources above; figures are as they reported them.</p>
+    <button class="rtop" id="rtop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>`;
   $("#readerBody").dataset.article = a.id; $("#readerBody").dataset.kind = a.kind;
   $("#reader").showModal();
   const r = $("#readerBody"); r.scrollTop = 0;
-  r.onscroll = () => { $("#readProg").style.width = (100 * r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight)) + "%"; };
+  r.onscroll = () => { $("#readProg").style.width = (100 * r.scrollTop / Math.max(1, r.scrollHeight - r.clientHeight)) + "%"; $("#rtop").classList.toggle("on", r.scrollTop > 600); };
+  $("#rtop").onclick = () => r.scrollTo({ top: 0, behavior: "smooth" });
 }
 async function shareStory(id) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;

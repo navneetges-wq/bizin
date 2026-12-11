@@ -297,3 +297,8 @@ nav.tabs > * { flex: none; }
 }
 
 .tile { background: #161513; -webkit-backdrop-filter: none; backdrop-filter: none; }   /* solid: the blur showed as stripes on phones */
+
+.totop { position: fixed; left: 16px; bottom: calc(92px + env(safe-area-inset-bottom)); z-index: 30; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3a362f; background: rgba(30,28,25,.92); color: var(--text); display: grid; place-items: center; box-shadow: 0 8px 22px rgba(0,0,0,.45); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .25s, transform .25s; cursor: pointer; }
+.totop.on { opacity: 1; pointer-events: auto; transform: none; }
+.totop svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 761px) { .totop { bottom: 28px; left: auto; right: 28px; } }
