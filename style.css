@@ -63,7 +63,10 @@ a { color: var(--accent); }
 
 /* ---- panels: dark, hairline, barely-there glass ---- */
 .glass, .card, .tile, .term, .note-box, .fy, .vid .th { background: var(--panel); border: 1px solid var(--line); }
-.topbar, .tabbar, dialog, #hl-bar, #hl-toast { -webkit-backdrop-filter: blur(18px) saturate(120%); backdrop-filter: blur(18px) saturate(120%); }
+.topbar, .tabbar, #hl-bar, #hl-toast { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+dialog { background-color: var(--bg, #14120f); }
+img { content-visibility: auto; }
+.reader, .tabpanel { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
 
 /* ---- top bar / tab bar ---- */
 .topbar { position: sticky; top: 0; z-index: 30; background: rgba(11,10,9,.62); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }

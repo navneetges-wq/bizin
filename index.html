@@ -8,7 +8,7 @@
 <link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=26">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -196,8 +196,9 @@ function drifter(box, pxPerSec) {
     const half = box.scrollWidth / 2; if (half <= box.clientWidth) return;
     if (box.scrollLeft >= half) box.scrollLeft -= half; else if (box.scrollLeft <= 0 && hold) box.scrollLeft += half;
   }, { passive: true });
+  let vis = true; if ("IntersectionObserver" in window) new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(box);
   const step = t => {
-    if (t0 && !hold && !document.hidden) { acc += (t - t0) / 1000 * pxPerSec; const n = Math.floor(acc); if (n) { box.scrollLeft += n; acc -= n; } }
+    if (t0 && !hold && vis && !document.hidden) { acc += (t - t0) / 1000 * pxPerSec; const n = Math.floor(acc); if (n) { box.scrollLeft += n; acc -= n; } }
     t0 = t; requestAnimationFrame(step);
   };
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(step);
