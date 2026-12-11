@@ -19,7 +19,7 @@ window.BIZIN_UID = (function () {
   top.className = "topbar";
   const LINES = ["All of business. One place.", "Business, decoded.", "Wins, flops and everything between.", "Where business gets interesting.", "Learn it the way it really happened.", "Stories. Words. Signals. One place.", "Every business lesson, minus the boring."];
   const line = LINES[Math.floor(Math.random() * LINES.length)];
-  top.innerHTML = '<div class="wrap"><div class="brandwrap"><a class="brand" href="index.html" aria-label="BizIn home">B</a><span class="tagline">' + line + '</span></div><nav class="mainnav">' +
+  top.innerHTML = '<div class="wrap"><div class="brandwrap"><a class="brand" href="index.html" aria-label="BizIn home"><img src="icons/logo-96.png" alt="BizIn" width="34" height="34"></a><span class="tagline">' + line + '</span></div><nav class="mainnav">' +
     items.map(i => `<a href="${i[0]}"${cur(i[0])}>${i[1]}</a>`).join("") + "</nav></div>";
   const bar = document.createElement("nav");
   bar.className = "tabbar"; bar.setAttribute("aria-label", "Main");
@@ -155,7 +155,7 @@ addEventListener("DOMContentLoaded", () => {
     const veil = document.createElement("div");
     veil.className = "hotpop-veil"; veil.setAttribute("role", "dialog"); veil.setAttribute("aria-modal", "true"); veil.setAttribute("aria-label", "Hot news");
     veil.innerHTML = '<div class="hotpop"><button class="hp-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
-      '<div class="hp-head"><span class="hp-app">B</span><span class="hp-t">' + (H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today") + '<span class="hp-d">' + esc(d) + '</span></span></div>' +
+      '<div class="hp-head"><span class="hp-app"><img src="icons/logo-96.png" alt=""></span><span class="hp-t">' + (H.label === "Yesterday" ? "Yesterday's hot news" : "Hot news today") + '<span class="hp-d">' + esc(d) + '</span></span></div>' +
       '<ol>' + H.items.slice(0, matchMedia("(max-width: 560px)").matches ? 3 : 5).map(row).join("") + '</ol>' +
       '<div class="hp-foot"><span>Tap a story to read it</span><a href="learn.html#latest">All news &rarr;</a></div></div>';
     document.body.appendChild(veil);

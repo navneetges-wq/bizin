@@ -157,6 +157,7 @@ a { color: inherit; }
 .photo .cover svg { width: clamp(30px, 5vw, 60px); fill: #ee9448; }
 .photo .cover .mk { display: flex; align-items: center; gap: 3.2%; }
 .photo .cover .mk { gap: clamp(10px, 1.6vw, 18px); }
+.photo .cover .mk .mkimg { width: clamp(44px, 6.4vw, 84px); height: clamp(44px, 6.4vw, 84px); border-radius: 22%; display: block; }
 .photo .cover .mk i { width: clamp(44px, 6.4vw, 84px); height: clamp(44px, 6.4vw, 84px); background: #ece8df; color: #0b0a09; border-radius: 22%; display: grid; place-items: center; font: 800 clamp(26px, 3.9vw, 50px)/1 "Helvetica Neue", Arial, sans-serif; font-style: normal; }
 .photo .cover .mk b { color: #ece8df; font: 800 clamp(34px, 7.4vw, 84px)/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: -.045em; }
 .photo.playing .cover { display: none; }
@@ -429,6 +430,7 @@ body::before { opacity: .25; }
 .nav { position: sticky; top: 0; z-index: 40; background: rgba(241,237,228,.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
 .nav .page { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 22px var(--head); letter-spacing: -.01em; }
+.logomark { width: 32px; height: 32px; border-radius: 7px; display: block; }
 .logo i { width: 32px; height: 32px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font: 700 19px var(--head); font-style: normal; }
 .nav nav { display: flex; gap: 28px; font: 600 14px var(--cond); text-transform: uppercase; letter-spacing: .05em; }
 .nav nav a { text-decoration: none; } .nav nav a:hover { text-decoration: underline; }
@@ -488,7 +490,7 @@ footer .links a { margin-left: 18px; }
 </head>
 <body>
 <header class="nav"><div class="page">
-  <a class="logo" href="landing.html"><i>B</i>Biz/n</a>
+  <a class="logo" href="landing.html"><img class="logomark" src="icons/logo-96.png" alt="" width="32" height="32">Biz/n</a>
   <nav><a href="#inside">What's inside</a><a href="#reports">Reports</a><a href="#how">How it works</a><a href="#classifieds">Get the app</a></nav>
   <a class="cta sm" href="index.html">Open BizIn</a>
 </div></header>
@@ -504,7 +506,7 @@ footer .links a { margin-left: 18px; }
     <div>
       <figure class="photo" id="photo">
         <video id="filmV" preload="none" playsinline data-src="media/bizin-film.mp4"></video>
-        <div class="cover" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.3 1.8c.3 3.2 1.9 5.2 3.7 7.1 1.7 1.8 3.2 3.7 3.2 6.6a7.2 7.2 0 0 1-14.4 0c0-2.3 1-4 2.3-5.4.2 1.4.9 2.3 1.9 2.7-.2-3.6.2-7.3 3.3-11zM12 20.4a3.2 3.2 0 0 0 3.2-3.2c0-1.4-.9-2.4-1.8-3.4-.5-.5-.9-1.1-1.1-1.9-.8 1-2.2 2.2-2.2 4.1.1 2.1 1 4.4 1.9 4.4z"/></svg><div class="mk"><i>B</i><b>Biz/n</b></div></div>
+        <div class="cover" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.3 1.8c.3 3.2 1.9 5.2 3.7 7.1 1.7 1.8 3.2 3.7 3.2 6.6a7.2 7.2 0 0 1-14.4 0c0-2.3 1-4 2.3-5.4.2 1.4.9 2.3 1.9 2.7-.2-3.6.2-7.3 3.3-11zM12 20.4a3.2 3.2 0 0 0 3.2-3.2c0-1.4-.9-2.4-1.8-3.4-.5-.5-.9-1.1-1.1-1.9-.8 1-2.2 2.2-2.2 4.1.1 2.1 1 4.4 1.9 4.4z"/></svg><div class="mk"><img class="mkimg" src="icons/logo-256.png" alt="" width="84" height="84"><b>Biz/n</b></div></div>
         <button class="play" id="playBtn" aria-label="Play the BizIn film"><span><svg viewBox="0 0 24 24"><path d="M6 4.5v15l13-7.5z"/></svg>Watch in 45 sec</span></button>
       </figure>
     </div>
@@ -586,7 +588,7 @@ footer .links a { margin-left: 18px; }
           <div class="ph-bar" id="phBar"></div>
           <div class="sheet" id="sheet"></div>
           <div class="home" id="home"></div>
-          <div class="launch" id="launch"><div><i>B</i>Biz/n</div></div>
+          <div class="launch" id="launch"><div><img class="logomark" src="icons/logo-96.png" alt="" width="44" height="44" style="width:44px;height:44px;border-radius:13px">Biz/n</div></div>
           <div class="tap" id="tap"></div>
         </div></div>
         <div class="dots2" id="dots2" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -729,7 +731,7 @@ function renderGuide() {
   $("phUrl").innerHTML = os === "and" ? 'navneetges-wq.github.io/bizin <span class="hot" style="float:right">⋮</span>' : "navneetges-wq.github.io/bizin";
   $("phBar").innerHTML = g.bar.map((k, i) => `<svg viewBox="0 0 24 24" class="${i === g.hot ? "hot" : ""}">${SV[k]}</svg>`).join("");
   $("sheet").innerHTML = g.sheet.map((r, i) => `<div class="${i === 2 ? "hot" : ""}"><span>${r[0]}</span><span>${r[1]}</span></div>`).join("");
-  $("home").innerHTML = Array.from({ length: 11 }, (_, i) => `<span style="animation-delay:${i * 35}ms"></span>`).join("") + '<span class="bz" style="animation-delay:520ms">B</span>';
+  $("home").innerHTML = Array.from({ length: 11 }, (_, i) => `<span style="animation-delay:${i * 35}ms"></span>`).join("") + '<span class="bz" style="animation-delay:520ms"><img src="icons/logo-96.png" alt="" style="width:100%;height:100%;border-radius:inherit;display:block"></span>';
   $("steps").innerHTML = '<span class="fill" id="fill"></span>' + g.steps.map((s, i) => `<li><span class="n">${i + 1}</span><div><b>${s[0]}</b>${s[1]}</div></li>`).join("");
   $("tip").textContent = g.tip;
   [...$("steps").querySelectorAll("li")].forEach((li, i) => li.onclick = () => { if (STILL) { go(i); return; } scrollTo({ top: pin.offsetTop + pinTotal() * (i + .5) / 4, behavior: "smooth" }); });

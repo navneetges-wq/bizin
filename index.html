@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<style>html,body{background:#0b0a09}html.splashing body>:not(#splash){visibility:hidden}</style>
+<style>html,body{background:#0b0a09}html.splashing body>:not(#splash){visibility:hidden}#splash .tile-b img { width: 100%; height: 100%; display: block; }
+</style>
 <script>(function(){try{if(sessionStorage.getItem("bizin.splash")!=="1"&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.className+=" splashing";setTimeout(function(){document.documentElement.className=document.documentElement.className.replace(" splashing","")},5000)}}catch(e){}})()</script>
 <link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BizIn</title>
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=25">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -21,7 +22,7 @@
   #splash { position: fixed; inset: 0; z-index: 200; background: #0b0a09; display: grid; place-items: center; transition: opacity .45s ease, visibility .45s; }
   #splash.gone { opacity: 0; visibility: hidden; }
   #splash .mark { display: flex; align-items: center; gap: 18px; }
-  #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; background: #f0a04b; color: #14110a; display: grid; place-items: center; font: 700 40px/1 var(--serif); opacity: 0; }
+  #splash .tile-b { width: 64px; height: 64px; border-radius: 18px; overflow: hidden; display: grid; place-items: center; font: 700 40px/1 var(--serif); opacity: 0; }
   #splash .word { font: 600 34px/1 var(--serif); letter-spacing: .02em; color: #ece8df; opacity: 0; }
   #splash.go .tile-b { animation: popin .55s cubic-bezier(.2,.9,.3,1.25) both; }
   #splash.go .word { animation: slidein .6s .35s cubic-bezier(.3,.7,.2,1) both; }
@@ -57,7 +58,7 @@
   .again button:hover { color: var(--accent); border-color: var(--accent); }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=21" defer></script>
+<script src="chrome.js?v=22" defer></script>
 <meta name="description" content="Free business learning for Indian founders: real case studies, failures, a plain-English dictionary, podcasts and daily news.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -69,7 +70,7 @@
 <meta name="twitter:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 </head>
 <body>
-<div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b">B</div><div class="word">Biz/n</div></div></div>
+<div id="splash" aria-hidden="true"><div class="mark"><div class="tile-b"><img src="icons/logo-256.png" alt="" width="64" height="64"></div><div class="word">Biz/n</div></div></div>
 <script>
   (function () {
     var sp = document.getElementById("splash"), seen = false, html = document.documentElement;
