@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "label": "Today",
- "updated": "2026-12-11 21:07 IST",
+ "updated": "2026-12-12 05:25 IST",
  "items": [
   {
-   "title": "India, US launch Energy Security Partnership ahead of Modi's visit",
-   "url": "https://economictimes.indiatimes.com/industry/energy/india-us-launch-energy-security-partnership-ahead-of-modis-visit/articleshow/136639885.cms",
-   "source": "ET Industry",
-   "outlets": 4,
-   "why": "International energy cooperation may shift fuel availability and costs."
-  },
-  {
-   "title": "TVS family feud: Venu Srinivasan, son Sudarshan reject Madras HC's mediation offer; Lakshmi seeks status quo",
-   "url": "https://www.livemint.com/companies/news/tvs-family-feud-venu-srinivasan-son-sudarshan-reject-madras-hcs-mediation-offer-lakshmi-seeks-status-quo-11796966602053.html",
-   "source": "Mint",
-   "outlets": 4,
-   "why": "Internal leadership disputes can delay decisions and affect daily operations."
-  },
-  {
-   "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
-   "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
-   "source": "YourStory",
-   "outlets": 3,
-   "why": "Capital influx helps expand operations and fund new business growth."
-  },
-  {
-   "title": "Reliance, ONGC close to signing Venezuela oil deal with Spain's Repsol",
-   "url": "https://www.business-standard.com/companies/news/reliance-ongc-close-to-signing-venezuela-oil-deal-with-spain-s-repsol-126121100236_1.html",
-   "source": "Business Standard",
-   "outlets": 3,
-   "why": "Access to international oil sources can secure vital supply chains."
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang Takes $1 Salary After Boardroom Crisis | What Happened?",
-   "url": "https://www.businesstoday.in/bt-tv/whats-hot/short-video/nvidia-ceo-jensen-huang-takes-1-salary-after-boardroom-crisis-what-happened-572380-2026-12-10?utm_source=rssfeed",
+   "title": "Reliance, ONGC Videsh and Spain's Repsol close to signing major oil deal in Venezuela",
+   "url": "https://www.businesstoday.in/latest/corporate/story/reliance-ongc-videsh-and-spains-repsol-close-to-signing-major-oil-deal-in-venezuela-572584-2026-12-11?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Executive compensation changes signal shifts in corporate governance and leadership."
+   "why": "International oil deals impact global energy supply agreements."
+  },
+  {
+   "title": "Reliance and Centre settle KG basin gas migration case for ₹16,371 crore",
+   "url": "https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 3,
+   "why": "Settling resource disputes resolves major financial liabilities."
+  },
+  {
+   "title": "India-Canada Trade: Can Modi-Carney Reset Deliver $70 Billion By 2030? #IndiaCanada",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-canada-trade-can-modi-carney-reset-deliver-70-billion-by-2030-indiacanada-572611-2026-12-11?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 2,
+   "why": "Bilateral trade targets influence future international commerce opportunities."
+  },
+  {
+   "title": "Patel Engineering shares surge 11% as company emerges lowest bidder for Rs 4,534-crore Bhutan project",
+   "url": "https://www.businesstoday.in/markets/stocks/story/patel-engineering-shares-surge-11-as-company-emerges-lowest-bidder-for-rs-4534-crore-bhutan-project-572556-2026-12-11?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 2,
+   "why": "Winning large infrastructure bids increases market valuation and stock prices."
+  },
+  {
+   "title": "Vedanta Iron and Steel to merge three subsidiaries",
+   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-iron-and-steel-to-merge-three-subsidiaries/articleshow/136666142.cms",
+   "source": "ET Industry",
+   "outlets": 1,
+   "why": "Consolidating corporate subsidiaries streamlines business operations."
   }
  ]
 };

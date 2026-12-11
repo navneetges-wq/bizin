@@ -1894,12 +1894,6 @@ window.EPISODES = {
 "id": "ZjcKWsnIga0",
 "date": "2026-12-01",
 "dur": 967
-},
-{
-"title": "क्या 'NeoMotion' की Pricing से होंगे सभी Sharks Deal से Out? | Shark Tank India S2 | Iconic Pitch",
-"id": "W6av1hS3S0U",
-"date": "2026-12-01",
-"dur": 1093
 }
 ],
 "Vinh Giang": [],
