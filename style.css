@@ -64,7 +64,6 @@ a { color: var(--accent); }
 /* ---- panels: dark, hairline, barely-there glass ---- */
 .glass, .card, .tile, .term, .note-box, .fy, .vid .th { background: var(--panel); border: 1px solid var(--line); }
 .topbar, .tabbar, #hl-bar, #hl-toast { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-dialog { background-color: var(--bg, #14120f); }
 img { content-visibility: auto; }
 .reader, .tabpanel { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
 
