@@ -2070,7 +2070,7 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
-"title": "I found the Best Policy from the Best Insurer | Health Insurance Guide",
+"title": "If I Had to Buy Health Insurance in 2027, I'd Buy THIS!",
 "id": "0ZhGWVweNfw",
 "date": "2026-12-06",
 "dur": 3575
