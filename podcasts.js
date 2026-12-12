@@ -1328,7 +1328,7 @@ window.EPISODES = {
 ],
 "Patrick Boyle": [
 {
-"title": "Economists Said Warren Buffett Was Just Lucky",
+"title": "How Economists Finally Cracked Warren Buffett",
 "id": "7mD_ZMv9TZQ",
 "date": "2026-12-05",
 "dur": 2099
