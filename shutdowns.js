@@ -457,8 +457,33 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/snacks%20and%20packaged%20food"
     }
    ],
-   "total": 0,
-   "companies": []
+   "total": 2,
+   "companies": [
+    {
+     "name": "Yumist",
+     "country": "India",
+     "founded": 2017,
+     "closed": 2016,
+     "money": "$3M",
+     "line": "Failure in raising funding",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://inc42.com/buzz/zomato-backed-foodtech-startup-tinmen-shuts-shop"
+    },
+    {
+     "name": "Sunshine Biscuits, Inc.",
+     "country": "United States",
+     "founded": 1929,
+     "closed": 0,
+     "money": "",
+     "line": "Company became defunct and went out of business",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://247wallst.com/special-report/2021/06/27/44-discontinued-snack-foods-we-really-miss/8"
+    }
+   ]
   },
   "maggi": {
    "label": "snacks and packaged food",
@@ -468,8 +493,33 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/snacks%20and%20packaged%20food"
     }
    ],
-   "total": 0,
-   "companies": []
+   "total": 2,
+   "companies": [
+    {
+     "name": "Yumist",
+     "country": "India",
+     "founded": 2017,
+     "closed": 2016,
+     "money": "$3M",
+     "line": "Failure in raising funding",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://inc42.com/buzz/zomato-backed-foodtech-startup-tinmen-shuts-shop"
+    },
+    {
+     "name": "Sunshine Biscuits, Inc.",
+     "country": "United States",
+     "founded": 1929,
+     "closed": 0,
+     "money": "",
+     "line": "Company became defunct and went out of business",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://247wallst.com/special-report/2021/06/27/44-discontinued-snack-foods-we-really-miss/8"
+    }
+   ]
   },
   "zerodha": {
    "label": "investing and trading apps",
@@ -588,19 +638,69 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/dairy%20and%20plant-based%20brands"
     }
    ],
-   "total": 2,
+   "total": 6,
    "companies": [
+    {
+     "name": "Willicroft",
+     "country": "Netherlands",
+     "founded": 2018,
+     "closed": 2025,
+     "money": "EUR 2M",
+     "line": "Failed to meet fundraising goals and faced a tough plant-based market environment.",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://www.greenqueen.com.hk/willicroft-vegan-cheese-butter-plant-based-dairy-closed"
+    },
+    {
+     "name": "Stockeld Dreamery",
+     "country": "United States",
+     "founded": 2019,
+     "closed": 2025,
+     "money": "USD 20M",
+     "line": "Intense decline in the plant-based market foiled fundraising plans and led to closure.",
+     "causes": [
+      "ran out of money"
+     ],
+     "source": "https://www.greenqueen.com.hk/stockeld-dreamery-vegan-cheese-shuts-down-plant-based-decline-funding"
+    },
+    {
+     "name": "Formo",
+     "country": "Germany",
+     "founded": 0,
+     "closed": 2025,
+     "money": "",
+     "line": "Discontinued its consumer cheese brand to pivot to supplying animal-free dairy proteins to food manufacturers.",
+     "causes": [
+      "reason not reported"
+     ],
+     "source": "https://www.instagram.com/reel/Df10_oxhk-h"
+    },
     {
      "name": "Dean Foods",
      "country": "United States",
      "founded": 1925,
-     "closed": 2020,
+     "closed": 2019,
      "money": "",
-     "line": "Filed for Chapter 11 bankruptcy and assets were acquired.",
+     "line": "Declining consumer milk consumption and mounting debt leading to Chapter 11 bankruptcy.",
      "causes": [
-      "reason not reported"
+      "beaten by bigger competitors",
+      "ran out of money"
      ],
      "source": "https://en.wikipedia.org/wiki/Dean_Foods"
+    },
+    {
+     "name": "Elmhurst",
+     "country": "United States",
+     "founded": 0,
+     "closed": 2017,
+     "money": "",
+     "line": "Pasteurized fluid milk has sort of gone out of style.",
+     "causes": [
+      "not enough customers wanted it",
+      "operations too hard or costly"
+     ],
+     "source": "https://vegnews.com/purity-dairy-vegan-milk"
     },
     {
      "name": "Fairlife",
