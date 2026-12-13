@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "label": "Today",
- "updated": "2026-12-13 19:16 IST",
+ "updated": "2026-12-14 03:37 IST",
  "items": [
   {
-   "title": "Maruti Suzuki flags production hit at Haryana plants after fire at supplier’s facility amid 2.25 lakh vehicle backlog",
-   "url": "https://www.livemint.com/companies/news/maruti-suzuki-flags-production-hit-at-haryana-plants-after-fire-at-supplier-s-facility-amid-2-25-lakh-vehicle-backlog-11797155160039.html",
+   "title": "RBI's draft NBFC ownership rules: Will tighter scrutiny apply equally to government, private investors?",
+   "url": "https://www.businesstoday.in/latest/corporate/story/rbis-draft-nbfc-ownership-rules-will-tighter-scrutiny-apply-equally-to-government-private-investors-572931-2026-12-13?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 2,
+   "why": "Clearer ownership regulations help businesses understand the level of oversight they will face from regulators."
+  },
+  {
+   "title": "Cupid converts 84 lakh Baazar Style warrants, investment value rises to ₹520 crore",
+   "url": "https://www.livemint.com/companies/news/cupid-converts-84-lakh-baazar-style-warrants-investment-value-rises-to-rs-520-crore-11797185923778.html",
    "source": "Mint",
-   "outlets": 4,
-   "why": "Fires at suppliers can halt your factory output and delay pending customer orders."
+   "outlets": 1,
+   "why": "Converting warrants into equity can increase the total value of an investment for a company."
   },
   {
-   "title": "Aditya Birla Real Estate aims 10-fold jump in annual office rental income in 5 years to Rs 1,500 crore",
-   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/aditya-birla-real-estate-aims-10-fold-jump-in-annual-office-rental-income-in-5-years-to-rs-1500-crore/articleshow/136698317.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Setting bold long-term revenue targets helps guide your commercial real estate growth."
+   "title": "SpiceJet names SRGA & Co. as new auditor in race to file results, raise cash",
+   "url": "https://www.thehindu.com/business/spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/article71811825.ece",
+   "source": "The Hindu Business",
+   "outlets": 1,
+   "why": "Appointing a new auditor is a necessary step for companies to finalize financial reports and secure funding."
   },
   {
-   "title": "CM Fadnavis orders probe into alleged Adani Green irregularities in Maharashtra's Tarali project",
-   "url": "https://economictimes.indiatimes.com/industry/renewables/cm-fadnavis-orders-probe-into-alleged-adani-green-irregularities-in-maharashtras-tarali-project/articleshow/136695586.cms",
-   "source": "ET Industry",
-   "outlets": 2,
-   "why": "Government investigations into project irregularities create serious operational and legal risks."
+   "title": "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+   "url": "https://www.businesstoday.in/magazine/cover-story/story/from-ranbaxy-to-organon-how-dilip-shanghvi-plays-the-acquisition-game-572914-2026-12-12?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 1,
+   "why": "Strategic acquisitions can be used as a method to grow and expand a business over time."
   },
   {
-   "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm Pharma for $10 bn",
-   "url": "https://www.business-standard.com/companies/news/astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-pharma-for-10-bn-126121300277_1.html",
-   "source": "Business Standard",
-   "outlets": 2,
-   "why": "Acquiring specialized drugmakers allows large pharmaceutical companies to expand their product portfolios."
-  },
-  {
-   "title": "William Grant's India FY26 profit up twofold to ₹96 cr, revenue rises 29%",
-   "url": "https://www.business-standard.com/companies/news/william-grant-s-india-fy26-profit-up-twofold-to-96-cr-revenue-rises-29-126121300198_1.html",
-   "source": "Business Standard",
-   "outlets": 2,
-   "why": "Strong revenue and profit growth indicate successful market expansion for your beverage brand."
+   "title": "'Bring down business costs, outperform Vietnam': Amitabh Kant to states after India-Canada trade deal",
+   "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 1,
+   "why": "Reducing operational expenses allows local businesses to become more competitive against international markets."
   }
  ]
 };

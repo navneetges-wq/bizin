@@ -402,7 +402,7 @@ window.EPISODES = {
 ],
 "Lenny's Podcast": [
 {
-"title": "Why AI is letting us do dumb things faster | Jeff Patton",
+"title": "A grounding conversation on what AI is not changing | Jeff Patton",
 "id": "asPA1ke_c8c",
 "date": "2026-12-13",
 "dur": 4648
@@ -2568,7 +2568,7 @@ window.EPISODES = {
 ],
 "Wharton School": [
 {
-"title": "2027 Economic & Market Outlook – Wharton's Jeremy Siegel",
+"title": "Wharton's Jeremy Siegel Shares 2027 Market Outlook: Fed Rates, Inflation, AI & More",
 "id": "BkKA-85fZYM",
 "date": "2026-12-11",
 "dur": 605

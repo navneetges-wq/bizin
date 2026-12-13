@@ -47,6 +47,32 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I'm 20 and I'm at my breaking point",
+"id": "KhXK_vUk-Ps",
+"show": "Leila Hormozi",
+"date": "2026-12-13",
+"dur": 74,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Are We Getting Dumber Because Of AI?",
+"id": "7yaS1CROu3w",
+"show": "Nikhil Kamath",
+"date": "2026-12-13",
+"dur": 37,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Fan Ho Ya IPO, Research Zaroori Hai! | CA Rachana Ranade |",
 "id": "1AUVRy3kaXc",
 "show": "CA Rachana Ranade",
@@ -65,17 +91,6 @@ window.SHORTS = [
 "dur": 37,
 "cats": [
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "What are your New Year's resolutions?",
-"id": "EN8VezPmCts",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 32,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -144,6 +159,21 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
+]
+},
+{
+"title": "What Does an ₹80 Lakh Holiday Look Like?",
+"id": "fg7yjskrCUM",
+"show": "Finance With Sharan",
+"date": "2026-12-12",
+"dur": 64,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -228,20 +258,6 @@ window.SHORTS = [
 "dur": 112,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Kannauj Is Like The Perfume Capital Of India",
-"id": "HnAC4hvIf4w",
-"show": "Nikhil Kamath",
-"date": "2026-12-10",
-"dur": 21,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -385,21 +401,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "From ₹3000 To CEO At Times Group Earning ₹1 Cr At 36",
-"id": "MbRtoQLTuDE",
-"show": "Finance With Sharan",
-"date": "2026-12-06",
-"dur": 59,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
 ]
 },
 {
@@ -567,14 +568,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Discipline Can Show In Your Brain Scan! 🤯",
-"id": "UyYvCknx7rQ",
+"title": "NEVER Fight Back Against A Narcissist",
+"id": "UAWZ6ci135Y",
 "show": "Chris Voss",
+"date": "2026-12-13",
+"dur": 30,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "What are your New Year's resolutions?",
+"id": "EN8VezPmCts",
+"show": "Leila Hormozi",
 "date": "2026-12-12",
+"dur": 32,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Kannauj Is Like The Perfume Capital Of India",
+"id": "HnAC4hvIf4w",
+"show": "Nikhil Kamath",
+"date": "2026-12-10",
 "dur": 21,
 "cats": [
-"Negotiation",
-"Leadership"
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -597,17 +622,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "I want to go to Cheesecake Factory",
-"id": "1RtalGFGOe0",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 52,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -678,6 +692,21 @@ window.SHORTS = [
 "dur": 80,
 "cats": [
 "India"
+]
+},
+{
+"title": "From ₹3000 To CEO At Times Group Earning ₹1 Cr At 36",
+"id": "MbRtoQLTuDE",
+"show": "Finance With Sharan",
+"date": "2026-12-06",
+"dur": 59,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -759,20 +788,6 @@ window.SHORTS = [
 "dur": 91,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "My Delay Gratification Tattoo | Nikhil Kamath",
-"id": "c6BegMM0syE",
-"show": "Nikhil Kamath",
-"date": "2026-12-09",
-"dur": 20,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -924,21 +939,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What House Does ₹20 Crore Get You In Bangalore",
-"id": "CD3IPMZRyUI",
-"show": "Finance With Sharan",
-"date": "2026-12-03",
-"dur": 45,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Running a profitable cloud kitchen brand in India is extremely difficult.",
 "id": "vFld5nQOZAI",
 "show": "Backstage with Millionaires",
@@ -1070,13 +1070,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why People Blow Up Over \"Small\" Things",
-"id": "hbHV6C0hl2w",
+"title": "Discipline Can Show In Your Brain Scan! 🤯",
+"id": "UyYvCknx7rQ",
 "show": "Chris Voss",
-"date": "2026-12-11",
-"dur": 26,
+"date": "2026-12-12",
+"dur": 21,
 "cats": [
-"Negotiation"
+"Negotiation",
+"Leadership"
+]
+},
+{
+"title": "I want to go to Cheesecake Factory",
+"id": "1RtalGFGOe0",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 52,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "My Delay Gratification Tattoo | Nikhil Kamath",
+"id": "c6BegMM0syE",
+"show": "Nikhil Kamath",
+"date": "2026-12-09",
+"dur": 20,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -1098,17 +1124,6 @@ window.SHORTS = [
 "dur": 49,
 "cats": [
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "Make prepaying faster, easier, or less risky",
-"id": "LsLB7FH-X6E",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 69,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -1177,6 +1192,21 @@ window.SHORTS = [
 "dur": 96,
 "cats": [
 "India"
+]
+},
+{
+"title": "What House Does ₹20 Crore Get You In Bangalore",
+"id": "CD3IPMZRyUI",
+"show": "Finance With Sharan",
+"date": "2026-12-03",
+"dur": 45,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -1260,20 +1290,6 @@ window.SHORTS = [
 "dur": 85,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Nobody Has All the Answers",
-"id": "J0mPyQqNFeA",
-"show": "Nikhil Kamath",
-"date": "2026-12-08",
-"dur": 20,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -1411,21 +1427,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Psychology Trick That Makes You Spend More Money",
-"id": "BBr2V2mDS4s",
-"show": "Finance With Sharan",
-"date": "2026-12-01",
-"dur": 38,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Plane, Yacht Ya Private Island: Inki PRICE Guess Karo!",
 "id": "-KYXeH4HTew",
 "show": "Ankur Warikoo",
@@ -1540,13 +1541,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The #1 Conversation HACK!",
-"id": "m5G8C1nDJWs",
+"title": "Why People Blow Up Over \"Small\" Things",
+"id": "hbHV6C0hl2w",
 "show": "Chris Voss",
 "date": "2026-12-11",
-"dur": 30,
+"dur": 26,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "Make prepaying faster, easier, or less risky",
+"id": "LsLB7FH-X6E",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 69,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Nobody Has All the Answers",
+"id": "J0mPyQqNFeA",
+"show": "Nikhil Kamath",
+"date": "2026-12-08",
+"dur": 20,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -1567,17 +1593,6 @@ window.SHORTS = [
 "date": "2026-12-11",
 "dur": 16,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Prepare before asking for business credit",
-"id": "XniCeENacIM",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 58,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -1647,6 +1662,21 @@ window.SHORTS = [
 "dur": 102,
 "cats": [
 "India"
+]
+},
+{
+"title": "The Psychology Trick That Makes You Spend More Money",
+"id": "BBr2V2mDS4s",
+"show": "Finance With Sharan",
+"date": "2026-12-01",
+"dur": 38,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -1733,21 +1763,6 @@ window.SHORTS = [
 "dur": 64,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "A New Startup City In India Soon?",
-"id": "7sMP3MCpuBo",
-"show": "Nikhil Kamath",
-"date": "2026-12-07",
-"dur": 41,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -1872,21 +1887,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Does a ₹1 Cr, ₹10 Cr & ₹20 Cr House Look Like In Blr?",
-"id": "JmIP-GmFpXs",
-"show": "Finance With Sharan",
-"date": "2026-11-28",
-"dur": 67,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "The hardest part of starting a business",
 "id": "-YFZDm7c-Hg",
 "show": "Ali Abdaal",
@@ -1981,13 +1981,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "STOP Saying \"How Are You?\" #motivation #negotiation #podcast",
-"id": "xtiUSSBLA6s",
+"title": "The #1 Conversation HACK!",
+"id": "m5G8C1nDJWs",
 "show": "Chris Voss",
 "date": "2026-12-11",
-"dur": 39,
+"dur": 30,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "Prepare before asking for business credit",
+"id": "XniCeENacIM",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 58,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "A New Startup City In India Soon?",
+"id": "7sMP3MCpuBo",
+"show": "Nikhil Kamath",
+"date": "2026-12-07",
+"dur": 41,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -2009,18 +2035,6 @@ window.SHORTS = [
 "date": "2026-12-10",
 "dur": 29,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "If you have no money",
-"id": "LYg-AlSG8qo",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 22,
-"cats": [
-"Money",
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -2088,6 +2102,21 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "India"
+]
+},
+{
+"title": "What Does a ₹1 Cr, ₹10 Cr & ₹20 Cr House Look Like In Blr?",
+"id": "JmIP-GmFpXs",
+"show": "Finance With Sharan",
+"date": "2026-11-28",
+"dur": 67,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -2171,21 +2200,6 @@ window.SHORTS = [
 "dur": 108,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "AI In Trading",
-"id": "hRb6ZxtNgGc",
-"show": "Nikhil Kamath",
-"date": "2026-12-05",
-"dur": 18,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -2312,21 +2326,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Is Gen Z Taking So Many Loans",
-"id": "RnU8MtrVafs",
-"show": "Finance With Sharan",
-"date": "2026-11-26",
-"dur": 48,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "The biggest myth in business",
 "id": "sYEDccYrRQ8",
 "show": "Ali Abdaal",
@@ -2422,13 +2421,40 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Talk To A Narcissist",
-"id": "Gw5l88ORGTg",
+"title": "STOP Saying \"How Are You?\" #motivation #negotiation #podcast",
+"id": "xtiUSSBLA6s",
 "show": "Chris Voss",
 "date": "2026-12-11",
-"dur": 46,
+"dur": 39,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "If you have no money",
+"id": "LYg-AlSG8qo",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 22,
+"cats": [
+"Money",
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "AI In Trading",
+"id": "hRb6ZxtNgGc",
+"show": "Nikhil Kamath",
+"date": "2026-12-05",
+"dur": 18,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -2450,17 +2476,6 @@ window.SHORTS = [
 "date": "2026-12-06",
 "dur": 21,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Just because you can fit something into your",
-"id": "tfcDr31vw20",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 58,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -2528,6 +2543,21 @@ window.SHORTS = [
 "dur": 173,
 "cats": [
 "India"
+]
+},
+{
+"title": "Why Is Gen Z Taking So Many Loans",
+"id": "RnU8MtrVafs",
+"show": "Finance With Sharan",
+"date": "2026-11-26",
+"dur": 48,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -2607,20 +2637,6 @@ window.SHORTS = [
 "dur": 27,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Balaji Srinivasan x Nikhil Kamath",
-"id": "r2nW4XoSuVA",
-"show": "Nikhil Kamath",
-"date": "2026-12-03",
-"dur": 22,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -2747,21 +2763,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Instagram is making GenZ poor",
-"id": "tkKk374YC_o",
-"show": "Finance With Sharan",
-"date": "2026-11-23",
-"dur": 41,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Most people suck at applying for jobs",
 "id": "bjg6sYpch3E",
 "show": "Ali Abdaal",
@@ -2841,14 +2842,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Get A RAISE Without Asking For One",
-"id": "N9cvbjvGtOY",
+"title": "How To Talk To A Narcissist",
+"id": "Gw5l88ORGTg",
 "show": "Chris Voss",
-"date": "2026-12-10",
-"dur": 30,
+"date": "2026-12-11",
+"dur": 46,
 "cats": [
-"Negotiation",
-"Startups & AI"
+"Negotiation"
+]
+},
+{
+"title": "Just because you can fit something into your",
+"id": "tfcDr31vw20",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 58,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Balaji Srinivasan x Nikhil Kamath",
+"id": "r2nW4XoSuVA",
+"show": "Nikhil Kamath",
+"date": "2026-12-03",
+"dur": 22,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -2870,17 +2895,6 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "Fuck your mood, follow the plan",
-"id": "3cTXUOBfnhc",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 37,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -2955,6 +2969,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Instagram is making GenZ poor",
+"id": "tkKk374YC_o",
+"show": "Finance With Sharan",
+"date": "2026-11-23",
+"dur": 41,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Agents Will Change SaaS FOREVER",
 "id": "jEMDrKTcQKg",
 "show": "20VC",
@@ -3023,20 +3052,6 @@ window.SHORTS = [
 "dur": 32,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "One year, one podcast, ONE photoshoot and many “coffees” later…",
-"id": "_L8xhZXnw1k",
-"show": "Nikhil Kamath",
-"date": "2026-12-02",
-"dur": 44,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -3147,21 +3162,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why GenZ Wont Be Rich",
-"id": "0M4TL-B8AxU",
-"show": "Finance With Sharan",
-"date": "2026-11-21",
-"dur": 65,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "How to get rich",
 "id": "7bFQplkJFbI",
 "show": "Ali Abdaal",
@@ -3244,13 +3244,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "NEVER answer \"How are you?\" like this",
-"id": "-PMAswMu9us",
+"title": "How To Get A RAISE Without Asking For One",
+"id": "N9cvbjvGtOY",
 "show": "Chris Voss",
-"date": "2026-12-09",
-"dur": 45,
+"date": "2026-12-10",
+"dur": 30,
 "cats": [
-"Negotiation"
+"Negotiation",
+"Startups & AI"
+]
+},
+{
+"title": "Fuck your mood, follow the plan",
+"id": "3cTXUOBfnhc",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 37,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "One year, one podcast, ONE photoshoot and many “coffees” later…",
+"id": "_L8xhZXnw1k",
+"show": "Nikhil Kamath",
+"date": "2026-12-02",
+"dur": 44,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -3272,17 +3298,6 @@ window.SHORTS = [
 "date": "2026-12-01",
 "dur": 35,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "The people who are obsessed are the ones",
-"id": "itciJiYRS0o",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 49,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -3352,6 +3367,21 @@ window.SHORTS = [
 "dur": 146,
 "cats": [
 "India"
+]
+},
+{
+"title": "Why GenZ Wont Be Rich",
+"id": "0M4TL-B8AxU",
+"show": "Finance With Sharan",
+"date": "2026-11-21",
+"dur": 65,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -3426,20 +3456,6 @@ window.SHORTS = [
 "dur": 159,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Craze For Indian Superfoods Abroad",
-"id": "HRnDZJX37PI",
-"show": "Nikhil Kamath",
-"date": "2026-12-01",
-"dur": 30,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -3551,21 +3567,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From Earning ₹250 to Owning a Luxury Duplex",
-"id": "ple2AOfIpaY",
-"show": "Finance With Sharan",
-"date": "2026-11-19",
-"dur": 68,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "You don't need to be famous to get rich",
 "id": "LRaYkrXmLQA",
 "show": "Ali Abdaal",
@@ -3636,13 +3637,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Be MORE Emotionally Intelligent",
-"id": "3Z7KI_-lLCs",
+"title": "NEVER answer \"How are you?\" like this",
+"id": "-PMAswMu9us",
 "show": "Chris Voss",
 "date": "2026-12-09",
-"dur": 28,
+"dur": 45,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "The people who are obsessed are the ones",
+"id": "itciJiYRS0o",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 49,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Craze For Indian Superfoods Abroad",
+"id": "HRnDZJX37PI",
+"show": "Nikhil Kamath",
+"date": "2026-12-01",
+"dur": 30,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -3663,17 +3689,6 @@ window.SHORTS = [
 "date": "2026-11-30",
 "dur": 85,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Let compounding keep working over time",
-"id": "4TMydbcDxfU",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 50,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -3742,6 +3757,21 @@ window.SHORTS = [
 "dur": 104,
 "cats": [
 "India"
+]
+},
+{
+"title": "From Earning ₹250 to Owning a Luxury Duplex",
+"id": "ple2AOfIpaY",
+"show": "Finance With Sharan",
+"date": "2026-11-19",
+"dur": 68,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -3817,20 +3847,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Why We Start Seeing Everyone As Guilty",
-"id": "lkMw7SjNWic",
-"show": "Nikhil Kamath",
-"date": "2026-11-30",
-"dur": 17,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -3934,21 +3950,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
-"id": "0wLUN_EI-rs",
-"show": "Finance With Sharan",
-"date": "2026-11-16",
-"dur": 50,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Why I don't budget anymore",
 "id": "wKNi6ziIcZA",
 "show": "Ali Abdaal",
@@ -4020,13 +4021,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Your emails have NO tone. That's the problem",
-"id": "0gAsTBxy6ec",
+"title": "How To Be MORE Emotionally Intelligent",
+"id": "3Z7KI_-lLCs",
 "show": "Chris Voss",
 "date": "2026-12-09",
-"dur": 43,
+"dur": 28,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "Let compounding keep working over time",
+"id": "4TMydbcDxfU",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 50,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Why We Start Seeing Everyone As Guilty",
+"id": "lkMw7SjNWic",
+"show": "Nikhil Kamath",
+"date": "2026-11-30",
+"dur": 17,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -4047,17 +4073,6 @@ window.SHORTS = [
 "date": "2026-11-30",
 "dur": 87,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "How many Lamborghinis have you seen in any",
-"id": "qVUmhBtEnlM",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 33,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -4127,6 +4142,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
+"id": "0wLUN_EI-rs",
+"show": "Finance With Sharan",
+"date": "2026-11-16",
+"dur": 50,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Do you still need a CRM?",
 "id": "omD70Gdw6BY",
 "show": "20VC",
@@ -4188,20 +4218,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Your 3 Favourite Animals Reveal Your Personality?",
-"id": "NHbk_Ti3tg0",
-"show": "Nikhil Kamath",
-"date": "2026-11-26",
-"dur": 40,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -4304,21 +4320,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From Sleeping at a Railway Station to Financial Freedom",
-"id": "-vbnWYqCajI",
-"show": "Finance With Sharan",
-"date": "2026-11-14",
-"dur": 67,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "How Intel Discovered Linux — and the Ketchup Business Model",
 "id": "hBOyX0lfbQs",
 "show": "Asianometry",
@@ -4376,13 +4377,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The 3-word question that gets a \"no\" to turn into a yes",
-"id": "WBZ4YfahrLI",
+"title": "Your emails have NO tone. That's the problem",
+"id": "0gAsTBxy6ec",
 "show": "Chris Voss",
-"date": "2026-12-08",
-"dur": 40,
+"date": "2026-12-09",
+"dur": 43,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "How many Lamborghinis have you seen in any",
+"id": "qVUmhBtEnlM",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 33,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Your 3 Favourite Animals Reveal Your Personality?",
+"id": "NHbk_Ti3tg0",
+"show": "Nikhil Kamath",
+"date": "2026-11-26",
+"dur": 40,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -4404,18 +4430,6 @@ window.SHORTS = [
 "dur": 73,
 "cats": [
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "Make privacy part of the conversation when setting up your trust",
-"id": "WDnZfhtKX_w",
-"show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 32,
-"cats": [
-"Sales & marketing",
-"Negotiation",
 "Leadership"
 ]
 },
@@ -4486,6 +4500,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "From Sleeping at a Railway Station to Financial Freedom",
+"id": "-vbnWYqCajI",
+"show": "Finance With Sharan",
+"date": "2026-11-14",
+"dur": 67,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Why Nvidia Needed Jensen to Step Down",
 "id": "t85E7CrXZpc",
 "show": "20VC",
@@ -4547,20 +4576,6 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Why I Admire SRK The Most - Netflix Co-CEO",
-"id": "w0E4BGSthfY",
-"show": "Nikhil Kamath",
-"date": "2026-11-25",
-"dur": 26,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -4661,21 +4676,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Real Estate Secret Making The Ultra Rich Crores",
-"id": "r6DegOi0d9M",
-"show": "Finance With Sharan",
-"date": "2026-11-13",
-"dur": 63,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Y2K Created a Software Export Gold Rush",
 "id": "RMoEgchfDmg",
 "show": "Asianometry",
@@ -4731,14 +4731,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "FBI Negotiator Gives Sales Training!",
-"id": "DjWPjPiOpw8",
+"title": "The 3-word question that gets a \"no\" to turn into a yes",
+"id": "WBZ4YfahrLI",
 "show": "Chris Voss",
 "date": "2026-12-08",
-"dur": 96,
+"dur": 40,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Make privacy part of the conversation when setting up your trust",
+"id": "WDnZfhtKX_w",
+"show": "Leila Hormozi",
+"date": "2026-12-10",
+"dur": 32,
 "cats": [
 "Sales & marketing",
-"Negotiation"
+"Negotiation",
+"Leadership"
+]
+},
+{
+"title": "Why I Admire SRK The Most - Netflix Co-CEO",
+"id": "w0E4BGSthfY",
+"show": "Nikhil Kamath",
+"date": "2026-11-25",
+"dur": 26,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -4761,17 +4786,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "An LLC needs separate business records",
-"id": "o-AwZd0tmWM",
-"show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 63,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -4842,6 +4856,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The Real Estate Secret Making The Ultra Rich Crores",
+"id": "r6DegOi0d9M",
+"show": "Finance With Sharan",
+"date": "2026-11-13",
+"dur": 63,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "JENSEN IS BACK...NOW WHAT?",
 "id": "EZ9CZ0y6_KA",
 "show": "20VC",
@@ -4902,20 +4931,6 @@ window.SHORTS = [
 "dur": 65,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Asking Celebrities A Tough Question About VIP Darshans",
-"id": "BGRg7-w6FP8",
-"show": "Nikhil Kamath",
-"date": "2026-11-24",
-"dur": 31,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -5006,21 +5021,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Rich People Don’t Wait For Visa",
-"id": "YEKpcAhlaFo",
-"show": "Finance With Sharan",
-"date": "2026-11-06",
-"dur": 63,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "Why IBM Walked Out of India",
 "id": "zXlit97fLds",
 "show": "Asianometry",
@@ -5068,14 +5068,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Salary Pays Your Bills, But it Doesn't Build Your Career!",
-"id": "3bqenSQfEFQ",
+"title": "FBI Negotiator Gives Sales Training!",
+"id": "DjWPjPiOpw8",
 "show": "Chris Voss",
 "date": "2026-12-08",
-"dur": 33,
+"dur": 96,
 "cats": [
-"Money",
+"Sales & marketing",
 "Negotiation"
+]
+},
+{
+"title": "An LLC needs separate business records",
+"id": "o-AwZd0tmWM",
+"show": "Leila Hormozi",
+"date": "2026-12-10",
+"dur": 63,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Asking Celebrities A Tough Question About VIP Darshans",
+"id": "BGRg7-w6FP8",
+"show": "Nikhil Kamath",
+"date": "2026-11-24",
+"dur": 31,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -5097,17 +5122,6 @@ window.SHORTS = [
 "dur": 72,
 "cats": [
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -5178,6 +5192,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Rich People Don’t Wait For Visa",
+"id": "YEKpcAhlaFo",
+"show": "Finance With Sharan",
+"date": "2026-11-06",
+"dur": 63,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Are Silicon Valley’s 2021 Valuations Still Real?",
 "id": "2n3a7iyCd3w",
 "show": "20VC",
@@ -5238,20 +5267,6 @@ window.SHORTS = [
 "dur": 89,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Are you that guy who gifts poems?",
-"id": "0lCS9hA9s0g",
-"show": "Nikhil Kamath",
-"date": "2026-11-23",
-"dur": 25,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -5342,21 +5357,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Ultra Wealthy Indians Manage Their Finances",
-"id": "Q2kZaH3kYCc",
-"show": "Finance With Sharan",
-"date": "2026-11-03",
-"dur": 54,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "What Is an AI \"Super Learner\"?  Ineffable Intelligence's David Silver Explains",
 "id": "iaBAkTYgTx4",
 "show": "Sequoia Capital",
@@ -5392,13 +5392,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Most People FAIL At This 60% Of The Time",
-"id": "maSwXoT-MzE",
+"title": "Salary Pays Your Bills, But it Doesn't Build Your Career!",
+"id": "3bqenSQfEFQ",
 "show": "Chris Voss",
 "date": "2026-12-08",
-"dur": 48,
+"dur": 33,
 "cats": [
+"Money",
 "Negotiation"
+]
+},
+{
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 54,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Are you that guy who gifts poems?",
+"id": "0lCS9hA9s0g",
+"show": "Nikhil Kamath",
+"date": "2026-11-23",
+"dur": 25,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -5420,18 +5446,6 @@ window.SHORTS = [
 "dur": 29,
 "cats": [
 "Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "Use AI for your monthly P&L review",
-"id": "WNVYv2IuXuk",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 67,
-"cats": [
-"Sales & marketing",
 "Startups & AI",
 "Leadership"
 ]
@@ -5504,6 +5518,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How Ultra Wealthy Indians Manage Their Finances",
+"id": "Q2kZaH3kYCc",
+"show": "Finance With Sharan",
+"date": "2026-11-03",
+"dur": 54,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Why AI Agents Could Make the iPhone Duo Worth It",
 "id": "N1f3LuNl514",
 "show": "20VC",
@@ -5564,20 +5593,6 @@ window.SHORTS = [
 "dur": 49,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Having A Plan B Could Be A Superpower In Your Career",
-"id": "5jBXaBAARaE",
-"show": "Nikhil Kamath",
-"date": "2026-11-22",
-"dur": 27,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -5667,21 +5682,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Real Reason Rich People Buy Luxury Homes",
-"id": "-RIK64YjaR4",
-"show": "Finance With Sharan",
-"date": "2026-10-31",
-"dur": 54,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "What it takes for gigawatt of power at 99.99% reliability | Google's Amin Vahdat",
 "id": "6RxDFLsJxf8",
 "show": "Sequoia Capital",
@@ -5717,14 +5717,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Ask For A 40% Raise!",
-"id": "6ucImmoR5qc",
+"title": "Most People FAIL At This 60% Of The Time",
+"id": "maSwXoT-MzE",
 "show": "Chris Voss",
-"date": "2026-12-07",
-"dur": 58,
+"date": "2026-12-08",
+"dur": 48,
 "cats": [
-"Negotiation",
-"Startups & AI"
+"Negotiation"
+]
+},
+{
+"title": "Use AI for your monthly P&L review",
+"id": "WNVYv2IuXuk",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 67,
+"cats": [
+"Sales & marketing",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Having A Plan B Could Be A Superpower In Your Career",
+"id": "5jBXaBAARaE",
+"show": "Nikhil Kamath",
+"date": "2026-11-22",
+"dur": 27,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -5746,17 +5771,6 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Founders",
-"Leadership"
-]
-},
-{
-"title": "I remember the story",
-"id": "viAIIoDbPok",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 45,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -5829,6 +5843,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The Real Reason Rich People Buy Luxury Homes",
+"id": "-RIK64YjaR4",
+"show": "Finance With Sharan",
+"date": "2026-10-31",
+"dur": 54,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
 "title": "Most VCs Are Just Glorified Bankers",
 "id": "kbU6pc9nO_4",
 "show": "20VC",
@@ -5888,20 +5917,6 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "India's Fragrance Market",
-"id": "pw7LTWAGLdI",
-"show": "Nikhil Kamath",
-"date": "2026-11-20",
-"dur": 24,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -5993,21 +6008,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How He Makes ₹4 Lakh/Month Without a Job",
-"id": "QzaAlKeN0Fc",
-"show": "Finance With Sharan",
-"date": "2026-10-29",
-"dur": 55,
-"cats": [
-"Founders",
-"Money",
-"India"
-],
-"people": [
-"Sharan Hegde"
-]
-},
-{
 "title": "AlphaGo Took 2 Years. AlphaZero Beat It in Hours | David Silver, Ineffable Intelligence",
 "id": "cgV74qRWolo",
 "show": "Sequoia Capital",
@@ -6044,13 +6044,39 @@ window.SHORTS = [
 ]
 },
 {
-"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
-"id": "5OsB0hOTuj4",
+"title": "How To Ask For A 40% Raise!",
+"id": "6ucImmoR5qc",
 "show": "Chris Voss",
-"date": "2026-12-05",
-"dur": 38,
+"date": "2026-12-07",
+"dur": 58,
 "cats": [
-"Negotiation"
+"Negotiation",
+"Startups & AI"
+]
+},
+{
+"title": "I remember the story",
+"id": "viAIIoDbPok",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 45,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "India's Fragrance Market",
+"id": "pw7LTWAGLdI",
+"show": "Nikhil Kamath",
+"date": "2026-11-20",
+"dur": 24,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6071,17 +6097,6 @@ window.SHORTS = [
 "date": "2026-11-21",
 "dur": 91,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "We'll do $2 million this year",
-"id": "3j0ifmGtKKU",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 49,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -6138,6 +6153,21 @@ window.SHORTS = [
 "dur": 108,
 "cats": [
 "India"
+]
+},
+{
+"title": "How He Makes ₹4 Lakh/Month Without a Job",
+"id": "QzaAlKeN0Fc",
+"show": "Finance With Sharan",
+"date": "2026-10-29",
+"dur": 55,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
 ]
 },
 {
@@ -6202,20 +6232,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Why AR Rahman Drives A Mahindra Electric Car",
-"id": "QP5TjpTNcN8",
-"show": "Nikhil Kamath",
-"date": "2026-11-19",
-"dur": 26,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
 ]
 },
 {
@@ -6297,13 +6313,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Capitalism Is Great!",
-"id": "kPMu8zTbitY",
+"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
+"id": "5OsB0hOTuj4",
 "show": "Chris Voss",
-"date": "2026-12-04",
-"dur": 41,
+"date": "2026-12-05",
+"dur": 38,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "We'll do $2 million this year",
+"id": "3j0ifmGtKKU",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 49,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Why AR Rahman Drives A Mahindra Electric Car",
+"id": "QP5TjpTNcN8",
+"show": "Nikhil Kamath",
+"date": "2026-11-19",
+"dur": 26,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6324,17 +6365,6 @@ window.SHORTS = [
 "date": "2026-11-18",
 "dur": 37,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Combining boring service businesses",
-"id": "3b3EX70YND8",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 121,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -6445,20 +6475,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Coffee Over Green Tea",
-"id": "Z84RbGM3LlI",
-"show": "Nikhil Kamath",
-"date": "2026-11-18",
-"dur": 21,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
 "title": "Pain is needed in sales...",
 "id": "ars3KWD9BoQ",
 "show": "Jeremy Miner",
@@ -6514,13 +6530,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Worst Lyft Ride In My Life 😭",
-"id": "z28rKGyWWUY",
+"title": "Why Capitalism Is Great!",
+"id": "kPMu8zTbitY",
 "show": "Chris Voss",
-"date": "2026-12-03",
-"dur": 47,
+"date": "2026-12-04",
+"dur": 41,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "Combining boring service businesses",
+"id": "3b3EX70YND8",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 121,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Coffee Over Green Tea",
+"id": "Z84RbGM3LlI",
+"show": "Nikhil Kamath",
+"date": "2026-11-18",
+"dur": 21,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6542,17 +6583,6 @@ window.SHORTS = [
 "dur": 35,
 "cats": [
 "Founders",
-"Leadership"
-]
-},
-{
-"title": "How on earth did you go from being",
-"id": "eTsC5uzyO6Q",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 28,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -6662,20 +6692,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Indians Are Not Coming Back",
-"id": "6uLKDLYHMuE",
-"show": "Nikhil Kamath",
-"date": "2026-11-17",
-"dur": 27,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
 "title": "Partying is losing you sales...",
 "id": "xs-e1P1AsI0",
 "show": "Jeremy Miner",
@@ -6710,13 +6726,38 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Control Peoples Emotions.....",
-"id": "6zEZ0RDx-dM",
+"title": "The Worst Lyft Ride In My Life 😭",
+"id": "z28rKGyWWUY",
 "show": "Chris Voss",
-"date": "2026-12-02",
-"dur": 53,
+"date": "2026-12-03",
+"dur": 47,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "How on earth did you go from being",
+"id": "eTsC5uzyO6Q",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 28,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Why Indians Are Not Coming Back",
+"id": "6uLKDLYHMuE",
+"show": "Nikhil Kamath",
+"date": "2026-11-17",
+"dur": 27,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6739,17 +6780,6 @@ window.SHORTS = [
 "dur": 23,
 "cats": [
 "Founders",
-"Leadership"
-]
-},
-{
-"title": "Ask your CPA how existing losses may affect a future taxable gain",
-"id": "8o8FmHrxvGM",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 23,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 },
@@ -6875,21 +6905,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Got Into Harvard Law 💀",
-"id": "LsLxDbkGRsA",
+"title": "How To Control Peoples Emotions.....",
+"id": "6zEZ0RDx-dM",
 "show": "Chris Voss",
-"date": "2026-12-01",
-"dur": 85,
+"date": "2026-12-02",
+"dur": 53,
 "cats": [
 "Negotiation"
 ]
 },
 {
-"title": "Lazy people don't know how to start",
-"id": "PUKevgYz3Ko",
+"title": "Ask your CPA how existing losses may affect a future taxable gain",
+"id": "8o8FmHrxvGM",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 23,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -6988,21 +7018,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The PERFECT Icebreaker To Ask Strangers",
-"id": "_-7coZfZOjs",
+"title": "How I Got Into Harvard Law 💀",
+"id": "LsLxDbkGRsA",
 "show": "Chris Voss",
-"date": "2026-11-30",
-"dur": 47,
+"date": "2026-12-01",
+"dur": 85,
 "cats": [
 "Negotiation"
 ]
 },
 {
-"title": "Connect an interview answer to business",
-"id": "CFdnn5zJync",
+"title": "Lazy people don't know how to start",
+"id": "PUKevgYz3Ko",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 38,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7055,21 +7085,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Got Into The FBI",
-"id": "1VAV5GUeN3M",
+"title": "The PERFECT Icebreaker To Ask Strangers",
+"id": "_-7coZfZOjs",
 "show": "Chris Voss",
-"date": "2026-11-29",
-"dur": 43,
+"date": "2026-11-30",
+"dur": 47,
 "cats": [
 "Negotiation"
 ]
 },
 {
-"title": "Diminishing returns are still returns",
-"id": "Wc5CNkfmQwE",
+"title": "Connect an interview answer to business",
+"id": "CFdnn5zJync",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 33,
+"dur": 38,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7123,21 +7153,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why I Left The NYPD For The FBI....",
-"id": "vxNJuRJ7XMc",
+"title": "How I Got Into The FBI",
+"id": "1VAV5GUeN3M",
 "show": "Chris Voss",
-"date": "2026-11-28",
-"dur": 35,
+"date": "2026-11-29",
+"dur": 43,
 "cats": [
 "Negotiation"
 ]
 },
 {
-"title": "My parents had gotten divorced",
-"id": "MBGR-m6hAVk",
+"title": "Diminishing returns are still returns",
+"id": "Wc5CNkfmQwE",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 72,
+"dur": 33,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7190,21 +7220,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Some Countries Don't Like The Police 🚨",
-"id": "RXd0sG7lnZ4",
+"title": "Why I Left The NYPD For The FBI....",
+"id": "vxNJuRJ7XMc",
 "show": "Chris Voss",
-"date": "2026-11-27",
-"dur": 23,
+"date": "2026-11-28",
+"dur": 35,
 "cats": [
 "Negotiation"
 ]
 },
 {
-"title": "How a family lending pool works",
-"id": "lmssQp5xvmQ",
+"title": "My parents had gotten divorced",
+"id": "MBGR-m6hAVk",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 72,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7246,22 +7276,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A Good CEO Is HARD To Negotiate With 😭",
-"id": "KVvITj1FmGQ",
+"title": "Why Some Countries Don't Like The Police 🚨",
+"id": "RXd0sG7lnZ4",
 "show": "Chris Voss",
-"date": "2026-11-26",
-"dur": 21,
+"date": "2026-11-27",
+"dur": 23,
 "cats": [
-"Founders",
 "Negotiation"
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too",
-"id": "GdHXfYxao50",
+"title": "How a family lending pool works",
+"id": "lmssQp5xvmQ",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 31,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7303,21 +7332,22 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The CRAZY Way I Met My Fiancé ❤️",
-"id": "UPOutLt-tjs",
+"title": "A Good CEO Is HARD To Negotiate With 😭",
+"id": "KVvITj1FmGQ",
 "show": "Chris Voss",
-"date": "2026-11-25",
-"dur": 46,
+"date": "2026-11-26",
+"dur": 21,
 "cats": [
+"Founders",
 "Negotiation"
 ]
 },
 {
-"title": "Why Sharran watches the Treasury yield",
-"id": "zOIOBbnuayo",
+"title": "Squeeze your pipeline when the calendar is full, too",
+"id": "GdHXfYxao50",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 39,
+"dur": 31,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7359,6 +7389,41 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The CRAZY Way I Met My Fiancé ❤️",
+"id": "UPOutLt-tjs",
+"show": "Chris Voss",
+"date": "2026-11-25",
+"dur": 46,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Why Sharran watches the Treasury yield",
+"id": "zOIOBbnuayo",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 39,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 52,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why Tiger Woods Was The GOAT ⛳",
 "id": "-ql55ZlnD00",
 "show": "Chris Voss",
@@ -7380,11 +7445,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 52,
+"dur": 38,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7415,11 +7480,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
+"title": "Your net margins cannot exceed your gross margins.",
+"id": "nKo8cXjOzkE",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 38,
+"dur": 37,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7437,20 +7502,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "Your net margins cannot exceed your gross margins.",
-"id": "nKo8cXjOzkE",
-"show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
