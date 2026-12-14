@@ -75,3 +75,6 @@
 - 2026-12-14 00:52 UTC: PepsiCo: published (493 words, 3 sources, model gemini-flash-lite-latest)
 - 2026-12-14 14:44 UTC: Brief: today's brief already exists, skipped
 - 2026-12-14 14:56 UTC: Brief: today's brief already exists, skipped
+- 2026-12-14 15:00 UTC: Gemini gemini-flash-lite-latest failed: HTTP Error 503: Service Unavailable
+- 2026-12-14 15:01 UTC: Gemini gemini-3.5-flash-lite failed: HTTP Error 503: Service Unavailable
+- 2026-12-14 15:02 UTC: BharatPe: NOT published (too short (553 words))

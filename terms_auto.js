@@ -65,5 +65,38 @@ window.AUTO_TERMS = [
   "Series A is the first major institutional venture financing round raised by startups that have secured seed funding, demonstrated product-market fit, and are ready to scale operations.",
   "A growing Indian tech startup raises ₹15 crore in a Series A round from institutional venture capitalists to build its team and expand its customer base.",
   "https://www.cashfree.com/blog/what-is-series-a-funding"
+ ],
+ [
+  "retail quota",
+  "",
+  [
+   "Sales",
+   "Funding"
+  ],
+  "Retail quota refers to the portion of a net public offer or issue that is specifically reserved for retail applicants.",
+  "If an IPO has a retail percentage of 10% and a net offer of 1,00,000 shares, the retail quota is 10,000 shares.",
+  "https://aliceblueonline.com/blog/net-issue-size-ipo-retail-quota-allotment"
+ ],
+ [
+  "Oversubscribed",
+  "",
+  [
+   "Funding",
+   "Startups"
+  ],
+  "Oversubscribed occurs when the demand from investors for shares in an IPO exceeds the number of shares actually put on offer by the company.",
+  "If a company offers 10 lakh shares in an IPO and investors apply for 100 lakh shares, it is overscribed by 10 times.",
+  "https://choiceindia.com/blog/what-is-subscription-in-ipo"
+ ],
+ [
+  "warrants",
+  "",
+  [
+   "Funding",
+   "Ownership"
+  ],
+  "A warrant is a contractual right, but not an obligation, that allows an investor or lender to buy a specified number of company shares at a predetermined price within a set period. In India, preferential warrants require at least 25% upfront and must be converted within 18 months, leading to shareholder dilution upon exercise.",
+  "A lender providing venture debt to a Bangalore startup receives warrants to buy shares at a fixed price of ₹150 per share over the next year.",
+  "https://startupfunds.in/glossary/warrant"
  ]
 ];
