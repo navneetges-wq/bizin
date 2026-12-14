@@ -71,3 +71,5 @@
 - 2026-12-13 13:46 UTC: Brief: today's brief already exists, skipped
 - 2026-12-13 13:54 UTC: Brief: today's brief already exists, skipped
 - 2026-12-13 22:08 UTC: Brief: today's brief already exists, skipped
+- 2026-12-14 00:52 UTC: Chose a new company from the news: PepsiCo
+- 2026-12-14 00:52 UTC: PepsiCo: published (493 words, 3 sources, model gemini-flash-lite-latest)

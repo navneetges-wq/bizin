@@ -6434,6 +6434,97 @@ window.ARTICLES = [
   "company": "PepperTap"
  },
  {
+  "title": "PepsiCo India Expands as Global Giant Resets Strategy",
+  "industry": "Food and Beverage",
+  "topics": [
+   "Growth",
+   "Competition",
+   "Strategy"
+  ],
+  "summary": "PepsiCo India reported solid revenue and profit growth for 2025, driven by strong snack sales despite headwinds in its beverage division. Globally, the parent company is executing a strategic reset focused on everyday value pricing, portfolio efficiency, and cost reductions.",
+  "keyNumbers": [
+   {
+    "label": "Consolidated Revenue (India 2025)",
+    "value": "₹9,798 crore"
+   },
+   {
+    "label": "Net Profit (India 2025)",
+    "value": "₹905 crore"
+   },
+   {
+    "label": "Planned Capacity Investment (India by 2030)",
+    "value": "US$ 591 million"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Indian Market Performance and Growth",
+    "paragraphs": [
+     "PepsiCo India Holdings Pvt. Ltd reported an 8% increase in consolidated revenue, reaching ₹9,798 crore for the calendar year 2025. During the same 12-month period, the company's net profit rose by 4.5% to stand at ₹905 crore. Management highlighted that the foods business was a primary growth driver, expanding by 11% year-on-year.",
+     "The strong performance in snacks successfully offset weaker sales in the beverages division, which faced headwinds from unseasonal rains during the previous summer. Innovations in premium snacking and localized product launches helped boost the topline. Leadership noted that price pack interventions also assisted the company in holding onto its revenue profile amidst a challenging market.",
+     "Looking forward, PepsiCo India plans to invest up to ₹5,700 crore by the year 2030 to expand manufacturing capacity for its foods business. This planned expenditure will primarily support three major facilities located in Madhya Pradesh, Assam, and Tamil Nadu. The company aims to meet rising consumer demand and strengthen its regional supply chain network."
+    ]
+   },
+   {
+    "heading": "Competitive Pressures and Local Strategy",
+    "paragraphs": [
+     "The Indian beverages business encountered intensifying competition during 2025 alongside weather-related disruptions. Notably, Mukesh Ambani’s Reliance Consumer began expanding its soft drink brand Campa Cola from smaller towns into bigger cities. This competitor aggressively undercut market leaders like PepsiCo and The Coca-Cola Company by pricing a 200 ml PET bottle at just ₹10.",
+     "To counter competitive and environmental challenges, PepsiCo accelerated its hydration and energy portfolio by expanding brands like Nimbooz, which saw strong demand. Management noted that price-point launches and pack upsizing helped onboard new consumers and increase local volume growth. The company continues to focus on product innovation and digital integration to maintain its market standing.",
+     "PepsiCo India leadership emphasized that businesses must accept a new reality where disruptions are the norm. Consequently, the company is prepared to review its short-term plans over rigid annual operating plans. Despite broader inflationary pressures on raw materials like palm oil and packaging, leadership remains bullish on domestic demand signals."
+    ]
+   },
+   {
+    "heading": "Global Strategic Reset and Efficiency",
+    "paragraphs": [
+     "On a global scale, PepsiCo announced a comprehensive strategic update outlining its priorities to enhance shareholder value and preliminary financial outlooks. Following engagement with activist investor Elliott Investment Management, the food and beverage giant revealed plans to accelerate organic revenue growth. The global strategy prioritizes sharpening operations, boosting profit margins, and driving sustainable organic growth.",
+     "A central pillar of this reset involves a revitalization of PepsiCo Foods North America through sharper pricing and aggressive cost reductions. As part of its network optimization and operational efficiency drives, the company confirmed it has closed three manufacturing plants and shut down several production lines. These measures are designed to automate and digitize its supply chain while lowering operating costs.",
+     "Additionally, PepsiCo initiated a significant rationalization of its portfolio by cutting approximately 20% of its stock-keeping units in the U.S. to reduce operational complexity. The global roadmap pivots toward permissible and functional snacking, including the introduction of protein-fortified and simpler ingredient formulations. These moves signal an industry-wide shift away from endless line extensions toward high-velocity core products."
+    ]
+   }
+  ],
+  "lessons": [
+   "A strong snacks portfolio can effectively cushion a business against weather-induced dips in beverage sales.",
+   "Localized product innovations and accessible value packs help capture price-sensitive consumer segments in emerging markets.",
+   "Streamlining product portfolios by removing slow-moving items can significantly reduce operational complexity and improve margins."
+  ],
+  "tryThis": [
+   "Audit your product catalog to identify and trim low-performing offerings that add unnecessary operational costs.",
+   "Introduce smaller, lower-priced entry packs to attract budget-conscious consumers during competitive market pressures."
+  ],
+  "decision": {
+   "year": "2025",
+   "situation": "You face intense price undercutting from a well-funded competitor launching cheap alternatives in your core beverage market while weather disruptions hurt sales.",
+   "choices": [
+    "Slash your prices across all product lines immediately to match the competitor.",
+    "Rely solely on your established brand name and wait for weather patterns to normalize.",
+    "Protect your revenue profile with targeted price-pack interventions while accelerating growth in resilient categories like snacks."
+   ],
+   "actual": 2,
+   "what": "PepsiCo used price pack interventions to hold onto its revenue profile while leveraging strong growth in its foods business to offset beverage headwinds.",
+   "lesson": "Defend your market position through strategic packaging and healthy category diversification rather than engaging in destructive blanket price wars."
+  },
+  "sources": [
+   {
+    "title": "PepsiCo India to Invest US$ 591 Mn by 2030 to Expand Capacity | IBEF",
+    "url": "https://www.ibef.org/news/pepsico-india-to-invest-us-591-million-by-2030-on-capacity-expansion"
+   },
+   {
+    "title": "PepsiCo India 2025 revenue up 8% as snacks growth offsets weak beverage sales | Company Business News",
+    "url": "https://www.livemint.com/companies/company-results/pepsico-india-2025-revenue-rises-snacks-growth-campa-cola-competition-beverages-11779189840929.html?aiQuickSummary=true"
+   },
+   {
+    "title": "PepsiCo 2026 Strategy: Growth, Plant Closures & New Doritos",
+    "url": "https://source86.com/pepsico-2026-financial-outlook-strategy-update"
+   }
+  ],
+  "id": "pepsico-20261214",
+  "brief": true,
+  "kind": "case",
+  "company": "PepsiCo",
+  "auto": true,
+  "researched": "2026-12-14"
+ },
+ {
   "title": "PhonePe's Domicile Shift, Growth, and Financial Turnaround",
   "industry": "Fintech",
   "topics": [
