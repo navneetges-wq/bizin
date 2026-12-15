@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "label": "Today",
- "updated": "2026-12-15 08:01 IST",
+ "updated": "2026-12-16 01:19 IST",
  "items": [
   {
-   "title": "Cement demand set to rise by a third: UltraTech announces Rs 13,779 crore capacity expansion",
-   "url": "https://www.businesstoday.in/industry/story/cement-demand-set-to-rise-by-a-third-ultratech-announces-rs-13779-crore-capacity-expansion-573236-2026-12-14?utm_source=rssfeed",
+   "title": "Maruti Suzuki to hike prices of select models by up to ₹30,000 from January",
+   "url": "https://www.businesstoday.in/auto/story/maruti-suzuki-to-hike-prices-of-select-models-by-up-to-rs30000-from-january-573534-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 3,
-   "why": "Knowing that demand will grow significantly helps you plan your production capacity."
+   "outlets": 5,
+   "why": "Knowing about vehicle price increases helps you anticipate changing supplier costs."
   },
   {
-   "title": "Sebi not to challenge SAT order in Jane Street case, says this",
-   "url": "https://www.businesstoday.in/markets/stocks/story/sebi-not-to-challenge-sat-order-in-jane-street-case-says-this-573128-2026-12-14?utm_source=rssfeed",
+   "title": "TVS Motor shares jump 3% as company invests ₹500 crore in RCB",
+   "url": "https://www.businesstoday.in/markets/stocks/story/tvs-motor-shares-jump-3-as-company-invests-rs500-crore-in-rcb-573480-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Understanding regulatory decisions helps you navigate compliance and legal risks."
+   "why": "Stock prices can rise when a company makes major external financial investments."
   },
   {
-   "title": "Retail inflation hits 25-month high of 6.17% in November, onion prices jump 118%",
-   "url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14?utm_source=rssfeed",
+   "title": "HDFC Bank board reshuffle: Former World Bank CFO Anshula Kant, two others appointed as independent directors",
+   "url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-board-reshuffle-former-world-bank-cfo-anshula-kant-two-others-appointed-as-independent-directors-573571-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Rising inflation and commodity prices mean you must prepare for higher operating costs."
+   "why": "Board changes bring new financial leadership experience to guide your governance decisions."
   },
   {
-   "title": "iPhone 20, Apple smart glasses to home robot: What Apple is planning for 2027",
-   "url": "https://www.businesstoday.in/technology/news/story/iphone-20-apple-smart-glasses-to-home-robot-what-apple-is-planning-for-2027-573046-2026-12-15?utm_source=rssfeed",
+   "title": "Refex Industries bags ₹244 crore order for ash handling plant; check stock reaction",
+   "url": "https://www.businesstoday.in/markets/stocks/story/refex-industries-bags-rs244-crore-order-for-ash-handling-plant-check-stock-reaction-573488-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 3,
-   "why": "Awareness of future tech product launches helps you align your product roadmap."
-  },
-  {
-   "title": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
-   "url": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures",
-   "source": "YourStory",
    "outlets": 2,
-   "why": "Knowing that similar businesses attract funding shows potential paths for capital growth."
+   "why": "Securing large plant orders indicates strong market demand and potential sector growth."
+  },
+  {
+   "title": "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
+   "url": "https://www.businesstoday.in/magazine/cover-story/story/from-ranbaxy-to-organon-how-dilip-shanghvi-plays-the-acquisition-game-572914-2026-12-12?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 1,
+   "why": "Studying acquisition strategies helps you understand how competitors expand their businesses."
   }
  ]
 };

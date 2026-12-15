@@ -2044,48 +2044,6 @@ window.EPISODES = {
 "id": "1aStKfFMXQU",
 "date": "2026-12-06",
 "dur": 2418
-},
-{
-"title": "Shark Tank India S2 | Ep. 41 | 'Makino' पर Invest करने से क्यों पीछे हटे Sharks? | Full Episode",
-"id": "1dYR3lKBDbs",
-"date": "2026-12-06",
-"dur": 3426
-},
-{
-"title": "Shark Tank India S2 | Ep. 37 | 'Zoe' को Taste करके Sharks ने कहा 'ये क्या है'?  | Full Episode",
-"id": "SyNok6M0HqQ",
-"date": "2026-12-06",
-"dur": 3282
-},
-{
-"title": "India’s first Semi-Permanent Hair Color Brand | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "EWOjelkeKkU",
-"date": "2026-12-02",
-"dur": 1375
-},
-{
-"title": "19 Saal ke GenZ ne banaya Zillionaire | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "Ys--_dAOXHA",
-"date": "2026-12-02",
-"dur": 1161
-},
-{
-"title": "Namita Thapar ne kiya Solo deal karne ka फैसला | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "YIdXA3UNGlY",
-"date": "2026-12-02",
-"dur": 1040
-},
-{
-"title": "Sharks को पसंद आया 'Inside FPV' का Enthusiastic Pitch! | Shark Tank India S2 | Iconic Pitches'",
-"id": "v8neT_59cQs",
-"date": "2026-12-02",
-"dur": 1010
-},
-{
-"title": "5 Sharks में से किसकी Deal Accept करेगा Brand 'Kyari'? | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "5Z6EDYjQO7A",
-"date": "2026-12-01",
-"dur": 939
 }
 ],
 "Vinh Giang": [],
