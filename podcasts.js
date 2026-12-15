@@ -2086,30 +2086,6 @@ window.EPISODES = {
 "id": "5Z6EDYjQO7A",
 "date": "2026-12-01",
 "dur": 939
-},
-{
-"title": "Fast Delivery With FastBeetle | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "F5-CJkw1-ew",
-"date": "2026-12-01",
-"dur": 908
-},
-{
-"title": "Amit को पसंद आया 'Solinas' का Innovative Product | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "W6BcwsFQG3k",
-"date": "2026-12-01",
-"dur": 993
-},
-{
-"title": "'Avimee' के Oldest Pitcher ने देखा है British India! | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "nKmr8NnPZqs",
-"date": "2026-12-01",
-"dur": 1002
-},
-{
-"title": "'Snitch' ने किया सभी Sharks को Invest करने पर मजबूर | Shark Tank India Season 2 | Iconic Pitches'",
-"id": "ZjcKWsnIga0",
-"date": "2026-12-01",
-"dur": 967
 }
 ],
 "Vinh Giang": [],

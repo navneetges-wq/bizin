@@ -1,6 +1,17 @@
 /* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */
 window.SHORTS = [
 {
+"title": "I heard a piece of content from Gary",
+"id": "gB0ZtPbemHg",
+"show": "Leila Hormozi",
+"date": "2026-12-15",
+"dur": 36,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "What Makes Good Customer Service",
 "id": "DahtzHvSA7U",
 "show": "Simon Sinek",
@@ -12,14 +23,50 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Sadness comes from a perceived lack of options",
-"id": "hzhXpRT9w_E",
-"show": "Leila Hormozi",
+"title": "Why AI Chips and Space Tech Are Catching Investors’ Attention",
+"id": "UM5ho3icOfY",
+"show": "20VC",
 "date": "2026-12-14",
-"dur": 19,
+"dur": 61,
 "cats": [
-"Sales & marketing",
+"Money",
+"Startups & AI"
+]
+},
+{
+"title": "Let's play Doctor Doctor | #LLAShorts 1721",
+"id": "XD38ED59sgM",
+"show": "Labour Law Advisor",
+"date": "2026-12-14",
+"dur": 95,
+"cats": [
+"India"
+]
+},
+{
+"title": "If AI does the junior work, how will anyone become senior?",
+"id": "DbhqYO5aLVQ",
+"show": "McKinsey & Company",
+"date": "2026-12-14",
+"dur": 75,
+"cats": [
+"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "OpenAI just launched Skydive",
+"id": "SBOarpDAc9s",
+"show": "Varun Mayya",
+"date": "2026-12-14",
+"dur": 88,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -116,17 +163,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why genAI isn’t the only type of AI that can drive value",
-"id": "1D0iz6scxgM",
-"show": "McKinsey & Company",
-"date": "2026-12-12",
-"dur": 37,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Building Businesses In The Core Sectors",
 "id": "9bkWCLXV1YY",
 "show": "The Neon Show",
@@ -162,17 +198,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Biggest Tax Loophole #LLAShorts 1720",
-"id": "PdX90loexyo",
-"show": "Labour Law Advisor",
-"date": "2026-12-12",
-"dur": 84,
-"cats": [
-"Money",
-"India"
-]
-},
-{
 "title": "What Does an ₹80 Lakh Holiday Look Like?",
 "id": "fg7yjskrCUM",
 "show": "Finance With Sharan",
@@ -195,16 +220,6 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Can Too Much Human Feedback Make AI Worse at Reasoning?",
-"id": "23R4jYwh1wg",
-"show": "20VC",
-"date": "2026-12-11",
-"dur": 53,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -369,21 +384,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Save 2 Lakhs a Month Using AI",
-"id": "Q1rjtQi5K3c",
-"show": "Varun Mayya",
-"date": "2026-12-08",
-"dur": 79,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Dell in the classroom",
 "id": "WsZj2aJ-eyc",
 "show": "Invest Like the Best",
@@ -532,6 +532,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Sadness comes from a perceived lack of options",
+"id": "hzhXpRT9w_E",
+"show": "Leila Hormozi",
+"date": "2026-12-14",
+"dur": 19,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "How To Stand Out In Today's Competitve Market: The HUMAN Factor | Simon Sinek",
 "id": "olRaT72xkfQ",
 "show": "Simon Sinek",
@@ -542,14 +553,50 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I'm 20 and I'm at my breaking point",
-"id": "KhXK_vUk-Ps",
-"show": "Leila Hormozi",
-"date": "2026-12-13",
-"dur": 74,
+"title": "Can Too Much Human Feedback Make AI Worse at Reasoning?",
+"id": "23R4jYwh1wg",
+"show": "20VC",
+"date": "2026-12-11",
+"dur": 53,
 "cats": [
-"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "Biggest Tax Loophole #LLAShorts 1720",
+"id": "PdX90loexyo",
+"show": "Labour Law Advisor",
+"date": "2026-12-12",
+"dur": 84,
+"cats": [
+"Money",
+"India"
+]
+},
+{
+"title": "Why genAI isn’t the only type of AI that can drive value",
+"id": "1D0iz6scxgM",
+"show": "McKinsey & Company",
+"date": "2026-12-12",
+"dur": 37,
+"cats": [
+"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "How I Save 2 Lakhs a Month Using AI",
+"id": "Q1rjtQi5K3c",
+"show": "Varun Mayya",
+"date": "2026-12-08",
+"dur": 79,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -648,18 +695,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Could AI data centers be built in space?",
-"id": "mDHvK2NpOWI",
-"show": "McKinsey & Company",
-"date": "2026-12-12",
-"dur": 18,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "AI Automation In Medical Field | Aishwarya & Kiriti, LevelUp Labs",
 "id": "zOs7hd8qpkg",
 "show": "The Neon Show",
@@ -698,16 +733,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Kinderjoy EXPOSED!? | #LLAShorts 1719",
-"id": "cZHG--fGZ_g",
-"show": "Labour Law Advisor",
-"date": "2026-12-11",
-"dur": 80,
-"cats": [
-"India"
-]
-},
-{
 "title": "From ₹3000 To CEO At Times Group Earning ₹1 Cr At 36",
 "id": "MbRtoQLTuDE",
 "show": "Finance With Sharan",
@@ -730,16 +755,6 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Betting Against Elon is ALWAYS a mistake",
-"id": "dvijKFFQpXQ",
-"show": "20VC",
-"date": "2026-12-11",
-"dur": 27,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -905,21 +920,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "US and Top AI labs urge new Encryption after AI finds a Flaw",
-"id": "IRiGu6K4rA4",
-"show": "Varun Mayya",
-"date": "2026-12-03",
-"dur": 85,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "The New Competitor",
 "id": "6GWAFcFO_Ls",
 "show": "Invest Like the Best",
@@ -1037,6 +1037,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I'm 20 and I'm at my breaking point",
+"id": "KhXK_vUk-Ps",
+"show": "Leila Hormozi",
+"date": "2026-12-13",
+"dur": 74,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "The New Boss Who Asked to Start Over | A Bit of Optimism Podcast",
 "id": "xEVvk4rn6P0",
 "show": "Simon Sinek",
@@ -1047,14 +1058,50 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What are your New Year's resolutions?",
-"id": "EN8VezPmCts",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 32,
+"title": "Betting Against Elon is ALWAYS a mistake",
+"id": "dvijKFFQpXQ",
+"show": "20VC",
+"date": "2026-12-11",
+"dur": 27,
 "cats": [
-"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "Kinderjoy EXPOSED!? | #LLAShorts 1719",
+"id": "cZHG--fGZ_g",
+"show": "Labour Law Advisor",
+"date": "2026-12-11",
+"dur": 80,
+"cats": [
+"India"
+]
+},
+{
+"title": "Could AI data centers be built in space?",
+"id": "mDHvK2NpOWI",
+"show": "McKinsey & Company",
+"date": "2026-12-12",
+"dur": 18,
+"cats": [
+"Founders",
+"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "US and Top AI labs urge new Encryption after AI finds a Flaw",
+"id": "IRiGu6K4rA4",
+"show": "Varun Mayya",
+"date": "2026-12-03",
+"dur": 85,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -1150,17 +1197,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Is AI an existential threat to consulting?",
-"id": "sq0fDuVhFAA",
-"show": "McKinsey & Company",
-"date": "2026-12-11",
-"dur": 49,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "How a Physicist Built a $1.3B Voice AI Giant | Scott Stephenson, Deepgram",
 "id": "YKynZcdg1uQ",
 "show": "The Neon Show",
@@ -1196,16 +1232,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "RBI Ne Band Baja Di? | #LLAShorts 1718",
-"id": "Gs3adnyJcdE",
-"show": "Labour Law Advisor",
-"date": "2026-12-10",
-"dur": 96,
-"cats": [
-"India"
-]
-},
-{
 "title": "What House Does ₹20 Crore Get You In Bangalore",
 "id": "CD3IPMZRyUI",
 "show": "Finance With Sharan",
@@ -1228,16 +1254,6 @@ window.SHORTS = [
 "dur": 79,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done",
-"id": "_1jYdrQMfeQ",
-"show": "20VC",
-"date": "2026-12-10",
-"dur": 54,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -1391,21 +1407,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A developer claims GTA VI is running on a Mac at 30fps",
-"id": "T9v_qiZySBQ",
-"show": "Varun Mayya",
-"date": "2026-12-01",
-"dur": 95,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Driverless cars and cancer",
 "id": "mxxnPjriIyU",
 "show": "Invest Like the Best",
@@ -1504,6 +1505,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What are your New Year's resolutions?",
+"id": "EN8VezPmCts",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 32,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "How To Get the Most Out of a Job You Hate",
 "id": "V92OtkkCav4",
 "show": "Simon Sinek",
@@ -1514,14 +1526,49 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I want to go to Cheesecake Factory",
-"id": "1RtalGFGOe0",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 52,
+"title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done",
+"id": "_1jYdrQMfeQ",
+"show": "20VC",
+"date": "2026-12-10",
+"dur": 54,
 "cats": [
-"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "RBI Ne Band Baja Di? | #LLAShorts 1718",
+"id": "Gs3adnyJcdE",
+"show": "Labour Law Advisor",
+"date": "2026-12-10",
+"dur": 96,
+"cats": [
+"India"
+]
+},
+{
+"title": "Is AI an existential threat to consulting?",
+"id": "sq0fDuVhFAA",
+"show": "McKinsey & Company",
+"date": "2026-12-11",
+"dur": 49,
+"cats": [
+"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "A developer claims GTA VI is running on a Mac at 30fps",
+"id": "T9v_qiZySBQ",
+"show": "Varun Mayya",
+"date": "2026-12-01",
+"dur": 95,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -1619,16 +1666,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The opportunity for business strategy today",
-"id": "4bX_9AB131o",
-"show": "McKinsey & Company",
-"date": "2026-12-11",
-"dur": 16,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "India's Tea Economy | Rohit Sarin | Client Associates",
 "id": "9eJi7rRJGec",
 "show": "The Neon Show",
@@ -1663,16 +1700,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Judicial Custody VS Police Custody | #LLAShorts 1717",
-"id": "6vLr_Of_wbY",
-"show": "Labour Law Advisor",
-"date": "2026-12-09",
-"dur": 102,
-"cats": [
-"India"
-]
-},
-{
 "title": "The Psychology Trick That Makes You Spend More Money",
 "id": "BBr2V2mDS4s",
 "show": "Finance With Sharan",
@@ -1695,16 +1722,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT",
-"id": "-63o0g7JNkE",
-"show": "20VC",
-"date": "2026-12-10",
-"dur": 51,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -1848,21 +1865,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "4 Claude Skills That Turn Claude Code Into A Completely Different Tool.",
-"id": "fQ4Q3LTNK4Y",
-"show": "Varun Mayya",
-"date": "2026-11-28",
-"dur": 84,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Why healthcare GDP should be higher, not lower",
 "id": "SNnbpKAOHps",
 "show": "Invest Like the Best",
@@ -1942,6 +1944,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I want to go to Cheesecake Factory",
+"id": "1RtalGFGOe0",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 52,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Same Employee, COMPLETELY Different Results",
 "id": "V87zmG4P6ks",
 "show": "Simon Sinek",
@@ -1952,14 +1965,48 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky",
-"id": "LsLB7FH-X6E",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 69,
+"title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT",
+"id": "-63o0g7JNkE",
+"show": "20VC",
+"date": "2026-12-10",
+"dur": 51,
 "cats": [
-"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "Judicial Custody VS Police Custody | #LLAShorts 1717",
+"id": "6vLr_Of_wbY",
+"show": "Labour Law Advisor",
+"date": "2026-12-09",
+"dur": 102,
+"cats": [
+"India"
+]
+},
+{
+"title": "The opportunity for business strategy today",
+"id": "4bX_9AB131o",
+"show": "McKinsey & Company",
+"date": "2026-12-11",
+"dur": 16,
+"cats": [
 "Leadership"
+]
+},
+{
+"title": "4 Claude Skills That Turn Claude Code Into A Completely Different Tool.",
+"id": "fQ4Q3LTNK4Y",
+"show": "Varun Mayya",
+"date": "2026-11-28",
+"dur": 84,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -2058,16 +2105,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "OpenAI chief economist: What leaders should be thinking about",
-"id": "ztB3dB3OQWg",
-"show": "McKinsey & Company",
-"date": "2026-12-10",
-"dur": 29,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Zomato's Acquisition Of Blinkit (What Happened Behind The Scenes)",
 "id": "5xlo2mhS_uQ",
 "show": "The Neon Show",
@@ -2102,16 +2139,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We Need your Help... | #LLAShorts 1716",
-"id": "qn-1gYWKXuQ",
-"show": "Labour Law Advisor",
-"date": "2026-12-08",
-"dur": 69,
-"cats": [
-"India"
-]
-},
-{
 "title": "What Does a ₹1 Cr, ₹10 Cr & ₹20 Cr House Look Like In Blr?",
 "id": "JmIP-GmFpXs",
 "show": "Finance With Sharan",
@@ -2134,16 +2161,6 @@ window.SHORTS = [
 "dur": 88,
 "cats": [
 "Sales & marketing",
-"Startups & AI"
-]
-},
-{
-"title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
-"id": "S_BFYJ7uN0w",
-"show": "20VC",
-"date": "2026-12-08",
-"dur": 39,
-"cats": [
 "Startups & AI"
 ]
 },
@@ -2287,21 +2304,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Microsoft’s Agent 365 Manages over 50 million AI",
-"id": "43GXiwAoGEQ",
-"show": "Varun Mayya",
-"date": "2026-11-26",
-"dur": 72,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "AI's long tail of retention",
 "id": "yxJABG1_F3Q",
 "show": "Invest Like the Best",
@@ -2383,6 +2385,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Make prepaying faster, easier, or less risky",
+"id": "LsLB7FH-X6E",
+"show": "Leila Hormozi",
+"date": "2026-12-12",
+"dur": 69,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Great Leaders Have Great Courage | Simon Sinek",
 "id": "KxAJd-vdJTY",
 "show": "Simon Sinek",
@@ -2393,14 +2406,48 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Prepare before asking for business credit",
-"id": "XniCeENacIM",
-"show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 58,
+"title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
+"id": "S_BFYJ7uN0w",
+"show": "20VC",
+"date": "2026-12-08",
+"dur": 39,
 "cats": [
-"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "We Need your Help... | #LLAShorts 1716",
+"id": "qn-1gYWKXuQ",
+"show": "Labour Law Advisor",
+"date": "2026-12-08",
+"dur": 69,
+"cats": [
+"India"
+]
+},
+{
+"title": "OpenAI chief economist: What leaders should be thinking about",
+"id": "ztB3dB3OQWg",
+"show": "McKinsey & Company",
+"date": "2026-12-10",
+"dur": 29,
+"cats": [
 "Leadership"
+]
+},
+{
+"title": "Microsoft’s Agent 365 Manages over 50 million AI",
+"id": "43GXiwAoGEQ",
+"show": "Varun Mayya",
+"date": "2026-11-26",
+"dur": 72,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -2500,16 +2547,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Marketers have a new audience",
-"id": "BDvmBTtei1g",
-"show": "McKinsey & Company",
-"date": "2026-12-06",
-"dur": 21,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Hitachi's CEO Wakes Up At 4 AM To Study AI",
 "id": "fmm5o5nQHLU",
 "show": "The Neon Show",
@@ -2545,16 +2582,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Unboxing Jagruk Journal 2027 | #LLAShorts 1715",
-"id": "LT7qMvBpq4k",
-"show": "Labour Law Advisor",
-"date": "2026-12-07",
-"dur": 173,
-"cats": [
-"India"
-]
-},
-{
 "title": "Why Is Gen Z Taking So Many Loans",
 "id": "RnU8MtrVafs",
 "show": "Finance With Sharan",
@@ -2578,20 +2605,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Startups & AI"
-]
-},
-{
-"title": "Is Elon Musk Right About What’s Next and Wrong About When?",
-"id": "bVuQfDjC9Q0",
-"show": "20VC",
-"date": "2026-12-07",
-"dur": 53,
-"cats": [
-"Founders",
-"Startups & AI"
-],
-"people": [
-"Elon Musk"
 ]
 },
 {
@@ -2736,21 +2749,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Claude Can Now Build And Install Your App In One Click.",
-"id": "BTBluda2pZI",
-"show": "Varun Mayya",
-"date": "2026-11-25",
-"dur": 47,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "AI lets you throw money at the problem",
 "id": "04ZBFM-cc64",
 "show": "Invest Like the Best",
@@ -2817,15 +2815,63 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you have no money",
-"id": "LYg-AlSG8qo",
+"title": "Prepare before asking for business credit",
+"id": "XniCeENacIM",
 "show": "Leila Hormozi",
 "date": "2026-12-12",
-"dur": 22,
+"dur": 58,
 "cats": [
-"Money",
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Is Elon Musk Right About What’s Next and Wrong About When?",
+"id": "bVuQfDjC9Q0",
+"show": "20VC",
+"date": "2026-12-07",
+"dur": 53,
+"cats": [
+"Founders",
+"Startups & AI"
+],
+"people": [
+"Elon Musk"
+]
+},
+{
+"title": "Unboxing Jagruk Journal 2027 | #LLAShorts 1715",
+"id": "LT7qMvBpq4k",
+"show": "Labour Law Advisor",
+"date": "2026-12-07",
+"dur": 173,
+"cats": [
+"India"
+]
+},
+{
+"title": "Marketers have a new audience",
+"id": "BDvmBTtei1g",
+"show": "McKinsey & Company",
+"date": "2026-12-06",
+"dur": 21,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Claude Can Now Build And Install Your App In One Click.",
+"id": "BTBluda2pZI",
+"show": "Varun Mayya",
+"date": "2026-11-25",
+"dur": 47,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -2921,17 +2967,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The new opportunity for marketers in the AI era",
-"id": "-BFb8tXu31w",
-"show": "McKinsey & Company",
-"date": "2026-12-04",
-"dur": 33,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Selling In India Vs Selling In The US | Observe AI",
 "id": "8C1LGjkdaLs",
 "show": "The Neon Show",
@@ -2968,16 +3003,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Delimitation Explained: Part 2 | #LLAShorts 1714",
-"id": "YpxqbGANF3Y",
-"show": "Labour Law Advisor",
-"date": "2026-12-05",
-"dur": 93,
-"cats": [
-"India"
-]
-},
-{
 "title": "Instagram is making GenZ poor",
 "id": "tkKk374YC_o",
 "show": "Finance With Sharan",
@@ -3001,16 +3026,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "Agents Will Change SaaS FOREVER",
-"id": "jEMDrKTcQKg",
-"show": "20VC",
-"date": "2026-12-04",
-"dur": 24,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3136,21 +3151,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Tesla FSD v15 Is Just Insane",
-"id": "3wGUQM8QMbM",
-"show": "Varun Mayya",
-"date": "2026-11-24",
-"dur": 67,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Why AI Will Never Become God",
 "id": "pV6BoiGTBL4",
 "show": "Invest Like the Best",
@@ -3218,14 +3218,61 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Just because you can fit something into your",
-"id": "tfcDr31vw20",
+"title": "If you have no money",
+"id": "LYg-AlSG8qo",
 "show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 58,
+"date": "2026-12-12",
+"dur": 22,
 "cats": [
+"Money",
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Agents Will Change SaaS FOREVER",
+"id": "jEMDrKTcQKg",
+"show": "20VC",
+"date": "2026-12-04",
+"dur": 24,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Delimitation Explained: Part 2 | #LLAShorts 1714",
+"id": "YpxqbGANF3Y",
+"show": "Labour Law Advisor",
+"date": "2026-12-05",
+"dur": 93,
+"cats": [
+"India"
+]
+},
+{
+"title": "The new opportunity for marketers in the AI era",
+"id": "-BFb8tXu31w",
+"show": "McKinsey & Company",
+"date": "2026-12-04",
+"dur": 33,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Tesla FSD v15 Is Just Insane",
+"id": "3wGUQM8QMbM",
+"show": "Varun Mayya",
+"date": "2026-11-24",
+"dur": 67,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -3322,16 +3369,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Disrupt yourself first",
-"id": "kfOUSEkuNt4",
-"show": "McKinsey & Company",
-"date": "2026-12-01",
-"dur": 35,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Biggest Risk Facing AI App Startups | Anshuman Singh, Arcfront & Scaler",
 "id": "_GIzf_Vr-0A",
 "show": "The Neon Show",
@@ -3367,16 +3404,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "850 Seats, Who lost? | #LLAShorts 1713",
-"id": "spNwFAlqThA",
-"show": "Labour Law Advisor",
-"date": "2026-12-05",
-"dur": 146,
-"cats": [
-"India"
-]
-},
-{
 "title": "Why GenZ Wont Be Rich",
 "id": "0M4TL-B8AxU",
 "show": "Finance With Sharan",
@@ -3399,16 +3426,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Early DPI is just NOISE",
-"id": "Dvhui0VzJiM",
-"show": "20VC",
-"date": "2026-12-01",
-"dur": 34,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3537,21 +3554,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Jensen Huang Is Back",
-"id": "j13UpkZMX9w",
-"show": "Varun Mayya",
-"date": "2026-11-23",
-"dur": 71,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "AI Should Make School Harder. Not Easier",
 "id": "dFUVsXsSp-M",
 "show": "Invest Like the Best",
@@ -3619,14 +3621,59 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Fuck your mood, follow the plan",
-"id": "3cTXUOBfnhc",
+"title": "Just because you can fit something into your",
+"id": "tfcDr31vw20",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 37,
+"dur": 58,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Early DPI is just NOISE",
+"id": "Dvhui0VzJiM",
+"show": "20VC",
+"date": "2026-12-01",
+"dur": 34,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "850 Seats, Who lost? | #LLAShorts 1713",
+"id": "spNwFAlqThA",
+"show": "Labour Law Advisor",
+"date": "2026-12-05",
+"dur": 146,
+"cats": [
+"India"
+]
+},
+{
+"title": "Disrupt yourself first",
+"id": "kfOUSEkuNt4",
+"show": "McKinsey & Company",
+"date": "2026-12-01",
+"dur": 35,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Jensen Huang Is Back",
+"id": "j13UpkZMX9w",
+"show": "Varun Mayya",
+"date": "2026-11-23",
+"dur": 71,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -3716,16 +3763,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The value in deciding what not to do",
-"id": "wykIE0f78-s",
-"show": "McKinsey & Company",
-"date": "2026-11-30",
-"dur": 85,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Why AI Cracked Coding First | Anshuman Singh, Arcfront & Scaler",
 "id": "y-h5FbBUXzk",
 "show": "The Neon Show",
@@ -3762,16 +3799,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Avoid these Mistakes in Sarkari Naukri | #LLAShorts 1712",
-"id": "kW0BoIbYAPs",
-"show": "Labour Law Advisor",
-"date": "2026-12-04",
-"dur": 104,
-"cats": [
-"India"
-]
-},
-{
 "title": "From Earning ₹250 to Owning a Luxury Duplex",
 "id": "ple2AOfIpaY",
 "show": "Finance With Sharan",
@@ -3794,16 +3821,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "The biggest red flag in a VC firm?",
-"id": "8fMD1wAWthE",
-"show": "20VC",
-"date": "2026-11-30",
-"dur": 53,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3926,21 +3943,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Riemann Hypothesis finally solved ?",
-"id": "Ev885r_TPd0",
-"show": "Varun Mayya",
-"date": "2026-11-21",
-"dur": 79,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Why French Tech Companies Are Switching to Chinese AI",
 "id": "X3nJLNNYB-A",
 "show": "Invest Like the Best",
@@ -4007,26 +4009,70 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The people who are obsessed are the ones",
-"id": "itciJiYRS0o",
+"title": "Fuck your mood, follow the plan",
+"id": "3cTXUOBfnhc",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 49,
+"dur": 37,
 "cats": [
 "Sales & marketing",
 "Leadership"
 ]
 },
 {
-"title": "Why being close friends with your co-founder can backfire  #startup #founder",
+"title": "The biggest red flag in a VC firm?",
+"id": "8fMD1wAWthE",
+"show": "20VC",
+"date": "2026-11-30",
+"dur": 53,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Avoid these Mistakes in Sarkari Naukri | #LLAShorts 1712",
+"id": "kW0BoIbYAPs",
+"show": "Labour Law Advisor",
+"date": "2026-12-04",
+"dur": 104,
+"cats": [
+"India"
+]
+},
+{
+"title": "The value in deciding what not to do",
+"id": "wykIE0f78-s",
+"show": "McKinsey & Company",
+"date": "2026-11-30",
+"dur": 85,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Riemann Hypothesis finally solved ?",
+"id": "Ev885r_TPd0",
+"show": "Varun Mayya",
+"date": "2026-11-21",
+"dur": 79,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
+]
+},
+{
+"title": "Why being close friends with your co-founder can backfire",
 "id": "rGRA0zSaS5s",
 "show": "Masters of Scale",
 "date": "2026-12-03",
 "dur": 55,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Startups & AI"
+"Sales & marketing"
 ]
 },
 {
@@ -4101,16 +4147,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why even great strategies can't guarantee success",
-"id": "EeX5tgLvbcY",
-"show": "McKinsey & Company",
-"date": "2026-11-30",
-"dur": 87,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Ex-OpenAI, AWS Founders | Aishwarya & Kiriti | Neon Show",
 "id": "gefO-9MdMtA",
 "show": "The Neon Show",
@@ -4145,16 +4181,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Delimitation ki Picture abhi baaki hai, dosto | #LLAShorts 1711",
-"id": "7G0bZ-sC3zo",
-"show": "Labour Law Advisor",
-"date": "2026-12-03",
-"dur": 98,
-"cats": [
-"India"
-]
-},
-{
 "title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
 "id": "0wLUN_EI-rs",
 "show": "Finance With Sharan",
@@ -4177,16 +4203,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Do you still need a CRM?",
-"id": "omD70Gdw6BY",
-"show": "20VC",
-"date": "2026-11-27",
-"dur": 40,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4297,21 +4313,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The average Anthropic employee is now worth $ 44 million",
-"id": "H6gxWe94Yss",
-"show": "Varun Mayya",
-"date": "2026-11-20",
-"dur": 75,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Why the World Could End Up with Just 10 Currencies",
 "id": "mdO2ObUWQbc",
 "show": "Invest Like the Best",
@@ -4365,14 +4366,59 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Let compounding keep working over time",
-"id": "4TMydbcDxfU",
+"title": "The people who are obsessed are the ones",
+"id": "itciJiYRS0o",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 50,
+"dur": 49,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Do you still need a CRM?",
+"id": "omD70Gdw6BY",
+"show": "20VC",
+"date": "2026-11-27",
+"dur": 40,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Delimitation ki Picture abhi baaki hai, dosto | #LLAShorts 1711",
+"id": "7G0bZ-sC3zo",
+"show": "Labour Law Advisor",
+"date": "2026-12-03",
+"dur": 98,
+"cats": [
+"India"
+]
+},
+{
+"title": "Why even great strategies can't guarantee success",
+"id": "EeX5tgLvbcY",
+"show": "McKinsey & Company",
+"date": "2026-11-30",
+"dur": 87,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The average Anthropic employee is now worth $ 44 million",
+"id": "H6gxWe94Yss",
+"show": "Varun Mayya",
+"date": "2026-11-20",
+"dur": 75,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -4457,17 +4503,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI is not a strategy",
-"id": "_faPZMDNqoU",
-"show": "McKinsey & Company",
-"date": "2026-11-28",
-"dur": 73,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "India’s Phone Industry Changed After This Policy Intervention",
 "id": "2XSzwnonGXM",
 "show": "The Neon Show",
@@ -4503,16 +4538,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Earn 12% interest on new EV | #LLAShorts 1710",
-"id": "Tk4-j4l7uYc",
-"show": "Labour Law Advisor",
-"date": "2026-12-02",
-"dur": 111,
-"cats": [
-"India"
-]
-},
-{
 "title": "From Sleeping at a Railway Station to Financial Freedom",
 "id": "-vbnWYqCajI",
 "show": "Finance With Sharan",
@@ -4535,16 +4560,6 @@ window.SHORTS = [
 "dur": 112,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Why Nvidia Needed Jensen to Step Down",
-"id": "t85E7CrXZpc",
-"show": "20VC",
-"date": "2026-11-27",
-"dur": 31,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4653,21 +4668,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "There’s a fat killing injection in Phase 3 trials, and it only works where you inject it.",
-"id": "_cd38tmh4Jw",
-"show": "Varun Mayya",
-"date": "2026-11-19",
-"dur": 77,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Andrew Huberman Says He'd Put a Chip Under His Skin",
 "id": "sucjkVOPOP8",
 "show": "Invest Like the Best",
@@ -4719,14 +4719,60 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How many Lamborghinis have you seen in any",
-"id": "qVUmhBtEnlM",
+"title": "Let compounding keep working over time",
+"id": "4TMydbcDxfU",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 33,
+"dur": 50,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Why Nvidia Needed Jensen to Step Down",
+"id": "t85E7CrXZpc",
+"show": "20VC",
+"date": "2026-11-27",
+"dur": 31,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Earn 12% interest on new EV | #LLAShorts 1710",
+"id": "Tk4-j4l7uYc",
+"show": "Labour Law Advisor",
+"date": "2026-12-02",
+"dur": 111,
+"cats": [
+"India"
+]
+},
+{
+"title": "AI is not a strategy",
+"id": "_faPZMDNqoU",
+"show": "McKinsey & Company",
+"date": "2026-11-28",
+"dur": 73,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "There’s a fat killing injection in Phase 3 trials, and it only works where you inject it.",
+"id": "_cd38tmh4Jw",
+"show": "Varun Mayya",
+"date": "2026-11-19",
+"dur": 77,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -4811,18 +4857,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How to prioritize AI investments for greater impact",
-"id": "UwTWcTrqSNI",
-"show": "McKinsey & Company",
-"date": "2026-11-27",
-"dur": 25,
-"cats": [
-"Money",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "I Honestly Answered Everything In An Interview And Got The Job | Manav Garg",
 "id": "MLhkuVznBdU",
 "show": "The Neon Show",
@@ -4857,16 +4891,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Jail yaa 5 Star Hotel? | #LLAShorts 1709",
-"id": "xWS5ocUf1VY",
-"show": "Labour Law Advisor",
-"date": "2026-12-01",
-"dur": 98,
-"cats": [
-"India"
-]
-},
-{
 "title": "The Real Estate Secret Making The Ultra Rich Crores",
 "id": "r6DegOi0d9M",
 "show": "Finance With Sharan",
@@ -4889,16 +4913,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "JENSEN IS BACK...NOW WHAT?",
-"id": "EZ9CZ0y6_KA",
-"show": "20VC",
-"date": "2026-11-26",
-"dur": 26,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4995,21 +5009,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "GTA VI is finally out!",
-"id": "hf7OIuo4BlU",
-"show": "Varun Mayya",
-"date": "2026-11-18",
-"dur": 71,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Andrew Huberman: Stop Chasing Success. Follow Your Curiosity.",
 "id": "MgN02to8F1I",
 "show": "Invest Like the Best",
@@ -5051,15 +5050,61 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make privacy part of the conversation when setting up your trust",
-"id": "WDnZfhtKX_w",
+"title": "How many Lamborghinis have you seen in any",
+"id": "qVUmhBtEnlM",
 "show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 32,
+"date": "2026-12-11",
+"dur": 33,
 "cats": [
 "Sales & marketing",
-"Negotiation",
 "Leadership"
+]
+},
+{
+"title": "JENSEN IS BACK...NOW WHAT?",
+"id": "EZ9CZ0y6_KA",
+"show": "20VC",
+"date": "2026-11-26",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Jail yaa 5 Star Hotel? | #LLAShorts 1709",
+"id": "xWS5ocUf1VY",
+"show": "Labour Law Advisor",
+"date": "2026-12-01",
+"dur": 98,
+"cats": [
+"India"
+]
+},
+{
+"title": "How to prioritize AI investments for greater impact",
+"id": "UwTWcTrqSNI",
+"show": "McKinsey & Company",
+"date": "2026-11-27",
+"dur": 25,
+"cats": [
+"Money",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "GTA VI is finally out!",
+"id": "hf7OIuo4BlU",
+"show": "Varun Mayya",
+"date": "2026-11-18",
+"dur": 71,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5146,17 +5191,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why AI is changing expectations for the C-suite",
-"id": "pRkyxykgIaI",
-"show": "McKinsey & Company",
-"date": "2026-11-25",
-"dur": 72,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "\"I Was Part Of The Team That Built Facebook Messenger\" – Anshuman Singh | Arcfront & Scaler",
 "id": "pqbh-F2VHME",
 "show": "The Neon Show",
@@ -5192,16 +5226,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Songs are Okay, Shows are Not | #LLAShorts 1708",
-"id": "ppqoPDrXsUo",
-"show": "Labour Law Advisor",
-"date": "2026-11-30",
-"dur": 79,
-"cats": [
-"India"
-]
-},
-{
 "title": "Rich People Don’t Wait For Visa",
 "id": "YEKpcAhlaFo",
 "show": "Finance With Sharan",
@@ -5224,16 +5248,6 @@ window.SHORTS = [
 "dur": 79,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Are Silicon Valley’s 2021 Valuations Still Real?",
-"id": "2n3a7iyCd3w",
-"show": "20VC",
-"date": "2026-11-26",
-"dur": 41,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5329,22 +5343,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Surprised my game dev team with a stack of art books from NYC.",
-"id": "i5-MGa9FFC8",
-"show": "Varun Mayya",
-"date": "2026-11-17",
-"dur": 124,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Every AI Lab Will Be a Biotech Company",
 "id": "Pe3t7xOudzQ",
 "show": "Invest Like the Best",
@@ -5376,14 +5374,62 @@ window.SHORTS = [
 ]
 },
 {
-"title": "An LLC needs separate business records",
-"id": "o-AwZd0tmWM",
+"title": "Make privacy part of the conversation when setting up your trust",
+"id": "WDnZfhtKX_w",
 "show": "Leila Hormozi",
 "date": "2026-12-10",
-"dur": 63,
+"dur": 32,
 "cats": [
 "Sales & marketing",
+"Negotiation",
 "Leadership"
+]
+},
+{
+"title": "Are Silicon Valley’s 2021 Valuations Still Real?",
+"id": "2n3a7iyCd3w",
+"show": "20VC",
+"date": "2026-11-26",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Songs are Okay, Shows are Not | 1708",
+"id": "ppqoPDrXsUo",
+"show": "Labour Law Advisor",
+"date": "2026-11-30",
+"dur": 79,
+"cats": [
+"India"
+]
+},
+{
+"title": "Why AI is changing expectations for the C-suite",
+"id": "pRkyxykgIaI",
+"show": "McKinsey & Company",
+"date": "2026-11-25",
+"dur": 72,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Surprised my game dev team with a stack of art books from NYC.",
+"id": "i5-MGa9FFC8",
+"show": "Varun Mayya",
+"date": "2026-11-17",
+"dur": 124,
+"cats": [
+"Founders",
+"Startups & AI",
+"Leadership",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5470,18 +5516,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Equinix CEO Adaire Fox-Martin: A neutral AI platform matters",
-"id": "N2bb9nfAvwE",
-"show": "McKinsey & Company",
-"date": "2026-11-24",
-"dur": 29,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Why AI Models Have No Customer Loyalty | Anshuman Singh, Arcfront & Scaler",
 "id": "8M_XJ-1We1g",
 "show": "The Neon Show",
@@ -5518,16 +5552,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Left vs Right Wing | 1707",
-"id": "X-DpuMzTRNo",
-"show": "Labour Law Advisor",
-"date": "2026-11-28",
-"dur": 111,
-"cats": [
-"India"
-]
-},
-{
 "title": "How Ultra Wealthy Indians Manage Their Finances",
 "id": "Q2kZaH3kYCc",
 "show": "Finance With Sharan",
@@ -5550,16 +5574,6 @@ window.SHORTS = [
 "dur": 35,
 "cats": [
 "Sales & marketing",
-"Startups & AI"
-]
-},
-{
-"title": "Why AI Agents Could Make the iPhone Duo Worth It",
-"id": "N1f3LuNl514",
-"show": "20VC",
-"date": "2026-11-25",
-"dur": 41,
-"cats": [
 "Startups & AI"
 ]
 },
@@ -5657,21 +5671,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Someone Just Reverse Engineered Tik Tok",
-"id": "K6MZWyuiEg4",
-"show": "Varun Mayya",
-"date": "2026-11-16",
-"dur": 87,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "How Brian Chesky Wants to Reinvent Airbnb",
 "id": "9yfJ5CnR20I",
 "show": "Invest Like the Best",
@@ -5703,14 +5702,61 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
+"title": "An LLC needs separate business records",
+"id": "o-AwZd0tmWM",
 "show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
+"date": "2026-12-10",
+"dur": 63,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Why AI Agents Could Make the iPhone Duo Worth It",
+"id": "N1f3LuNl514",
+"show": "20VC",
+"date": "2026-11-25",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Left vs Right Wing | 1707",
+"id": "X-DpuMzTRNo",
+"show": "Labour Law Advisor",
+"date": "2026-11-28",
+"dur": 111,
+"cats": [
+"India"
+]
+},
+{
+"title": "Equinix CEO Adaire Fox-Martin: A neutral AI platform matters",
+"id": "N2bb9nfAvwE",
+"show": "McKinsey & Company",
+"date": "2026-11-24",
+"dur": 29,
+"cats": [
+"Founders",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Someone Just Reverse Engineered Tik Tok",
+"id": "K6MZWyuiEg4",
+"show": "Varun Mayya",
+"date": "2026-11-16",
+"dur": 87,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5796,17 +5842,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What if you started a company today?",
-"id": "zB5Pi7rtEjQ",
-"show": "McKinsey & Company",
-"date": "2026-11-24",
-"dur": 39,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "Why Costco Customers Keep Coming Back",
 "id": "8Y3Dv16TWjo",
 "show": "The Neon Show",
@@ -5844,16 +5879,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Mummy ka Sona Gaya | 1706",
-"id": "90B7s0YRDTU",
-"show": "Labour Law Advisor",
-"date": "2026-11-27",
-"dur": 80,
-"cats": [
-"India"
-]
-},
-{
 "title": "The Real Reason Rich People Buy Luxury Homes",
 "id": "-RIK64YjaR4",
 "show": "Finance With Sharan",
@@ -5876,16 +5901,6 @@ window.SHORTS = [
 "dur": 46,
 "cats": [
 "Sales & marketing",
-"Startups & AI"
-]
-},
-{
-"title": "Most VCs Are Just Glorified Bankers",
-"id": "kbU6pc9nO_4",
-"show": "20VC",
-"date": "2026-11-24",
-"dur": 48,
-"cats": [
 "Startups & AI"
 ]
 },
@@ -5983,21 +5998,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "SpaceX just caught a Starship returning from orbit",
-"id": "CuRo0FduFYY",
-"show": "Varun Mayya",
-"date": "2026-11-15",
-"dur": 83,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Brian Chesky on the Best Startup Advice He Ever Got",
 "id": "4HeyrawOpkI",
 "show": "Invest Like the Best",
@@ -6029,15 +6029,60 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Use AI for your monthly P&L review",
-"id": "WNVYv2IuXuk",
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 67,
+"dur": 54,
 "cats": [
 "Sales & marketing",
-"Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "Most VCs Are Just Glorified Bankers",
+"id": "kbU6pc9nO_4",
+"show": "20VC",
+"date": "2026-11-24",
+"dur": 48,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Mummy ka Sona Gaya | 1706",
+"id": "90B7s0YRDTU",
+"show": "Labour Law Advisor",
+"date": "2026-11-27",
+"dur": 80,
+"cats": [
+"India"
+]
+},
+{
+"title": "What if you started a company today?",
+"id": "zB5Pi7rtEjQ",
+"show": "McKinsey & Company",
+"date": "2026-11-24",
+"dur": 39,
+"cats": [
+"Founders",
+"Leadership"
+]
+},
+{
+"title": "SpaceX just caught a Starship returning from orbit",
+"id": "CuRo0FduFYY",
+"show": "Varun Mayya",
+"date": "2026-11-15",
+"dur": 83,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -6123,16 +6168,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Three reasons CEOs play a key role in strategy",
-"id": "nDIH4uzbFo8",
-"show": "McKinsey & Company",
-"date": "2026-11-21",
-"dur": 91,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Books For Great Leaders",
 "id": "wXlvyRKA8T4",
 "show": "Codie Sanchez",
@@ -6154,16 +6189,6 @@ window.SHORTS = [
 "dur": 59,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Coal Gasification EXPLAINED | 1705",
-"id": "0rS7fOCUtcs",
-"show": "Labour Law Advisor",
-"date": "2026-11-26",
-"dur": 108,
-"cats": [
-"India"
 ]
 },
 {
@@ -6189,16 +6214,6 @@ window.SHORTS = [
 "dur": 64,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Why American AI Labs Can’t Access Their Own Compute | Anjney Midha",
-"id": "vFGrw-dfoSk",
-"show": "20VC",
-"date": "2026-11-23",
-"dur": 38,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6300,13 +6315,44 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I remember the story",
-"id": "viAIIoDbPok",
+"title": "Use AI for your monthly P&L review",
+"id": "WNVYv2IuXuk",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 45,
+"dur": 67,
 "cats": [
 "Sales & marketing",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Why American AI Labs Can’t Access Their Own Compute | Anjney Midha",
+"id": "vFGrw-dfoSk",
+"show": "20VC",
+"date": "2026-11-23",
+"dur": 38,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Coal Gasification EXPLAINED | 1705",
+"id": "0rS7fOCUtcs",
+"show": "Labour Law Advisor",
+"date": "2026-11-26",
+"dur": 108,
+"cats": [
+"India"
+]
+},
+{
+"title": "Three reasons CEOs play a key role in strategy",
+"id": "nDIH4uzbFo8",
+"show": "McKinsey & Company",
+"date": "2026-11-21",
+"dur": 91,
+"cats": [
 "Leadership"
 ]
 },
@@ -6392,16 +6438,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Where travel leaders should look next",
-"id": "zhtAFiSUmS4",
-"show": "McKinsey & Company",
-"date": "2026-11-18",
-"dur": 37,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How Do You Deal With Haters?",
 "id": "Xt3X7oO3r4k",
 "show": "Codie Sanchez",
@@ -6425,16 +6461,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We Indian’s Do Not Deserve Clean Cities | 1704",
-"id": "YAkQEcQgURU",
-"show": "Labour Law Advisor",
-"date": "2026-11-25",
-"dur": 36,
-"cats": [
-"India"
-]
-},
-{
 "title": "AI Ads Aren't One Thing. They're Three.",
 "id": "lYiGs_5VICk",
 "show": "Neil Patel",
@@ -6442,17 +6468,6 @@ window.SHORTS = [
 "dur": 59,
 "cats": [
 "Sales & marketing",
-"Startups & AI"
-]
-},
-{
-"title": "Who Really Makes Money From AI? | Kush Bavaria",
-"id": "pWFpTDLY7bA",
-"show": "20VC",
-"date": "2026-11-21",
-"dur": 55,
-"cats": [
-"Money",
 "Startups & AI"
 ]
 },
@@ -6519,13 +6534,44 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We'll do $2 million this year",
-"id": "3j0ifmGtKKU",
+"title": "I remember the story",
+"id": "viAIIoDbPok",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 49,
+"dur": 45,
 "cats": [
 "Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Who Really Makes Money From AI? | Kush Bavaria",
+"id": "pWFpTDLY7bA",
+"show": "20VC",
+"date": "2026-11-21",
+"dur": 55,
+"cats": [
+"Money",
+"Startups & AI"
+]
+},
+{
+"title": "We Indian’s Do Not Deserve Clean Cities | 1704",
+"id": "YAkQEcQgURU",
+"show": "Labour Law Advisor",
+"date": "2026-11-25",
+"dur": 36,
+"cats": [
+"India"
+]
+},
+{
+"title": "Where travel leaders should look next",
+"id": "zhtAFiSUmS4",
+"show": "McKinsey & Company",
+"date": "2026-11-18",
+"dur": 37,
+"cats": [
 "Leadership"
 ]
 },
@@ -6610,17 +6656,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What has being a founder taught you?",
-"id": "W1NcW9SG5WA",
-"show": "McKinsey & Company",
-"date": "2026-11-17",
-"dur": 35,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "The Hidden GTA VI Cash Cow",
 "id": "yb5MSmJ6WBM",
 "show": "Codie Sanchez",
@@ -6644,16 +6679,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How has Music Evolved? | 1703",
-"id": "fiJP2EVK65k",
-"show": "Labour Law Advisor",
-"date": "2026-11-24",
-"dur": 66,
-"cats": [
-"India"
-]
-},
-{
 "title": "23 Numbers Every Owner Should Know",
 "id": "pFI4z6xCB-w",
 "show": "Neil Patel",
@@ -6661,16 +6686,6 @@ window.SHORTS = [
 "dur": 55,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Nvidia needs Jensen, but can he return?",
-"id": "ZZEseOhghdo",
-"show": "20VC",
-"date": "2026-11-20",
-"dur": 19,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6715,13 +6730,44 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Combining boring service businesses",
-"id": "3b3EX70YND8",
+"title": "We'll do $2 million this year",
+"id": "3j0ifmGtKKU",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 121,
+"dur": 49,
 "cats": [
 "Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Nvidia needs Jensen, but can he return?",
+"id": "ZZEseOhghdo",
+"show": "20VC",
+"date": "2026-11-20",
+"dur": 19,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How has Music Evolved? | 1703",
+"id": "fiJP2EVK65k",
+"show": "Labour Law Advisor",
+"date": "2026-11-24",
+"dur": 66,
+"cats": [
+"India"
+]
+},
+{
+"title": "What has being a founder taught you?",
+"id": "W1NcW9SG5WA",
+"show": "McKinsey & Company",
+"date": "2026-11-17",
+"dur": 35,
+"cats": [
+"Founders",
 "Leadership"
 ]
 },
@@ -6807,17 +6853,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
-"id": "ASQO1S0o-MM",
-"show": "McKinsey & Company",
-"date": "2026-11-16",
-"dur": 23,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "Finding a Dream Job in 2026",
 "id": "ENpW-gCD3H4",
 "show": "Codie Sanchez",
@@ -6831,17 +6866,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "My Father's Portfolio is beating Nifty 50 | 1702",
-"id": "YTvylC4hsCM",
-"show": "Labour Law Advisor",
-"date": "2026-11-23",
-"dur": 75,
-"cats": [
-"Money",
-"India"
-]
-},
-{
 "title": "SEO, Ads, Content or Email? Your Problem Decides",
 "id": "1xOqRmzGSYk",
 "show": "Neil Patel",
@@ -6849,16 +6873,6 @@ window.SHORTS = [
 "dur": 30,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Anthropic is the biggest winner from Jensen's Exit",
-"id": "7uqCc2gCf6Q",
-"show": "20VC",
-"date": "2026-11-19",
-"dur": 38,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6893,13 +6907,45 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How on earth did you go from being",
-"id": "eTsC5uzyO6Q",
+"title": "Combining boring service businesses",
+"id": "3b3EX70YND8",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 28,
+"dur": 121,
 "cats": [
 "Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Anthropic is the biggest winner from Jensen's Exit",
+"id": "7uqCc2gCf6Q",
+"show": "20VC",
+"date": "2026-11-19",
+"dur": 38,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "My Father's Portfolio is beating Nifty 50 | 1702",
+"id": "YTvylC4hsCM",
+"show": "Labour Law Advisor",
+"date": "2026-11-23",
+"dur": 75,
+"cats": [
+"Money",
+"India"
+]
+},
+{
+"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
+"id": "ASQO1S0o-MM",
+"show": "McKinsey & Company",
+"date": "2026-11-16",
+"dur": 23,
+"cats": [
+"Founders",
 "Leadership"
 ]
 },
@@ -6973,16 +7019,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
-"id": "5URU94IgkAk",
-"show": "Labour Law Advisor",
-"date": "2026-11-21",
-"dur": 95,
-"cats": [
-"India"
-]
-},
-{
 "title": "39 Things Killing Your Business",
 "id": "8XGusBbQg3k",
 "show": "Neil Patel",
@@ -6990,18 +7026,6 @@ window.SHORTS = [
 "dur": 93,
 "cats": [
 "Sales & marketing"
-]
-},
-{
-"title": "Why This AI Founder Won't Hire From OpenAI",
-"id": "Qopc3Q6LuV0",
-"show": "20VC",
-"date": "2026-11-17",
-"dur": 68,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
 ]
 },
 {
@@ -7027,14 +7051,36 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ask your CPA how existing losses may affect a future taxable gain",
-"id": "8o8FmHrxvGM",
+"title": "How on earth did you go from being",
+"id": "eTsC5uzyO6Q",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 23,
+"dur": 28,
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Why This AI Founder Won't Hire From OpenAI",
+"id": "Qopc3Q6LuV0",
+"show": "20VC",
+"date": "2026-11-17",
+"dur": 68,
+"cats": [
+"Founders",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
+"id": "5URU94IgkAk",
+"show": "Labour Law Advisor",
+"date": "2026-11-21",
+"dur": 95,
+"cats": [
+"India"
 ]
 },
 {
@@ -7104,11 +7150,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Lazy people don't know how to start",
-"id": "PUKevgYz3Ko",
+"title": "Ask your CPA how existing losses may affect a future taxable gain",
+"id": "8o8FmHrxvGM",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 23,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7171,11 +7217,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Connect an interview answer to business",
-"id": "CFdnn5zJync",
+"title": "Lazy people don't know how to start",
+"id": "PUKevgYz3Ko",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 38,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7238,11 +7284,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns",
-"id": "Wc5CNkfmQwE",
+"title": "Connect an interview answer to business",
+"id": "CFdnn5zJync",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 33,
+"dur": 38,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7295,11 +7341,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "My parents had gotten divorced",
-"id": "MBGR-m6hAVk",
+"title": "Diminishing returns are still returns",
+"id": "Wc5CNkfmQwE",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 72,
+"dur": 33,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7351,11 +7397,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How a family lending pool works",
-"id": "lmssQp5xvmQ",
+"title": "My parents had gotten divorced",
+"id": "MBGR-m6hAVk",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 74,
+"dur": 72,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7407,11 +7453,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too",
-"id": "GdHXfYxao50",
+"title": "How a family lending pool works",
+"id": "lmssQp5xvmQ",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 31,
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7464,11 +7510,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Sharran watches the Treasury yield",
-"id": "zOIOBbnuayo",
+"title": "Squeeze your pipeline when the calendar is full, too",
+"id": "GdHXfYxao50",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 39,
+"dur": 31,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7510,11 +7556,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We have to hire people now",
-"id": "dv3wQPHr8V8",
+"title": "Why Sharran watches the Treasury yield",
+"id": "zOIOBbnuayo",
 "show": "Leila Hormozi",
 "date": "2026-12-09",
-"dur": 67,
+"dur": 39,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7545,11 +7591,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it",
-"id": "L8qMH7NL8jQ",
+"title": "We have to hire people now",
+"id": "dv3wQPHr8V8",
 "show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 61,
+"date": "2026-12-09",
+"dur": 67,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7577,6 +7623,17 @@ window.SHORTS = [
 "dur": 56,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "The faster they pay, the faster they get it",
+"id": "L8qMH7NL8jQ",
+"show": "Leila Hormozi",
+"date": "2026-12-08",
+"dur": 61,
+"cats": [
+"Sales & marketing",
+"Leadership"
 ]
 },
 {
