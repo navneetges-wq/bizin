@@ -238,3 +238,10 @@ document.addEventListener("click", e => {
   let tick = false;
   addEventListener("scroll", () => { if (tick) return; tick = true; requestAnimationFrame(() => { b.classList.toggle("on", scrollY > 700); tick = false; }); }, { passive: true });
 })();
+
+/* smoother scrolling: decode images off the main thread */
+(function () {
+  const fix = () => document.querySelectorAll("img:not([decoding])").forEach(i => { i.decoding = "async"; });
+  let t; const later = () => { clearTimeout(t); t = setTimeout(fix, 250); };
+  fix(); new MutationObserver(later).observe(document.documentElement, { childList: true, subtree: true });
+})();
