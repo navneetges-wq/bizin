@@ -2,6 +2,12 @@
 window.EPISODES = {
 "Figuring Out": [
 {
+"title": "Inside The AI Revolution: AMD, Nvidia & The Future Of Computing | Vinay Sinha | FO601 Raj Shamani",
+"id": "w-9tTQZm1Zk",
+"date": "2026-12-15",
+"dur": 3281
+},
+{
 "title": "The Business Lessons I Learned From Scaling Major Startups | Varun Jha | FO598 Raj Shamani",
 "id": "jrb8kR-Uw7c",
 "date": "2026-12-08",
@@ -56,6 +62,12 @@ window.EPISODES = {
 ],
 "The Ranveer Show": [],
 "Think School": [
+{
+"title": "ELON LOST THE DEAL OF THE CENTURY | Why the $3.5 Trillion Musk Merger Collapsed",
+"id": "kWLt9hJJmlM",
+"date": "2026-12-14",
+"dur": 1030
+},
 {
 "title": "OYO's IPO BREAKDOWN: 7 Hidden Things you need to know about PRISM IPO",
 "id": "aXkCm26Cqu8",
@@ -402,6 +414,12 @@ window.EPISODES = {
 ],
 "Lenny's Podcast": [
 {
+"title": "How on earth does Google keep taking the AI lead?",
+"id": "fWtz2rP38vs",
+"date": "2026-12-15",
+"dur": 4555
+},
+{
 "title": "A grounding conversation on what AI is not changing | Jeff Patton",
 "id": "asPA1ke_c8c",
 "date": "2026-12-13",
@@ -433,6 +451,12 @@ window.EPISODES = {
 }
 ],
 "Masters of Scale": [
+{
+"title": "What we get wrong about solving homelessness | Masters of Scale Summit 2026",
+"id": "KKaRkRNz4Z8",
+"date": "2026-12-15",
+"dur": 675
+},
 {
 "title": "Calendly's Tope Awotona: How a $350K check became a $3 billion company",
 "id": "FMtVLCZfRXU",
@@ -508,6 +532,12 @@ window.EPISODES = {
 ],
 "Invest Like the Best": [
 {
+"title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
+"id": "YYp8i_GjTSA",
+"date": "2026-12-15",
+"dur": 7163
+},
+{
 "title": "Why Every GPU Is Wasting More Than You Think",
 "id": "IMz8Y8AfAt8",
 "date": "2026-12-10",
@@ -563,6 +593,12 @@ window.EPISODES = {
 }
 ],
 "20VC": [
+{
+"title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
+"id": "6j05Rs-XxrA",
+"date": "2026-12-14",
+"dur": 3759
+},
 {
 "title": "Factory CRO: How to Close $10M+ Deals in Months & Why AI Sales Salaries Are Insane",
 "id": "YpNnUfXKhHI",
@@ -654,6 +690,12 @@ window.EPISODES = {
 ],
 "Y Combinator": [
 {
+"title": "How DoorDash Is Building For The Agentic Era",
+"id": "cg-hhrSNXtg",
+"date": "2026-12-15",
+"dur": 1762
+},
+{
 "title": "How Ollama Stays Lean While Serving 10 Million Developers",
 "id": "kVrbqGu1NQM",
 "date": "2026-12-08",
@@ -739,6 +781,12 @@ window.EPISODES = {
 }
 ],
 "Alex Hormozi": [
+{
+"title": "Business Isn't Hard. It's Misunderstood.",
+"id": "tHSsOquoU5U",
+"date": "2026-12-14",
+"dur": 2282
+},
 {
 "title": "15 Brutal Business Lessons I Learned in 2026",
 "id": "Lrew77330hc",
@@ -1228,6 +1276,12 @@ window.EPISODES = {
 ],
 "Stanford GSB": [
 {
+"title": "Inside Stanford LEAD - Faculty Director Perspective, Real Experiences, and Candid Answers",
+"id": "Z8Q1m2TG67c",
+"date": "2026-12-14",
+"dur": 3552
+},
+{
 "title": "Episode 49 Stanford Conference on Political Economics and Environmental Sustainability",
 "id": "25VHzDgoNSA",
 "date": "2026-12-12",
@@ -1644,6 +1698,12 @@ window.EPISODES = {
 ],
 "CA Rachana Ranade": [
 {
+"title": "How to Identify Multi-Year Breakouts | List of Stocks & Filter | CA Rachana Ranade",
+"id": "62P_9OtYf-g",
+"date": "2026-12-15",
+"dur": 881
+},
+{
 "title": "Atomberg Technologies Ltd. | Key Things You Need to Know | CA Rachana Ranade",
 "id": "s2FHeKe_yFY",
 "date": "2026-12-11",
@@ -1725,6 +1785,12 @@ window.EPISODES = {
 }
 ],
 "Akshat Shrivastava": [
+{
+"title": "My Boring Portfolio outperformed 99% of Funds | Here are 5 simple strategies I used ...",
+"id": "5fdzDBvMvRs",
+"date": "2026-12-14",
+"dur": 1611
+},
 {
 "title": "Why is India's Stock Market NOT growing (despite 8% GDP growth?) | Akshat Shrivastava",
 "id": "pU9L9LXgkdo",
@@ -1836,6 +1902,12 @@ window.EPISODES = {
 ],
 "Simon Sinek": [
 {
+"title": "The Power of Play for Connection & Belonging | Video Game Co-CEO Walter Driver",
+"id": "KlZ6LLovCuE",
+"date": "2026-12-15",
+"dur": 3516
+},
+{
 "title": "The Leadership Habit That Keeps Teams Calm | Former 911 Dispatcher Chela Cottrell",
 "id": "bFIR7s_TNzI",
 "date": "2026-12-08",
@@ -1849,6 +1921,12 @@ window.EPISODES = {
 }
 ],
 "Codie Sanchez": [
+{
+"title": "Stop Chasing Original Ideas… Here’s Where Purple Cows Actually Come From",
+"id": "IP-6bzLLBmw",
+"date": "2026-12-13",
+"dur": 789
+},
 {
 "title": "Everything I Learned from Being Around the Top 0.01%",
 "id": "_k3mY2g0cEs",
@@ -1877,6 +1955,78 @@ window.EPISODES = {
 }
 ],
 "Shark Tank India": [
+{
+"title": "‘CreativeHatti’ का Revenue जानकर Sharks ने कहा ‘Very Nice’ | Shark Tank India S3 | Full Ep. 28",
+"id": "ePd20k2FydM",
+"date": "2026-12-15",
+"dur": 3042
+},
+{
+"title": "Nail Brand ‘Polish Me Pretty’ के Founder पर Peyush का Bet | Shark Tank India S3 | Full Ep. 27",
+"id": "byrG6RRsvrc",
+"date": "2026-12-15",
+"dur": 2854
+},
+{
+"title": "Peyush ने 'Aroleap' के Pitchers से कहा \"Let's Not Joke About it\" | Shark Tank India S3 | Full Ep. 26",
+"id": "zX0Ed3Z6qpM",
+"date": "2026-12-15",
+"dur": 2991
+},
+{
+"title": "‘Arista Vault’ के Smart Luggage में बैठकर Sharks ने की Ride | Shark Tank India S3 | Full Ep. 25",
+"id": "tdCLrvvA68s",
+"date": "2026-12-15",
+"dur": 3220
+},
+{
+"title": "Why Does Namita Feel The Business Boring? | Shark Tank India Season 2 | Food Pitches'",
+"id": "eMjBxDcVSj0",
+"date": "2026-12-15",
+"dur": 700
+},
+{
+"title": "'Makino' पर Invest करने से क्यों पीछे हटे Sharks? | Shark Tank India Season 2 | Food Pitches'",
+"id": "BC7MyKQdy4o",
+"date": "2026-12-15",
+"dur": 832
+},
+{
+"title": "Period Pain Relief Device ‘Matri’ को Ritesh का 1 Crore का Offer | Shark Tank India S3 | Full Ep. 24",
+"id": "ren8UAcMZmQ",
+"date": "2026-12-15",
+"dur": 2937
+},
+{
+"title": "‘Artinci’ की 100% Sugar-Free Desserts लगी Namita को Delicious | Shark Tank India S3 | Full Ep. 23",
+"id": "QQvr-gzrJrI",
+"date": "2026-12-14",
+"dur": 2727
+},
+{
+"title": "Innerwear Brand D'chica की Founder को Aman ने दिया एक 'Gift' | Shark Tank India S3 | Full Ep. 22",
+"id": "B7IEzCNN0NE",
+"date": "2026-12-14",
+"dur": 2789
+},
+{
+"title": "‘Chefling’ का Sushi खाकर Shark Anupam हुए खुश | Shark Tank India S3 | Full Ep. 21",
+"id": "Hrze_LlgdCo",
+"date": "2026-12-14",
+"dur": 3019
+},
+{
+"title": "'Green Snack Co.' के Snacks खाकर Sharks ने कहा 'Unbelievable'! | Shark Tank India 2 | Food Pitches'",
+"id": "ZT_vAPAM-Fs",
+"date": "2026-12-14",
+"dur": 1018
+},
+{
+"title": "Sharks ने 'Cheesecake & Co.' से पूछा उनका Secret Ingredient | Shark Tank India S3 | Food Pitches'",
+"id": "1_TQ2LigAmI",
+"date": "2026-12-14",
+"dur": 983
+},
 {
 "title": "‘Push Sports’ का Business Model लगा Shark Aman को Solid | Shark Tank India S3 | Full Ep. 20",
 "id": "HQdt2_PstDM",
@@ -2058,6 +2208,12 @@ window.EPISODES = {
 "Matt Abrahams": [],
 "a16z": [
 {
+"title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+"id": "1VSE7szTivg",
+"date": "2026-12-15",
+"dur": 3157
+},
+{
 "title": "The Two Things That Changed in AI This Year",
 "id": "RN0RgOeBXNE",
 "date": "2026-12-11",
@@ -2169,6 +2325,12 @@ window.EPISODES = {
 }
 ],
 "Asianometry": [
+{
+"title": "Why Airlines Don’t Make Airplanes",
+"id": "s74HmD5gonE",
+"date": "2026-12-13",
+"dur": 2180
+},
 {
 "title": "The Soviet UNIX Connected a Dying Country",
 "id": "82bDdAJ_UnI",
@@ -2322,6 +2484,30 @@ window.EPISODES = {
 ],
 "McKinsey & Company": [
 {
+"title": "Davos 2027: The Conversations Shaping the Year Ahead",
+"id": "bbi3DvBf69M",
+"date": "2026-12-15",
+"dur": 697
+},
+{
+"title": "Oil and Gas in Focus: Building the Expansion",
+"id": "yGo34udT3F4",
+"date": "2026-12-15",
+"dur": 645
+},
+{
+"title": "Vertiv CEO: The Next Phase of AI Infrastructure",
+"id": "Rz_uf4-TfYc",
+"date": "2026-12-14",
+"dur": 612
+},
+{
+"title": "Oil and Gas in Focus: Improving Supply Reliability",
+"id": "vrK5Q46WywM",
+"date": "2026-12-13",
+"dur": 1095
+},
+{
 "title": "Muffet McGraw on Winning: Let the Team Own the Goal",
 "id": "tg3UzOOTXio",
 "date": "2026-12-12",
@@ -2407,6 +2593,12 @@ window.EPISODES = {
 }
 ],
 "The Leadership Podcast": [
+{
+"title": "TLP542: A Masterclass in Leadership and Life with Bill George",
+"id": "MpstgTJHovk",
+"date": "2026-12-16",
+"dur": 2689
+},
 {
 "title": "TLP541: What Philanthropy Teaches Us About Leadership with Glen Galaich",
 "id": "1SRFCOAjToA",
@@ -2501,6 +2693,12 @@ window.EPISODES = {
 }
 ],
 "Wharton School": [
+{
+"title": "Ripple Effect 2026 Rewind: AI, Work, and the Decisions Shaping Our World",
+"id": "ZRZ5u60bJTk",
+"date": "2026-12-15",
+"dur": 1134
+},
 {
 "title": "Wharton's Jeremy Siegel Shares 2027 Market Outlook: Fed Rates, Inflation, AI & More",
 "id": "BkKA-85fZYM",
