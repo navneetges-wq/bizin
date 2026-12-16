@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-16",
  "label": "Today",
- "updated": "2026-12-16 01:19 IST",
+ "updated": "2026-12-16 08:06 IST",
  "items": [
   {
-   "title": "Maruti Suzuki to hike prices of select models by up to ₹30,000 from January",
-   "url": "https://www.businesstoday.in/auto/story/maruti-suzuki-to-hike-prices-of-select-models-by-up-to-rs30000-from-january-573534-2026-12-15?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 5,
-   "why": "Knowing about vehicle price increases helps you anticipate changing supplier costs."
+   "title": "Nykaa to acquire 55% stake in Deepika Padukone’s skincare brand 82°E for ₹40.4 crore",
+   "url": "https://www.thehindubusinessline.com/companies/nykaa-to-acquire-55-stake-in-deepika-padukones-skincare-brand-82e-for-404-crore/article71820046.ece",
+   "source": "BusinessLine",
+   "outlets": 3,
+   "why": "Buying a majority stake in a celebrity skincare brand expands your product portfolio."
   },
   {
    "title": "TVS Motor shares jump 3% as company invests ₹500 crore in RCB",
    "url": "https://www.businesstoday.in/markets/stocks/story/tvs-motor-shares-jump-3-as-company-invests-rs500-crore-in-rcb-573480-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Stock prices can rise when a company makes major external financial investments."
+   "why": "Investing in a major sports franchise can boost your stock price."
   },
   {
    "title": "HDFC Bank board reshuffle: Former World Bank CFO Anshula Kant, two others appointed as independent directors",
    "url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-board-reshuffle-former-world-bank-cfo-anshula-kant-two-others-appointed-as-independent-directors-573571-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Board changes bring new financial leadership experience to guide your governance decisions."
+   "why": "Adding experienced financial leaders to your board strengthens governance and oversight."
+  },
+  {
+   "title": "Cement demand set to rise by a third: UltraTech announces Rs 13,779 crore capacity expansion",
+   "url": "https://www.businesstoday.in/industry/story/cement-demand-set-to-rise-by-a-third-ultratech-announces-rs-13779-crore-capacity-expansion-573236-2026-12-14?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 3,
+   "why": "Expanding production capacity prepares your business to meet surging industry demand."
   },
   {
    "title": "Refex Industries bags ₹244 crore order for ash handling plant; check stock reaction",
    "url": "https://www.businesstoday.in/markets/stocks/story/refex-industries-bags-rs244-crore-order-for-ash-handling-plant-check-stock-reaction-573488-2026-12-15?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 2,
-   "why": "Securing large plant orders indicates strong market demand and potential sector growth."
-  },
-  {
-   "title": "From Ranbaxy to Organon: How Dilip Shanghvi plays the acquisition game",
-   "url": "https://www.businesstoday.in/magazine/cover-story/story/from-ranbaxy-to-organon-how-dilip-shanghvi-plays-the-acquisition-game-572914-2026-12-12?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 1,
-   "why": "Studying acquisition strategies helps you understand how competitors expand their businesses."
+   "why": "Securing a high-value operational contract directly impacts market performance."
   }
  ]
 };

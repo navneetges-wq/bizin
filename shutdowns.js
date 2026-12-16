@@ -15,7 +15,7 @@ window.PREMORTEM = {
      "url": "https://whotriedit-60093906253.development.catalystserverless.in/app/index.html#/results/online%20grocery"
     }
    ],
-   "total": 19,
+   "total": 20,
    "companies": [
     {
      "name": "Klydo",
@@ -40,6 +40,19 @@ window.PREMORTEM = {
       "ran out of money"
      ],
      "source": "https://startupstars.in/topstories/grocery-startup-satvacart-shuts-down-amid-scale-challenges"
+    },
+    {
+     "name": "bbDaily",
+     "country": "India",
+     "founded": 2018,
+     "closed": 2026,
+     "money": "",
+     "line": "The high cost of delivering small, low-margin orders led to heavy financial losses.",
+     "causes": [
+      "ran out of money",
+      "operations too hard or costly"
+     ],
+     "source": "https://inc42.com/features/the-promise-and-perils-of-grocery-subscriptions/"
     },
     {
      "name": "Ola Dash",
@@ -101,18 +114,6 @@ window.PREMORTEM = {
       "operations too hard or costly"
      ],
      "source": "https://www.techinasia.com/news/indian-quick-commerce-blip-closes-after-funding-struggles"
-    },
-    {
-     "name": "Amazon Fresh",
-     "country": "United States",
-     "founded": 0,
-     "closed": 2026,
-     "money": "",
-     "line": "Lack of a truly distinctive customer experience with the right economic model needed for large-scale expansion.",
-     "causes": [
-      "reason not reported"
-     ],
-     "source": "https://www.aboutamazon.com/news/company-news/amazon-fresh-go-stores-closing-expanding-whole-foods"
     }
    ]
   },
