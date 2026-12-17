@@ -46,22 +46,34 @@ try { history.scrollRestoration = "manual"; } catch (e) {}
    Every visited day is kept (up to 800) for the streak calendar. Stored only on this device. */
 window.BizStreak = (function () {
   const KEY = "bizin.streak", day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-  const now = new Date(), today = day(now), y = new Date(now); y.setDate(y.getDate() - 1);
-  let s = { last: "", count: 0, best: 0, days: [] };
-  try { s = Object.assign(s, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
-  if (!Array.isArray(s.days)) s.days = [];
-  if (!s.days.length && s.count > 0 && s.last) {            // streak saved before the calendar existed: rebuild its days
-    const d = new Date(s.last + "T00:00:00");
-    for (let k = 0; k < s.count; k++) { s.days.unshift(day(d)); d.setDate(d.getDate() - 1); }
+  const ck = () => { try { const m = document.cookie.match(/(?:^|; )bzs=([^;]*)/); return m ? JSON.parse(decodeURIComponent(m[1])) : null; } catch (e) { return null; } };
+  const out = { count: 0, best: 0, days: [], today: "" };
+  function record() {
+    const now = new Date(), today = day(now);
+    let s = { last: "", count: 0, best: 0, days: [] };
+    try { s = Object.assign(s, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+    if (!Array.isArray(s.days)) s.days = [];
+    if (!s.days.length && s.count > 0 && s.last) {          // streak saved before the calendar existed: rebuild its days
+      const d = new Date(s.last + "T00:00:00");
+      for (let k = 0; k < s.count; k++) { s.days.unshift(day(d)); d.setDate(d.getDate() - 1); }
+    }
+    const c = ck(); if (c && Array.isArray(c.d)) s.days = s.days.concat(c.d);   // second copy survives a cleared localStorage
+    if (s.days.indexOf(today) < 0) s.days.push(today);
+    s.days = Array.from(new Set(s.days)).sort().slice(-800);
+    // the streak is read from the days themselves, so a lost or wrong counter can never break it
+    const have = new Set(s.days); let n = 0; const d = new Date(now);
+    while (have.has(day(d))) { n++; d.setDate(d.getDate() - 1); }
+    s.count = n; s.last = today; s.best = Math.max(s.best || 0, n);
+    try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
+    try { document.cookie = "bzs=" + encodeURIComponent(JSON.stringify({ d: s.days.slice(-60) })) + "; max-age=31536000; path=/; SameSite=Lax"; } catch (e) {}
+    out.count = s.count; out.best = s.best; out.days = s.days; out.today = today;
   }
-  if (s.last !== today) {
-    s.count = s.last === day(y) ? s.count + 1 : 1;
-    s.best = Math.max(s.best || 0, s.count); s.last = today;
-  }
-  if (s.days.indexOf(today) < 0) s.days.push(today);
-  s.days = s.days.slice(-800);
-  try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
-  return { count: s.count, best: s.best, days: s.days, today: today };
+  record();
+  try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}   // ask the phone not to clear BizIn's data
+  document.addEventListener("visibilitychange", () => {          // app left open past midnight: count the new day
+    if (document.visibilityState === "visible" && out.today !== day(new Date())) location.reload();
+  });
+  return out;
 })();
 
 /* Flame: streak count in the top bar, links to the streak calendar. */
