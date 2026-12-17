@@ -6454,16 +6454,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Define Your Fear to Move Forward",
-"id": "MTjm-vLvyd0",
-"show": "Stanford GSB",
-"date": "2026-08-18",
-"dur": 47,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Why Moving Fast is the Secret",
 "id": "7V3BRBVhvUo",
 "show": "My First Million",
