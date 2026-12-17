@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-17",
  "label": "Today",
- "updated": "2026-12-17 11:51 IST",
+ "updated": "2026-12-17 19:12 IST",
  "items": [
   {
-   "title": "Tata Motors to invest ₹4,000 crore in new Sanand manufacturing unit",
-   "url": "https://www.thehindubusinessline.com/companies/tata-motors-to-invest-4000-crore-in-new-sanand-manufacturing-unit/article71822093.ece",
-   "source": "BusinessLine",
-   "outlets": 4,
-   "why": "Expanding production capacity helps scale operations and meet rising market demand."
+   "title": "Amazon Pay India CEO Vikas Bansal Quits",
+   "url": "https://inc42.com/buzz/amazon-pay-india-ceo-vikas-bansal-quits/",
+   "source": "Inc42",
+   "outlets": 5,
+   "why": "Leadership changes at the top level impact how companies operate and plan for the future."
   },
   {
    "title": "Deepika Padukone's beauty brand 82°E gets a new boss as Nykaa acquires majority stake",
    "url": "https://www.businesstoday.in/latest/corporate/story/deepika-padukones-beauty-brand-82dege-gets-a-new-boss-as-nykaa-acquires-majority-stake-573576-2026-12-16?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 4,
-   "why": "Changes in brand leadership and majority ownership shift strategic direction and market positioning."
+   "outlets": 3,
+   "why": "Acquisitions and changes in leadership alter brand ownership and strategic direction."
   },
   {
-   "title": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
-   "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/",
+   "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+   "url": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/",
    "source": "Inc42",
-   "outlets": 4,
-   "why": "Testing new equipment in target markets helps assess regulatory compliance and operational readiness."
+   "outlets": 3,
+   "why": "Securing capital in specific technology sectors enables businesses to fund future growth."
+  },
+  {
+   "title": "Delhivery opens 4,580 centres across India for walk-in bookings",
+   "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+   "source": "YourStory",
+   "outlets": 3,
+   "why": "Expanding physical service locations allows companies to reach more walk-in customers."
   },
   {
    "title": "Reliance enters Venezuela's oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC",
    "url": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
    "source": "Mint",
-   "outlets": 4,
-   "why": "Large joint investments in energy projects open new resource extraction and revenue opportunities."
-  },
-  {
-   "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
-   "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
-   "source": "Inc42",
    "outlets": 3,
-   "why": "Acquiring major stakes in growing brands allows companies to expand their product portfolio."
+   "why": "Entering international energy projects with major partners opens new operational opportunities."
   }
  ]
 };

@@ -414,13 +414,13 @@ window.EPISODES = {
 ],
 "Lenny's Podcast": [
 {
-"title": "How on earth does Google keep taking the AI lead?",
+"title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
 "id": "fWtz2rP38vs",
 "date": "2026-12-15",
 "dur": 4555
 },
 {
-"title": "A grounding conversation on what AI is not changing | Jeff Patton",
+"title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
 "id": "asPA1ke_c8c",
 "date": "2026-12-13",
 "dur": 4648
@@ -606,7 +606,7 @@ window.EPISODES = {
 "dur": 3942
 },
 {
-"title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
+"title": "Jensen Huang Grilled By Senate | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
 "id": "Ygv9N0p7CL8",
 "date": "2026-12-10",
 "dur": 5167
@@ -662,7 +662,7 @@ window.EPISODES = {
 ],
 "The Diary of a CEO": [
 {
-"title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+"title": "Are You Ready For The AI Financial Meltdown Coming In 2027?",
 "id": "H09zz0PMOIQ",
 "date": "2026-12-03",
 "dur": 7098
@@ -782,7 +782,7 @@ window.EPISODES = {
 ],
 "Alex Hormozi": [
 {
-"title": "Business Isn't Hard. It's Misunderstood.",
+"title": "Making Money Isn't Hard. It's Misunderstood.",
 "id": "tHSsOquoU5U",
 "date": "2026-12-14",
 "dur": 2282
