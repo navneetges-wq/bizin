@@ -90,3 +90,5 @@
 - 2026-12-16 11:56 UTC: Brief: today's brief already exists, skipped
 - 2026-12-16 17:31 UTC: Brief: today's brief already exists, skipped
 - 2026-12-16 19:26 UTC: Brief: today's brief already exists, skipped
+- 2026-12-17 06:21 UTC: Chose a new company from the news: Tata Motors
+- 2026-12-17 06:22 UTC: Tata Motors: NOT published (1 of 3 numbers in the text are not in the sources: ['2030'])
