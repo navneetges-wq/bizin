@@ -121,7 +121,7 @@ window.BizStreak = (function () {
     return t.d === today ? t : { d: today, s: 0, e: 0 };
   }
   // active time, and the freeze it earns, is counted by freeze.js (Shorts and podcast pages load it too)
-  if (!window.__bizTime) { const sc = document.createElement("script"); sc.src = "freeze.js?v=1"; sc.defer = true; document.head.appendChild(sc); }
+  if (!window.__bizTime) { const sc = document.createElement("script"); sc.src = "freeze.js?v=2"; sc.defer = true; document.head.appendChild(sc); }
 
   function ready(fn) { document.readyState === "loading" ? addEventListener("DOMContentLoaded", fn) : fn(); }
   function toast(h, p) {
