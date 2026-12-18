@@ -82,6 +82,9 @@ window.BizStreak = (function () {
     if (c && Array.isArray(c.f)) s.frozen = s.frozen.concat(c.f);
     if (fresh) s.freezes = c && typeof c.z === "number" ? Math.max(0, Math.min(MAXF, Math.floor(c.z))) : START;   // new users start with 2 freezes
     s.days = uniq(s.days); s.frozen = uniq(s.frozen);
+    let gifted = false;                                     // one-time gift: people who were here before freezes existed get 2 (the most you can hold)
+    if (fresh) s.gift = 1;
+    else if (!s.gift) { s.gift = 1; if (s.freezes < MAXF) { s.freezes = MAXF; gifted = true; } }
 
     // first open of a new day: use freezes to cover the days that were missed
     if (s.days.indexOf(today) < 0) {
@@ -102,6 +105,7 @@ window.BizStreak = (function () {
     const n = run(today, new Set(s.days), new Set(s.frozen));
     s.count = n; s.last = today; s.best = Math.max(s.best || 0, n);
     writeS(s);
+    if (gifted) toast("2 free streak freezes", "A thank-you gift. A freeze covers a day you miss. You can hold 2 at most.");
     out.count = s.count; out.best = s.best; out.days = s.days; out.frozen = s.frozen; out.today = today;
   }
   record();

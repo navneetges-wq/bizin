@@ -4,8 +4,8 @@
    - Icons: cache first.
    - Anything from other sites (news links, YouTube) is never touched.
    Bump VERSION only if you change this file's strategy. */
-const VERSION = "bizin-v65";
-const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "reports.html", "reports.js", "reports2.js", "reports_a.js", "reports_b.js", "reports_c.js", "reports_d.js", "reports_e.js", "reports_f.js", "reports_g.js", "about.html", "streak.html", "style.css?v=29", "chrome.js?v=26", "highlights.js", "manifest.webmanifest", "icons/streak-freeze.png", "icons/streak-freeze-96.png",
+const VERSION = "bizin-v66";
+const SHELL = ["./", "index.html", "learn.html", "jargon.html", "notes.html", "reports.html", "reports.js", "reports2.js", "reports_a.js", "reports_b.js", "reports_c.js", "reports_d.js", "reports_e.js", "reports_f.js", "reports_g.js", "about.html", "streak.html", "style.css?v=29", "chrome.js?v=27", "highlights.js", "manifest.webmanifest", "icons/streak-freeze.png", "icons/streak-freeze-96.png",
   "articles.js", "catalog.js", "shutdowns.js", "news.js", "podcasts.js", "shows.js", "effects.js", "effects_more.js", "terms_base.js", "terms_more.js",
   "terms_auto.js", "hot.js", "shorts.js", "shorts.html", "myclips.html", "clipeditor.js", "watch.html", "backup.js", "fonts/BricolageGrotesque-latin.woff2", "fonts/InstrumentSans-latin.woff2", "icons/icon-192.png", "icons/icon-512.png", "icons/logo-96.png", "icons/logo-256.png"];
 
