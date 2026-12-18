@@ -45,31 +45,118 @@ try { history.scrollRestoration = "manual"; } catch (e) {}
 /* Day streak: counts each calendar day (your device's time) the app is opened; a missed day resets it to 1.
    Every visited day is kept (up to 800) for the streak calendar. Stored only on this device. */
 window.BizStreak = (function () {
-  const KEY = "bizin.streak", day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const KEY = "bizin.streak", TKEY = "bizin.time", NKEY = "bizin.freezenote", MAXF = 2, NEED = 15 * 60;   // keep at most 2 freezes; 15 active minutes earns one
+  const day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const at = k => new Date(k + "T00:00:00");
+  const addDays = (k, n) => { const d = at(k); d.setDate(d.getDate() + n); return day(d); };
+  const gap = (a, b) => Math.round((at(b) - at(a)) / 864e5);
   const ck = () => { try { const m = document.cookie.match(/(?:^|; )bzs=([^;]*)/); return m ? JSON.parse(decodeURIComponent(m[1])) : null; } catch (e) { return null; } };
-  const out = { count: 0, best: 0, days: [], today: "" };
-  function record() {
-    const now = new Date(), today = day(now);
-    let s = { last: "", count: 0, best: 0, days: [] };
+  const uniq = a => Array.from(new Set(a)).sort();
+  const out = { count: 0, best: 0, days: [], frozen: [], today: "", max: MAXF, need: NEED };
+
+  // streak length ending on date k: visited days count, frozen days bridge a gap without counting
+  function run(k, have, ice) { let n = 0, d = k; while (true) { if (have.has(d)) n++; else if (!ice.has(d)) break; d = addDays(d, -1); } return n; }
+
+  function readS() {
+    let s = { last: "", count: 0, best: 0, days: [], frozen: [], freezes: 0 };
     try { s = Object.assign(s, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
     if (!Array.isArray(s.days)) s.days = [];
-    if (!s.days.length && s.count > 0 && s.last) {          // streak saved before the calendar existed: rebuild its days
-      const d = new Date(s.last + "T00:00:00");
-      for (let k = 0; k < s.count; k++) { s.days.unshift(day(d)); d.setDate(d.getDate() - 1); }
-    }
-    const c = ck(); if (c && Array.isArray(c.d)) s.days = s.days.concat(c.d);   // second copy survives a cleared localStorage
-    if (s.days.indexOf(today) < 0) s.days.push(today);
-    s.days = Array.from(new Set(s.days)).sort().slice(-800);
-    // the streak is read from the days themselves, so a lost or wrong counter can never break it
-    const have = new Set(s.days); let n = 0; const d = new Date(now);
-    while (have.has(day(d))) { n++; d.setDate(d.getDate() - 1); }
-    s.count = n; s.last = today; s.best = Math.max(s.best || 0, n);
+    if (!Array.isArray(s.frozen)) s.frozen = [];
+    s.freezes = Math.max(0, Math.min(MAXF, Math.floor(Number(s.freezes) || 0)));
+    return s;
+  }
+  function writeS(s) {
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
-    try { document.cookie = "bzs=" + encodeURIComponent(JSON.stringify({ d: s.days.slice(-60) })) + "; max-age=31536000; path=/; SameSite=Lax"; } catch (e) {}
-    out.count = s.count; out.best = s.best; out.days = s.days; out.today = today;
+    try { document.cookie = "bzs=" + encodeURIComponent(JSON.stringify({ d: s.days.slice(-60), f: s.frozen.slice(-30), z: s.freezes })) + "; max-age=31536000; path=/; SameSite=Lax"; } catch (e) {}
+  }
+
+  function record() {
+    const now = new Date(), today = day(now);
+    const fresh = !localStorage.getItem(KEY);
+    const s = readS();
+    if (!s.days.length && s.count > 0 && s.last) {          // streak saved before the calendar existed: rebuild its days
+      let d = s.last; for (let k = 0; k < s.count; k++) { s.days.unshift(d); d = addDays(d, -1); }
+    }
+    const c = ck();                                         // second copy survives a cleared localStorage
+    if (c && Array.isArray(c.d)) s.days = s.days.concat(c.d);
+    if (c && Array.isArray(c.f)) s.frozen = s.frozen.concat(c.f);
+    if (fresh && c && typeof c.z === "number") s.freezes = Math.max(0, Math.min(MAXF, Math.floor(c.z)));
+    s.days = uniq(s.days); s.frozen = uniq(s.frozen);
+
+    // first open of a new day: use freezes to cover the days that were missed
+    if (s.days.indexOf(today) < 0) {
+      const prev = s.days.filter(d => d < today).pop();
+      if (prev) {
+        const open = [];
+        for (let k = 1; k < gap(prev, today); k++) { const dk = addDays(prev, k); if (s.frozen.indexOf(dk) < 0) open.push(dk); }
+        if (open.length && open.length <= s.freezes) {
+          const before = run(prev, new Set(s.days), new Set(s.frozen));
+          s.frozen = uniq(s.frozen.concat(open)); s.freezes -= open.length;
+          try { localStorage.setItem(NKEY, JSON.stringify({ days: open, left: s.freezes, streak: before, used: open.length })); } catch (e) {}
+        }
+      }
+      s.days.push(today);
+    }
+    s.days = uniq(s.days).slice(-800);
+    s.frozen = s.frozen.filter(d => d >= s.days[0]).slice(-120);
+    const n = run(today, new Set(s.days), new Set(s.frozen));
+    s.count = n; s.last = today; s.best = Math.max(s.best || 0, n);
+    writeS(s);
+    out.count = s.count; out.best = s.best; out.days = s.days; out.frozen = s.frozen; out.today = today;
   }
   record();
+  Object.defineProperty(out, "freezes", { get: () => readS().freezes, enumerable: true });
+  Object.defineProperty(out, "seconds", { get: () => loadT().s, enumerable: true });
   try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}   // ask the phone not to clear BizIn's data
+
+  /* Time spent: counts only while BizIn is on screen and you are doing something (scroll, tap, type). 15 minutes in a day earns a freeze, if you hold fewer than 2. */
+  function loadT() {
+    const today = day(new Date());
+    let t = { d: "", s: 0, e: 0 };
+    try { t = Object.assign(t, JSON.parse(localStorage.getItem(TKEY) || "{}")); } catch (e) {}
+    return t.d === today ? t : { d: today, s: 0, e: 0 };
+  }
+  let lastAct = Date.now(), lastTick = Date.now();
+  ["pointerdown", "keydown", "scroll", "touchmove", "wheel"].forEach(ev => addEventListener(ev, () => { lastAct = Date.now(); }, { passive: true, capture: true }));
+  setInterval(() => {
+    const t0 = Date.now(), dt = Math.min(10, (t0 - lastTick) / 1000); lastTick = t0;
+    if (document.visibilityState !== "visible" || t0 - lastAct > 120000) return;
+    const t = loadT(); t.s += dt;
+    if (!t.e && t.s >= NEED) {
+      t.e = 1;
+      const s = readS();
+      if (s.freezes < MAXF) { s.freezes++; writeS(s); toast("Streak freeze earned", "You now hold " + s.freezes + " of " + MAXF + "."); }   // at 2 already: nothing is added
+    }
+    try { localStorage.setItem(TKEY, JSON.stringify(t)); } catch (e) {}
+  }, 5000);
+
+  function ready(fn) { document.readyState === "loading" ? addEventListener("DOMContentLoaded", fn) : fn(); }
+  function toast(h, p) {
+    ready(() => {
+      const el = document.createElement("div"); el.className = "frz-toast"; el.setAttribute("role", "status");
+      el.innerHTML = '<img src="icons/streak-freeze-96.png" alt=""><div><b></b><span></span></div>';
+      el.querySelector("b").textContent = h; el.querySelector("span").textContent = p;
+      document.body.appendChild(el); requestAnimationFrame(() => el.classList.add("on"));
+      setTimeout(() => { el.classList.remove("on"); setTimeout(() => el.remove(), 400); }, 5000);
+    });
+  }
+  // told once, the first time BizIn is opened after a freeze was used
+  ready(() => {
+    let n = null; try { n = JSON.parse(localStorage.getItem(NKEY) || "null"); } catch (e) {}
+    if (!n || !n.days) return;
+    const nice = k => { const d = at(k); return d.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" }); };
+    const yest = addDays(out.today, -1);
+    const when = n.days.length === 1 ? (n.days[0] === yest ? "yesterday" : nice(n.days[0])) : n.days.map(nice).join(" and ");
+    const veil = document.createElement("div"); veil.className = "frz-veil"; veil.setAttribute("role", "dialog"); veil.setAttribute("aria-modal", "true"); veil.setAttribute("aria-label", "Streak freeze used");
+    veil.innerHTML = '<div class="frz-card"><img src="icons/streak-freeze.png" alt=""><h3></h3><p class="a"></p><p class="b"></p><button type="button">Got it</button></div>';
+    veil.querySelector("h3").textContent = n.used > 1 ? n.used + " streak freezes used" : "Streak freeze used";
+    veil.querySelector(".a").textContent = "You missed " + when + ", so a streak freeze covered it. Your " + (n.streak || out.count) + "-day streak is safe.";
+    veil.querySelector(".b").textContent = "Freezes left: " + n.left + " of " + MAXF + ". Spend 15 minutes in BizIn in a day to earn one.";
+    document.body.appendChild(veil); requestAnimationFrame(() => veil.classList.add("on"));
+    const close = () => { try { localStorage.removeItem(NKEY); } catch (e) {} veil.classList.remove("on"); setTimeout(() => veil.remove(), 300); };
+    veil.querySelector("button").onclick = close; veil.addEventListener("click", e => { if (e.target === veil) close(); });
+  });
+
   document.addEventListener("visibilitychange", () => {          // app left open past midnight: count the new day
     if (document.visibilityState === "visible" && out.today !== day(new Date())) location.reload();
   });

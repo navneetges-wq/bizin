@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Streak — BizIn</title>
-<link rel="stylesheet" href="style.css?v=27">
+<link rel="stylesheet" href="style.css?v=29">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -35,6 +35,19 @@
   .stats { display: flex; gap: 38px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
   .stats div b { display: block; font: 600 26px var(--serif); }
   .stats div span { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .frz { margin-top: 26px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
+  .frzhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+  .frzhead h2 { margin: 0; font: 600 12px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .frzhead span { font: 600 14px var(--sans); }
+  .frzrow { display: flex; align-items: center; gap: 12px; }
+  .frzrow .slot { width: 46px; height: 46px; flex: none; transition: opacity .3s, filter .3s; }
+  .frzrow .slot.off { opacity: .28; filter: grayscale(1); }
+  .frzinfo { flex: 1; min-width: 0; margin-left: 6px; }
+  .frzinfo .bar { height: 8px; border-radius: 8px; background: rgba(255,255,255,.1); overflow: hidden; }
+  .frzinfo .bar i { display: block; height: 100%; width: 0; background: #5cc8ff; border-radius: 8px; transition: width .6s; }
+  .frzinfo p { margin: 8px 0 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .d.ice .dot { background: rgba(92,200,255,.18); border: 1px solid rgba(92,200,255,.6); }
+  .d.ice .dot img { width: 22px; height: 22px; }
   .rule { margin-top: 26px; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
 </style>
 <meta name="description" content="Your BizIn day streak.">
@@ -44,6 +57,14 @@
 <main class="streak">
   <div class="big"><b id="n">0</b><span id="lbl">day streak</span></div>
   <p class="note" id="note"></p>
+
+  <section class="frz" id="frz" aria-label="Streak freezes">
+    <div class="frzhead"><h2>Streak freezes</h2><span id="frzCount">0 of 2</span></div>
+    <div class="frzrow">
+      <img class="slot off" id="f1" src="icons/streak-freeze-96.png" alt=""><img class="slot off" id="f2" src="icons/streak-freeze-96.png" alt="">
+      <div class="frzinfo"><div class="bar"><i id="frzBar"></i></div><p id="frzTxt"></p></div>
+    </div>
+  </section>
 
   <section class="cal">
     <div class="calhead">
@@ -56,13 +77,13 @@
 
   <div class="stats"><div><b id="best">0</b><span>Best streak</span></div><div><b id="total">0</b><span>Days visited</span></div></div>
   <div class="remind" id="remind" data-always="1" hidden style="margin-top:26px"><span class="rm-ico">🔔</span><p class="rm-msg">Get a nudge at 8 AM so your streak never breaks.</p><button class="rm-on">Turn on</button></div>
-  <p class="rule">A day counts when you open BizIn. Miss a day and the streak starts again. Kept only on this device.</p>
+  <p class="rule">A day counts when you open BizIn. If you miss a day, a streak freeze is used on its own to keep your streak, and BizIn tells you when you come back. You can hold 2 freezes at most. Spend 15 minutes in BizIn in a day to earn one (only while you hold fewer than 2). Time counts while BizIn is open and you are scrolling or tapping. Kept only on this device.</p>
 </main>
-<script src="chrome.js?v=24" defer></script>
+<script src="chrome.js?v=25" defer></script>
 <script>
 addEventListener("DOMContentLoaded", () => {
   const S = window.BizStreak || { count: 0, best: 0, days: [], today: "" };
-  const on = new Set(S.days), $ = id => document.getElementById(id);
+  const on = new Set(S.days), fz = new Set(S.frozen || []), $ = id => document.getElementById(id);
   const key = (y, m, d) => y + "-" + String(m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   $("n").textContent = S.count; $("lbl").textContent = S.count === 1 ? "day" : "day streak";
   $("note").textContent = S.count >= 7 ? "Look at you, showing up." : S.count >= 2 ? "Keep it going." : "Come back tomorrow to start a streak.";
@@ -77,11 +98,13 @@ addEventListener("DOMContentLoaded", () => {
     for (let i = 0; i < lead; i++) h += "<div></div>";
     for (let d = 1; d <= dim; d++) {
       const k = key(y, m, d), col = (lead + d - 1) % 7, isOn = on.has(k);
-      const prevOn = col > 0 && d > 1 && on.has(key(y, m, d - 1)), nextOn = col < 6 && d < dim && on.has(key(y, m, d + 1));
+      const isIce = !isOn && fz.has(k), lit = x => on.has(x) || fz.has(x);
+      const prevOn = col > 0 && d > 1 && lit(key(y, m, d - 1)), nextOn = col < 6 && d < dim && lit(key(y, m, d + 1));
       const future = new Date(y, m, d) > t && k !== S.today;
-      h += `<div class="d${isOn ? " on" : ""}${k === S.today ? " today" : ""}${future ? " future" : ""}">` +
-        (isOn && prevOn ? '<i class="band l"></i>' : "") + (isOn && nextOn ? '<i class="band r"></i>' : "") +
-        `<span class="dot">${isOn ? CHECK : d}</span></div>`;
+      const band = isOn || isIce;
+      h += `<div class="d${isOn ? " on" : ""}${isIce ? " ice" : ""}${k === S.today ? " today" : ""}${future ? " future" : ""}">` +
+        (band && prevOn ? '<i class="band l"></i>' : "") + (band && nextOn ? '<i class="band r"></i>' : "") +
+        `<span class="dot">${isOn ? CHECK : isIce ? '<img src="icons/streak-freeze-96.png" alt="Streak freeze">' : d}</span></div>`;
     }
     $("grid").innerHTML = h;
     $("prev").disabled = y === minY && m === minM; $("next").disabled = y === t.getFullYear() && m === t.getMonth();
@@ -89,6 +112,17 @@ addEventListener("DOMContentLoaded", () => {
   $("prev").onclick = () => { m--; if (m < 0) { m = 11; y--; } draw(); };
   $("next").onclick = () => { m++; if (m > 11) { m = 0; y++; } draw(); };
   draw();
+  // freezes held and today's progress toward the next one
+  function paintFreeze() {
+    const left = S.freezes, mins = Math.floor(S.seconds / 60), need = Math.round(S.need / 60);
+    $("frzCount").textContent = left + " of " + S.max;
+    $("f1").classList.toggle("off", left < 1); $("f2").classList.toggle("off", left < 2);
+    $("frzBar").style.width = Math.min(100, S.seconds / S.need * 100) + "%";
+    $("frzTxt").textContent = left >= S.max ? "You hold the most you can (" + S.max + "). More reading will not add any."
+      : S.seconds >= S.need ? "You spent " + need + " minutes today. Your next freeze is earned."
+      : mins + " of " + need + " minutes today. Reach " + need + " to earn a freeze.";
+  }
+  paintFreeze(); setInterval(paintFreeze, 5000);
 });
 </script>
 </body>
