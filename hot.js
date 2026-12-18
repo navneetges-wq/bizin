@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "label": "Today",
- "updated": "2026-12-17 19:12 IST",
+ "updated": "2026-12-18 11:19 IST",
  "items": [
   {
-   "title": "Amazon Pay India CEO Vikas Bansal Quits",
-   "url": "https://inc42.com/buzz/amazon-pay-india-ceo-vikas-bansal-quits/",
-   "source": "Inc42",
+   "title": "Adani Group in talks with IndiGo co-founder Gangwal over airline venture",
+   "url": "https://www.business-standard.com/companies/news/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-126121800082_1.html",
+   "source": "Business Standard",
    "outlets": 5,
-   "why": "Leadership changes at the top level impact how companies operate and plan for the future."
+   "why": "New airline partnerships can create fresh market opportunities and alter competitive landscapes."
   },
   {
-   "title": "Deepika Padukone's beauty brand 82°E gets a new boss as Nykaa acquires majority stake",
-   "url": "https://www.businesstoday.in/latest/corporate/story/deepika-padukones-beauty-brand-82dege-gets-a-new-boss-as-nykaa-acquires-majority-stake-573576-2026-12-16?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 3,
-   "why": "Acquisitions and changes in leadership alter brand ownership and strategic direction."
-  },
-  {
-   "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
-   "url": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/",
-   "source": "Inc42",
-   "outlets": 3,
-   "why": "Securing capital in specific technology sectors enables businesses to fund future growth."
-  },
-  {
-   "title": "Delhivery opens 4,580 centres across India for walk-in bookings",
-   "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+   "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+   "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
    "source": "YourStory",
    "outlets": 3,
-   "why": "Expanding physical service locations allows companies to reach more walk-in customers."
+   "why": "Securing major funding helps health startups scale operations and expand their reach."
   },
   {
-   "title": "Reliance enters Venezuela's oil exploration and production sector with $7.5 billion project alongside Repsol, ONGC",
-   "url": "https://www.livemint.com/companies/news/reliance-enters-venezuelas-oil-exploration-and-production-sector-with-7-5-billion-project-alongside-repsol-ongc-11797477735318.html",
-   "source": "Mint",
+   "title": "A turbulent year for Tata; Ambani and Adani emerge as winners in 2026",
+   "url": "https://www.business-standard.com/companies/news/a-turbulent-year-for-tata-ambani-and-adani-emerge-as-winners-in-2026-126121800076_1.html",
+   "source": "Business Standard",
    "outlets": 3,
-   "why": "Entering international energy projects with major partners opens new operational opportunities."
+   "why": "Market shifts and changing industry leaders require businesses to adapt their competitive strategies."
+  },
+  {
+   "title": "Tata Motors, Skoda to hike car prices by up to Rs 35,000 and 3% from January",
+   "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-skoda-to-hike-car-prices-by-up-to-rs-35000-and-3-from-january/articleshow/136831679.cms",
+   "source": "ET Auto",
+   "outlets": 3,
+   "why": "Rising vehicle production costs often necessitate strategic adjustments to retail pricing."
+  },
+  {
+   "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+   "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Teaming up with major brands allows companies to offer expanded customer service options."
   }
  ]
 };

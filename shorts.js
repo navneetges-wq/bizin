@@ -99,6 +99,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The 3 layers of AI you need to understand #tech #future #ai",
+"id": "RNzDuh2oPHU",
+"show": "Masters of Scale",
+"date": "2026-12-16",
+"dur": 52,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Sharks की हँसी क्यों बंद नहीं हो रही Pitcher की बात सुनकर? | Funny Moment |",
+"id": "tvxD26WsOkM",
+"show": "Shark Tank India",
+"date": "2026-12-16",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Indian Coffee Is Taking Over",
 "id": "amgAY4n7UFg",
 "show": "WTF is…",
@@ -165,17 +187,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What we give up when we let AI think for us #ai",
-"id": "OnTqim8E7tU",
-"show": "Masters of Scale",
-"date": "2026-12-15",
-"dur": 65,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
 "title": "The Best Startup Ideas Pick You",
 "id": "b4smxP8kHJo",
 "show": "Y Combinator",
@@ -183,17 +194,6 @@ window.SHORTS = [
 "dur": 119,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "‘P-TAL’ को सभी Sharks ने दिए Back-to-Back Offers | Pitcher Moment |",
-"id": "XekMAQEpDnE",
-"show": "Shark Tank India",
-"date": "2026-12-15",
-"dur": 60,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -540,13 +540,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Tax credits and deductions work differently",
-"id": "elFuyTJxDBc",
+"title": "Watch me fuck up",
+"id": "8cwYadmpXYo",
 "show": "Leila Hormozi",
-"date": "2026-12-16",
-"dur": 68,
+"date": "2026-12-17",
+"dur": 22,
 "cats": [
-"Money",
 "Sales & marketing",
 "Leadership"
 ]
@@ -630,6 +629,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What we give up when we let AI think for us #ai",
+"id": "OnTqim8E7tU",
+"show": "Masters of Scale",
+"date": "2026-12-15",
+"dur": 65,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "‘P-TAL’ को सभी Sharks ने दिए Back-to-Back Offers | Pitcher Moment |",
+"id": "XekMAQEpDnE",
+"show": "Shark Tank India",
+"date": "2026-12-15",
+"dur": 60,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Kiran Mazumdar-Shaw: \"My Father Created Kingfisher\"",
 "id": "f37YueT3zDk",
 "show": "WTF is…",
@@ -700,18 +721,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What happens when your start-up can't charge customers?  #startup #founder",
-"id": "Ai1ZTwhGMdA",
-"show": "Masters of Scale",
-"date": "2026-12-14",
-"dur": 67,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Startups & AI"
-]
-},
-{
 "title": "Building a Cargo Plane With No Pilot",
 "id": "_3gYwLZ-9Ms",
 "show": "Y Combinator",
@@ -719,17 +728,6 @@ window.SHORTS = [
 "dur": 98,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Goenchi Ka Market Size Kitna Hai? | Pitcher Moment |",
-"id": "nhxST3ej9LA",
-"show": "Shark Tank India",
-"date": "2026-12-14",
-"dur": 58,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -1058,12 +1056,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ironically, I'm wearing Chanel right now",
-"id": "3vnnL1jW9Vg",
+"title": "Tax credits and deductions work differently",
+"id": "elFuyTJxDBc",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 43,
+"dur": 68,
 "cats": [
+"Money",
 "Sales & marketing",
 "Leadership"
 ]
@@ -1146,6 +1145,29 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What happens when your start-up can't charge customers?  #startup #founder",
+"id": "Ai1ZTwhGMdA",
+"show": "Masters of Scale",
+"date": "2026-12-14",
+"dur": 67,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "Goenchi Ka Market Size Kitna Hai? | Pitcher Moment |",
+"id": "nhxST3ej9LA",
+"show": "Shark Tank India",
+"date": "2026-12-14",
+"dur": 58,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Why India's Black Money Always Ends Up in Real Estate",
 "id": "lQEez_mS6XE",
 "show": "WTF is…",
@@ -1216,16 +1238,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why you shouldn't lock in your career path yet #careergoals #students",
-"id": "WXM-3GhR1aQ",
-"show": "Masters of Scale",
-"date": "2026-12-13",
-"dur": 72,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "Thank you for an amazing time Taipei 🇹🇼",
 "id": "wWvvTEZN1SU",
 "show": "Y Combinator",
@@ -1233,17 +1245,6 @@ window.SHORTS = [
 "dur": 63,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "'Arata' Ke Founders Ne Growth Ke Liye Kiya Zordaar Struggle! | Pitcher Moment |",
-"id": "V5yAoXsrZAA",
-"show": "Shark Tank India",
-"date": "2026-12-12",
-"dur": 60,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -1528,11 +1529,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "They have not learned and two",
-"id": "fntM24w-P9o",
+"title": "Ironically, I'm wearing Chanel right now",
+"id": "3vnnL1jW9Vg",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 48,
+"dur": 43,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -1619,6 +1620,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why you shouldn't lock in your career path yet #careergoals #students",
+"id": "WXM-3GhR1aQ",
+"show": "Masters of Scale",
+"date": "2026-12-13",
+"dur": 72,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Loss Ki Kahani Bhi Founder Ne Haste-Haste Sunayi! | Pitcher Moment |",
+"id": "dmLJYQS3pf8",
+"show": "Shark Tank India",
+"date": "2026-12-13",
+"dur": 60,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "\"More Money Doesn't Bring Happiness\"",
 "id": "IJPg8nkcSIk",
 "show": "WTF is…",
@@ -1687,17 +1709,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Centaur, cyborg or conjurer: How do you work with AI? #ai  #technology",
-"id": "OC2Mo_v523s",
-"show": "Masters of Scale",
-"date": "2026-12-13",
-"dur": 61,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
 "title": "The First Bluetooth Connection to Space",
 "id": "IK9YQrcP9K8",
 "show": "Y Combinator",
@@ -1705,17 +1716,6 @@ window.SHORTS = [
 "dur": 117,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "New Shark Alert! 🦈 | Shark Tank India Season 6",
-"id": "eq10LjKCuJk",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 13,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -1971,11 +1971,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Turn expertise into a named system",
-"id": "VX9R-ZLG3Fg",
+"title": "They have not learned and two",
+"id": "fntM24w-P9o",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 43,
+"dur": 48,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -2060,6 +2060,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Centaur, cyborg or conjurer: How do you work with AI? #ai  #technology",
+"id": "OC2Mo_v523s",
+"show": "Masters of Scale",
+"date": "2026-12-13",
+"dur": 61,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "'Arata' Ke Founders Ne Growth Ke Liye Kiya Zordaar Struggle! | Pitcher Moment |",
+"id": "V5yAoXsrZAA",
+"show": "Shark Tank India",
+"date": "2026-12-12",
+"dur": 60,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "THE INDIAN DREAM",
 "id": "GXTp1cs9Xkg",
 "show": "WTF is…",
@@ -2128,17 +2150,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What you lose when you stay at a safe company #entrepreneur #leadership",
-"id": "AfzHgnzo_8I",
-"show": "Masters of Scale",
-"date": "2026-12-11",
-"dur": 62,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "Building Rockets to Industrialize Space",
 "id": "FZcj_5EorEU",
 "show": "Y Combinator",
@@ -2146,17 +2157,6 @@ window.SHORTS = [
 "dur": 116,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Anupam Ki Search History Hui Leak! | Shark Tank India Season 6",
-"id": "_65bkcFkZ3Q",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 60,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -2414,11 +2414,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The three most common traits of hyper successful people",
-"id": "KGVxl1JDMPk",
+"title": "Turn expertise into a named system",
+"id": "VX9R-ZLG3Fg",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 25,
+"dur": 43,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -2501,6 +2501,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What you lose when you stay at a safe company #entrepreneur #leadership",
+"id": "AfzHgnzo_8I",
+"show": "Masters of Scale",
+"date": "2026-12-11",
+"dur": 62,
+"cats": [
+"Founders",
+"Leadership"
+]
+},
+{
+"title": "New Shark Alert! 🦈 | Shark Tank India Season 6",
+"id": "eq10LjKCuJk",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 13,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Is AI Good For Luxury Brands?",
 "id": "c5clGd7HFeU",
 "show": "WTF is…",
@@ -2568,16 +2590,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How to know if you're on the right path #inspiration #career #success",
-"id": "RrROkxDEXCo",
-"show": "Masters of Scale",
-"date": "2026-12-10",
-"dur": 43,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "Paul Graham: Startups Are in the Perfect Position",
 "id": "7t-cUDouVkw",
 "show": "Y Combinator",
@@ -2585,18 +2597,6 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "\"I Love The Name Of The Brand!\" Kis Shark Ne Kaha Aisa? | Pitcher Moment |",
-"id": "VqHrpYYHFD0",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 44,
-"cats": [
-"Founders",
-"Sales & marketing",
-"India"
 ]
 },
 {
@@ -2837,11 +2837,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The experience behind the dumpster story",
-"id": "tCRs0f7xy4s",
+"title": "The three most common traits of hyper successful people",
+"id": "KGVxl1JDMPk",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 44,
+"dur": 25,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -2929,6 +2929,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to know if you're on the right path #inspiration #career #success",
+"id": "RrROkxDEXCo",
+"show": "Masters of Scale",
+"date": "2026-12-10",
+"dur": 43,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Anupam Ki Search History Hui Leak! | Shark Tank India Season 6",
+"id": "_65bkcFkZ3Q",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 60,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "India's Next Big Habit Change",
 "id": "VyYzatbMSb8",
 "show": "WTF is…",
@@ -2995,17 +3016,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why the IRS could file your taxes for you #elonmusk  #finance",
-"id": "qPlAXToqEj4",
-"show": "Masters of Scale",
-"date": "2026-12-09",
-"dur": 65,
-"cats": [
-"Founders",
-"Money"
-]
-},
-{
 "title": "Startup School Europe 2027!",
 "id": "8gOkTwEHTP8",
 "show": "Y Combinator",
@@ -3013,17 +3023,6 @@ window.SHORTS = [
 "dur": 27,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Suna Hai, Tank Mein Nayi Shark Aayi Hai! | Shark Tank India Season 6",
-"id": "NY2f621xZ1E",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 31,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -3254,11 +3253,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Price alone doesn’t determine whether an offer needs a sales call",
-"id": "b_OfeqYIfOE",
+"title": "The experience behind the dumpster story",
+"id": "tCRs0f7xy4s",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 41,
+"dur": 44,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -3341,6 +3340,29 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why the IRS could file your taxes for you #elonmusk  #finance",
+"id": "qPlAXToqEj4",
+"show": "Masters of Scale",
+"date": "2026-12-09",
+"dur": 65,
+"cats": [
+"Founders",
+"Money"
+]
+},
+{
+"title": "\"I Love The Name Of The Brand!\" Kis Shark Ne Kaha Aisa? | Pitcher Moment |",
+"id": "VqHrpYYHFD0",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 44,
+"cats": [
+"Founders",
+"Sales & marketing",
+"India"
+]
+},
+{
 "title": "The Funniest Short You'll Watch Today",
 "id": "LSf5MU2U-1g",
 "show": "WTF is…",
@@ -3406,17 +3428,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why making money and giving it away isn't enough",
-"id": "9pyKaCA1-Pc",
-"show": "Masters of Scale",
-"date": "2026-12-08",
-"dur": 59,
-"cats": [
-"Founders",
-"Money"
-]
-},
-{
 "title": "We’ll Be Inferior to Our Grandchildren—and That’s Great",
 "id": "tgK-mPtgCCU",
 "show": "Y Combinator",
@@ -3424,17 +3435,6 @@ window.SHORTS = [
 "dur": 32,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Shark Tank India Season 6 Is Now Filming! | Shark Tank India Season 6",
-"id": "w6yT4yYz7yQ",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 26,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -3666,11 +3666,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The first 20",
-"id": "NnDFfdz5DY4",
+"title": "Price alone doesn’t determine whether an offer needs a sales call",
+"id": "b_OfeqYIfOE",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 42,
+"dur": 41,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -3754,6 +3754,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why making money and giving it away isn't enough",
+"id": "9pyKaCA1-Pc",
+"show": "Masters of Scale",
+"date": "2026-12-08",
+"dur": 59,
+"cats": [
+"Founders",
+"Money"
+]
+},
+{
+"title": "Suna Hai, Tank Mein Nayi Shark Aayi Hai! | Shark Tank India Season 6",
+"id": "NY2f621xZ1E",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 31,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "What Makes Plaksha University Different?",
 "id": "OSElpbjwcOc",
 "show": "WTF is…",
@@ -3823,16 +3845,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Eric Ries on why companies get worse as they scale",
-"id": "P23m6l2dmoU",
-"show": "Masters of Scale",
-"date": "2026-12-06",
-"dur": 37,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "Engineers Make Great Founders",
 "id": "lqdc1MeyIfs",
 "show": "Y Combinator",
@@ -3840,17 +3852,6 @@ window.SHORTS = [
 "dur": 159,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Big Ideas & New Shark Alert! 🦈 | Shark Tank India Season 6",
-"id": "SSp7pUCpFV0",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 45,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4085,11 +4086,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Is a complete counterintuitive",
-"id": "g8Yc3tRU1iw",
+"title": "The first 20",
+"id": "NnDFfdz5DY4",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 24,
+"dur": 42,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -4175,6 +4176,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Eric Ries on why companies get worse as they scale",
+"id": "P23m6l2dmoU",
+"show": "Masters of Scale",
+"date": "2026-12-06",
+"dur": 37,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Shark Tank India Season 6 Is Now Filming! | Shark Tank India Season 6",
+"id": "w6yT4yYz7yQ",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 26,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "How Nikita Bier Sold Two Viral Social Apps to Facebook and Discord",
 "id": "8qv6tsI62ek",
 "show": "WTF is…",
@@ -4230,16 +4252,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Adam Grant on practicing conflict with low-stakes debates",
-"id": "phGJLpYUddo",
-"show": "Masters of Scale",
-"date": "2026-12-05",
-"dur": 50,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "AI for the Air-Gapped Economy",
 "id": "x21EgQzfZaM",
 "show": "Y Combinator",
@@ -4247,17 +4259,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Sahil Khattar Is Overjoyed to Host the New Shark Tank Show! | Shark Tank India Season 6",
-"id": "LGZuU2XpWtE",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 33,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4340,7 +4341,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Leaders Must Think for Themselves Before Using AI #Leadership",
+"title": "Why Leaders Must Think for Themselves Before Using AI",
 "id": "Q91b-lrpsKw",
 "show": "The Leadership Podcast",
 "date": "2026-11-12",
@@ -4459,11 +4460,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "It's the stack of skills that creates exceptional outcomes",
-"id": "CigYqGSA0A4",
+"title": "Is a complete counterintuitive",
+"id": "g8Yc3tRU1iw",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 30,
+"dur": 24,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -4517,7 +4518,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The #1 Conversation HACK!",
+"title": "The Conversation HACK!",
 "id": "m5G8C1nDJWs",
 "show": "Chris Voss",
 "date": "2026-12-11",
@@ -4544,6 +4545,27 @@ window.SHORTS = [
 "dur": 70,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Adam Grant on practicing conflict with low-stakes debates",
+"id": "phGJLpYUddo",
+"show": "Masters of Scale",
+"date": "2026-12-05",
+"dur": 50,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Big Ideas & New Shark Alert! 🦈 | Shark Tank India Season 6",
+"id": "SSp7pUCpFV0",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 45,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -4604,17 +4626,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why investors are measuring impact all wrong",
-"id": "qJHv6a1_EGk",
-"show": "Masters of Scale",
-"date": "2026-12-05",
-"dur": 51,
-"cats": [
-"Founders",
-"Money"
-]
-},
-{
 "title": "AI for City Hall",
 "id": "VoSVN7H07-Q",
 "show": "Y Combinator",
@@ -4622,17 +4633,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "New Shark Alert: Meet Rahul Joseph! 🦈| Shark Tank India Season 6",
-"id": "k4slxuLx1cM",
-"show": "Shark Tank India",
-"date": "2026-12-11",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -4829,11 +4829,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's up man?",
-"id": "fVO9_eEWzDQ",
+"title": "It's the stack of skills that creates exceptional outcomes",
+"id": "CigYqGSA0A4",
 "show": "Leila Hormozi",
 "date": "2026-12-16",
-"dur": 108,
+"dur": 30,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -4889,7 +4889,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "STOP Saying \"How Are You?\" #motivation #negotiation #podcast",
+"title": "STOP Saying \"How Are You?\"",
 "id": "xtiUSSBLA6s",
 "show": "Chris Voss",
 "date": "2026-12-11",
@@ -4916,6 +4916,28 @@ window.SHORTS = [
 "dur": 67,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Why investors are measuring impact all wrong",
+"id": "qJHv6a1_EGk",
+"show": "Masters of Scale",
+"date": "2026-12-05",
+"dur": 51,
+"cats": [
+"Founders",
+"Money"
+]
+},
+{
+"title": "Sahil Khattar Is Overjoyed to Host the New Shark Tank Show! | Shark Tank India Season 6",
+"id": "LGZuU2XpWtE",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 33,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -4975,17 +4997,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Signal's president on why AI agents break encryption",
-"id": "CcJZ53LbtRo",
-"show": "Masters of Scale",
-"date": "2026-12-04",
-"dur": 79,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
 "title": "LLMs That Write Well",
 "id": "674Efd5Scfg",
 "show": "Y Combinator",
@@ -4993,18 +5004,6 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Founder Ke Product Par Sabhi Sharks Ne Rakha Apna POV! | Pitcher Moment |",
-"id": "PukqnuatBPk",
-"show": "Shark Tank India",
-"date": "2026-12-10",
-"dur": 41,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -5181,11 +5180,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I heard a piece of content from Gary",
-"id": "gB0ZtPbemHg",
+"title": "What's up man?",
+"id": "fVO9_eEWzDQ",
 "show": "Leila Hormozi",
-"date": "2026-12-15",
-"dur": 36,
+"date": "2026-12-16",
+"dur": 108,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -5271,6 +5270,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Signal's president on why AI agents break encryption",
+"id": "CcJZ53LbtRo",
+"show": "Masters of Scale",
+"date": "2026-12-04",
+"dur": 79,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "New Shark Alert: Meet Rahul Joseph! 🦈| Shark Tank India Season 6",
+"id": "k4slxuLx1cM",
+"show": "Shark Tank India",
+"date": "2026-12-11",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "I Spent 18 Months Trying To Build A New City",
 "id": "tN37_7y-JVU",
 "show": "WTF is…",
@@ -5295,7 +5316,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Earn 12% interest on new EV | #LLAShorts 1710",
+"title": "Earn 12% interest on new EV | 1710",
 "id": "Tk4-j4l7uYc",
 "show": "Labour Law Advisor",
 "date": "2026-12-02",
@@ -5325,17 +5346,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why being close friends with your co-founder can backfire",
-"id": "rGRA0zSaS5s",
-"show": "Masters of Scale",
-"date": "2026-12-03",
-"dur": 55,
-"cats": [
-"Founders",
-"Sales & marketing"
-]
-},
-{
 "title": "Vertical Foundation Models",
 "id": "LI9NqE2iIqg",
 "show": "Y Combinator",
@@ -5343,18 +5353,6 @@ window.SHORTS = [
 "dur": 65,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Anupam Ne Har Product Ko Bareeki Se Parkha! | Pitcher Moment |",
-"id": "8H-Z_E-gMGg",
-"show": "Shark Tank India",
-"date": "2026-12-09",
-"dur": 45,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
 ]
 },
 {
@@ -5504,11 +5502,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Business is like starting to run a marathon",
-"id": "DPnnCz2ivhA",
+"title": "I heard a piece of content from Gary",
+"id": "gB0ZtPbemHg",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 37,
+"dur": 36,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -5594,6 +5592,29 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why being close friends with your co-founder can backfire",
+"id": "rGRA0zSaS5s",
+"show": "Masters of Scale",
+"date": "2026-12-03",
+"dur": 55,
+"cats": [
+"Founders",
+"Sales & marketing"
+]
+},
+{
+"title": "Founder Ke Product Par Sabhi Sharks Ne Rakha Apna POV! | Pitcher Moment |",
+"id": "PukqnuatBPk",
+"show": "Shark Tank India",
+"date": "2026-12-10",
+"dur": 41,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
 "title": "Funny Story Of OYO Founder Ritesh Agarwal At The US Embassy",
 "id": "y5GrRebbcVs",
 "show": "WTF is…",
@@ -5652,17 +5673,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why space could be AI's next big frontier",
-"id": "_HWIbgdfzhk",
-"show": "Masters of Scale",
-"date": "2026-12-01",
-"dur": 50,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
 "title": "Own Your Intelligence",
 "id": "DzblM1Mc-J8",
 "show": "Y Combinator",
@@ -5670,17 +5680,6 @@ window.SHORTS = [
 "dur": 89,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Cinema Ke Deewane Pahunche Sharks Ke Saamne Pitch Karne! | Pitcher Moment |",
-"id": "Vb0rHOblSTE",
-"show": "Shark Tank India",
-"date": "2026-12-09",
-"dur": 46,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -5833,11 +5832,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Capture a new hire’s fresh perspective before your habits become theirs",
-"id": "7vcGEe-kbB4",
+"title": "Business is like starting to run a marathon",
+"id": "DPnnCz2ivhA",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 43,
+"dur": 37,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -5923,6 +5922,29 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why space could be AI's next big frontier",
+"id": "_HWIbgdfzhk",
+"show": "Masters of Scale",
+"date": "2026-12-01",
+"dur": 50,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Anupam Ne Har Product Ko Bareeki Se Parkha! | Pitcher Moment |",
+"id": "8H-Z_E-gMGg",
+"show": "Shark Tank India",
+"date": "2026-12-09",
+"dur": 45,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
 "title": "$34 Billion Deal That Brings Dubai's Money to Egypt's Mediterranean Coast",
 "id": "VGUzr1ukiIo",
 "show": "WTF is…",
@@ -5979,16 +6001,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The case for becoming a spacefaring species",
-"id": "8ooziiSbAMQ",
-"show": "Masters of Scale",
-"date": "2026-11-30",
-"dur": 34,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "Data Center Supply Chain",
 "id": "9EJM4LNMK0I",
 "show": "Y Combinator",
@@ -5996,17 +6008,6 @@ window.SHORTS = [
 "dur": 49,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
-"id": "BnFoixAel2Y",
-"show": "Shark Tank India",
-"date": "2026-12-08",
-"dur": 32,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6160,11 +6161,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How to Build a Sales Team That Can Close Without You",
-"id": "h6L6UhawqB4",
+"title": "Capture a new hire’s fresh perspective before your habits become theirs",
+"id": "7vcGEe-kbB4",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 47,
+"dur": 43,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -6247,6 +6248,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The case for becoming a spacefaring species",
+"id": "8ooziiSbAMQ",
+"show": "Masters of Scale",
+"date": "2026-11-30",
+"dur": 34,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Cinema Ke Deewane Pahunche Sharks Ke Saamne Pitch Karne! | Pitcher Moment |",
+"id": "Vb0rHOblSTE",
+"show": "Shark Tank India",
+"date": "2026-12-09",
+"dur": 46,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Simplicity is your single biggest weapon...",
 "id": "54SPsQmvVEM",
 "show": "WTF is…",
@@ -6301,19 +6323,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Elon Musk's massive advantage in space",
-"id": "9YKaJRMLoHA",
-"show": "Masters of Scale",
-"date": "2026-11-24",
-"dur": 69,
-"cats": [
-"Founders"
-],
-"people": [
-"Elon Musk"
-]
-},
-{
 "title": "Wall Street for the Physical Buildout",
 "id": "KlHzPbZ6PNI",
 "show": "Y Combinator",
@@ -6321,17 +6330,6 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
-"id": "Xh49RZKxfM8",
-"show": "Shark Tank India",
-"date": "2026-12-07",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6464,11 +6462,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Notice who supports your growth",
-"id": "2vHDWwJDRDI",
+"title": "How to Build a Sales Team That Can Close Without You",
+"id": "h6L6UhawqB4",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 29,
+"dur": 47,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -6542,6 +6540,30 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Elon Musk's massive advantage in space",
+"id": "9YKaJRMLoHA",
+"show": "Masters of Scale",
+"date": "2026-11-24",
+"dur": 69,
+"cats": [
+"Founders"
+],
+"people": [
+"Elon Musk"
+]
+},
+{
+"title": "Ladoo Khaakar Namita Ko Aaya Khoob Maza! 😋 | Pitcher Moment |",
+"id": "BnFoixAel2Y",
+"show": "Shark Tank India",
+"date": "2026-12-08",
+"dur": 32,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "The Magic Number Is 10,644",
 "id": "i9JQNvs68F4",
 "show": "WTF is…",
@@ -6596,17 +6618,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Replit's CEO on why AI agents made his office more human",
-"id": "2hWJlT0xhqI",
-"show": "Masters of Scale",
-"date": "2026-11-24",
-"dur": 39,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
 "title": "Plaid for Government Benefits",
 "id": "3CDvfm9DYjw",
 "show": "Y Combinator",
@@ -6614,17 +6625,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
-"id": "KuRw3X4Byd0",
-"show": "Shark Tank India",
-"date": "2026-12-06",
-"dur": 39,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6743,11 +6743,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you out-earn your partner",
-"id": "BQyAc1__xXQ",
+"title": "Notice who supports your growth",
+"id": "2vHDWwJDRDI",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 33,
+"dur": 29,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -6822,6 +6822,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Replit's CEO on why AI agents made his office more human",
+"id": "2hWJlT0xhqI",
+"show": "Masters of Scale",
+"date": "2026-11-24",
+"dur": 39,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
+"id": "Xh49RZKxfM8",
+"show": "Shark Tank India",
+"date": "2026-12-07",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Why Dubai Refutes the Biggest Myth About Indian Cities",
 "id": "d_6rz7e4E1s",
 "show": "WTF is…",
@@ -6875,28 +6897,6 @@ window.SHORTS = [
 "dur": 34,
 "cats": [
 "Leadership"
-]
-},
-{
-"title": "Rich Roll: Trust Is a Creator's Most Valuable Asset",
-"id": "_1P8NoxtquA",
-"show": "Masters of Scale",
-"date": "2026-11-22",
-"dur": 62,
-"cats": [
-"Founders",
-"Money"
-]
-},
-{
-"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
-"id": "JhVRZuEB0io",
-"show": "Shark Tank India",
-"date": "2026-12-05",
-"dur": 45,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -6981,11 +6981,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Compare the benefit of a change with the disruption it creates",
-"id": "9Ete3imhlSY",
+"title": "If you out-earn your partner",
+"id": "BQyAc1__xXQ",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 38,
+"dur": 33,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7060,6 +7060,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Rich Roll: Trust Is a Creator's Most Valuable Asset",
+"id": "_1P8NoxtquA",
+"show": "Masters of Scale",
+"date": "2026-11-22",
+"dur": 62,
+"cats": [
+"Founders",
+"Money"
+]
+},
+{
+"title": "India Ki Fastest-Growing Tailoring Academy Kaunsi Hai? | Pitcher Moment |",
+"id": "KuRw3X4Byd0",
+"show": "Shark Tank India",
+"date": "2026-12-06",
+"dur": 39,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Balaji Srinivasan Explains Why He Never Chased Money",
 "id": "uDVt1OQPZ5A",
 "show": "WTF is…",
@@ -7113,28 +7135,6 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Ask These 3 Questions Before Using Any Tech",
-"id": "MdrmmOzCbiE",
-"show": "Masters of Scale",
-"date": "2026-11-21",
-"dur": 72,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
-"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
-"id": "JMEpVfl9Qk8",
-"show": "Shark Tank India",
-"date": "2026-12-04",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -7193,11 +7193,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The first hundred grand was the richest I",
-"id": "pk97YES4LJE",
+"title": "Compare the benefit of a change with the disruption it creates",
+"id": "9Ete3imhlSY",
 "show": "Leila Hormozi",
 "date": "2026-12-15",
-"dur": 42,
+"dur": 38,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7262,6 +7262,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Ask These 3 Questions Before Using Any Tech",
+"id": "MdrmmOzCbiE",
+"show": "Masters of Scale",
+"date": "2026-11-21",
+"dur": 72,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Meghalaya Kis-Kis Khaas Cheezon Ke Liye Hai Famous? | Pitcher Moment |",
+"id": "JhVRZuEB0io",
+"show": "Shark Tank India",
+"date": "2026-12-05",
+"dur": 45,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "None Of What Society Makes You Chase Actually Matters",
 "id": "g2Gpmm1WU6o",
 "show": "WTF is…",
@@ -7314,27 +7336,6 @@ window.SHORTS = [
 "dur": 66,
 "cats": [
 "Business"
-]
-},
-{
-"title": "Your Phone Is Tricking You Into Feeling Connected",
-"id": "ZXgph-3R_z4",
-"show": "Masters of Scale",
-"date": "2026-11-20",
-"dur": 40,
-"cats": [
-"Founders"
-]
-},
-{
-"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
-"id": "1KV8H86IQ10",
-"show": "Shark Tank India",
-"date": "2026-12-03",
-"dur": 34,
-"cats": [
-"Founders",
-"India"
 ]
 },
 {
@@ -7393,11 +7394,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Sadness comes from a perceived lack of options",
-"id": "hzhXpRT9w_E",
+"title": "The first hundred grand was the richest I",
+"id": "pk97YES4LJE",
 "show": "Leila Hormozi",
-"date": "2026-12-14",
-"dur": 19,
+"date": "2026-12-15",
+"dur": 42,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7459,6 +7460,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Your Phone Is Tricking You Into Feeling Connected",
+"id": "ZXgph-3R_z4",
+"show": "Masters of Scale",
+"date": "2026-11-20",
+"dur": 40,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Life को history बताते हुए Founder ने Pitch की पेश! | Pitcher Moment |",
+"id": "JMEpVfl9Qk8",
+"show": "Shark Tank India",
+"date": "2026-12-04",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "The Game of Capitalism Has No Finish Line",
 "id": "vparGIcUn3o",
 "show": "WTF is…",
@@ -7514,28 +7536,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Most Revolutionaries Are Heartless. e.l.f. Isn't.",
-"id": "jBJDXwyj4VQ",
-"show": "Masters of Scale",
-"date": "2026-11-19",
-"dur": 36,
-"cats": [
-"Founders"
-]
-},
-{
-"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
-"id": "6ZFor7Fncys",
-"show": "Shark Tank India",
-"date": "2026-12-02",
-"dur": 37,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-]
-},
-{
 "title": "What has being a founder taught you?",
 "id": "W1NcW9SG5WA",
 "show": "McKinsey & Company",
@@ -7582,11 +7582,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I'm 20 and I'm at my breaking point",
-"id": "KhXK_vUk-Ps",
+"title": "Sadness comes from a perceived lack of options",
+"id": "hzhXpRT9w_E",
 "show": "Leila Hormozi",
-"date": "2026-12-13",
-"dur": 74,
+"date": "2026-12-14",
+"dur": 19,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7635,6 +7635,27 @@ window.SHORTS = [
 "dur": 64,
 "cats": [
 "Sales & marketing"
+]
+},
+{
+"title": "Most Revolutionaries Are Heartless. e.l.f. Isn't.",
+"id": "jBJDXwyj4VQ",
+"show": "Masters of Scale",
+"date": "2026-11-19",
+"dur": 36,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "Cake Specialists ने Shark Tank में माँगी Deal! | Pitcher Moment |",
+"id": "1KV8H86IQ10",
+"show": "Shark Tank India",
+"date": "2026-12-03",
+"dur": 34,
+"cats": [
+"Founders",
+"India"
 ]
 },
 {
@@ -7692,27 +7713,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Danny Meyer Builds Community Around a Business",
-"id": "LXZXMB3GKFA",
-"show": "Masters of Scale",
-"date": "2026-11-18",
-"dur": 54,
-"cats": [
-"Founders"
-]
-},
-{
-"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
-"id": "o--SNnPjteM",
-"show": "Shark Tank India",
-"date": "2026-12-01",
-"dur": 43,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
 "id": "ASQO1S0o-MM",
 "show": "McKinsey & Company",
@@ -7761,11 +7761,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What are your New Year's resolutions?",
-"id": "EN8VezPmCts",
+"title": "I'm 20 and I'm at my breaking point",
+"id": "KhXK_vUk-Ps",
 "show": "Leila Hormozi",
-"date": "2026-12-12",
-"dur": 32,
+"date": "2026-12-13",
+"dur": 74,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7803,6 +7803,28 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Negotiation"
+]
+},
+{
+"title": "How Danny Meyer Builds Community Around a Business",
+"id": "LXZXMB3GKFA",
+"show": "Masters of Scale",
+"date": "2026-11-18",
+"dur": 54,
+"cats": [
+"Founders"
+]
+},
+{
+"title": "अपने Product के लिए Founders ने क्यों कराई Clinical Research? | Pitcher Moment |",
+"id": "6ZFor7Fncys",
+"show": "Shark Tank India",
+"date": "2026-12-02",
+"dur": 37,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
 ]
 },
 {
@@ -7852,28 +7874,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "We're Running the Social Media Playbook Again — With AI",
-"id": "tpd7snT8bF4",
-"show": "Masters of Scale",
-"date": "2026-11-17",
-"dur": 35,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
-"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
-"id": "gUN2SInvLiM",
-"show": "Shark Tank India",
-"date": "2026-11-30",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "Google's AI Is Taking Your Clicks",
 "id": "2fwcdSl4m1g",
 "show": "Neil Patel",
@@ -7885,11 +7885,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I want to go to Cheesecake Factory",
-"id": "1RtalGFGOe0",
+"title": "What are your New Year's resolutions?",
+"id": "EN8VezPmCts",
 "show": "Leila Hormozi",
 "date": "2026-12-12",
-"dur": 52,
+"dur": 32,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -7930,6 +7930,28 @@ window.SHORTS = [
 ]
 },
 {
+"title": "We're Running the Social Media Playbook Again — With AI",
+"id": "tpd7snT8bF4",
+"show": "Masters of Scale",
+"date": "2026-11-17",
+"dur": 35,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Messy Buns Scrunchie, कितने में बेच रही हैं founder? | Pitcher Moment |",
+"id": "o--SNnPjteM",
+"show": "Shark Tank India",
+"date": "2026-12-01",
+"dur": 43,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Why Authentic Local Stories Resonate",
 "id": "cLpkgMrt6p4",
 "show": "WTF is…",
@@ -7951,17 +7973,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Self-Publishing at your fingertips | Pitcher Moment |",
-"id": "5Rxk7f_x41I",
-"show": "Shark Tank India",
-"date": "2026-11-29",
-"dur": 47,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "10 Ways to Get Customers Without Referrals",
 "id": "MtyNmG1-re0",
 "show": "Neil Patel",
@@ -7972,11 +7983,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky",
-"id": "LsLB7FH-X6E",
+"title": "I want to go to Cheesecake Factory",
+"id": "1RtalGFGOe0",
 "show": "Leila Hormozi",
 "date": "2026-12-12",
-"dur": 69,
+"dur": 52,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8008,6 +8019,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "अपनी Life Story सुनाकर Founder ने Sharks को सुनाई अपनी Pitch! | Pitcher Moment |",
+"id": "gUN2SInvLiM",
+"show": "Shark Tank India",
+"date": "2026-11-30",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
 "id": "-Ri2emwiSQg",
 "show": "WTF is…",
@@ -8029,17 +8051,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
-"id": "3anAkd71M4Q",
-"show": "Shark Tank India",
-"date": "2026-11-28",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "AI Ads Aren't One Thing. They're Three.",
 "id": "lYiGs_5VICk",
 "show": "Neil Patel",
@@ -8051,11 +8062,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Prepare before asking for business credit",
-"id": "XniCeENacIM",
+"title": "Make prepaying faster, easier, or less risky",
+"id": "LsLB7FH-X6E",
 "show": "Leila Hormozi",
 "date": "2026-12-12",
-"dur": 58,
+"dur": 69,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8086,6 +8097,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Self-Publishing at your fingertips | Pitcher Moment |",
+"id": "5Rxk7f_x41I",
+"show": "Shark Tank India",
+"date": "2026-11-29",
+"dur": 47,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
 "id": "cDlIe1vJzGU",
 "show": "WTF is…",
@@ -8107,17 +8129,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
-"id": "xtdq2_oVP04",
-"show": "Shark Tank India",
-"date": "2026-11-27",
-"dur": 54,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "23 Numbers Every Owner Should Know",
 "id": "pFI4z6xCB-w",
 "show": "Neil Patel",
@@ -8128,13 +8139,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you have no money",
-"id": "LYg-AlSG8qo",
+"title": "Prepare before asking for business credit",
+"id": "XniCeENacIM",
 "show": "Leila Hormozi",
 "date": "2026-12-12",
-"dur": 22,
+"dur": 58,
 "cats": [
-"Money",
 "Sales & marketing",
 "Leadership"
 ]
@@ -8164,6 +8174,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "कौन-सी Special Chocolate बढ़ा सकती है Intimacy? | Pitcher Moment |",
+"id": "3anAkd71M4Q",
+"show": "Shark Tank India",
+"date": "2026-11-28",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "India's Growth Is More Visible In Snapshots",
 "id": "7tqDOO5Z67Q",
 "show": "WTF is…",
@@ -8185,18 +8206,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
-"id": "6DsP8LtCjFM",
-"show": "Shark Tank India",
-"date": "2026-11-26",
-"dur": 60,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-]
-},
-{
 "title": "SEO, Ads, Content or Email? Your Problem Decides",
 "id": "1xOqRmzGSYk",
 "show": "Neil Patel",
@@ -8207,12 +8216,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Just because you can fit something into your",
-"id": "tfcDr31vw20",
+"title": "If you have no money",
+"id": "LYg-AlSG8qo",
 "show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 58,
+"date": "2026-12-12",
+"dur": 22,
 "cats": [
+"Money",
 "Sales & marketing",
 "Leadership"
 ]
@@ -8242,6 +8252,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Founders की Bonding देखकर Sharks ने क्या Commentary की? | Pitcher Moment |",
+"id": "xtdq2_oVP04",
+"show": "Shark Tank India",
+"date": "2026-11-27",
+"dur": 54,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "India Could Be The Next Destination For Global Talent",
 "id": "1obJ2HSoMDw",
 "show": "WTF is…",
@@ -8263,17 +8284,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
-"id": "9mY-7wk2Xe0",
-"show": "Shark Tank India",
-"date": "2026-11-25",
-"dur": 48,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "39 Things Killing Your Business",
 "id": "8XGusBbQg3k",
 "show": "Neil Patel",
@@ -8284,11 +8294,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Fuck your mood, follow the plan",
-"id": "3cTXUOBfnhc",
+"title": "Just because you can fit something into your",
+"id": "tfcDr31vw20",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 37,
+"dur": 58,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8319,6 +8329,18 @@ window.SHORTS = [
 ]
 },
 {
+"title": "क्या Founder, Namita को समझा पाए Product Perspective? | Pitcher Moment |",
+"id": "6DsP8LtCjFM",
+"show": "Shark Tank India",
+"date": "2026-11-26",
+"dur": 60,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+]
+},
+{
 "title": "Building A Startup City In India",
 "id": "hes_6rYSuU0",
 "show": "WTF is…",
@@ -8341,17 +8363,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
-"id": "F1Ko6UtuHzk",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 55,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
 "title": "My Agency's 4 Rules for Ad Budgets",
 "id": "wPLsE737jiU",
 "show": "Neil Patel",
@@ -8362,11 +8373,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The people who are obsessed are the ones",
-"id": "itciJiYRS0o",
+"title": "Fuck your mood, follow the plan",
+"id": "3cTXUOBfnhc",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 49,
+"dur": 37,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8397,6 +8408,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Kunal Bahl ने किसे कहा, 'Luckiest Father'? | Pitcher Moment |",
+"id": "9mY-7wk2Xe0",
+"show": "Shark Tank India",
+"date": "2026-11-25",
+"dur": 48,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "How To Make India Attractive For Global Indian Talent",
 "id": "ptZwLWUNYdI",
 "show": "WTF is…",
@@ -8418,22 +8440,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
-"id": "f3_H-eJm0DU",
-"show": "Shark Tank India",
-"date": "2026-11-24",
-"dur": 50,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
-"title": "Let compounding keep working over time",
-"id": "4TMydbcDxfU",
+"title": "The people who are obsessed are the ones",
+"id": "itciJiYRS0o",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 50,
+"dur": 49,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8464,6 +8475,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AltCo Milk में कौन-से Preservatives हैं? | Pitcher Moment |",
+"id": "F1Ko6UtuHzk",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 55,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "Why Humanoid Robots Are Starting To Look Scary",
 "id": "YvFbVlLFgwY",
 "show": "WTF is…",
@@ -8485,11 +8507,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How many Lamborghinis have you seen in any",
-"id": "qVUmhBtEnlM",
+"title": "Let compounding keep working over time",
+"id": "4TMydbcDxfU",
 "show": "Leila Hormozi",
 "date": "2026-12-11",
-"dur": 33,
+"dur": 50,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8521,6 +8543,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Belly Button Oils में Sharks को क्या लगा अलग? | Pitcher Moment |",
+"id": "f3_H-eJm0DU",
+"show": "Shark Tank India",
+"date": "2026-11-24",
+"dur": 50,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
 "title": "\"You Don't Choose Who You Fall In Love With\"",
 "id": "vlJwDGF9JaI",
 "show": "WTF is…",
@@ -8542,14 +8575,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make privacy part of the conversation when setting up your trust",
-"id": "WDnZfhtKX_w",
+"title": "How many Lamborghinis have you seen in any",
+"id": "qVUmhBtEnlM",
 "show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 32,
+"date": "2026-12-11",
+"dur": 33,
 "cats": [
 "Sales & marketing",
-"Negotiation",
 "Leadership"
 ]
 },
@@ -8599,13 +8631,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "An LLC needs separate business records",
-"id": "o-AwZd0tmWM",
+"title": "Make privacy part of the conversation when setting up your trust",
+"id": "WDnZfhtKX_w",
 "show": "Leila Hormozi",
 "date": "2026-12-10",
-"dur": 63,
+"dur": 32,
 "cats": [
 "Sales & marketing",
+"Negotiation",
 "Leadership"
 ]
 },
@@ -8634,11 +8667,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
+"title": "An LLC needs separate business records",
+"id": "o-AwZd0tmWM",
 "show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
+"date": "2026-12-10",
+"dur": 63,
 "cats": [
 "Sales & marketing",
 "Leadership"
@@ -8669,6 +8702,31 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 54,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 61,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Use AI for your monthly P&L review",
 "id": "WNVYv2IuXuk",
 "show": "Leila Hormozi",
@@ -8681,11 +8739,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
 "show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 61,
+"date": "2026-12-03",
+"dur": 52,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8706,11 +8764,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 52,
+"dur": 38,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8731,11 +8789,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
+"title": "Your net margins cannot exceed your gross margins.",
+"id": "nKo8cXjOzkE",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 38,
+"dur": 37,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8753,20 +8811,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
-]
-},
-{
-"title": "Your net margins cannot exceed your gross margins.",
-"id": "nKo8cXjOzkE",
-"show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
