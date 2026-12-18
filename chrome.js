@@ -45,7 +45,7 @@ try { history.scrollRestoration = "manual"; } catch (e) {}
 /* Day streak: counts each calendar day (your device's time) the app is opened; a missed day resets it to 1.
    Every visited day is kept (up to 800) for the streak calendar. Stored only on this device. */
 window.BizStreak = (function () {
-  const KEY = "bizin.streak", TKEY = "bizin.time", NKEY = "bizin.freezenote", MAXF = 2, NEED = 15 * 60;   // keep at most 2 freezes; 15 active minutes earns one
+  const KEY = "bizin.streak", TKEY = "bizin.time", NKEY = "bizin.freezenote", MAXF = 2, START = 2, NEED = 15 * 60;   // keep at most 2 freezes, new users start with 2; 15 active minutes earns one
   const day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const at = k => new Date(k + "T00:00:00");
   const addDays = (k, n) => { const d = at(k); d.setDate(d.getDate() + n); return day(d); };
@@ -80,7 +80,7 @@ window.BizStreak = (function () {
     const c = ck();                                         // second copy survives a cleared localStorage
     if (c && Array.isArray(c.d)) s.days = s.days.concat(c.d);
     if (c && Array.isArray(c.f)) s.frozen = s.frozen.concat(c.f);
-    if (fresh && c && typeof c.z === "number") s.freezes = Math.max(0, Math.min(MAXF, Math.floor(c.z)));
+    if (fresh) s.freezes = c && typeof c.z === "number" ? Math.max(0, Math.min(MAXF, Math.floor(c.z))) : START;   // new users start with 2 freezes
     s.days = uniq(s.days); s.frozen = uniq(s.frozen);
 
     // first open of a new day: use freezes to cover the days that were missed
