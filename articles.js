@@ -3085,6 +3085,131 @@ window.ARTICLES = [
   "company": "Chaayos"
  },
  {
+  "id": "contentmarketing",
+  "kind": "case",
+  "company": "Content marketing",
+  "title": "Content syndication and growth marketing: from views to customers",
+  "industry": "Marketing",
+  "topics": [
+   "Strategy",
+   "Branding",
+   "Marketing"
+  ],
+  "summary": "Lots of brands get applause for their content and no customers from it. Content syndication spreads content across other platforms, and growth content marketing ties every piece to leads and revenue. This story explains both with Indian examples and shows how to read an agency's numbers.",
+  "keyNumbers": [
+   {
+    "label": "Airtel campaign reach (reported by agency Scatter)",
+    "value": "40 million unique reach"
+   },
+   {
+    "label": "IDFC FIRST Bank leads (reported by Scatter)",
+    "value": "+176%"
+   },
+   {
+    "label": "Dr. Fixit: share of leads from content (reported by Scatter)",
+    "value": "24%"
+   },
+   {
+    "label": "Content syndication agencies in India on Semrush's list",
+    "value": "11"
+   },
+   {
+    "label": "Entry budgets some listed agencies accept",
+    "value": "$0 to $1,000 a project"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Applause is not a business result",
+    "paragraphs": [
+     "A brand posts a video. It gets a million views and hundreds of comments. A month later, sales have not moved. This gap is common, and marketers have a name for what fills it: vanity metrics. A vanity metric is a number that looks good but does not show whether the business gained anything. Views, likes and impressions are the usual examples.",
+     "The fix is to start from the result you want, such as leads, sign-ups or sales, and work backwards to the content. Marketers call this performance marketing: every piece of content is built so that its effect on revenue can be measured."
+    ]
+   },
+   {
+    "heading": "Two terms that sound alike",
+    "paragraphs": [
+     "Content syndication means publishing or republishing your content on other people's platforms so that more people see it. Think of a founder's article that also appears in a partner's newsletter, with a link back to the original.",
+     "Growth content marketing is a method rather than a place. You research what your customers search for, create content that answers it, and track how many visitors turn into leads and then customers.",
+     "Careful: in B2B (business-to-business) marketing, syndication often means something narrower. A company places a free guide on a partner network, readers fill in a form to download it, and the company receives each reader's contact details as a lead. Content hidden behind a form like this is called gated content. Agencies usually charge per lead for it."
+    ]
+   },
+   {
+    "heading": "The funnel: reach at the top, leads at the bottom",
+    "paragraphs": [
+     "A funnel is the path from first hearing about you to buying. The top of the funnel (ToFu) is awareness: people see you. The bottom of the funnel (BoFu) is action: people ask for a quote, book a call or buy.",
+     "Scatter, an Indian content agency, shows both ends in its client results. It reports that an Airtel campaign reached 40 million unique people with 7.8 million engagements, and that World Gold Council videos drew 11.75 million views. These are top-of-funnel results. For IDFC FIRST Bank it reports 176% more leads and 204% more organic visits, and for Dr. Fixit 400% more traffic with content giving 24% of leads. These are closer to the bottom.",
+     "Both kinds matter, but only the second kind pays the bills directly. Organic visits are visitors who arrive from unpaid search results rather than from ads."
+    ]
+   },
+   {
+    "heading": "Four steps, in a fixed order",
+    "paragraphs": [
+     "Scatter describes its method in four steps. Research: study the client's business, competitors and audience. Strategy: decide which content will lead to conversions and search visibility. Production: make the articles, videos and graphics. Promotion: place them on the right channels.",
+     "The order is the point. A team that jumps to production makes content nobody searched for, and then pays for promotion to push it. That is how brands end up with applause and no business. Search intent is the word for what a searcher really wants when they type a query. Research is how you find it."
+    ]
+   },
+   {
+    "heading": "How to read an agency's numbers",
+    "paragraphs": [
+     "Agency case studies are marketing. They are written to win clients, so treat every number as a claim until you can check it.",
+     "First, ask for the baseline. A baseline is the starting number you compare change against. '176% more leads' means little unless you know it was 50 leads or 5,000. Second, ask who measured it and over what period. Third, look at lead quality. A marketing-qualified lead (MQL) has shown interest, for example by downloading a guide. A sales-qualified lead (SQL) has been checked by a salesperson as a real prospect. Many leads never reach the second stage.",
+     "Here is the arithmetic. Suppose a syndication agency charges ₹2,000 per lead and 4 in every 100 leads become sales-qualified. Then you pay ₹2,000 × 100 = ₹2,00,000 for 4 sales-qualified leads, which is ₹50,000 each. A low price per lead can still be a high price per real prospect. One vendor's survey figure says only 37% of buyers are satisfied with the quality of leads their syndication programmes produce; that is a vendor claim, so check it."
+    ]
+   },
+   {
+    "heading": "What a small business or app can borrow",
+    "paragraphs": [
+     "You do not need an agency to use the ideas. Write about questions your customers already search for. Let partners republish your best piece, with a link back. Count what each piece brings: visits, sign-ups, people who return.",
+     "Agencies are not out of reach either. Semrush's directory lists 11 content syndication agencies in India, and some accept entry budgets between $0 and $1,000 a project, while enterprise firms charge retainers, which are fixed monthly fees. The sensible order is to measure first, so you know what you would be paying to improve."
+    ]
+   }
+  ],
+  "lessons": [
+   "Views, likes and impressions are vanity metrics unless they connect to leads or sales.",
+   "Syndication spreads content to other platforms; growth content marketing ties content to results.",
+   "Research and strategy come before production and promotion; skipping them wastes money.",
+   "Always ask for the baseline behind a percentage, and who measured it.",
+   "A cheap lead is not a cheap customer: work out the cost per sales-qualified lead."
+  ],
+  "tryThis": [
+   "Pick your best-performing post. Next to its views, write down how many people took a real action (messaged, signed up, bought).",
+   "List five questions your customers type into Google and write one useful answer for the most common one.",
+   "Ask one partner, such as a college club, a local association or a friendly newsletter, to republish one of your articles with a link back, and track visits from that link.",
+   "Next time someone shows you a growth percentage, ask: 'From what number, and measured by whom?'"
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You run a free learning app. Your best video got 1 lakh views last month, but only 120 people installed the app and few of them came back. An agency offers to double your views for ₹50,000.",
+   "choices": [
+    "Pay for double the views, since more reach must bring more users",
+    "First find out who installed and returned, and fix the step between watching and coming back",
+    "Stop making video and rely on word of mouth"
+   ],
+   "actual": 1,
+   "what": "Teams that grow steadily treat views as the top of a funnel. They measure each step, find the biggest drop, fix it and only then buy more reach. Doubling views at a 0.12% install rate would bring about 120 more installs for ₹50,000.",
+   "lesson": "Fix the leak in the funnel before you buy more water."
+  },
+  "sources": [
+   {
+    "title": "Scatter: content marketing agency, client results and four-step process",
+    "url": "https://scatter.co.in/"
+   },
+   {
+    "title": "Semrush Agency Partners: content syndication agencies in India",
+    "url": "https://agencies.semrush.com/list/content-syndication/india/"
+   },
+   {
+    "title": "ensun: content distribution companies in India",
+    "url": "https://ensun.io/search/content-distribution/india"
+   },
+   {
+    "title": "Demand Science: how much does content syndication cost?",
+    "url": "https://demandscience.com/resources/blog/content-syndication-costs/"
+   }
+  ]
+ },
+ {
   "id": "coxandkings",
   "kind": "failure",
   "status": "Shut down",
