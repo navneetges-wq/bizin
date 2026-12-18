@@ -113,27 +113,15 @@ window.BizStreak = (function () {
   Object.defineProperty(out, "seconds", { get: () => loadT().s, enumerable: true });
   try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}   // ask the phone not to clear BizIn's data
 
-  /* Time spent: counts only while BizIn is on screen and you are doing something (scroll, tap, type). 15 minutes in a day earns a freeze, if you hold fewer than 2. */
+  /* Time spent today (read here; counted by freeze.js). */
   function loadT() {
     const today = day(new Date());
     let t = { d: "", s: 0, e: 0 };
     try { t = Object.assign(t, JSON.parse(localStorage.getItem(TKEY) || "{}")); } catch (e) {}
     return t.d === today ? t : { d: today, s: 0, e: 0 };
   }
-  let lastAct = Date.now(), lastTick = Date.now();
-  ["pointerdown", "keydown", "scroll", "touchmove", "wheel"].forEach(ev => addEventListener(ev, () => { lastAct = Date.now(); }, { passive: true, capture: true }));
-  setInterval(() => {
-    const t0 = Date.now(), dt = Math.min(10, (t0 - lastTick) / 1000); lastTick = t0;
-    if (document.visibilityState !== "visible" || t0 - lastAct > 120000) return;
-    const t = loadT(); t.s += dt;
-    if (window.BizLog) window.BizLog.secs(t.s);
-    if (!t.e && t.s >= NEED) {
-      t.e = 1;
-      const s = readS();
-      if (s.freezes < MAXF) { s.freezes++; writeS(s); toast("Streak freeze earned", "You now hold " + s.freezes + " of " + MAXF + "."); }   // at 2 already: nothing is added
-    }
-    try { localStorage.setItem(TKEY, JSON.stringify(t)); } catch (e) {}
-  }, 5000);
+  // active time, and the freeze it earns, is counted by freeze.js (Shorts and podcast pages load it too)
+  if (!window.__bizTime) { const sc = document.createElement("script"); sc.src = "freeze.js?v=1"; sc.defer = true; document.head.appendChild(sc); }
 
   function ready(fn) { document.readyState === "loading" ? addEventListener("DOMContentLoaded", fn) : fn(); }
   function toast(h, p) {
