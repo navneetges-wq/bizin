@@ -91,6 +91,7 @@ if (!all.length) { feed.innerHTML = '<div class="empty">No Shorts yet. New ones 
 function markSeen(id) {
   if (seenSet.has(id)) return;
   seenSet.add(id); seen.push(id);
+  try { const A = JSON.parse(localStorage.getItem("bizin.activity") || "{}"), d = new Date(), k = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); A.d = A.d || {}; A.since = A.since || k; const x = A.d[k] = A.d[k] || { st: [], sh: [], s: 0 }; if (x.sh.indexOf(id) < 0 && x.sh.length < 300) { x.sh.push(id); localStorage.setItem("bizin.activity", JSON.stringify(A)); } } catch (e) {}   // counted in the weekly recap
   if (seen.length > 3000) seen = seen.slice(-3000);
   try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
 }

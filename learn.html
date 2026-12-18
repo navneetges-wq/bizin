@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=29">
+<link rel="stylesheet" href="style.css?v=30">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -73,7 +73,7 @@
   @media (max-width: 760px) { .progressbar { margin: -24px -18px 22px; } .reader h2 { font-size: 24px; } .reader p { font-size: 16.5px; } .game .situation { font-size: 18px; } }
 </style>
 <script src="hot.js" defer></script>
-<script src="chrome.js?v=27" defer></script>
+<script src="chrome.js?v=28" defer></script>
 <meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -190,6 +190,7 @@ function premortemBlock(a) {
 /* ---------- reader ---------- */
 function openReader(id) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;
+  if (window.BizLog) window.BizLog.add("st", id);
   const list = (t, items, cls) => items && items.length ? `<div class="box ${cls}"><h4>${t}</h4><ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : "";
   $("#readerBody").innerHTML = `<div class="progressbar"><span id="readProg"></span></div>
     <div class="topbtns"><div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span></div>

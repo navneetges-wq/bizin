@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Streak — BizIn</title>
-<link rel="stylesheet" href="style.css?v=29">
+<link rel="stylesheet" href="style.css?v=30">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -75,11 +75,13 @@
     <div class="grid" id="grid"></div>
   </section>
 
+  <section class="recap" id="recapLast" hidden aria-label="Last week"></section>
+
   <div class="stats"><div><b id="best">0</b><span>Best streak</span></div><div><b id="total">0</b><span>Days visited</span></div></div>
   <div class="remind" id="remind" data-always="1" hidden style="margin-top:26px"><span class="rm-ico">🔔</span><p class="rm-msg">Get a nudge at 8 AM so your streak never breaks.</p><button class="rm-on">Turn on</button></div>
   <p class="rule">A day counts when you open BizIn. If you miss a day, a streak freeze is used on its own to keep your streak, and BizIn tells you when you come back. You start with 2 and can hold 2 at most. Spend 15 minutes in BizIn in a day to earn one (only while you hold fewer than 2). Time counts while BizIn is open and you are scrolling or tapping. Kept only on this device.</p>
 </main>
-<script src="chrome.js?v=27" defer></script>
+<script src="chrome.js?v=28" defer></script>
 <script>
 addEventListener("DOMContentLoaded", () => {
   const S = window.BizStreak || { count: 0, best: 0, days: [], today: "" };
@@ -123,6 +125,7 @@ addEventListener("DOMContentLoaded", () => {
       : mins + " of " + need + " minutes today. Reach " + need + " to earn a freeze.";
   }
   paintFreeze(); setInterval(paintFreeze, 5000);
+  if (window.BizRecap) BizRecap.mount($("recapLast"), { label: "Last week" });
 });
 </script>
 </body>

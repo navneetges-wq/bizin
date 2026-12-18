@@ -126,6 +126,7 @@ window.BizStreak = (function () {
     const t0 = Date.now(), dt = Math.min(10, (t0 - lastTick) / 1000); lastTick = t0;
     if (document.visibilityState !== "visible" || t0 - lastAct > 120000) return;
     const t = loadT(); t.s += dt;
+    if (window.BizLog) window.BizLog.secs(t.s);
     if (!t.e && t.s >= NEED) {
       t.e = 1;
       const s = readS();
@@ -165,6 +166,75 @@ window.BizStreak = (function () {
     if (document.visibilityState === "visible" && out.today !== day(new Date())) location.reload();
   });
   return out;
+})();
+
+/* Activity log and weekly recap. Counts stories opened, Shorts watched and active seconds per day.
+   Stored only on this device (and included in backup). The recap shows the last full Monday to Sunday week. */
+(function () {
+  const AK = "bizin.activity", RK = "bizin.recap.seen";
+  const day = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const at = k => new Date(k + "T00:00:00");
+  const addDays = (k, n) => { const d = at(k); d.setDate(d.getDate() + n); return day(d); };
+  const today = () => day(new Date());
+  const monday = k => { const d = at(k); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return day(d); };
+  function read() {
+    let a = { since: "", d: {} };
+    try { a = Object.assign(a, JSON.parse(localStorage.getItem(AK) || "{}")); } catch (e) {}
+    if (!a.d || typeof a.d !== "object") a.d = {};
+    return a;
+  }
+  function write(a) {
+    const keys = Object.keys(a.d).sort(); keys.slice(0, Math.max(0, keys.length - 70)).forEach(k => delete a.d[k]);
+    try { localStorage.setItem(AK, JSON.stringify(a)); } catch (e) {}
+  }
+  const slot = (a, k) => a.d[k] || (a.d[k] = { st: [], sh: [], s: 0 });
+  { const a = read(); if (!a.since) { a.since = today(); write(a); } }      // the log starts the day it is first used
+  window.BizLog = {
+    add(kind, id) {
+      if (kind !== "st" && kind !== "sh") return;
+      const a = read(), x = slot(a, today());
+      if (x[kind].indexOf(id) < 0 && x[kind].length < 300) { x[kind].push(id); write(a); }
+    },
+    secs(n) { const a = read(), x = slot(a, today()); x.s = Math.max(x.s || 0, Math.round(n)); write(a); }
+  };
+
+  function week() {
+    const S = window.BizStreak || { days: [], count: 0, freezes: 0 };
+    const a = read(), start = addDays(monday(today()), -7);
+    const m = monday(a.since), firstFull = m === a.since ? m : addDays(m, 7);      // first Monday on or after the log began
+    let st = 0, sh = 0, secs = 0, opened = 0;
+    for (let i = 0; i < 7; i++) {
+      const k = addDays(start, i), x = a.d[k];
+      if (x) { st += (x.st || []).length; sh += (x.sh || []).length; secs += x.s || 0; }
+      if ((S.days || []).indexOf(k) >= 0) opened++;
+    }
+    return { start, end: addDays(start, 6), eligible: start >= firstFull, stories: st, shorts: sh, minutes: Math.round(secs / 60), opened, streak: S.count, freezes: S.freezes };
+  }
+  const nice = k => at(k).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  window.BizRecap = {
+    get: week,
+    mount(el, opt) {
+      opt = opt || {};
+      if (!el) return false;
+      const w = week();
+      if (!w.eligible) return false;
+      let seen = ""; try { seen = localStorage.getItem(RK) || ""; } catch (e) {}
+      if (opt.dismissible && seen === w.start) return false;
+      const quiet = !w.stories && !w.shorts && !w.minutes && !w.opened;
+      const line = quiet ? "Last week was quiet. Start this week with one story."
+        : w.opened >= 7 ? "You showed up every day. Keep it going."
+        : w.opened >= 4 ? "A solid week. Aim for one more day." : "Every day counts. Try for one more this week.";
+      const stat = (n, label) => '<div><b>' + n + '</b><span>' + label + '</span></div>';
+      el.innerHTML = '<div class="rc-top"><div><div class="rc-eye">' + (opt.label || "Your week") + '</div><div class="rc-range">' + nice(w.start) + ' to ' + nice(w.end) + '</div></div>' +
+        (opt.dismissible ? '<button type="button" class="rc-x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') + '</div>' +
+        '<div class="rc-grid">' + stat(w.stories, w.stories === 1 ? "story" : "stories") + stat(w.shorts, w.shorts === 1 ? "Short" : "Shorts") + stat(w.minutes, "minutes") + stat(w.opened + "/7", "days opened") + '</div>' +
+        '<p class="rc-line">' + line + '</p><div class="rc-foot"><span>' + w.streak + '-day streak</span><span>' + w.freezes + ' of 2 freezes</span></div>';
+      el.hidden = false;
+      const x = el.querySelector(".rc-x");
+      if (x) x.onclick = () => { try { localStorage.setItem(RK, w.start); } catch (e) {} el.hidden = true; };
+      return true;
+    }
+  };
 })();
 
 /* Flame: streak count in the top bar, links to the streak calendar. */
