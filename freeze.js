@@ -36,18 +36,6 @@
     try { document.cookie = "bzs=" + encodeURIComponent(JSON.stringify({ d: (s.days || []).slice(-60), f: (s.frozen || []).slice(-30), z: s.freezes })) + "; max-age=31536000; path=/; SameSite=Lax"; } catch (e) {}
     return s.freezes;
   }
-  function toast(h, p) {
-    if (!document.getElementById("frz-style")) {
-      const st = document.createElement("style"); st.id = "frz-style";
-      st.textContent = ".frz-toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:125;display:flex;gap:12px;align-items:center;max-width:calc(100vw - 32px);padding:10px 18px 10px 10px;border-radius:16px;background:#161513;color:#f2eee6;border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0;transform:translate(-50%,16px);transition:opacity .3s,transform .3s;font:14px system-ui,sans-serif}.frz-toast.on{opacity:1;transform:translate(-50%,0)}.frz-toast img{width:40px;height:40px;flex:none}.frz-toast b{display:block;font-size:14px}.frz-toast span{font-size:12.5px;opacity:.7}";
-      document.head.appendChild(st);
-    }
-    const el = document.createElement("div"); el.className = "frz-toast"; el.setAttribute("role", "status");
-    el.innerHTML = '<img src="icons/streak-freeze-96.png" alt=""><div><b></b><span></span></div>';
-    el.querySelector("b").textContent = h; el.querySelector("span").textContent = p;
-    document.body.appendChild(el); requestAnimationFrame(() => el.classList.add("on"));
-    setTimeout(() => { el.classList.remove("on"); setTimeout(() => el.remove(), 400); }, 5000);
-  }
   if (cfg) addEventListener("message", e => {
     if (!/(^|\.)youtube(-nocookie)?\.com$/.test((() => { try { return new URL(e.origin).hostname; } catch (x) { return ""; } })())) return;
     let m = e.data; if (typeof m === "string") { try { m = JSON.parse(m); } catch (x) { return; } }
@@ -66,8 +54,7 @@
     logSecs(t.s);
     if (!t.e && t.s >= NEED) {
       t.e = 1;
-      const n = addFreeze();
-      if (n) toast("Streak freeze earned", "You now hold " + n + " of " + MAXF + ".");
+      addFreeze();                                          // quietly; no pop-up
     }
     try { localStorage.setItem(TKEY, JSON.stringify(t)); } catch (e) {}
   }, 5000);

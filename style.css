@@ -307,23 +307,6 @@ nav.tabs > * { flex: none; }
 .totop svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 @media (min-width: 761px) { .totop { bottom: 28px; left: auto; right: 28px; } }
 
-/* Streak freeze: notice shown after a freeze was used, and a small toast when one is earned */
-.frz-veil { position: fixed; inset: 0; z-index: 130; display: grid; place-items: center; padding: 20px; background: rgba(8,7,6,.78); opacity: 0; transition: opacity .25s; }
-.frz-veil.on { opacity: 1; }
-.frz-card { width: min(360px, 100%); text-align: center; padding: 24px 22px 20px; border-radius: 24px; background: #1a1815; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.6); transform: translateY(10px) scale(.98); transition: transform .25s; }
-.frz-veil.on .frz-card { transform: none; }
-.frz-card img { width: 96px; height: 96px; }
-.frz-card h3 { margin: 4px 0 10px; font: 600 22px var(--serif); }
-.frz-card p { margin: 0 0 8px; color: var(--muted); font-size: 15px; line-height: 1.5; }
-.frz-card p.a { color: var(--text); }
-.frz-card button { margin-top: 10px; width: 100%; padding: 12px; border-radius: 14px; border: 0; background: var(--accent); color: #0b0a09; font: 600 15px var(--sans); cursor: pointer; }
-.frz-toast { position: fixed; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom, 0px)); z-index: 125; display: flex; gap: 12px; align-items: center; max-width: calc(100vw - 32px); padding: 10px 18px 10px 10px; border-radius: 16px; background: #161513; border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0,0,0,.5); opacity: 0; transform: translate(-50%, 16px); transition: opacity .3s, transform .3s; }
-.frz-toast.on { opacity: 1; transform: translate(-50%, 0); }
-.frz-toast img { width: 40px; height: 40px; flex: none; }
-.frz-toast b { display: block; font-size: 14px; }
-.frz-toast span { font-size: 12.5px; color: var(--muted); }
-@media (prefers-reduced-motion: reduce) { .frz-veil, .frz-card, .frz-toast { transition: none; } }
-
 /* Weekly recap card */
 .recap { margin: 22px 0 6px; padding: 16px 18px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(92,200,255,.07), transparent 65%), var(--panel); }
 .recap[hidden] { display: none; }

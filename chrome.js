@@ -93,9 +93,7 @@ window.BizStreak = (function () {
         const open = [];
         for (let k = 1; k < gap(prev, today); k++) { const dk = addDays(prev, k); if (s.frozen.indexOf(dk) < 0) open.push(dk); }
         if (open.length && open.length <= s.freezes) {
-          const before = run(prev, new Set(s.days), new Set(s.frozen));
           s.frozen = uniq(s.frozen.concat(open)); s.freezes -= open.length;
-          try { localStorage.setItem(NKEY, JSON.stringify({ days: open, left: s.freezes, streak: before, used: open.length })); } catch (e) {}
         }
       }
       s.days.push(today);
@@ -105,7 +103,6 @@ window.BizStreak = (function () {
     const n = run(today, new Set(s.days), new Set(s.frozen));
     s.count = n; s.last = today; s.best = Math.max(s.best || 0, n);
     writeS(s);
-    if (gifted) toast("2 free streak freezes", "A thank-you gift. A freeze covers a day you miss. You can hold 2 at most.");
     out.count = s.count; out.best = s.best; out.days = s.days; out.frozen = s.frozen; out.today = today;
   }
   record();
@@ -121,35 +118,10 @@ window.BizStreak = (function () {
     return t.d === today ? t : { d: today, s: 0, e: 0 };
   }
   // active time, and the freeze it earns, is counted by freeze.js (Shorts and podcast pages load it too)
-  if (!window.__bizTime) { const sc = document.createElement("script"); sc.src = "freeze.js?v=2"; sc.defer = true; document.head.appendChild(sc); }
+  if (!window.__bizTime) { const sc = document.createElement("script"); sc.src = "freeze.js?v=3"; sc.defer = true; document.head.appendChild(sc); }
 
   function ready(fn) { document.readyState === "loading" ? addEventListener("DOMContentLoaded", fn) : fn(); }
-  function toast(h, p) {
-    ready(() => {
-      const el = document.createElement("div"); el.className = "frz-toast"; el.setAttribute("role", "status");
-      el.innerHTML = '<img src="icons/streak-freeze-96.png" alt=""><div><b></b><span></span></div>';
-      el.querySelector("b").textContent = h; el.querySelector("span").textContent = p;
-      document.body.appendChild(el); requestAnimationFrame(() => el.classList.add("on"));
-      setTimeout(() => { el.classList.remove("on"); setTimeout(() => el.remove(), 400); }, 5000);
-    });
-  }
-  // told once, the first time BizIn is opened after a freeze was used
-  ready(() => {
-    let n = null; try { n = JSON.parse(localStorage.getItem(NKEY) || "null"); } catch (e) {}
-    if (!n || !n.days) return;
-    const nice = k => { const d = at(k); return d.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" }); };
-    const yest = addDays(out.today, -1);
-    const when = n.days.length === 1 ? (n.days[0] === yest ? "yesterday" : nice(n.days[0])) : n.days.map(nice).join(" and ");
-    const veil = document.createElement("div"); veil.className = "frz-veil"; veil.setAttribute("role", "dialog"); veil.setAttribute("aria-modal", "true"); veil.setAttribute("aria-label", "Streak freeze used");
-    veil.innerHTML = '<div class="frz-card"><img src="icons/streak-freeze.png" alt=""><h3></h3><p class="a"></p><p class="b"></p><button type="button">Got it</button></div>';
-    veil.querySelector("h3").textContent = n.used > 1 ? n.used + " streak freezes used" : "Streak freeze used";
-    veil.querySelector(".a").textContent = "You missed " + when + ", so a streak freeze covered it. Your " + (n.streak || out.count) + "-day streak is safe.";
-    veil.querySelector(".b").textContent = "Freezes left: " + n.left + " of " + MAXF + ". Spend 15 minutes in BizIn in a day to earn one.";
-    document.body.appendChild(veil); requestAnimationFrame(() => veil.classList.add("on"));
-    const close = () => { try { localStorage.removeItem(NKEY); } catch (e) {} veil.classList.remove("on"); setTimeout(() => veil.remove(), 300); };
-    veil.querySelector("button").onclick = close; veil.addEventListener("click", e => { if (e.target === veil) close(); });
-  });
-
+  try { localStorage.removeItem(NKEY); } catch (e) {}      // freezes work quietly: no pop-ups
   document.addEventListener("visibilitychange", () => {          // app left open past midnight: count the new day
     if (document.visibilityState === "visible" && out.today !== day(new Date())) location.reload();
   });
