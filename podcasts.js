@@ -183,7 +183,7 @@ window.EPISODES = {
 ],
 "My First Million": [
 {
-"title": "Someone gave Claude, GPT, and Gemini $1,000 to get rich. Here’s what happened",
+"title": "Is AI coming for me and the boys?",
 "id": "L58bijT-v1E",
 "date": "2026-12-11",
 "dur": 3256

@@ -333,7 +333,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "₹20 Lakh in a Metro vs ₹15 Lakh in a Tier-2 City: Which Is Better? #varsity #zerodha #salary",
+"title": "₹20 Lakh in a Metro vs ₹15 Lakh in a Tier-2 City: Which Is Better?",
 "id": "4n4EH3umazE",
 "show": "Zerodha Varsity",
 "date": "2026-12-14",
@@ -863,7 +863,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Job Switch vs Promotion: What's Better for Your Salary? #zerodha #varsity  #job",
+"title": "Job Switch vs Promotion: What's Better for Your Salary?",
 "id": "vxJ_v3sWdFk",
 "show": "Zerodha Varsity",
 "date": "2026-12-09",
@@ -1368,7 +1368,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Should You Do With Your First Salary? #zerodha #varsity  #salary",
+"title": "What Should You Do With Your First Salary?",
 "id": "2g1B-nv5HUo",
 "show": "Zerodha Varsity",
 "date": "2026-12-07",
@@ -1840,7 +1840,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What if AI could help you track everything? (Expenses, Portfolio, Goals etc.) #varsity #zerodha",
+"title": "What if AI could help you track everything? (Expenses, Portfolio, Goals etc.)",
 "id": "buQv5Vs105o",
 "show": "Zerodha Varsity",
 "date": "2026-12-02",
@@ -2138,7 +2138,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From 150%+ Rally to Trading Halt: What Went Wrong With This Company? | CA Rachana Ranade | #short",
+"title": "From 150%+ Rally to Trading Halt: What Went Wrong With This Company? | CA Rachana Ranade |",
 "id": "-o8mI0DEjM8",
 "show": "CA Rachana Ranade",
 "date": "2026-12-11",
@@ -2284,7 +2284,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you lose your job, how long can you survive? #varsity #zerodha  #salary #job #layoffs",
+"title": "If you lose your job, how long can you survive?",
 "id": "eBMPxhQzoQU",
 "show": "Zerodha Varsity",
 "date": "2026-11-30",
@@ -2726,7 +2726,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diversification vs Over-Diversification: Know the Difference #varsity #zerodha",
+"title": "Diversification vs Over-Diversification: Know the Difference",
 "id": "VMY_peHGui8",
 "show": "Zerodha Varsity",
 "date": "2026-11-25",
@@ -3147,7 +3147,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Employee Stock Options (ESOPs) Explained! #varsity #zerodha  #ESOPs",
+"title": "Employee Stock Options (ESOPs) Explained!",
 "id": "z3-ZOtQhJnI",
 "show": "Zerodha Varsity",
 "date": "2026-11-23",
@@ -3564,7 +3564,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How are you using your bonus this season? #varsity #zerodha  #bonus",
+"title": "How are you using your bonus this season?",
 "id": "9Ce1BgBZ07M",
 "show": "Zerodha Varsity",
 "date": "2026-11-18",
@@ -3982,7 +3982,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How can loss-making companies launch an IPO? #varsity #zerodha",
+"title": "How can loss-making companies launch an IPO?",
 "id": "BiVf1EuiBkg",
 "show": "Zerodha Varsity",
 "date": "2026-11-16",
@@ -5031,7 +5031,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Avoid these Mistakes in Sarkari Naukri | #LLAShorts 1712",
+"title": "Avoid these Mistakes in Sarkari Naukri | 1712",
 "id": "kW0BoIbYAPs",
 "show": "Labour Law Advisor",
 "date": "2026-12-04",
