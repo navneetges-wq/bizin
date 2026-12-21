@@ -37,11 +37,14 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python3 -u drafts/auto_jargon.py
 
+      - name: Rebuild story pages, feeds and sitemap
+        run: python3 drafts/build_story_pages.py
+
       - name: Publish what passed the checks
         run: |
           git config user.name "bizin-bot"
           git config user.email "bizin-bot@users.noreply.github.com"
-          git add drafts/ articles.js catalog.js terms_auto.js
+          git add drafts/ articles.js catalog.js terms_auto.js story/ feed.xml feed-failures.xml sitemap.xml
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Weekly AI story and jargon"
           git pull --rebase --autostash -q

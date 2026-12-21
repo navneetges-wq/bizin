@@ -33,6 +33,14 @@ window.BIZIN_UID = (function () {
   document.body.appendChild(bar);
 })();
 
+/* Where did this person first come from? A link like ?src=ecell-newsletter is remembered once (first visit only). Stays on this device. */
+(function () {
+  try {
+    const s = (new URLSearchParams(location.search).get("src") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 30);
+    if (s && !localStorage.getItem("bizin.src")) localStorage.setItem("bizin.src", s);
+  } catch (e) {}
+})();
+
 /* Always land at the top of a page. Links like learn.html#reading would otherwise jump to the middle. */
 try { history.scrollRestoration = "manual"; } catch (e) {}
 (function () {
@@ -159,7 +167,7 @@ addEventListener("DOMContentLoaded", () => {
     OneSignalDeferred.push(async function (OneSignal) {
       await OneSignal.init({ appId: APP_ID, serviceWorkerPath: "bizin/OneSignalSDKWorker.js", serviceWorkerParam: { scope: "/bizin/" }, notifyButton: { enable: false } });
       try { if (window.BIZIN_UID) await OneSignal.login(window.BIZIN_UID); } catch (e) {}
-      const tag = () => { try { OneSignal.User.addTags({ last_open: String(today()), streak: String((window.BizStreak || {}).count || 1) }); } catch (e) {} };
+      const tag = () => { try { OneSignal.User.addTags({ last_open: String(today()), streak: String((window.BizStreak || {}).count || 1), src: localStorage.getItem("bizin.src") || "direct" }); } catch (e) {} };
       if (OneSignal.Notifications.permission) tag();
       OneSignal.Notifications.addEventListener("permissionChange", granted => { if (granted) { tag(); try { navigator.setAppBadge && navigator.setAppBadge((window.BizStreak || {}).count || 1); } catch (e) {} } paint(); });
     });

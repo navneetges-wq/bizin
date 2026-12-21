@@ -74,7 +74,7 @@
 </style>
 <script src="hot.js" defer></script>
 <script src="streak-core.js?v=1" defer></script>
-<script src="chrome.js?v=32" defer></script>
+<script src="chrome.js?v=33" defer></script>
 <meta name="description" content="Case studies, failures, decisions, psychology, podcasts and news, all free.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BizIn">
@@ -83,6 +83,7 @@
 <meta property="og:url" content="https://navneetges-wq.github.io/bizin/learn.html">
 <meta property="og:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="BizIn stories" href="feed.xml">
 <meta name="twitter:image" content="https://navneetges-wq.github.io/bizin/icons/og.png">
 </head>
 <body>
@@ -213,7 +214,8 @@ function openReader(id) {
 }
 async function shareStory(id) {
   const a = ARTICLES.find(x => x.id === id); if (!a) return;
-  const url = new URL("learn.html?read=" + encodeURIComponent(id), location.href).href;
+  const url = a.brief ? new URL("learn.html?read=" + encodeURIComponent(id), location.href).href
+    : new URL("story/" + encodeURIComponent(id) + ".html?src=share", location.href).href;     // clean page with a preview card
   try {
     if (navigator.share) { await navigator.share({ title: a.title, text: a.title + " · BizIn", url }); return; }
     await navigator.clipboard.writeText(url);

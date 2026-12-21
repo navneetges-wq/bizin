@@ -198,12 +198,17 @@ function mount(i) {
   f.setAttribute("allowfullscreen", "");
   f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(x.id)}?autoplay=1&mute=1&playsinline=1&${x.k ? `start=${x.start}${(x.parts || []).length > 1 ? "" : "&end=" + x.end}` : `loop=1&playlist=${encodeURIComponent(x.id)}`}&rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: i }), "*"); } catch (e) {} });
+  f.dataset.t0 = Date.now();
   card.querySelector(".frame").appendChild(f);
-  if (muted && !card.querySelector(".hint")) {
-    const h = document.createElement("button"); h.className = "hint"; h.innerHTML = '<svg viewBox="0 0 24 24">' + ICON_ON + '</svg>Tap for sound';
-    h.onclick = () => { muted = false; setIcon(); post(f, "unMute"); post(f, "playVideo"); document.querySelectorAll(".hint").forEach(n => n.remove()); };
-    card.querySelector(".frame").appendChild(h);
-  }
+  if (muted) addHint(card, f);
+  // never leave YouTube's own play button on screen: if the video has not started, press play again
+  [2200, 4500].forEach(ms => setTimeout(() => { if (f.isConnected && f.dataset.st !== "1") post(f, "playVideo"); }, ms));
+}
+function addHint(card, f) {
+  if (!card || card.querySelector(".hint")) return;
+  const h = document.createElement("button"); h.className = "hint"; h.innerHTML = '<svg viewBox="0 0 24 24">' + ICON_ON + '</svg>Tap for sound';
+  h.onclick = () => { muted = false; setIcon(); post(f, "unMute"); post(f, "playVideo"); document.querySelectorAll(".hint").forEach(n => n.remove()); };
+  card.querySelector(".frame").appendChild(h);
 }
 function unmount(i) { const f = cards[i] && cards[i].querySelector("iframe"); if (f) f.remove(); const h = cards[i] && cards[i].querySelector(".hint"); if (h) h.remove(); }
 let watchStart = 0;
@@ -231,17 +236,24 @@ $("snd").onclick = () => {
   document.querySelectorAll(".hint").forEach(n => n.remove());
 };
 // a video its owner won't let play outside YouTube: skip to the next one
-addEventListener("message", e => {      // autoplay: once a player is ready, press play and restore sound if it was on
+addEventListener("message", e => {      // autoplay: every Short starts muted and playing by itself; sound is tried once it plays
   if (!/youtube/.test(e.origin)) return;
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (_) { return; }
   const f = cards[current] && cards[current].querySelector("iframe");
   if (!d || !f || f.contentWindow !== e.source) return;
-  if (d.event === "onReady" || (d.event === "infoDelivery" && !f.dataset.go)) {
-    f.dataset.go = 1; post(f, "playVideo");
-    if (!muted) { post(f, "unMute"); setTimeout(() => post(f, "playVideo"), 150); }
-  }
-  if (d.event === "infoDelivery" && d.info && d.info.muted === true && !muted && !f.dataset.nudged && f.dataset.go) {
-    f.dataset.nudged = 1; setTimeout(() => post(f, "unMute"), 300);
+  if (d.event === "onReady" || (d.event === "infoDelivery" && !f.dataset.go)) { f.dataset.go = 1; post(f, "playVideo"); }
+  const st = d.info && typeof d.info.playerState === "number" ? d.info.playerState : (d.event === "onStateChange" && typeof d.info === "number" ? d.info : null);
+  if (st === null) return;
+  f.dataset.st = st;
+  const early = Date.now() - (+f.dataset.t0 || 0) < 5000;
+  if (st === 1) {
+    if (!muted && !f.dataset.unm) { f.dataset.unm = 1; f.dataset.unmAt = Date.now(); post(f, "unMute"); }   // phones may refuse sound without a tap
+  } else if ((st === 2 || st === 5 || st === -1) && f.dataset.go) {
+    if (f.dataset.unm && !f.dataset.fell && Date.now() - (+f.dataset.unmAt) < 3000) {     // the sound was refused and the video stopped
+      f.dataset.fell = 1; muted = true; setIcon(); post(f, "mute"); post(f, "playVideo"); addHint(cards[current], f);
+    } else if (early && (+f.dataset.tries || 0) < 4) {                                     // stuck at the start
+      f.dataset.tries = (+f.dataset.tries || 0) + 1; setTimeout(() => post(f, "playVideo"), 500);
+    }
   }
 });
 addEventListener("message", e => {      // multi-part clips: jump to the next part, stop after the last
