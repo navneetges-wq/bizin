@@ -2322,7 +2322,7 @@ window.EPISODES = {
 ],
 "Labour Law Advisor": [
 {
-"title": "If I Had to Buy Health Insurance in 2027, I'd Buy THIS!",
+"title": "I Compared Top Health Insurance Plans for 2027 — Here's the Winner",
 "id": "0ZhGWVweNfw",
 "date": "2026-12-06",
 "dur": 3575
