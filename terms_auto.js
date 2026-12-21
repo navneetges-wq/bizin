@@ -98,5 +98,37 @@ window.AUTO_TERMS = [
   "A warrant is a contractual right, but not an obligation, that allows an investor or lender to buy a specified number of company shares at a predetermined price within a set period. In India, preferential warrants require at least 25% upfront and must be converted within 18 months, leading to shareholder dilution upon exercise.",
   "A lender providing venture debt to a Bangalore startup receives warrants to buy shares at a fixed price of ₹150 per share over the next year.",
   "https://startupfunds.in/glossary/warrant"
+ ],
+ [
+  "Additional Director",
+  "",
+  [
+   "Legal",
+   "Ownership"
+  ],
+  "An additional director is a person appointed by the Board of Directors under the Companies Act, 2013 to temporarily hold office until the next Annual General Meeting to bring in fresh expertise or fill a vacancy.",
+  "A growing startup in Bengaluru may appoint an additional director to temporarily strengthen its board with expert opinions before shareholders vote on a permanent appointment.",
+  "https://vibrantfinserv.com/kb/adding-an-additional-director"
+ ],
+ [
+  "buyback",
+  "",
+  [
+   "Ownership",
+   "Cash"
+  ],
+  "A buyback is when a company uses its own cash to purchase its outstanding shares back from shareholders and then cancels them, which shrinks its equity base and reduces the shares available on the market.",
+  "A listed company in India announces a buyback to return surplus cash to shareholders, offering to buy back shares at ₹1,200 each.",
+  "https://univest.in/blogs/share-repurchase-meaning-rules-india"
+ ],
+ [
+  "QIP",
+  "Qualified Institutional Placement",
+  [
+   "Funding"
+  ],
+  "A QIP is a mechanism that allows listed Indian companies to raise capital by issuing shares or convertible securities exclusively to qualified institutional buyers without needing a public prospectus or prior approval from SEBI.",
+  "A listed manufacturing firm in Mumbai raises ₹50 crores quickly from institutional buyers through a QIP to expand its plant without going through a public IPO process.",
+  "https://www.jmfinancialservices.in/blogs-and-articles/what-is-qip-and-how-to-invest-in-it"
  ]
 ];

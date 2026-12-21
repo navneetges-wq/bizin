@@ -114,3 +114,4 @@
 - 2026-12-21 06:02 UTC: Chose a new company from the news: Wockhardt
 - 2026-12-21 06:02 UTC: Wockhardt: published (592 words, 3 sources, model gemini-flash-lite-latest)
 - 2026-12-21 06:23 UTC: Brief: today's brief already exists, skipped
+- 2026-12-21 06:37 UTC: BharatPe: NOT published (too short (507 words))
