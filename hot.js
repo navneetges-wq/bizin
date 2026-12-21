@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "label": "Today",
- "updated": "2026-12-20 18:20 IST",
+ "updated": "2026-12-21 11:32 IST",
  "items": [
   {
    "title": "Essar Ports wins bid for ₹8,000 crore logistics hub in Greater Noida, to generate 20,000 jobs",
    "url": "https://www.businesstoday.in/latest/corporate/story/essar-ports-wins-bid-for-rs8000-crore-logistics-hub-in-greater-noida-to-generate-20000-jobs-574527-2026-12-19?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 4,
-   "why": "Expanding infrastructure capacity creates new employment opportunities and strengthens regional supply chain operations."
-  },
-  {
-   "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
-   "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18?utm_source=rssfeed",
-   "source": "Business Today",
    "outlets": 3,
-   "why": "Strategic equity investments allow financial institutions to diversify their holdings and influence market partnerships."
+   "why": "Winning large infrastructure projects creates massive expansion and employment opportunities for your enterprise."
   },
   {
-   "title": "India-Canada trade deal: $250 billion investment commitment to create millions of jobs, says Piyush Goyal",
-   "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18?utm_source=rssfeed",
-   "source": "Business Today",
+   "title": "UpGrad enters venture street, and its first stop is Lymph Labs",
+   "url": "https://www.livemint.com/companies/news/temasekbacked-upgrad-enters-venture-investing-to-add-a-new-growth-engine-11797747816336.html",
+   "source": "Mint",
    "outlets": 3,
-   "why": "International trade agreements can drive massive capital inflows and stimulate large-scale workforce expansion."
+   "why": "Expanding into venture investments allows your company to support and partner with emerging startups."
   },
   {
-   "title": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Cybersecurity vulnerabilities pose significant financial risks and threaten the integrity of sensitive organizational accounts."
-  },
-  {
-   "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
-   "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-   "source": "Inc42",
+   "title": "Petcare brand Nootie raises Rs 11.3 crore funding led by Kairon Capital",
+   "url": "https://economictimes.indiatimes.com/tech/funding/petcare-brand-nootie-raises-rs-11-3-crore-funding-led-by-kairon-capital/articleshow/136901962.cms",
+   "source": "ET Startups",
    "outlets": 2,
-   "why": "Acquiring equity in complementary businesses helps companies broaden their service offerings and market reach."
+   "why": "Securing capital investment helps your brand fund growth and future business operations."
+  },
+  {
+   "title": "Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake",
+   "url": "https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Major corporate actions require formal approval from governing authorities and charity commissioners before proceeding."
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs pricing for cyber defense",
+   "url": "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Industry leaders challenging artificial intelligence pricing can change how security services are valued."
   }
  ]
 };

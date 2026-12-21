@@ -1,7 +1,17 @@
 /* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */
 window.SHORTS = [
 {
-"title": "An amazing unboxing with the OG himself, Jagruk RJ! Use code “JAGRUK”",
+"title": "Get rid of these generic questions...",
+"id": "XnkR3B8my8c",
+"show": "Jeremy Miner",
+"date": "2026-12-21",
+"dur": 29,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Ek baras 'aur' beet gaya",
 "id": "qzfyVBvTabU",
 "show": "Labour Law Advisor",
 "date": "2026-12-20",
@@ -54,6 +64,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Learning is the same condition, new behavior.",
+"id": "E-iIpl4kE44",
+"show": "Alex Hormozi",
+"date": "2026-12-19",
+"dur": 43,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Scopely Co-CEO's Leadership Lesson | Walter Driver + Simon Sinek | A Bit of Optimism Podcast",
 "id": "I4ExtVeXzqA",
 "show": "Simon Sinek",
@@ -86,20 +110,6 @@ window.SHORTS = [
 "dur": 37,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "People complained, but they didn't stop buying.",
-"id": "hSDW6bF7N5U",
-"show": "Alex Hormozi",
-"date": "2026-12-18",
-"dur": 38,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -210,16 +220,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Negotiation"
-]
-},
-{
-"title": "Being polite is costing you deals...",
-"id": "k17v9Zdn0bU",
-"show": "Jeremy Miner",
-"date": "2026-12-16",
-"dur": 27,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -547,6 +547,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Lunch breaks are costing you deals...",
+"id": "TbBgDcYoE14",
+"show": "Jeremy Miner",
+"date": "2026-12-18",
+"dur": 33,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Ladakh Petrol Scam? | #LLAShorts 1723",
 "id": "uIL6xPl53e0",
 "show": "Labour Law Advisor",
@@ -599,6 +609,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "People complained, but they didn't stop buying.",
+"id": "hSDW6bF7N5U",
+"show": "Alex Hormozi",
+"date": "2026-12-18",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "What Makes Good Customer Service",
 "id": "DahtzHvSA7U",
 "show": "Simon Sinek",
@@ -618,20 +642,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Startups & AI"
-]
-},
-{
-"title": "$1 Billion A Year Doesn't Sound Bad..",
-"id": "eOUqaM7WrmU",
-"show": "Alex Hormozi",
-"date": "2026-12-16",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -740,16 +750,6 @@ window.SHORTS = [
 "dur": 110,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Leave the flashy watch at home...",
-"id": "byXC-rqLX6Y",
-"show": "Jeremy Miner",
-"date": "2026-12-15",
-"dur": 47,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -1050,6 +1050,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Being polite is costing you deals...",
+"id": "k17v9Zdn0bU",
+"show": "Jeremy Miner",
+"date": "2026-12-16",
+"dur": 27,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "₹500 ki Journal, ₹1200 mai? | #LLAShorts 1722",
 "id": "o_9rJAUDX24",
 "show": "Labour Law Advisor",
@@ -1103,6 +1113,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "No one's even thinking about you.",
+"id": "eA-RyxSHsCQ",
+"show": "Alex Hormozi",
+"date": "2026-12-17",
+"dur": 58,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "How To Stand Out In Today's Competitve Market: The HUMAN Factor | Simon Sinek",
 "id": "olRaT72xkfQ",
 "show": "Simon Sinek",
@@ -1121,20 +1145,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Startups & AI"
-]
-},
-{
-"title": "Get clear on what good looks like in practice.",
-"id": "QWW2EHEu1-M",
-"show": "Alex Hormozi",
-"date": "2026-12-16",
-"dur": 82,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -1243,17 +1253,6 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "A lambo for 15k... you'd find the money",
-"id": "gfqp1y6WeeY",
-"show": "Jeremy Miner",
-"date": "2026-12-15",
-"dur": 37,
-"cats": [
-"Money",
-"Sales & marketing"
 ]
 },
 {
@@ -1522,6 +1521,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Leave the flashy watch at home...",
+"id": "byXC-rqLX6Y",
+"show": "Jeremy Miner",
+"date": "2026-12-15",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Let's play Doctor Doctor | #LLAShorts 1721",
 "id": "XD38ED59sgM",
 "show": "Labour Law Advisor",
@@ -1575,6 +1584,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "$1 Billion A Year Doesn't Sound Bad..",
+"id": "eOUqaM7WrmU",
+"show": "Alex Hormozi",
+"date": "2026-12-16",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "The New Boss Who Asked to Start Over | A Bit of Optimism Podcast",
 "id": "xEVvk4rn6P0",
 "show": "Simon Sinek",
@@ -1593,20 +1616,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Startups & AI"
-]
-},
-{
-"title": "You will never be legitimate to the ignorant.",
-"id": "mWI1WHlDU7o",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -1714,16 +1723,6 @@ window.SHORTS = [
 "dur": 32,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "What does it actually mean...",
-"id": "KcABJTzw7F8",
-"show": "Jeremy Miner",
-"date": "2026-12-10",
-"dur": 34,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -1960,6 +1959,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "A lambo for 15k... you'd find the money",
+"id": "gfqp1y6WeeY",
+"show": "Jeremy Miner",
+"date": "2026-12-15",
+"dur": 37,
+"cats": [
+"Money",
+"Sales & marketing"
+]
+},
+{
 "title": "Biggest Tax Loophole #LLAShorts 1720",
 "id": "PdX90loexyo",
 "show": "Labour Law Advisor",
@@ -2016,6 +2026,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Get clear on what good looks like in practice.",
+"id": "QWW2EHEu1-M",
+"show": "Alex Hormozi",
+"date": "2026-12-16",
+"dur": 82,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "How To Get the Most Out of a Job You Hate",
 "id": "V92OtkkCav4",
 "show": "Simon Sinek",
@@ -2034,20 +2058,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Startups & AI"
-]
-},
-{
-"title": "You don’t need cheaper traffic.",
-"id": "cWnHXhJP8-U",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 49,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -2159,16 +2169,6 @@ window.SHORTS = [
 "dur": 63,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Your script sucks... try this one instead.",
-"id": "bnrGsRQBldo",
-"show": "Jeremy Miner",
-"date": "2026-12-09",
-"dur": 66,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -2407,6 +2407,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What does it actually mean...",
+"id": "KcABJTzw7F8",
+"show": "Jeremy Miner",
+"date": "2026-12-10",
+"dur": 34,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Kinderjoy EXPOSED!? | #LLAShorts 1719",
 "id": "cZHG--fGZ_g",
 "show": "Labour Law Advisor",
@@ -2460,6 +2470,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You will never be legitimate to the ignorant.",
+"id": "mWI1WHlDU7o",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Same Employee, COMPLETELY Different Results",
 "id": "V87zmG4P6ks",
 "show": "Simon Sinek",
@@ -2477,20 +2501,6 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "If somebody else can figure it out, so can you.",
-"id": "lZmJ0KW1RY4",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -2601,16 +2611,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "How to cold call in 2026...",
-"id": "8dQ77hWBebs",
-"show": "Jeremy Miner",
-"date": "2026-12-09",
-"dur": 38,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -2832,6 +2832,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Your script sucks... try this one instead.",
+"id": "bnrGsRQBldo",
+"show": "Jeremy Miner",
+"date": "2026-12-09",
+"dur": 66,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "RBI Ne Band Baja Di? | #LLAShorts 1718",
 "id": "Gs3adnyJcdE",
 "show": "Labour Law Advisor",
@@ -2885,6 +2895,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You don’t need cheaper traffic.",
+"id": "cWnHXhJP8-U",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 49,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Great Leaders Have Great Courage | Simon Sinek",
 "id": "KxAJd-vdJTY",
 "show": "Simon Sinek",
@@ -2902,20 +2926,6 @@ window.SHORTS = [
 "dur": 27,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Let Your People Know",
-"id": "p2mj3WMmSbE",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 23,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -3026,16 +3036,6 @@ window.SHORTS = [
 "dur": 31,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Competitor is cheaper than you... now what?",
-"id": "ai9Zuhv65Fk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 46,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -3258,6 +3258,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to cold call in 2026...",
+"id": "8dQ77hWBebs",
+"show": "Jeremy Miner",
+"date": "2026-12-09",
+"dur": 38,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Judicial Custody VS Police Custody | #LLAShorts 1717",
 "id": "6vLr_Of_wbY",
 "show": "Labour Law Advisor",
@@ -3311,6 +3321,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "If somebody else can figure it out, so can you.",
+"id": "lZmJ0KW1RY4",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done",
 "id": "_1jYdrQMfeQ",
 "show": "20VC",
@@ -3318,20 +3342,6 @@ window.SHORTS = [
 "dur": 54,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Learn what one person can teach you, then go learn from the next.",
-"id": "dplx0vHq7zQ",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 48,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -3440,16 +3450,6 @@ window.SHORTS = [
 "dur": 30,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "5 core tonalities to master...",
-"id": "h3QzfxGqSBk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 58,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -3674,6 +3674,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Competitor is cheaper than you... now what?",
+"id": "ai9Zuhv65Fk",
+"show": "Jeremy Miner",
+"date": "2026-12-08",
+"dur": 46,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "We Need your Help... | #LLAShorts 1716",
 "id": "qn-1gYWKXuQ",
 "show": "Labour Law Advisor",
@@ -3728,6 +3738,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Let Your People Know",
+"id": "p2mj3WMmSbE",
+"show": "Alex Hormozi",
+"date": "2026-12-14",
+"dur": 23,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT",
 "id": "-63o0g7JNkE",
 "show": "20VC",
@@ -3735,21 +3759,6 @@ window.SHORTS = [
 "dur": 51,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "A four-person team is harder to lose than one person with all the customers.",
-"id": "Rd2I6WolGUw",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 19,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -3854,16 +3863,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Most people lose the deal here...",
-"id": "P_DZVpqtWhw",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 47,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -4091,6 +4090,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "5 core tonalities to master...",
+"id": "h3QzfxGqSBk",
+"show": "Jeremy Miner",
+"date": "2026-12-08",
+"dur": 58,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Unboxing Jagruk Journal 2027 | #LLAShorts 1715",
 "id": "LT7qMvBpq4k",
 "show": "Labour Law Advisor",
@@ -4144,6 +4153,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Learn what one person can teach you, then go learn from the next.",
+"id": "dplx0vHq7zQ",
+"show": "Alex Hormozi",
+"date": "2026-12-14",
+"dur": 48,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
 "id": "S_BFYJ7uN0w",
 "show": "20VC",
@@ -4151,21 +4174,6 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
-"id": "pNbs2IqpO-k",
-"show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 62,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Startups & AI"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -4275,16 +4283,6 @@ window.SHORTS = [
 "cats": [
 "Negotiation",
 "Leadership"
-]
-},
-{
-"title": "4 Deadly sales phrases...",
-"id": "cYFCrBTZrKI",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 40,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -4476,6 +4474,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Most people lose the deal here...",
+"id": "P_DZVpqtWhw",
+"show": "Jeremy Miner",
+"date": "2026-12-07",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Delimitation Explained: Part 2 | #LLAShorts 1714",
 "id": "YpxqbGANF3Y",
 "show": "Labour Law Advisor",
@@ -4528,6 +4536,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "A four-person team is harder to lose than one person with all the customers.",
+"id": "Rd2I6WolGUw",
+"show": "Alex Hormozi",
+"date": "2026-12-14",
+"dur": 19,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Leadership"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Is Elon Musk Right About What’s Next and Wrong About When?",
 "id": "bVuQfDjC9Q0",
 "show": "20VC",
@@ -4539,20 +4562,6 @@ window.SHORTS = [
 ],
 "people": [
 "Elon Musk"
-]
-},
-{
-"title": "No one wants to buy software, but everyone wants their problems to go away.",
-"id": "vopNJmlwhF0",
-"show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 28,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -4662,16 +4671,6 @@ window.SHORTS = [
 "dur": 26,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "How to sound less boring...",
-"id": "2gI7zIsSDYk",
-"show": "Jeremy Miner",
-"date": "2026-12-04",
-"dur": 31,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -4858,6 +4857,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "4 Deadly sales phrases...",
+"id": "cYFCrBTZrKI",
+"show": "Jeremy Miner",
+"date": "2026-12-07",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "850 Seats, Who lost? | 1713",
 "id": "spNwFAlqThA",
 "show": "Labour Law Advisor",
@@ -4910,6 +4919,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
+"id": "pNbs2IqpO-k",
+"show": "Alex Hormozi",
+"date": "2026-12-13",
+"dur": 62,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Startups & AI"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Agents Will Change SaaS FOREVER",
 "id": "jEMDrKTcQKg",
 "show": "20VC",
@@ -4917,20 +4941,6 @@ window.SHORTS = [
 "dur": 24,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Learn something that people want to buy from you.",
-"id": "TEdFn_zfaUw",
-"show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 31,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -5028,16 +5038,6 @@ window.SHORTS = [
 "dur": 30,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Try this on your next cold call...",
-"id": "6ONbIKGX4AY",
-"show": "Jeremy Miner",
-"date": "2026-12-03",
-"dur": 40,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5206,6 +5206,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to sound less boring...",
+"id": "2gI7zIsSDYk",
+"show": "Jeremy Miner",
+"date": "2026-12-04",
+"dur": 31,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Avoid these Mistakes in Sarkari Naukri | 1712",
 "id": "kW0BoIbYAPs",
 "show": "Labour Law Advisor",
@@ -5259,6 +5269,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "No one wants to buy software, but everyone wants their problems to go away.",
+"id": "vopNJmlwhF0",
+"show": "Alex Hormozi",
+"date": "2026-12-13",
+"dur": 28,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Early DPI is just NOISE",
 "id": "Dvhui0VzJiM",
 "show": "20VC",
@@ -5266,20 +5290,6 @@ window.SHORTS = [
 "dur": 34,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Don't reach out to one person and decide it doesn't work.",
-"id": "y1WghyQ34ys",
-"show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 33,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -5378,16 +5388,6 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "What makes a salesperson pushy...",
-"id": "diRxa4cO8f8",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 65,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5529,6 +5529,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Try this on your next cold call...",
+"id": "6ONbIKGX4AY",
+"show": "Jeremy Miner",
+"date": "2026-12-03",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Delimitation ki Picture abhi baaki hai, dosto | 1711",
 "id": "7G0bZ-sC3zo",
 "show": "Labour Law Advisor",
@@ -5584,6 +5594,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Learn something that people want to buy from you.",
+"id": "TEdFn_zfaUw",
+"show": "Alex Hormozi",
+"date": "2026-12-13",
+"dur": 31,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "The biggest red flag in a VC firm?",
 "id": "8fMD1wAWthE",
 "show": "20VC",
@@ -5591,20 +5615,6 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Learn. To. Sell.",
-"id": "eTuqlke7txo",
-"show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -5704,16 +5714,6 @@ window.SHORTS = [
 "dur": 46,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Salespeople shouldn't sound like this...",
-"id": "UxkEgPbZubQ",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 29,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5857,6 +5857,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What makes a salesperson pushy...",
+"id": "diRxa4cO8f8",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 65,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Earn 12% interest on new EV | 1710",
 "id": "Tk4-j4l7uYc",
 "show": "Labour Law Advisor",
@@ -5910,6 +5920,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Don't reach out to one person and decide it doesn't work.",
+"id": "y1WghyQ34ys",
+"show": "Alex Hormozi",
+"date": "2026-12-12",
+"dur": 33,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Do you still need a CRM?",
 "id": "omD70Gdw6BY",
 "show": "20VC",
@@ -5917,20 +5941,6 @@ window.SHORTS = [
 "dur": 40,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Do these four walls work without you?",
-"id": "OfE-cibNmCQ",
-"show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -6030,16 +6040,6 @@ window.SHORTS = [
 "cats": [
 "Negotiation",
 "Startups & AI"
-]
-},
-{
-"title": "Don't sound like an amateur...",
-"id": "mPfCgPUXAM4",
-"show": "Jeremy Miner",
-"date": "2026-12-01",
-"dur": 47,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -6183,6 +6183,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Salespeople shouldn't sound like this...",
+"id": "UxkEgPbZubQ",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 29,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Jail yaa 5 Star Hotel? | 1709",
 "id": "xWS5ocUf1VY",
 "show": "Labour Law Advisor",
@@ -6235,6 +6245,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Learn. To. Sell.",
+"id": "eTuqlke7txo",
+"show": "Alex Hormozi",
+"date": "2026-12-12",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why Nvidia Needed Jensen to Step Down",
 "id": "t85E7CrXZpc",
 "show": "20VC",
@@ -6242,20 +6266,6 @@ window.SHORTS = [
 "dur": 31,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Software is not inherently valuable.",
-"id": "K6M0BfcAaZQ",
-"show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 34,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -6355,16 +6365,6 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Quit saying this...",
-"id": "LqABxE0MmIo",
-"show": "Jeremy Miner",
-"date": "2026-11-30",
-"dur": 36,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -6487,6 +6487,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Don't sound like an amateur...",
+"id": "mPfCgPUXAM4",
+"show": "Jeremy Miner",
+"date": "2026-12-01",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Songs are Okay, Shows are Not | 1708",
 "id": "ppqoPDrXsUo",
 "show": "Labour Law Advisor",
@@ -6542,6 +6552,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Do these four walls work without you?",
+"id": "OfE-cibNmCQ",
+"show": "Alex Hormozi",
+"date": "2026-12-12",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "JENSEN IS BACK...NOW WHAT?",
 "id": "EZ9CZ0y6_KA",
 "show": "20VC",
@@ -6549,20 +6573,6 @@ window.SHORTS = [
 "dur": 26,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Sell the solution, then solve the problem as fast as you can.",
-"id": "4VNzxy5Bqio",
-"show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 43,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -6660,16 +6670,6 @@ window.SHORTS = [
 "dur": 28,
 "cats": [
 "Negotiation"
-]
-},
-{
-"title": "Personal brand advice (they didn't listen)",
-"id": "_7ApLNzPD9U",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 26,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -6779,6 +6779,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Quit saying this...",
+"id": "LqABxE0MmIo",
+"show": "Jeremy Miner",
+"date": "2026-11-30",
+"dur": 36,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Left vs Right Wing | 1707",
 "id": "X-DpuMzTRNo",
 "show": "Labour Law Advisor",
@@ -6832,6 +6842,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Software is not inherently valuable.",
+"id": "K6M0BfcAaZQ",
+"show": "Alex Hormozi",
+"date": "2026-12-11",
+"dur": 34,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Are Silicon Valley’s 2021 Valuations Still Real?",
 "id": "2n3a7iyCd3w",
 "show": "20VC",
@@ -6839,20 +6863,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
-"id": "-O2RK8yWd-k",
-"show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 99,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -6945,17 +6955,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How it all started",
-"id": "WDEc2t3FkVo",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-]
-},
-{
 "title": "Replit's CEO on why AI agents made his office more human",
 "id": "2hWJlT0xhqI",
 "show": "Masters of Scale",
@@ -7028,6 +7027,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Personal brand advice (they didn't listen)",
+"id": "_7ApLNzPD9U",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Mummy ka Sona Gaya | 1706",
 "id": "90B7s0YRDTU",
 "show": "Labour Law Advisor",
@@ -7080,6 +7089,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Sell the solution, then solve the problem as fast as you can.",
+"id": "4VNzxy5Bqio",
+"show": "Alex Hormozi",
+"date": "2026-12-11",
+"dur": 43,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why AI Agents Could Make the iPhone Duo Worth It",
 "id": "N1f3LuNl514",
 "show": "20VC",
@@ -7087,20 +7110,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "You can’t wish for both growth and comfort.",
-"id": "ELeTUVOpels",
-"show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 71,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -7183,17 +7192,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Rich VS Poor salespeople....",
-"id": "9sgX8f5oJY8",
-"show": "Jeremy Miner",
-"date": "2026-11-26",
-"dur": 26,
-"cats": [
-"Money",
-"Sales & marketing"
-]
-},
-{
 "title": "Rich Roll: Trust Is a Creator's Most Valuable Asset",
 "id": "_1P8NoxtquA",
 "show": "Masters of Scale",
@@ -7251,6 +7249,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How it all started",
+"id": "WDEc2t3FkVo",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+]
+},
+{
 "title": "Coal Gasification EXPLAINED | 1705",
 "id": "0rS7fOCUtcs",
 "show": "Labour Law Advisor",
@@ -7304,6 +7313,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
+"id": "-O2RK8yWd-k",
+"show": "Alex Hormozi",
+"date": "2026-12-11",
+"dur": 99,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Most VCs Are Just Glorified Bankers",
 "id": "kbU6pc9nO_4",
 "show": "20VC",
@@ -7311,20 +7334,6 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "It's the stack of skills that creates exceptional outcomes.",
-"id": "vXUXeUyKHEo",
-"show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 30,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -7408,16 +7417,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Pain is needed in sales...",
-"id": "ars3KWD9BoQ",
-"show": "Jeremy Miner",
-"date": "2026-11-24",
-"dur": 26,
-"cats": [
-"Sales & marketing"
-]
-},
-{
 "title": "Ask These 3 Questions Before Using Any Tech",
 "id": "MdrmmOzCbiE",
 "show": "Masters of Scale",
@@ -7475,6 +7474,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Rich VS Poor salespeople....",
+"id": "9sgX8f5oJY8",
+"show": "Jeremy Miner",
+"date": "2026-11-26",
+"dur": 26,
+"cats": [
+"Money",
+"Sales & marketing"
+]
+},
+{
 "title": "We Indian’s Do Not Deserve Clean Cities | 1704",
 "id": "YAkQEcQgURU",
 "show": "Labour Law Advisor",
@@ -7517,6 +7527,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You can’t wish for both growth and comfort.",
+"id": "ELeTUVOpels",
+"show": "Alex Hormozi",
+"date": "2026-12-10",
+"dur": 71,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why American AI Labs Can’t Access Their Own Compute | Anjney Midha",
 "id": "vFGrw-dfoSk",
 "show": "20VC",
@@ -7524,20 +7548,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "You can start a local business with almost no dollars out of pocket.",
-"id": "MCW41p7-6jU",
-"show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 36,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -7609,16 +7619,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Partying is losing you sales...",
-"id": "xs-e1P1AsI0",
-"show": "Jeremy Miner",
-"date": "2026-11-24",
-"dur": 22,
-"cats": [
-"Sales & marketing"
-]
-},
-{
 "title": "Your Phone Is Tricking You Into Feeling Connected",
 "id": "ZXgph-3R_z4",
 "show": "Masters of Scale",
@@ -7665,6 +7665,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Pain is needed in sales...",
+"id": "ars3KWD9BoQ",
+"show": "Jeremy Miner",
+"date": "2026-11-24",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "How has Music Evolved? | 1703",
 "id": "fiJP2EVK65k",
 "show": "Labour Law Advisor",
@@ -7708,6 +7718,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "It's the stack of skills that creates exceptional outcomes.",
+"id": "vXUXeUyKHEo",
+"show": "Alex Hormozi",
+"date": "2026-12-10",
+"dur": 30,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Who Really Makes Money From AI? | Kush Bavaria",
 "id": "pWFpTDLY7bA",
 "show": "20VC",
@@ -7716,21 +7740,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "Startups & AI"
-]
-},
-{
-"title": "The team that gets better the fastest wins.",
-"id": "3EgsWKDlHNk",
-"show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -7797,16 +7806,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "D2D Horror story...",
-"id": "BLM6B4M42H8",
-"show": "Jeremy Miner",
-"date": "2026-11-21",
-"dur": 64,
-"cats": [
-"Sales & marketing"
-]
-},
-{
 "title": "Most Revolutionaries Are Heartless. e.l.f. Isn't.",
 "id": "jBJDXwyj4VQ",
 "show": "Masters of Scale",
@@ -7853,6 +7852,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Partying is losing you sales...",
+"id": "xs-e1P1AsI0",
+"show": "Jeremy Miner",
+"date": "2026-11-24",
+"dur": 22,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "My Father's Portfolio is beating Nifty 50 | 1702",
 "id": "YTvylC4hsCM",
 "show": "Labour Law Advisor",
@@ -7896,6 +7905,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You can start a local business with almost no dollars out of pocket.",
+"id": "MCW41p7-6jU",
+"show": "Alex Hormozi",
+"date": "2026-12-10",
+"dur": 36,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Nvidia needs Jensen, but can he return?",
 "id": "ZZEseOhghdo",
 "show": "20VC",
@@ -7903,20 +7926,6 @@ window.SHORTS = [
 "dur": 19,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "State the facts and tell the truth.",
-"id": "OyC3KF8Q7AU",
-"show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 72,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -8019,6 +8028,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "D2D Horror story...",
+"id": "BLM6B4M42H8",
+"show": "Jeremy Miner",
+"date": "2026-11-21",
+"dur": 64,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "Gangster Journey: Jail to Parliament | Siyaasi Shanivaar Ep. 8 | 1701",
 "id": "5URU94IgkAk",
 "show": "Labour Law Advisor",
@@ -8061,6 +8080,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The team that gets better the fastest wins.",
+"id": "3EgsWKDlHNk",
+"show": "Alex Hormozi",
+"date": "2026-12-09",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Leadership"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Anthropic is the biggest winner from Jensen's Exit",
 "id": "7uqCc2gCf6Q",
 "show": "20VC",
@@ -8068,20 +8102,6 @@ window.SHORTS = [
 "dur": 38,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "I will not get into a business with less than 80% gross margins.",
-"id": "6h8m7BmoHiE",
-"show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 40,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -8203,6 +8223,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "State the facts and tell the truth.",
+"id": "OyC3KF8Q7AU",
+"show": "Alex Hormozi",
+"date": "2026-12-09",
+"dur": 72,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Why This AI Founder Won't Hire From OpenAI",
 "id": "Qopc3Q6LuV0",
 "show": "20VC",
@@ -8212,20 +8246,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "Leadership"
-]
-},
-{
-"title": "The key to everything:",
-"id": "zuC92A9c_mc",
-"show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 45,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -8316,15 +8336,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Focus first on what people do, not why you think they do it.",
-"id": "oFdDKBZXDPU",
+"title": "I will not get into a business with less than 80% gross margins.",
+"id": "6h8m7BmoHiE",
 "show": "Alex Hormozi",
 "date": "2026-12-08",
-"dur": 82,
+"dur": 40,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
@@ -8395,11 +8414,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
+"title": "The key to everything:",
+"id": "zuC92A9c_mc",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
+"date": "2026-12-08",
+"dur": 45,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8472,14 +8491,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 31,
+"date": "2026-12-08",
+"dur": 82,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
@@ -8550,11 +8570,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
+"date": "2026-12-07",
+"dur": 39,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8628,11 +8648,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do only one thing + do it for a very long time = getting whatever you want",
-"id": "o-hKd8TCnOE",
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 35,
+"date": "2026-12-07",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8705,11 +8725,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns.",
-"id": "whrC1TA46Ok",
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 33,
+"dur": 84,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8783,11 +8803,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky.",
-"id": "F4LitbfStNM",
+"title": "Do only one thing + do it for a very long time = getting whatever you want",
+"id": "o-hKd8TCnOE",
 "show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 69,
+"date": "2026-12-06",
+"dur": 35,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8861,11 +8881,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do so much volume it would be unreasonable for you to fail.",
-"id": "k6QnyQh-WN8",
+"title": "Diminishing returns are still returns.",
+"id": "whrC1TA46Ok",
 "show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 100,
+"date": "2026-12-06",
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8918,11 +8938,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Industry averages are a great way to be average.",
-"id": "zHh-2XQ5U6k",
+"title": "Make prepaying faster, easier, or less risky.",
+"id": "F4LitbfStNM",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 86,
+"dur": 69,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8974,11 +8994,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Compare the profit per click, not just the commission.",
-"id": "LxI-rEu4HDA",
+"title": "Do so much volume it would be unreasonable for you to fail.",
+"id": "k6QnyQh-WN8",
 "show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 42,
+"date": "2026-12-05",
+"dur": 100,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9030,11 +9050,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "10,000 cold calls will teach you more about sales than any book will.",
-"id": "ayRJUnJR3Uc",
+"title": "Industry averages are a great way to be average.",
+"id": "zHh-2XQ5U6k",
 "show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 75,
+"date": "2026-12-05",
+"dur": 86,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9075,11 +9095,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
+"title": "Compare the profit per click, not just the commission.",
+"id": "LxI-rEu4HDA",
 "show": "Alex Hormozi",
 "date": "2026-12-04",
-"dur": 61,
+"dur": 42,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9110,11 +9130,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
+"title": "10,000 cold calls will teach you more about sales than any book will.",
+"id": "ayRJUnJR3Uc",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 52,
+"date": "2026-12-04",
+"dur": 75,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9136,11 +9156,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 38,
+"date": "2026-12-04",
+"dur": 61,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9161,11 +9181,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Your net margins cannot exceed your gross margins.",
-"id": "nKo8cXjOzkE",
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
 "show": "Alex Hormozi",
 "date": "2026-12-03",
-"dur": 37,
+"dur": 52,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9186,6 +9206,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Use AI for your monthly P&L review",
 "id": "WNVYv2IuXuk",
 "show": "Leila Hormozi",
@@ -9195,6 +9229,20 @@ window.SHORTS = [
 "Sales & marketing",
 "Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "Your net margins cannot exceed your gross margins.",
+"id": "nKo8cXjOzkE",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
 ]
 },
 {
