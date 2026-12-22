@@ -121,3 +121,6 @@
 - 2026-12-22 06:57 UTC: Akasa Air: published (479 words, 3 sources, model gemini-flash-lite-latest)
 - 2026-12-22 07:04 UTC: Brief: today's brief already exists, skipped
 - 2026-12-22 14:35 UTC: Brief: today's brief already exists, skipped
+- 2026-12-22 15:15 UTC: Gemini gemini-flash-lite-latest failed: HTTP Error 503: Service Unavailable
+- 2026-12-22 15:15 UTC: Gemini gemini-3.5-flash-lite failed: HTTP Error 503: Service Unavailable
+- 2026-12-22 15:16 UTC: Physics Wallah: NOT published (too short (902 words))
