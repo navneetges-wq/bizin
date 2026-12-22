@@ -1922,7 +1922,7 @@ window.EPISODES = {
 ],
 "Codie Sanchez": [
 {
-"title": "Stop Chasing Original Ideas… Here’s Where Purple Cows Actually Come From",
+"title": "Never Run Out of Money-Making Ideas (Do This NOW)",
 "id": "IP-6bzLLBmw",
 "date": "2026-12-13",
 "dur": 789
