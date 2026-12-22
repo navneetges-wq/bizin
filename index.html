@@ -105,6 +105,7 @@
   <div class="marquee" id="marq"><div class="track" id="forYou"></div></div>
 
     <a class="shortsbar" href="shorts.html"><span class="sb-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="sb-t"><b>Shorts</b><small>Swipe through business in 60 seconds</small></span><span class="sb-go">Watch →</span></a>
+    <a class="shortsbar" href="quiz.html"><span class="sb-play" style="background:#4db8f0"><svg viewBox="0 0 24 24"><path d="M9.2 9a3 3 0 1 1 4.3 2.7c-.9.5-1.5 1.2-1.5 2.3M12 17.5h.01" fill="none" stroke="#0b0a09" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="sb-t"><b>Daily quiz</b><small id="quizSub">5 quick questions: words and real company decisions</small></span><span class="sb-go">Play →</span></a>
   <div class="tiles">
     <a class="tile" href="learn.html#reading"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><h2>Stories</h2></a>
     <a class="tile" href="learn.html#failures"><svg viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg><h2>Failures</h2></a>
@@ -209,6 +210,7 @@ function drifter(box, pxPerSec) {
 drifter($("#marq"), 22); drifter($("#marqW"), 26);
 all();
 addEventListener("DOMContentLoaded", () => { if (window.BizRecap) BizRecap.mount($("#recap"), { dismissible: true }); });
+try { const q = JSON.parse(localStorage.getItem("bizin.quiz") || "{}"), t = new Date(), k = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0"); if (q.date === k && q.done) $("#quizSub").textContent = "Done today: " + q.score + "/5. A new quiz tomorrow."; } catch (e) {}
 </script>
 <script src="highlights.js" defer></script>
 <script>
