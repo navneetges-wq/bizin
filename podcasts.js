@@ -906,7 +906,7 @@ window.EPISODES = {
 "dur": 2689
 },
 {
-"title": "The $60 Omakase Is Killing the $250 One",
+"title": "How a 10-Seat Sushi Counter Makes $2 Million a Year",
 "id": "JAmLnjhHEgQ",
 "date": "2026-07-26",
 "dur": 2758

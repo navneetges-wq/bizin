@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "label": "Today",
- "updated": "2026-12-21 21:33 IST",
+ "updated": "2026-12-22 12:26 IST",
  "items": [
   {
-   "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
-   "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs",
-   "source": "YourStory",
-   "outlets": 4,
-   "why": ""
+   "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+   "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+   "source": "Inc42",
+   "outlets": 5,
+   "why": "External funding options help businesses raise capital for growth."
   },
   {
-   "title": "Aurobindo Pharma buys 70% stake in US supplements company for $115.5 million",
-   "url": "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21?utm_source=rssfeed",
+   "title": "Bank Of Maharashtra Hit By Rs 92-Crore Cyber Fraud: BCCI, Maharashtra Govt Accounts Targeted",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/bank-of-maharashtra-hit-by-rs-92-crore-cyber-fraud-bcci-maharashtra-govt-accounts-targeted-574688-2026-12-21?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 4,
-   "why": ""
+   "why": "Cyber security vulnerabilities can directly threaten financial accounts and operations."
   },
   {
-   "title": "IndiGo Ventures invests in enterprise agentic AI company NuPlay AI",
-   "url": "https://www.business-standard.com/companies/news/indigo-ventures-invests-in-enterprise-agentic-ai-company-nuplay-ai-126122100354_1.html",
-   "source": "Business Standard",
-   "outlets": 3,
-   "why": ""
+   "title": "Traya closes Rs 500 crore deal with Verlinvest at Rs 3,200 crore valuation",
+   "url": "https://economictimes.indiatimes.com/tech/funding/traya-closes-rs-500-crore-deal-with-verlinvest-at-rs-3200-crore-valuation/articleshow/136926365.cms",
+   "source": "ET Startups",
+   "outlets": 2,
+   "why": "Attracting major investors validates a company's market valuation and business model."
   },
   {
-   "title": "Black Box may hire 1,000 people as data centre orders grow beyond US",
-   "url": "https://www.business-standard.com/companies/news/black-box-may-hire-1-000-people-as-data-centre-orders-grow-beyond-us-126122100334_1.html",
-   "source": "Business Standard",
-   "outlets": 3,
-   "why": ""
+   "title": "Shyam Metalics to expand presence in higher-value steel with ₹1,800 cr investment in pipe, cold rolling facilities",
+   "url": "https://www.livemint.com/companies/news/shyam-metalics-to-expand-presence-in-higher-value-steel-with-rs-1-800-cr-investment-in-pipe-cold-rolling-facilities-11797920853310.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Capital investments enable businesses to expand into higher-value product categories."
   },
   {
-   "title": "Essar Ports wins bid for ₹8,000 crore logistics hub in Greater Noida, to generate 20,000 jobs",
-   "url": "https://www.businesstoday.in/latest/corporate/story/essar-ports-wins-bid-for-rs8000-crore-logistics-hub-in-greater-noida-to-generate-20000-jobs-574527-2026-12-19?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 3,
-   "why": ""
+   "title": "Japan’s Marubeni, Mt K Kapital launch $450 million India real estate fund",
+   "url": "https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Strategic partnerships create new investment funds targeted at specific real estate markets."
   }
  ]
 };

@@ -272,6 +272,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Go deep on one thing.",
+"id": "QLEO98fUQZY",
+"show": "a16z",
+"date": "2026-12-16",
+"dur": 22,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Make it easy for the consumer, and you’ll win! 💯✨",
 "id": "6_0Q11gmlvA",
 "show": "The Barbershop",
@@ -289,17 +299,6 @@ window.SHORTS = [
 "date": "2026-12-15",
 "dur": 119,
 "cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How a Bottle of Hot Sauce Started Instacart",
-"id": "2ajG3xHUcoU",
-"show": "a16z",
-"date": "2026-12-15",
-"dur": 34,
-"cats": [
-"Founders",
 "Startups & AI"
 ]
 },
@@ -800,6 +799,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How a Bottle of Hot Sauce Started Instacart",
+"id": "2ajG3xHUcoU",
+"show": "a16z",
+"date": "2026-12-15",
+"dur": 34,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
 "title": "How Colgate became our client?",
 "id": "akSYBUig__o",
 "show": "The Barbershop",
@@ -816,16 +826,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-12-11",
 "dur": 98,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Nobody could explain the quote, so Adam Neumann priced it himself",
-"id": "UD5QSH03xqE",
-"show": "a16z",
-"date": "2026-12-14",
-"dur": 48,
 "cats": [
 "Startups & AI"
 ]
@@ -1304,6 +1304,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nobody could explain the quote, so Adam Neumann priced it himself",
+"id": "UD5QSH03xqE",
+"show": "a16z",
+"date": "2026-12-14",
+"dur": 48,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Bombay Shaving Company had Gillette confused slow us down or use us for branding? 👀🔥",
 "id": "S1xONiqxFfc",
 "show": "The Barbershop",
@@ -1321,16 +1331,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-12-08",
 "dur": 63,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Not taking no for an answer",
-"id": "xkNcpnwD8zE",
-"show": "a16z",
-"date": "2026-12-14",
-"dur": 48,
 "cats": [
 "Startups & AI"
 ]
@@ -1772,6 +1772,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Not taking no for an answer",
+"id": "xkNcpnwD8zE",
+"show": "a16z",
+"date": "2026-12-14",
+"dur": 48,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Why does society only respect people with money?",
 "id": "dHYuv6c3R24",
 "show": "The Barbershop",
@@ -1789,16 +1799,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-12-07",
 "dur": 117,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Ship before it feels ready",
-"id": "qrvfXwGx5n4",
-"show": "a16z",
-"date": "2026-12-10",
-"dur": 57,
 "cats": [
 "Startups & AI"
 ]
@@ -2218,6 +2218,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Ship before it feels ready",
+"id": "qrvfXwGx5n4",
+"show": "a16z",
+"date": "2026-12-10",
+"dur": 57,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Is hard work enough to get rich?",
 "id": "nV9N1wAEPlo",
 "show": "The Barbershop",
@@ -2235,16 +2245,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-12-04",
 "dur": 116,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Work like hell.",
-"id": "AMTfk4nUYsg",
-"show": "a16z",
-"date": "2026-12-09",
-"dur": 21,
 "cats": [
 "Startups & AI"
 ]
@@ -2662,6 +2662,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Work like hell.",
+"id": "AMTfk4nUYsg",
+"show": "a16z",
+"date": "2026-12-09",
+"dur": 21,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Entrepreneurship is a lonely journey!",
 "id": "yCJg3U-y8Zg",
 "show": "The Barbershop",
@@ -2678,16 +2688,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-12-01",
 "dur": 75,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Mark Hyman rarely snacks.",
-"id": "HqgS4PBNJdY",
-"show": "a16z",
-"date": "2026-12-08",
-"dur": 46,
 "cats": [
 "Startups & AI"
 ]
@@ -3086,6 +3086,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Mark Hyman rarely snacks.",
+"id": "HqgS4PBNJdY",
+"show": "a16z",
+"date": "2026-12-08",
+"dur": 46,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "This Urban Company Pro Bought His Own House",
 "id": "ptW7pdVvZ-8",
 "show": "The Barbershop",
@@ -3102,16 +3112,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-11-25",
 "dur": 27,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Sam Altman.",
-"id": "L3HA-SeP1wo",
-"show": "a16z",
-"date": "2026-12-07",
-"dur": 83,
 "cats": [
 "Startups & AI"
 ]
@@ -3499,6 +3499,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Sam Altman.",
+"id": "L3HA-SeP1wo",
+"show": "a16z",
+"date": "2026-12-07",
+"dur": 83,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Beauty of a family business😌♥️",
 "id": "l4NFMvWckuo",
 "show": "The Barbershop",
@@ -3515,16 +3525,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-11-20",
 "dur": 32,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "AI Is Changing the Future of Encryption",
-"id": "My0x4AyITVk",
-"show": "a16z",
-"date": "2026-12-07",
-"dur": 54,
 "cats": [
 "Startups & AI"
 ]
@@ -3914,6 +3914,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI Is Changing the Future of Encryption",
+"id": "My0x4AyITVk",
+"show": "a16z",
+"date": "2026-12-07",
+"dur": 54,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "History Behind Gilette!",
 "id": "g7Fugl8xCfU",
 "show": "The Barbershop",
@@ -3930,16 +3940,6 @@ window.SHORTS = [
 "show": "Y Combinator",
 "date": "2026-11-02",
 "dur": 159,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Build something big.",
-"id": "-aL8XcfEbu0",
-"show": "a16z",
-"date": "2026-11-19",
-"dur": 20,
 "cats": [
 "Startups & AI"
 ]
@@ -4330,21 +4330,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI for the Air-Gapped Economy",
-"id": "x21EgQzfZaM",
-"show": "Y Combinator",
-"date": "2026-10-30",
-"dur": 41,
+"title": "Build something big.",
+"id": "-aL8XcfEbu0",
+"show": "a16z",
+"date": "2026-11-19",
+"dur": 20,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "John Schulman on Getting AI Models to Tell the Truth",
-"id": "oRmAbrpECkQ",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 83,
+"title": "AI for the Air-Gapped Economy",
+"id": "x21EgQzfZaM",
+"show": "Y Combinator",
+"date": "2026-10-30",
+"dur": 41,
 "cats": [
 "Startups & AI"
 ]
@@ -4717,21 +4717,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI for City Hall",
-"id": "VoSVN7H07-Q",
-"show": "Y Combinator",
-"date": "2026-10-29",
-"dur": 69,
+"title": "John Schulman on Getting AI Models to Tell the Truth",
+"id": "oRmAbrpECkQ",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 83,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "Ben Silbermann on when a product is ready to ship.",
-"id": "yvUZevBjdXg",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 57,
+"title": "AI for City Hall",
+"id": "VoSVN7H07-Q",
+"show": "Y Combinator",
+"date": "2026-10-29",
+"dur": 69,
 "cats": [
 "Startups & AI"
 ]
@@ -5088,21 +5088,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "LLMs That Write Well",
-"id": "674Efd5Scfg",
-"show": "Y Combinator",
-"date": "2026-10-29",
-"dur": 33,
+"title": "Ben Silbermann on when a product is ready to ship.",
+"id": "yvUZevBjdXg",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 57,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models",
-"id": "5OszlMNUZD0",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 68,
+"title": "LLMs That Write Well",
+"id": "674Efd5Scfg",
+"show": "Y Combinator",
+"date": "2026-10-29",
+"dur": 33,
 "cats": [
 "Startups & AI"
 ]
@@ -5438,21 +5438,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Vertical Foundation Models",
-"id": "LI9NqE2iIqg",
-"show": "Y Combinator",
-"date": "2026-10-29",
-"dur": 65,
+"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models",
+"id": "5OszlMNUZD0",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 68,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "did the intern cook?",
-"id": "OrQX4dH4t40",
-"show": "a16z",
-"date": "2026-11-17",
-"dur": 13,
+"title": "Vertical Foundation Models",
+"id": "LI9NqE2iIqg",
+"show": "Y Combinator",
+"date": "2026-10-29",
+"dur": 65,
 "cats": [
 "Startups & AI"
 ]
@@ -5765,21 +5765,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Own Your Intelligence",
-"id": "DzblM1Mc-J8",
-"show": "Y Combinator",
-"date": "2026-10-28",
-"dur": 89,
+"title": "did the intern cook?",
+"id": "OrQX4dH4t40",
+"show": "a16z",
+"date": "2026-11-17",
+"dur": 13,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "Can AI build AI?",
-"id": "ArJTup6HNRA",
-"show": "a16z",
-"date": "2026-11-17",
-"dur": 53,
+"title": "Own Your Intelligence",
+"id": "DzblM1Mc-J8",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 89,
 "cats": [
 "Startups & AI"
 ]
@@ -6091,21 +6091,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Data Center Supply Chain",
-"id": "9EJM4LNMK0I",
-"show": "Y Combinator",
-"date": "2026-10-28",
-"dur": 49,
+"title": "Can AI build AI?",
+"id": "ArJTup6HNRA",
+"show": "a16z",
+"date": "2026-11-17",
+"dur": 53,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "The story of Uber.",
-"id": "97SWpLlTgdQ",
-"show": "a16z",
-"date": "2026-11-16",
-"dur": 33,
+"title": "Data Center Supply Chain",
+"id": "9EJM4LNMK0I",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 49,
 "cats": [
 "Startups & AI"
 ]
@@ -6414,21 +6414,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Wall Street for the Physical Buildout",
-"id": "KlHzPbZ6PNI",
-"show": "Y Combinator",
-"date": "2026-10-28",
-"dur": 42,
+"title": "The story of Uber.",
+"id": "97SWpLlTgdQ",
+"show": "a16z",
+"date": "2026-11-16",
+"dur": 33,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "How to find the next billion-dollar game.",
-"id": "Xk96rASVKh0",
-"show": "a16z",
-"date": "2026-11-12",
-"dur": 40,
+"title": "Wall Street for the Physical Buildout",
+"id": "KlHzPbZ6PNI",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 42,
 "cats": [
 "Startups & AI"
 ]
@@ -6720,21 +6720,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Plaid for Government Benefits",
-"id": "3CDvfm9DYjw",
-"show": "Y Combinator",
-"date": "2026-10-28",
-"dur": 69,
+"title": "How to find the next billion-dollar game.",
+"id": "Xk96rASVKh0",
+"show": "a16z",
+"date": "2026-11-12",
+"dur": 40,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "3 Ways to Improve Cognitive Performance",
-"id": "5beqvCwiO_Y",
-"show": "a16z",
-"date": "2026-11-11",
-"dur": 50,
+"title": "Plaid for Government Benefits",
+"id": "3CDvfm9DYjw",
+"show": "Y Combinator",
+"date": "2026-10-28",
+"dur": 69,
 "cats": [
 "Startups & AI"
 ]
@@ -7010,11 +7010,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Andrew Hubermans Best Advice He Ever Got",
-"id": "x6wHXZXGruY",
+"title": "3 Ways to Improve Cognitive Performance",
+"id": "5beqvCwiO_Y",
 "show": "a16z",
-"date": "2026-11-05",
-"dur": 75,
+"date": "2026-11-11",
+"dur": 50,
 "cats": [
 "Startups & AI"
 ]
@@ -7246,11 +7246,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What happens when you're a serial entrepreneur",
-"id": "ASEdkRI7YEM",
+"title": "Andrew Hubermans Best Advice He Ever Got",
+"id": "x6wHXZXGruY",
 "show": "a16z",
-"date": "2026-10-28",
-"dur": 23,
+"date": "2026-11-05",
+"dur": 75,
 "cats": [
 "Startups & AI"
 ]
@@ -7472,11 +7472,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "DoorDash's first version of the company",
-"id": "c7bH0PVMEZs",
+"title": "What happens when you're a serial entrepreneur",
+"id": "ASEdkRI7YEM",
 "show": "a16z",
-"date": "2026-10-26",
-"dur": 36,
+"date": "2026-10-28",
+"dur": 23,
 "cats": [
 "Startups & AI"
 ]
@@ -7673,6 +7673,16 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
+]
+},
+{
+"title": "DoorDash's first version of the company",
+"id": "c7bH0PVMEZs",
+"show": "a16z",
+"date": "2026-10-26",
+"dur": 36,
+"cats": [
+"Startups & AI"
 ]
 },
 {
