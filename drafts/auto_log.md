@@ -139,3 +139,4 @@
 - 2026-12-22 15:38 UTC: Paytm: published (1097 words, 7 sources, model gemini-3.5-flash-lite)
 - 2026-12-22 15:41 UTC: BluSmart: published (958 words, 6 sources, model gemini-flash-lite-latest)
 - 2026-12-22 15:44 UTC: Bira 91: NOT published (4 sections)
+- 2026-12-22 15:45 UTC: GoMechanic: NOT published (too short (744 words); 4 sections)
