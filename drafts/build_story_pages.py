@@ -138,7 +138,7 @@ def rfc822(d):
 
 def feed(items, title, path, selfname):
     items = sorted(items, key=lambda a: (dates[a["id"]], a["id"]), reverse=True)[:20]
-    now = email.utils.format_datetime(datetime.datetime.now(datetime.timezone.utc))
+    now = rfc822(dates[items[0]["id"]]) if items else rfc822(today)          # newest item, so two builds of the same stories match
     x = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
          f"<title>{esc(title)}</title><link>{BASE}</link><description>Free business stories for Indian founders. Republish with credit to BizIn and a link back to the original page.</description>",

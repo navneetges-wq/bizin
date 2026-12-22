@@ -54,5 +54,13 @@ jobs:
           git add drafts/ articles.js catalog.js terms_auto.js story/ feed.xml feed-failures.xml sitemap.xml
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Weekly AI story and jargon"
-          git pull --rebase --autostash -q
+          # generated files (articles, pages, feeds) can clash with another push: rebuild them from drafts and carry on
+          for i in 1 2 3; do
+            if git pull --rebase -q; then break; fi
+            git checkout --ours drafts/story_dates.json 2>/dev/null || true
+            python3 drafts/build_articles.py drafts articles.js
+            python3 drafts/build_story_pages.py
+            git add articles.js catalog.js story/ feed.xml feed-failures.xml sitemap.xml drafts/story_dates.json
+            GIT_EDITOR=true git rebase --continue || true
+          done
           git push
