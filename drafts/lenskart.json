@@ -1,106 +1,145 @@
 {
- "id": "lenskart",
- "kind": "case",
- "brief": true,
- "title": "Lenskart: from online shop to eyewear maker and retailer",
- "industry": "Eyewear retail",
+ "title": "Lenskart's Omnichannel Vision: Scaling Eyewear in India",
+ "industry": "Prescription eyewear; Opticians",
  "topics": [
-  "Strategy",
+  "Growth",
   "Operations",
-  "Growth"
+  "Pricing",
+  "Strategy"
  ],
- "summary": "Lenskart began as an online glasses seller, then added stores and its own factories. It listed on the stock market in November 2025, after reporting its first full-year profit.",
+ "summary": "Lenskart transformed from an online-first startup into a massive omnichannel eyewear giant with thousands of global stores. By integrating in-house manufacturing, tech-driven retail tools, and strategic international acquisitions, the company scaled operations while pursuing public market readiness.",
  "keyNumbers": [
   {
-   "label": "Stores worldwide by 2024",
-   "value": "Over 2,500"
+   "label": "Annual Revenue (FY25)",
+   "value": "₹66.52 billion"
   },
   {
-   "label": "Cost saving from in-house making (as reported)",
-   "value": "35-40%"
+   "label": "Retail Stores (Global 2026)",
+   "value": "3,327"
   },
   {
-   "label": "FY24 revenue",
-   "value": "₹5,610 crore, up 43%"
+   "label": "Manufacturing Capacity",
+   "value": "50 million units"
+  },
+  {
+   "label": "Net Profit (FY25)",
+   "value": "₹2.97 billion"
   }
  ],
  "sections": [
   {
-   "heading": "From online start-up to eyewear focus",
+   "heading": "Founding and Early Pivot",
    "paragraphs": [
-    "Peyush Bansal and his co-founders started Lenskart as an online glasses seller. Sources disagree on the dates. Lenskart's own website says the company was founded in 2008 as Valyoo Technologies and went online in 2010. Another report says it was founded in 2010.",
-    "Bansal had earlier run a campus site called SearchMyCampus. VisionFund reports that investors put about $4 million into the parent company, but asked the team to shut that site and move into luxury goods. Within six months, sites for jewellery, watches and bags were added. The four sites together reportedly made over $100 million a year in sales, yet every category except eyewear lost money. So the team closed the others and stayed with eyewear."
+    "Founded in May 2008 by Peyush Bansal, Neha Bansal, Amit Chaudhary, and Sumeet Kapahi, Lenskart was originally incorporated as Valyoo Technologies Private Limited. The venture initially experimented with different online classifieds and e-commerce platforms, including SearchMyCampus.com, which was launched in 2007 by Peyush Bansal as a classifieds platform for college students. Following this, the team started Flyrr.com, an eyewear e-commerce platform catered to the United States market, before deciding to focus heavily on the domestic Indian opportunity.",
+    "In November 2010, the founding team decided to focus exclusively on the Indian eyewear market, discontinuing their prior websites to launch Lenskart.com for selling contact lenses. They rapidly expanded into prescription glasses and sunglasses in early 2011 to capture underserved consumer segments. Early investor IDG Ventures India guided the founders to explore multiple consumer segments by launching sister sites for watches, bags, and jewelry, such as Watchkart.com, Bagskart.com, and Jewelskart.com.",
+    "However, by the end of 2014, the company shut down these alternate platforms to completely streamline its operations around the core eyewear segment. This crucial strategic shift allowed Valyoo Technologies to rename itself Lenskart Solutions in 2015 and focus all management bandwidth, technology development, and capital investments entirely on building a dominant prescription eyewear brand across India.",
+    "The founding team combined distinct operational roles to drive this early growth. Peyush Bansal served as the Chairman, Managing Director, and CEO, while Neha Bansal took charge as Executive Director and Global Head of Merchandising. Amit Chaudhary joined as an early co-founder in 2009 and assumed the role of Executive Director and Global Head of Expansion, and Sumeet Kapahi joined as the third co-founder to lead global sourcing operations. Together, this leadership group laid the groundwork for a vertically integrated business model that would eventually disrupt traditional optical retail in India."
    ]
   },
   {
-   "heading": "Why an online shop opened stores",
+   "heading": "Building the Omnichannel Model",
    "paragraphs": [
-    "An online-only eyewear shop had a conversion problem. Inc42 reports that only about 3% of visitors became buyers. To lift that, Lenskart tested a physical store in 2012, according to Inc42. The company's own website dates its first store, in New Delhi, to 2013. Inc42 says the gains came mainly from eye tests done in the store.",
-    "Stores then became central. Outlook Business reports over 2,500 stores worldwide by 2024. Bansal himself is cautious about calling this mix a lasting formula. He has said channels will change, and that a business should be built around the customer's problem, not around online or offline."
+    "Lenskart initially commenced operations as a digital-only storefront in India in 2010. Recognizing that many Indian consumers preferred physical touchpoints for optical fittings, eye testing, and frame selection, the company launched its first brick-and-mortar retail store in New Delhi in 2013. This pivotal move helped bridge the gap between digital discovery and tactile consumer preferences in the traditional optical industry.",
+    "This physical launch marked the official beginning of its signature omnichannel strategy, successfully combining e-commerce websites, mobile applications, and physical retail outlets into a unified customer journey. Over the subsequent years, Lenskart rapidly expanded its physical footprint across urban and rural markets, crossing 500 offline stores by 2019 and scaling to over 2,000 stores globally by 2022. By the end of FY25 in March 2025, the company operated 2,067 stores in India alongside 656 stores abroad.",
+    "The offline expansion continued aggressively through subsequent operating periods as the company added hundreds of net new locations. By 2026, the active global store count surpassed 3,300 locations, reaching precisely 3,327 stores worldwide. This vast retail network allowed Lenskart to capture massive market share by offering localized accessibility and standardized in-store eye testing services to millions of everyday consumers.",
+    "The omnichannel framework ensured that customers could seamlessly research frames online using mobile applications, book home eye check-ups, or visit physical outlets for final fittings and adjustments. By blending digital convenience with physical trust, Lenskart transformed how optical retail operated in India, creating a highly defensible moat against traditional, unorganized opticians and independent local storefronts."
    ]
   },
   {
-   "heading": "Making its own glasses",
+   "heading": "Technology and Manufacturing Integration",
    "paragraphs": [
-    "Lenskart also moved into manufacturing. VisionFund reports it began making its own lenses in 2017 at a small factory near Delhi. In 2019 it began making plastic frames with a Chinese manufacturing partner. Zerodha's Daily Brief says it now runs two large factories, in Bhiwadi (Rajasthan) and Gurugram (Haryana). Outlook Business also reports a planned ₹1,500 crore plant in Telangana.",
-    "Why take on factories? Zerodha's Daily Brief says doing more in-house cut costs by 35-40%. It also says a typical optical shop takes 5-7 days to make a pair, while Lenskart delivers within a day in 40 major cities. It adds that traditional shops can mark glasses up to four times their trade cost. Treat these as reported claims, since the article does not show how they were measured."
+    "A core driver of Lenskart's competitive edge has been its tight integration across the entire value chain. Operating as a vertically integrated business, the company designs, manufactures, distributes, and retails its own products directly to consumers. This end-to-end control allows the business to maintain high gross margins, which hovered around 70% during recent fiscal years.",
+    "To ensure precision, quality, and cost-efficiency, Lenskart established an advanced manufacturing facility located in Bhiwadi, Rajasthan. This facility features an industrial-grade annual production capacity of 50 million units, enabling the company to produce affordable frames and customized prescription lenses at scale. The factory utilizes cutting-edge robotics and automated machinery to maintain stringent quality control standards across millions of manufactured units.",
+    "Furthermore, the company integrated advanced technology into the customer journey to reduce friction and enhance user engagement. Lenskart rolled out 3D virtual try-ons in 2016, allowing customers to digitally test frames on their faces using mobile devices. This was followed by the introduction of AI-powered eye-checkup solutions and home eye check-up services in 2019, which brought professional optometry directly to customers' doorsteps.",
+    "The product ecosystem also expanded to include a diverse portfolio of proprietary brands designed to cater to various consumer price points and preferences. Key house brands launched over the years included Vincent Chase, John Jacobs, Lenskart Air, Lenskart Blu, Aqualens, Hustlr, Hopper, and Lenskart Studio. These brands allowed the company to capture multiple market segments, ranging from budget-friendly computer glasses to premium titanium frames."
    ]
   },
   {
-   "heading": "Going public",
+   "heading": "Venture Funding and Global Expansion",
    "paragraphs": [
-    "Lenskart filed draft papers for a stock market listing in 2025 and listed on 10 November 2025. The issue price was ₹402 a share. The offer was subscribed about 28 times, yet shares listed at ₹390 on BSE and ₹395 on NSE, both below the issue price. Entrepreneur India reports that early investors did well. SoftBank's fund received ₹1,025 crore for shares it first bought for $46 million in 2020.",
-    "The money numbers show fast growth and a recent turn to profit. A company filing shows FY24 revenue of ₹5,610 crore and a net loss of ₹10 crore. Zerodha's Daily Brief reports a first annual profit of ₹297 crore in the following year, with growth slowing from about 43% to about 22.5%. Some experts warned that the valuation was high."
+    "Lenskart attracted significant institutional backing throughout its multi-stage growth cycle to fund its aggressive capital expenditures. Early investments included $4 million from IDG Ventures India in 2011, which provided the initial capital needed to scale online operations. In January 2015, the company raised ₹1.35 billion from TPG Growth, TR Capital, and IDG Ventures India, followed by a $60 million injection in May 2016 from the International Finance Corporation, Adveq Management, TPG Growth, and IDG Ventures India.",
+    "The investor roster further expanded to include prominent angel and institutional backers such as Ratan Tata, Kris Gopalakrishnan, and Wipro Chairman Azim Premji through his family office, PremjiInvest, which invested approximately ₹2 billion in September 2016. A major valuation milestone arrived in December 2019 when SoftBank Vision Fund invested $275 million, elevating Lenskart to coveted unicorn status with a valuation exceeding $1 billion.",
+    "Armed with substantial growth capital, the company pursued aggressive international expansion across Southeast Asia, East Asia, and the Middle East. It established retail footprints in Singapore, Malaysia, Thailand, Indonesia, the Philippines, Vietnam, Cambodia, Hong Kong, Taiwan, and the United Arab Emirates, alongside opening a flagship store in Saudi Arabia.",
+    "To accelerate its global footprint beyond organic expansion, Lenskart acquired a majority stake in Japanese eyewear brand Owndays in June 2022 through a cash-and-stock deal valuing Owndays at around $400 million. Continuing this global M&A strategy, the company acquired an 80% stake in Spanish eyewear brand Meller for over €40 million in 2025, and later expanded its international holdings through its Singapore subsidiary acquiring a majority stake in Spain-based Stellio Ventures."
+   ]
+  },
+  {
+   "heading": "Financial Performance and Governance",
+   "paragraphs": [
+    "Lenskart demonstrated strong revenue growth alongside evolving profitability as it matured into a publicly traded corporate structure. For FY23, the company reported operating revenue of ₹6,652 crore and a net profit of ₹297 crore, which included a non-cash Fair Value Through Profit or Loss accounting gain of ₹167 crore related to the Owndays acquisition. Operating revenues further increased to ₹6,287 crore in FY24 alongside a net loss of ₹718 crore due to heavy scaling expenses.",
+    "The financial turnaround solidified in FY25 when Lenskart reported full-year operating revenue of ₹66.52 billion (US$690 million) and a net income of ₹2.97 billion (US$31 million). Momentum continued into FY26, where consolidated operating revenues reached ₹8,988 crore for the full fiscal year, up 28% from ₹7,009 crore in FY25, while full-year net profit improved significantly to ₹680 crore.",
+    "Quarterly financial results in FY26 also showcased robust business activity, with Q1 FY26 recording an operating revenue of ₹1,894 crore and a net profit of ₹62 crore. Although Q4 FY26 saw a temporary 7% profit decline to ₹204 crore due to surging material and employee expenses, total annual revenue expansion underscored strong consumer demand ahead of the company's planned initial public offering on Indian stock exchanges under ticker symbols NSE: LENSKART and BSE: 544600.",
+    "The company's rapid scaling also encountered occasional operational challenges and public scrutiny. In 2024, franchise owners accused Lenskart of unfair business practices, including opening company-owned, company-operated stores near franchise-owned, franchise-operated outlets and alleged financial discrepancies. While local legal investigations involving an FIR filed in Karnataka were temporarily stayed by the Karnataka High Court in January 2025, the company also faced public scrutiny regarding internal dress code drafts circulated online in April 2026, which CEO Peyush Bansal subsequently clarified were merely training drafts rather than active human resources policies."
    ]
   }
  ],
  "lessons": [
-  "Test a new channel in one small place before you commit to it, as Lenskart did with its first store.",
-  "Extra product lines only help if each one can pay for itself; Lenskart's non-eyewear sites reportedly lost money.",
-  "Making a costly step yourself can lower prices and speed up delivery, but only once you sell enough to keep the factory busy.",
-  "Fast growth is judged on profit sooner or later, and slower growth makes investors question the price."
+  "Integrating the entire supply chain from manufacturing to retail allows a business to maintain control over margins and product quality.",
+  "Transitioning from an online-only startup to an omnichannel model helps capture customers who value physical touchpoints and personal service.",
+  "Leveraging proprietary technology, such as virtual try-ons and AI diagnostics, can significantly reduce customer friction in traditional retail categories.",
+  "Strategic international acquisitions can accelerate global expansion much faster than building foreign footprints organically from scratch.",
+  "Scaling a franchise network requires maintaining transparent and fair operational policies to prevent friction with franchise partners."
  ],
  "tryThis": [
-  "Count how many enquiries turn into sales. If few do, try one low-cost in-person step (a stall, a demo day or a free check) for a month and compare.",
-  "List every product or service you sell and mark each as profit or loss. Pause the one that loses money.",
-  "Find the step where middlemen add the most cost or delay for your best-selling item, and price what it would take to do that step yourself."
+  "Incorporate digital tools like virtual previews or automated sizing guides to enhance your customer's online shopping experience.",
+  "Build direct relationships with manufacturers or set up localized production units to improve gross margins and inventory control.",
+  "Adopt an omnichannel approach by combining a user-friendly mobile application or website with accessible physical service locations.",
+  "Establish clear, collaborative communication channels with your distribution partners or franchisees to manage operational grievances early."
  ],
  "decision": {
-  "year": "2012",
-  "situation": "You run an online-only eyewear store. Only about 3 in 100 visitors buy, and the people who do buy often want an eye test before paying.",
+  "year": "2014",
+  "situation": "You are managing multiple e-commerce websites across different lifestyle categories like watches, bags, jewelry, and eyewear, but resources are strained.",
   "choices": [
-   "Spend more on online ads to bring in many more visitors",
-   "Test a physical store that offers eye tests",
-   "Add more product categories to the website"
+   "Continue investing equally across all four niche e-commerce verticals to capture diversified retail market share.",
+   "Shut down the watch, bag, and jewelry websites entirely to focus all capital, technology, and operational capacity on the eyewear segment.",
+   "Seek additional debt financing to maintain and market all four websites simultaneously without cutting back."
   ],
   "actual": 1,
-  "what": "Lenskart tested an offline store around 2012 (its own site dates the first New Delhi store to 2013). Gains came mainly from eye tests, and it grew to over 2,500 stores worldwide by 2024.",
-  "lesson": "When customers hesitate online, find out what they need to try or see, then build that."
+  "what": "You shut down Watchkart, Bagskart, and Jewelskart by the end of 2014 to focus exclusively on Lenskart.",
+  "lesson": "Focusing deep resources on a single core category where you can build end-to-end supply chain mastery yields better results than spreading capital thin across multiple disparate niches."
  },
  "sources": [
   {
-   "title": "Outlook Business: Lenskart's $10Bn IPO playbook",
-   "url": "https://www.outlookbusiness.com/start-up/explainers/lenskarts-10bn-ipo-playbook-public-drhp-peyush-bansals-stake-buyback-global-expansion"
+   "title": "About",
+   "url": "https://www.lenskart.com/corporate/about"
   },
   {
-   "title": "VisionFund: E-commerce success stories, Lenskart",
-   "url": "https://visionfund.com/insights/e-commerce-success-stories-lenskart"
+   "title": "Lenskart",
+   "url": "https://en.wikipedia.org/wiki/Lenskart"
   },
   {
-   "title": "Zerodha Daily Brief: Can bad eyes make for a good business?",
-   "url": "https://thedailybrief.zerodha.com/p/can-bad-eyes-make-for-a-good-business"
+   "title": "Lenskart: Products, Prices, Brands, History and Business Model",
+   "url": "https://magazinemetric.com/lenskart"
   },
   {
-   "title": "Inc42: Business should be built around problem areas, not channels: Peyush Bansal",
-   "url": "https://inc42.com/buzz/business-should-be-built-around-problem-areas-not-channels-peyush-bansal"
+   "title": "Ace Your Lenskart Interview: Insights and Preparation Tips",
+   "url": "https://www.boardinfinity.com/blog/company-lenskart"
   },
   {
-   "title": "Entrepreneur India: Lenskart's muted listing, early-investor gains and market caution",
-   "url": "https://india.entrepreneur.com/news-and-trends/lenskarts-muted-listing-early-investor-gains-and-market/499386"
+   "title": "Lenskart Founder Peyush Bansal: Journey, Success Story & Company Growth",
+   "url": "https://www.notopedia.com/board-details/52433/1/Lenskart-Founder-Peyush-Bansal:-Journey,-Success-Story-&-Company-Growth"
   },
   {
-   "title": "Lenskart: Eyewear for All (corporate page)",
-   "url": "https://www.lenskart.com/corporate"
+   "title": "Lenskart Reports Rs 297 Crore Profit, Boosted by Accounting Gain from Owndays Acquisition",
+   "url": "https://scanx.trade/stock-market-news/ipo/lenskart-reports-rs-297-crore-profit-boosted-by-accounting-gain-from-owndays-acquisition/23180816"
+  },
+  {
+   "title": "Lenskart Profit & Loss Statement 2023-24 | PDF",
+   "url": "https://www.scribd.com/document/972081340/Lenskart-Statement-Profit-Loss-2023-2024"
+  },
+  {
+   "title": "Indian Startup News",
+   "url": "https://www.facebook.com/indianstartupnews/posts/ipo-bound-eyewear-retailer-lenskart-reported-a-net-profit-of-rs-62-crore-for-the/1435437171549177"
+  },
+  {
+   "title": "Lenskart reports rs 2516 crore revenue in q4 fy26 despite profit decline, ETStartup",
+   "url": "https://startup.economictimes.indiatimes.com/news/public-markets/lenskart-reports-rs-2516-crore-revenue-in-q4-fy26-despite-profit-decline/131238805"
   }
- ]
+ ],
+ "id": "lenskart",
+ "brief": false,
+ "kind": "case",
+ "company": "Lenskart",
+ "auto": true,
+ "researched": "2026-12-22"
 }
