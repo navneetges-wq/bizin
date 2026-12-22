@@ -1,0 +1,71 @@
+{
+ "id": "basics-firstmoney",
+ "kind": "lesson",
+ "order": 9,
+ "company": "Founder basics",
+ "title": "Raising your first money",
+ "industry": "Founder basics",
+ "topics": [
+  "Funding",
+  "Strategy"
+ ],
+ "summary": "The best first money comes from customers. After that, founders usually move from savings to friends and family, then angels, incubators and venture funds. Government schemes help at the early stages.",
+ "keyNumbers": [
+  {
+   "label": "Seed Fund Scheme support",
+   "value": "Up to ₹20 lakh grant, ₹50 lakh debt"
+  },
+  {
+   "label": "Fund of Funds 2.0 corpus (April 2026)",
+   "value": "₹10,000 crore"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Customers and savings first",
+   "paragraphs": [
+    "Revenue from customers costs you no shares and proves people want what you sell. Building on your own savings and sales is called bootstrapping.",
+    "Money from friends and family should still be on paper, with clear terms, to protect the relationships."
+   ]
+  },
+  {
+   "heading": "Angels and incubators",
+   "paragraphs": [
+    "Angel investors are individuals who invest early, often in return for shares. Angel networks let you pitch many at once.",
+    "The Startup India Seed Fund Scheme, run through selected incubators since 2021, offers up to ₹20 lakh as a grant for a prototype and up to ₹50 lakh as convertible debt. Its ₹945 crore corpus was fully committed by 2026, so check for open calls."
+   ]
+  },
+  {
+   "heading": "Venture funds",
+   "paragraphs": [
+    "Venture capital funds invest larger amounts for a bigger share, and expect fast growth. In April 2026 the government notified Startup India Fund of Funds 2.0, with a ₹10,000 crore corpus that invests through venture funds rather than directly in startups.",
+    "The angel tax, which taxed startups when investors paid above fair value for shares, was abolished in the 2024 Union Budget."
+   ]
+  }
+ ],
+ "lessons": [
+  "Customer revenue is the cheapest money you can raise.",
+  "Put every investment on paper, even from family.",
+  "Government schemes help early, mostly through incubators and funds."
+ ],
+ "tryThis": [
+  "Work out how much you need for the next 12 months.",
+  "List three incubators in your city and their open calls.",
+  "Draft a one-page note on what the money will achieve."
+ ],
+ "sources": [
+  {
+   "title": "PIB: Startup India year-end review",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227994"
+  },
+  {
+   "title": "All India Radio: Fund of Funds 2.0 notified",
+   "url": "https://newsonair.gov.in/govt-notifies-startup-india-fund-of-funds-2-0-with-ten-thousand-crore-rupees-corpus/"
+  },
+  {
+   "title": "Business Standard: Budget 2024 abolishes angel tax",
+   "url": "https://www.business-standard.com/budget/news/budget-2024-abolishes-angel-tax-on-startups-for-all-classes-of-investors-124072300667_1.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

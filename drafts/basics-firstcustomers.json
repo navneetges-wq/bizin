@@ -1,0 +1,58 @@
+{
+ "id": "basics-firstcustomers",
+ "kind": "lesson",
+ "order": 7,
+ "company": "Founder basics",
+ "title": "Find your first 10 customers",
+ "industry": "Founder basics",
+ "topics": [
+  "Customers",
+  "Marketing"
+ ],
+ "summary": "Your first customers will not come from ads. They come from people you reach yourself: your network, communities where your buyers already gather, and partners who already serve them.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "Start close to home",
+   "paragraphs": [
+    "Make a list of everyone who might have the problem or know someone who does. Message them one by one, explain what you do in two lines and ask for a short call.",
+    "Personal messages feel slow, but at this stage each customer teaches you something an ad never will."
+   ]
+  },
+  {
+   "heading": "Go where buyers already are",
+   "paragraphs": [
+    "Join the WhatsApp groups, trade associations, college clubs and online communities your customers use. Be useful first: answer questions and share what you know.",
+    "HUL's Project Shakti reached villages by turning women from those villages into distributors. Find the people your customers already trust."
+   ]
+  },
+  {
+   "heading": "Do things that do not scale",
+   "paragraphs": [
+    "Deliver the first orders yourself, call every customer after they buy, and fix their problem the same day. This builds loyalty and shows you what to improve.",
+    "Ask every happy customer for one referral. Ten customers who each bring one more is how word of mouth starts."
+   ]
+  }
+ ],
+ "lessons": [
+  "Early customers come from personal effort, not ads.",
+  "Go where your customers already gather.",
+  "Ask every happy customer for a referral."
+ ],
+ "tryThis": [
+  "Write a list of 50 people to message this week.",
+  "Join two communities where your customers spend time.",
+  "Call your last five customers and ask what to improve."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Project Shakti",
+   "url": "https://navneetges-wq.github.io/bizin/story/projectshakti.html"
+  },
+  {
+   "title": "BizIn story: boAt",
+   "url": "https://navneetges-wq.github.io/bizin/story/boat.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "basics-firsthire",
+ "kind": "lesson",
+ "order": 8,
+ "company": "Founder basics",
+ "title": "Your first hire",
+ "industry": "Founder basics",
+ "topics": [
+  "Leadership",
+  "Operations"
+ ],
+ "summary": "Your first employee shapes your company. Hire for the work you cannot do yourself, put everything in writing, and check which labour rules apply before payday.",
+ "keyNumbers": [
+  {
+   "label": "Labour codes in force since",
+   "value": "21 November 2025"
+  },
+  {
+   "label": "Older central labour laws replaced",
+   "value": "29"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Hire for the gap",
+   "paragraphs": [
+    "Look at where your time goes. Hire for the task that blocks growth and that someone else can do better, such as sales, operations or accounts.",
+    "For short or uncertain work, a freelancer or part-timer may be better than a full-time hire."
+   ]
+  },
+  {
+   "heading": "Put it in writing",
+   "paragraphs": [
+    "Give a written offer letter with the role, salary, start date, notice period and probation. Add a confidentiality clause and make clear that work created for the business belongs to the business.",
+    "If you plan to give shares, employee stock options (ESOPs) need a private limited company and a written plan."
+   ]
+  },
+  {
+   "heading": "Know the labour rules",
+   "paragraphs": [
+    "India's four labour codes came into force on 21 November 2025, replacing 29 older labour laws. They widen social security, including provident fund and ESI coverage, to more workers, including fixed-term and gig workers.",
+    "Some state and central rules were still being notified at the time of writing, so which rules apply to you can depend on your headcount, wages and state. Check with a payroll adviser or CA before your first salary."
+   ]
+  }
+ ],
+ "lessons": [
+  "Hire for the work that blocks growth.",
+  "Every hire gets a written offer letter.",
+  "Check labour-code rules before the first payday."
+ ],
+ "tryThis": [
+  "Write the one task you most need help with.",
+  "Draft an offer letter template with a CA or lawyer.",
+  "Ask a payroll adviser which PF and ESI rules apply to you."
+ ],
+ "sources": [
+  {
+   "title": "PIB: four labour codes come into force",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463"
+  },
+  {
+   "title": "EY: new labour codes effective 21 November 2025",
+   "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/11/new-labour-codes-implemented-across-the-country-effective-21-november-2025"
+  }
+ ],
+ "checked": "2026-12-22"
+}

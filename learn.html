@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Learn — BizIn</title>
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=32">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0a09">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -93,6 +93,7 @@
   <h1>Learn</h1>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="reading" aria-selected="true">Stories</button>
+    <button role="tab" data-tab="basics" aria-selected="false">Basics</button>
     <button role="tab" data-tab="failures" aria-selected="false">Failures</button>
     <button role="tab" data-tab="game" aria-selected="false">Decisions</button>
     <button role="tab" data-tab="latest" aria-selected="false">News</button>
@@ -105,7 +106,8 @@
 </div></div>
 
 <main class="wrap">
-  <section id="reading"><div class="filters" id="readingFilters"></div><div class="grid" id="readingGrid"></div></section>
+  <section id="reading"><div class="vs-wrap" id="vsWrap" hidden><h2 class="vs-title">Head to head</h2><div class="vs-row" id="vsRow"></div></div><div class="filters" id="readingFilters"></div><div class="grid" id="readingGrid"></div></section>
+  <section id="basics" hidden><p class="basics-lede">Ten short lessons for first-time founders, in order. Rules were checked in December 2026; check the official portal before you act.</p><div class="grid" id="basicsGrid"></div></section>
   <section id="failures" hidden><div class="filters" id="failFilters"></div><div class="grid" id="failGrid"></div></section>
   <section id="game" hidden><div class="game" id="gameBody"></div></section>
   <section id="latest" hidden><section class="hot" id="hotBox" hidden><div class="hot-head"><h2 id="hotLabel">Hot news</h2><span id="hotDate"></span></div><ol id="hotList"></ol></section><div class="filters" id="newsFilters"></div><div class="grid" id="newsList"></div></section>
@@ -137,6 +139,15 @@ const mins = a => Math.max(2, Math.round(words(a) / 220));
 const statusTone = s => /shut|liquid|insolv|collaps/i.test(s || "") ? "bad" : "warn";
 const CASES = shuffle(ARTICLES.filter(a => a.kind === "case"));
 const FAILS = shuffle(ARTICLES.filter(a => a.kind === "failure"));
+const BASICS = ARTICLES.filter(a => a.kind === "lesson").sort((a, b) => (a.order || 0) - (b.order || 0));
+/* Head to head: two stories from the same market, one that worked and one that did not */
+const PAIRS = [
+  { win: "dmart", lose: "subhiksha", line: "Both sold groceries at low prices. DMart owned its buildings and paid suppliers in about 10 days; Subhiksha raced from about 150 to 1,650 stores, then could not pay suppliers when funding fell through." },
+  { win: "indigo", lose: "kingfisher", line: "Both launched in 2005. IndiGo flew one aircraft type with strict cost discipline; Kingfisher promised five-star flying and never posted a profitable quarter." },
+  { win: "physicswallah", lose: "byjus", line: "PhysicsWallah grew from a free YouTube channel, turned EBITDA-positive and listed in November 2025; Byju's spent billions on acquisitions and went into insolvency in 2024." },
+  { win: "jio", lose: "rcom", line: "Jio gave 4G away free and won 100 million users in about six months; Reliance Communications was left with about ₹46,000 crore of debt." },
+  { win: "indigo", lose: "gofirst", line: "IndiGo kept one aircraft type and lean costs; Go First stopped flying in May 2023 with half its planes grounded by engine failures." },
+];
 
 /* ---------- saved (this browser only) ---------- */
 const KEY = "learn.saved.v3";
@@ -163,11 +174,22 @@ function chips(box, items, keysOf, state, onChange) {
 /* ---------- story cards ---------- */
 const articleCard = a => `<article class="card glass" data-read="${esc(a.id)}">
     ${saveBtn("a:" + a.id)}
-    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "Failure")}</span>` : ""}<span class="tag">${esc(a.industry)}</span><span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span>${a.auto ? '<span class="tag warn">AI</span>' : ""}</div>
+    <div class="meta">${a.kind === "failure" ? `<span class="tag ${statusTone(a.status)}">${esc(a.status || "Failure")}</span>` : ""}${a.kind === "lesson" ? `<span class="tag">Lesson ${a.order}</span>` : `<span class="tag">${esc(a.industry)}</span>`}<span class="tag">${mins(a)} min${a.brief ? " · brief" : ""}</span>${a.auto ? '<span class="tag warn">AI</span>' : ""}</div>
     <h3>${esc(a.title)}</h3><p class="clamp">${esc(a.summary)}</p>
     ${a.kind === "failure" && (PM.byArticle[a.id] || {}).total ? `<span class="count">+${PM.byArticle[a.id].total} similar shut-downs</span>` : ""}
   </article>`;
 const readState = { value: "All" }, failState = { value: "All" };
+const byId = id => ARTICLES.find(a => a.id === id);
+const nameOf = a => a.company || a.title.split(/[:—–-]/)[0].trim();
+function renderVs() {
+  const ok = PAIRS.filter(p => byId(p.win) && byId(p.lose));
+  $("#vsWrap").hidden = !ok.length;
+  $("#vsRow").innerHTML = ok.map(p => { const w = byId(p.win), l = byId(p.lose); return `<div class="vs-card glass">
+    <div class="vs-names"><span class="vs-w">${esc(nameOf(w))}</span><span class="vs-x">vs</span><span class="vs-l">${esc(nameOf(l))}</span></div>
+    <p>${esc(p.line)}</p>
+    <div class="vs-btns"><button class="vs-b" data-read="${esc(w.id)}">Read ${esc(nameOf(w))}</button><button class="vs-b" data-read="${esc(l.id)}">Read ${esc(nameOf(l))}</button></div></div>`; }).join("");
+}
+const renderBasics = () => { $("#basicsGrid").innerHTML = BASICS.map(articleCard).join("") || '<p class="empty">Coming soon.</p>'; };
 const renderReading = () => { const l = CASES.filter(a => readState.value === "All" || (a.topics || []).includes(readState.value)); $("#readingGrid").innerHTML = l.map(articleCard).join("") || '<p class="empty">Nothing here yet.</p>'; };
 const renderFailures = () => { const l = FAILS.filter(a => failState.value === "All" || (a.topics || []).includes(failState.value)); $("#failGrid").innerHTML = l.map(articleCard).join("") || '<p class="empty">Nothing here yet.</p>'; };
 chips($("#readingFilters"), CASES, a => a.topics || [], readState, renderReading);
@@ -295,7 +317,7 @@ function renderSaved() {
 }
 
 /* ---------- wiring ---------- */
-function renderAll() { renderReading(); renderFailures(); renderNews(); renderFx(); renderPods(); renderSaved(); }
+function renderAll() { renderVs(); renderBasics(); renderReading(); renderFailures(); renderNews(); renderFx(); renderPods(); renderSaved(); }
 document.addEventListener("click", e => {
   const sv = e.target.closest("[data-save]");
   if (sv) { e.stopPropagation(); const id = sv.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); persist(); renderAll(); return; }

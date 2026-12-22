@@ -1,0 +1,62 @@
+{
+ "id": "basics-cash",
+ "kind": "lesson",
+ "order": 6,
+ "company": "Founder basics",
+ "title": "Cash and runway: how long can you last?",
+ "industry": "Founder basics",
+ "topics": [
+  "Debt",
+  "Operations"
+ ],
+ "summary": "Profitable businesses still die when cash runs out. Know your monthly burn, your runway in months, and when customers actually pay you.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "Burn and runway",
+   "paragraphs": [
+    "Burn is how much more cash goes out than comes in each month. Runway is cash in the bank divided by burn.",
+    "With ₹30 lakh in the bank and a burn of ₹2.5 lakh a month, your runway is 12 months. Many founders start raising money or cutting costs when about six months are left, because raising takes time."
+   ]
+  },
+  {
+   "heading": "Profit is not cash",
+   "paragraphs": [
+    "You can book a sale today and get paid in 90 days, while your rent and salaries are due now. Track when money arrives, not just when you invoice.",
+    "Ask for advance payments where you can, invoice promptly, and follow up on the day a payment is due."
+   ]
+  },
+  {
+   "heading": "Debt makes it worse",
+   "paragraphs": [
+    "Loans keep you going but add fixed payments that do not shrink when sales fall. Café Coffee Day, Kingfisher Airlines and Subhiksha all ran into trouble when cash could not cover what they owed or spent.",
+    "Borrow for things that earn money back, not to cover losses that have no end date."
+   ]
+  }
+ ],
+ "lessons": [
+  "Runway = cash in bank ÷ monthly burn.",
+  "Track when cash arrives, not only sales.",
+  "Start fixing cash problems with six months to spare."
+ ],
+ "tryThis": [
+  "Calculate your runway today in months.",
+  "List every customer who owes you money and the due date.",
+  "Set a rule: act when runway drops below six months."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Café Coffee Day",
+   "url": "https://navneetges-wq.github.io/bizin/story/ccd.html"
+  },
+  {
+   "title": "BizIn story: Kingfisher Airlines",
+   "url": "https://navneetges-wq.github.io/bizin/story/kingfisher.html"
+  },
+  {
+   "title": "BizIn story: Subhiksha",
+   "url": "https://navneetges-wq.github.io/bizin/story/subhiksha.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

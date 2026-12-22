@@ -2845,6 +2845,666 @@ window.ARTICLES = [
   "researched": "2026-12-03"
  },
  {
+  "id": "basics-cash",
+  "kind": "lesson",
+  "order": 6,
+  "company": "Founder basics",
+  "title": "Cash and runway: how long can you last?",
+  "industry": "Founder basics",
+  "topics": [
+   "Debt",
+   "Operations"
+  ],
+  "summary": "Profitable businesses still die when cash runs out. Know your monthly burn, your runway in months, and when customers actually pay you.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "Burn and runway",
+    "paragraphs": [
+     "Burn is how much more cash goes out than comes in each month. Runway is cash in the bank divided by burn.",
+     "With ₹30 lakh in the bank and a burn of ₹2.5 lakh a month, your runway is 12 months. Many founders start raising money or cutting costs when about six months are left, because raising takes time."
+    ]
+   },
+   {
+    "heading": "Profit is not cash",
+    "paragraphs": [
+     "You can book a sale today and get paid in 90 days, while your rent and salaries are due now. Track when money arrives, not just when you invoice.",
+     "Ask for advance payments where you can, invoice promptly, and follow up on the day a payment is due."
+    ]
+   },
+   {
+    "heading": "Debt makes it worse",
+    "paragraphs": [
+     "Loans keep you going but add fixed payments that do not shrink when sales fall. Café Coffee Day, Kingfisher Airlines and Subhiksha all ran into trouble when cash could not cover what they owed or spent.",
+     "Borrow for things that earn money back, not to cover losses that have no end date."
+    ]
+   }
+  ],
+  "lessons": [
+   "Runway = cash in bank ÷ monthly burn.",
+   "Track when cash arrives, not only sales.",
+   "Start fixing cash problems with six months to spare."
+  ],
+  "tryThis": [
+   "Calculate your runway today in months.",
+   "List every customer who owes you money and the due date.",
+   "Set a rule: act when runway drops below six months."
+  ],
+  "sources": [
+   {
+    "title": "BizIn story: Café Coffee Day",
+    "url": "https://navneetges-wq.github.io/bizin/story/ccd.html"
+   },
+   {
+    "title": "BizIn story: Kingfisher Airlines",
+    "url": "https://navneetges-wq.github.io/bizin/story/kingfisher.html"
+   },
+   {
+    "title": "BizIn story: Subhiksha",
+    "url": "https://navneetges-wq.github.io/bizin/story/subhiksha.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-firstcustomers",
+  "kind": "lesson",
+  "order": 7,
+  "company": "Founder basics",
+  "title": "Find your first 10 customers",
+  "industry": "Founder basics",
+  "topics": [
+   "Customers",
+   "Marketing"
+  ],
+  "summary": "Your first customers will not come from ads. They come from people you reach yourself: your network, communities where your buyers already gather, and partners who already serve them.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "Start close to home",
+    "paragraphs": [
+     "Make a list of everyone who might have the problem or know someone who does. Message them one by one, explain what you do in two lines and ask for a short call.",
+     "Personal messages feel slow, but at this stage each customer teaches you something an ad never will."
+    ]
+   },
+   {
+    "heading": "Go where buyers already are",
+    "paragraphs": [
+     "Join the WhatsApp groups, trade associations, college clubs and online communities your customers use. Be useful first: answer questions and share what you know.",
+     "HUL's Project Shakti reached villages by turning women from those villages into distributors. Find the people your customers already trust."
+    ]
+   },
+   {
+    "heading": "Do things that do not scale",
+    "paragraphs": [
+     "Deliver the first orders yourself, call every customer after they buy, and fix their problem the same day. This builds loyalty and shows you what to improve.",
+     "Ask every happy customer for one referral. Ten customers who each bring one more is how word of mouth starts."
+    ]
+   }
+  ],
+  "lessons": [
+   "Early customers come from personal effort, not ads.",
+   "Go where your customers already gather.",
+   "Ask every happy customer for a referral."
+  ],
+  "tryThis": [
+   "Write a list of 50 people to message this week.",
+   "Join two communities where your customers spend time.",
+   "Call your last five customers and ask what to improve."
+  ],
+  "sources": [
+   {
+    "title": "BizIn story: Project Shakti",
+    "url": "https://navneetges-wq.github.io/bizin/story/projectshakti.html"
+   },
+   {
+    "title": "BizIn story: boAt",
+    "url": "https://navneetges-wq.github.io/bizin/story/boat.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-firsthire",
+  "kind": "lesson",
+  "order": 8,
+  "company": "Founder basics",
+  "title": "Your first hire",
+  "industry": "Founder basics",
+  "topics": [
+   "Leadership",
+   "Operations"
+  ],
+  "summary": "Your first employee shapes your company. Hire for the work you cannot do yourself, put everything in writing, and check which labour rules apply before payday.",
+  "keyNumbers": [
+   {
+    "label": "Labour codes in force since",
+    "value": "21 November 2025"
+   },
+   {
+    "label": "Older central labour laws replaced",
+    "value": "29"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Hire for the gap",
+    "paragraphs": [
+     "Look at where your time goes. Hire for the task that blocks growth and that someone else can do better, such as sales, operations or accounts.",
+     "For short or uncertain work, a freelancer or part-timer may be better than a full-time hire."
+    ]
+   },
+   {
+    "heading": "Put it in writing",
+    "paragraphs": [
+     "Give a written offer letter with the role, salary, start date, notice period and probation. Add a confidentiality clause and make clear that work created for the business belongs to the business.",
+     "If you plan to give shares, employee stock options (ESOPs) need a private limited company and a written plan."
+    ]
+   },
+   {
+    "heading": "Know the labour rules",
+    "paragraphs": [
+     "India's four labour codes came into force on 21 November 2025, replacing 29 older labour laws. They widen social security, including provident fund and ESI coverage, to more workers, including fixed-term and gig workers.",
+     "Some state and central rules were still being notified at the time of writing, so which rules apply to you can depend on your headcount, wages and state. Check with a payroll adviser or CA before your first salary."
+    ]
+   }
+  ],
+  "lessons": [
+   "Hire for the work that blocks growth.",
+   "Every hire gets a written offer letter.",
+   "Check labour-code rules before the first payday."
+  ],
+  "tryThis": [
+   "Write the one task you most need help with.",
+   "Draft an offer letter template with a CA or lawyer.",
+   "Ask a payroll adviser which PF and ESI rules apply to you."
+  ],
+  "sources": [
+   {
+    "title": "PIB: four labour codes come into force",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463"
+   },
+   {
+    "title": "EY: new labour codes effective 21 November 2025",
+    "url": "https://www.ey.com/en_in/technical/alerts-hub/2025/11/new-labour-codes-implemented-across-the-country-effective-21-november-2025"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-firstmoney",
+  "kind": "lesson",
+  "order": 9,
+  "company": "Founder basics",
+  "title": "Raising your first money",
+  "industry": "Founder basics",
+  "topics": [
+   "Funding",
+   "Strategy"
+  ],
+  "summary": "The best first money comes from customers. After that, founders usually move from savings to friends and family, then angels, incubators and venture funds. Government schemes help at the early stages.",
+  "keyNumbers": [
+   {
+    "label": "Seed Fund Scheme support",
+    "value": "Up to ₹20 lakh grant, ₹50 lakh debt"
+   },
+   {
+    "label": "Fund of Funds 2.0 corpus (April 2026)",
+    "value": "₹10,000 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Customers and savings first",
+    "paragraphs": [
+     "Revenue from customers costs you no shares and proves people want what you sell. Building on your own savings and sales is called bootstrapping.",
+     "Money from friends and family should still be on paper, with clear terms, to protect the relationships."
+    ]
+   },
+   {
+    "heading": "Angels and incubators",
+    "paragraphs": [
+     "Angel investors are individuals who invest early, often in return for shares. Angel networks let you pitch many at once.",
+     "The Startup India Seed Fund Scheme, run through selected incubators since 2021, offers up to ₹20 lakh as a grant for a prototype and up to ₹50 lakh as convertible debt. Its ₹945 crore corpus was fully committed by 2026, so check for open calls."
+    ]
+   },
+   {
+    "heading": "Venture funds",
+    "paragraphs": [
+     "Venture capital funds invest larger amounts for a bigger share, and expect fast growth. In April 2026 the government notified Startup India Fund of Funds 2.0, with a ₹10,000 crore corpus that invests through venture funds rather than directly in startups.",
+     "The angel tax, which taxed startups when investors paid above fair value for shares, was abolished in the 2024 Union Budget."
+    ]
+   }
+  ],
+  "lessons": [
+   "Customer revenue is the cheapest money you can raise.",
+   "Put every investment on paper, even from family.",
+   "Government schemes help early, mostly through incubators and funds."
+  ],
+  "tryThis": [
+   "Work out how much you need for the next 12 months.",
+   "List three incubators in your city and their open calls.",
+   "Draft a one-page note on what the money will achieve."
+  ],
+  "sources": [
+   {
+    "title": "PIB: Startup India year-end review",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227994"
+   },
+   {
+    "title": "All India Radio: Fund of Funds 2.0 notified",
+    "url": "https://newsonair.gov.in/govt-notifies-startup-india-fund-of-funds-2-0-with-ten-thousand-crore-rupees-corpus/"
+   },
+   {
+    "title": "Business Standard: Budget 2024 abolishes angel tax",
+    "url": "https://www.business-standard.com/budget/news/budget-2024-abolishes-angel-tax-on-startups-for-all-classes-of-investors-124072300667_1.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-idea",
+  "kind": "lesson",
+  "order": 1,
+  "company": "Founder basics",
+  "title": "Test the idea before you build it",
+  "industry": "Founder basics",
+  "topics": [
+   "Strategy",
+   "Customers"
+  ],
+  "summary": "The cheapest mistake is the one you catch before you build. Talk to possible customers, ask for a small commitment, and run the business by hand before you spend on an app or a shop.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "Why this comes first",
+    "paragraphs": [
+     "Many startups fail because too few people will pay for what they built. BizIn's Failure Wall has examples of companies that spent heavily before the business worked, such as Housing.com, which lost ₹279 crore on ₹5 crore of sales in 2015.",
+     "Testing early does not mean thinking small. It means learning what people want before your money and time are locked in."
+    ]
+   },
+   {
+    "heading": "Talk to 20 possible customers",
+    "paragraphs": [
+     "Find people who have the problem today. Ask what they do about it now, what it costs them and what annoys them most. Do not pitch your idea; listen.",
+     "Write down their exact words. If most of them do not care about the problem, that is the most useful thing you will learn all year."
+    ]
+   },
+   {
+    "heading": "Ask for a small commitment",
+    "paragraphs": [
+     "Praise is free, so it proves little. Ask for something that costs the customer a little: a pre-order, a small deposit, a signed letter of intent or a place on a waitlist with their phone number.",
+     "A clear yes with money attached is worth more than a hundred polite maybes."
+    ]
+   },
+   {
+    "heading": "Run it by hand first",
+    "paragraphs": [
+     "Before building software, deliver the service manually. A tiffin service can start with a WhatsApp group and a spreadsheet; a tutoring app can start with five students on video calls.",
+     "If people keep coming back to the manual version, build the real one. If they do not, change the idea while it is still cheap."
+    ]
+   }
+  ],
+  "lessons": [
+   "Learn from customers before you build.",
+   "A small payment or deposit is the best proof of demand.",
+   "Run the business by hand until people keep coming back."
+  ],
+  "tryThis": [
+   "List 20 people who have the problem and book 15-minute calls this week.",
+   "Write three questions about their problem, not your product.",
+   "Offer a pre-order or deposit to the five most interested."
+  ],
+  "sources": [
+   {
+    "title": "BizIn story: Housing.com 2015",
+    "url": "https://navneetges-wq.github.io/bizin/story/housingcom.html"
+   },
+   {
+    "title": "BizIn story: Dunzo",
+    "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-pricing",
+  "kind": "lesson",
+  "order": 4,
+  "company": "Founder basics",
+  "title": "Price it so you actually make money",
+  "industry": "Founder basics",
+  "topics": [
+   "Pricing",
+   "Strategy"
+  ],
+  "summary": "Price is the fastest lever on profit. Know your cost floor, price for the value customers get, and be careful with discounts: a small discount can wipe out most of your margin.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "Know your floor",
+    "paragraphs": [
+     "Add up what one more unit costs you: materials, packaging, delivery, payment fees. Selling below that number loses money on every sale, however many you sell.",
+     "Then add your monthly fixed costs, like rent and salaries, and work out how many units you must sell to cover them."
+    ]
+   },
+   {
+    "heading": "Three ways to set a price",
+    "paragraphs": [
+     "Cost-plus: your cost plus a margin. Simple, but it ignores what customers would pay.",
+     "Competitor-based: close to similar products. Safe, but it can trap you in a price war, as telecom companies found after Jio's free launch.",
+     "Value-based: what the result is worth to the customer. A tool that saves a shop owner two hours a day can charge more than its cost suggests."
+    ]
+   },
+   {
+    "heading": "The danger in discounts",
+    "paragraphs": [
+     "Suppose a product costs ₹60 and sells for ₹100, leaving ₹40 profit. A 20% discount cuts the price to ₹80 and the profit to ₹20, so you must sell twice as many just to earn the same.",
+     "Parle-G held its ₹5 price for years by changing the pack instead of the price; DMart keeps prices low by running stores efficiently and paying suppliers fast. Both protected margin without endless discounts."
+    ]
+   }
+  ],
+  "lessons": [
+   "Never price below your cost per unit.",
+   "Price for the value delivered, not only your costs.",
+   "Work out what a discount does to profit before offering it."
+  ],
+  "tryThis": [
+   "Write your cost per unit on one line, item by item.",
+   "Ask five customers what the result is worth to them.",
+   "Before your next discount, calculate how many extra sales it needs."
+  ],
+  "sources": [
+   {
+    "title": "BizIn story: Parle-G and the ₹5 pack",
+    "url": "https://navneetges-wq.github.io/bizin/story/parleg.html"
+   },
+   {
+    "title": "BizIn story: DMart",
+    "url": "https://navneetges-wq.github.io/bizin/story/dmart.html"
+   },
+   {
+    "title": "BizIn story: Reliance Jio 2016",
+    "url": "https://navneetges-wq.github.io/bizin/story/jio.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-register",
+  "kind": "lesson",
+  "order": 3,
+  "company": "Founder basics",
+  "title": "Register the basics: Udyam, GST and DPIIT",
+  "industry": "Founder basics",
+  "topics": [
+   "Operations",
+   "Strategy"
+  ],
+  "summary": "Three registrations matter most to a new Indian business: Udyam for MSME benefits, GST once you cross the turnover limit, and DPIIT recognition if you are a startup. Each is online.",
+  "keyNumbers": [
+   {
+    "label": "Micro enterprise, since 1 April 2025",
+    "value": "Up to ₹2.5 crore investment, ₹10 crore turnover"
+   },
+   {
+    "label": "GST registration limit, most states",
+    "value": "₹40 lakh goods, ₹20 lakh services"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Udyam registration",
+    "paragraphs": [
+     "Udyam is the free online registration for micro, small and medium enterprises. It gives you an Udyam number used for MSME schemes and bank programmes.",
+     "Since 1 April 2025, a micro enterprise can have up to ₹2.5 crore invested in plant and machinery and up to ₹10 crore turnover; a small one up to ₹25 crore and ₹100 crore; a medium one up to ₹125 crore and ₹500 crore. Both limits must be met."
+    ]
+   },
+   {
+    "heading": "GST registration",
+    "paragraphs": [
+     "You must register for GST once yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services in most states. Some special-category states have lower limits.",
+     "Some sellers must register earlier whatever their turnover, for example those selling goods to other states. Check the current rules or ask a CA before your first big order."
+    ]
+   },
+   {
+    "heading": "DPIIT recognition",
+    "paragraphs": [
+     "If you run a private limited company, LLP or registered partnership with a new product or service, you can apply for DPIIT startup recognition on the Startup India portal.",
+     "Since February 2026 the turnover ceiling is ₹200 crore and recognition lasts up to 10 years from incorporation."
+    ]
+   },
+   {
+    "heading": "Keep the basics in order",
+    "paragraphs": [
+     "Open a separate current account for the business, keep every invoice, and note filing dates in a calendar. Most early penalties come from missed dates, not from big mistakes."
+    ]
+   }
+  ],
+  "lessons": [
+   "Udyam is free and unlocks MSME schemes.",
+   "GST is compulsory above the turnover limit, and earlier for some sellers.",
+   "DPIIT recognition is for companies, LLPs and registered partnerships."
+  ],
+  "tryThis": [
+   "Register on the Udyam portal this week; it is free.",
+   "Track monthly turnover against the GST limit.",
+   "Put every filing date in a shared calendar."
+  ],
+  "sources": [
+   {
+    "title": "Udyam Registration portal",
+    "url": "https://udyamregistration.gov.in/"
+   },
+   {
+    "title": "All India Radio: revised MSME criteria notified",
+    "url": "https://newsonair.gov.in/govt-notifies-revised-criteria-for-classifying-msmes"
+   },
+   {
+    "title": "GST Council: registration under GST law",
+    "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf"
+   },
+   {
+    "title": "PIB: revised startup recognition framework, 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-structure",
+  "kind": "lesson",
+  "order": 2,
+  "company": "Founder basics",
+  "title": "Pick the right business structure",
+  "industry": "Founder basics",
+  "topics": [
+   "Ownership",
+   "Strategy"
+  ],
+  "summary": "Your business structure decides who is liable for debts, how you can raise money and how much paperwork you do. Most founders choose between a sole proprietorship, a partnership, an LLP and a private limited company.",
+  "keyNumbers": [
+   {
+    "label": "DPIIT recognition period",
+    "value": "10 years (20 for deep tech)"
+   },
+   {
+    "label": "DPIIT turnover ceiling, since Feb 2026",
+    "value": "₹200 crore (₹300 crore deep tech)"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "The four common choices",
+    "paragraphs": [
+     "A sole proprietorship is you trading under a name. It is the simplest to start, but you are personally liable for every debt and you cannot sell shares to investors.",
+     "A partnership is two or more people sharing profits under a partnership deed. Partners are usually personally liable too.",
+     "A limited liability partnership (LLP) needs at least two designated partners. It limits personal liability and has fewer compliance tasks than a company, but equity investors rarely fund LLPs.",
+     "A private limited company needs at least two directors and two shareholders, keeps owners' liability limited, and can issue shares and employee stock options. Most venture investors expect this structure. A one person company (OPC) suits a single founder."
+    ]
+   },
+   {
+    "heading": "How to choose",
+    "paragraphs": [
+     "If you are testing an idea alone with little risk, a proprietorship is enough to start. If you plan to raise outside money or give staff shares, start as a private limited company to avoid converting later.",
+     "Two or three founders who will not raise equity soon often pick an LLP for its lighter compliance."
+    ]
+   },
+   {
+    "heading": "DPIIT startup recognition",
+    "paragraphs": [
+     "Private limited companies, registered partnerships and LLPs can apply for DPIIT startup recognition, which unlocks tax and procurement benefits. Since February 2026, a business qualifies for up to 10 years from incorporation if its turnover has never crossed ₹200 crore; deep tech startups get 20 years and ₹300 crore.",
+     "Rules change, so check the Startup India portal before you apply."
+    ]
+   }
+  ],
+  "lessons": [
+   "Liability and fundraising plans decide the structure.",
+   "Plan to raise equity? Start as a private limited company.",
+   "DPIIT recognition is open to companies, LLPs and registered partnerships."
+  ],
+  "tryThis": [
+   "Write down whether you will raise outside money in the next two years.",
+   "Compare compliance costs for an LLP and a private limited company with a CA.",
+   "Check DPIIT eligibility on the Startup India portal."
+  ],
+  "sources": [
+   {
+    "title": "PIB: revised startup recognition framework, 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069"
+   },
+   {
+    "title": "Startup India: benefits for DPIIT-recognised startups (April 2026)",
+    "url": "https://www.startupindia.gov.in/content/dam/invest-india/HomePage/Startup-Playbook-Exclusive-Benefits-for-DPIIT-Recognised-Startups-in-India-April-2026.pdf"
+   },
+   {
+    "title": "Ministry of Corporate Affairs",
+    "url": "https://www.mca.gov.in/"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-termsheet",
+  "kind": "lesson",
+  "order": 10,
+  "company": "Founder basics",
+  "title": "How to read a term sheet",
+  "industry": "Founder basics",
+  "topics": [
+   "Funding",
+   "Ownership"
+  ],
+  "summary": "A term sheet sets out the main terms of an investment before the legal documents. Understand valuation, dilution, the option pool and liquidation preference before you sign.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "Valuation and dilution",
+    "paragraphs": [
+     "Pre-money valuation is what your company is worth before the new money; post-money is that plus the investment.",
+     "If an investor puts in ₹1 crore at a ₹4 crore pre-money valuation, the post-money valuation is ₹5 crore and the investor owns 20%. Your share is diluted by the same proportion."
+    ]
+   },
+   {
+    "heading": "The option pool",
+    "paragraphs": [
+     "Investors often ask for an employee stock option pool, say 10%, to be created before they invest. Because it comes out of the pre-money valuation, it dilutes the founders, not the investor.",
+     "Negotiate the pool size to match the hires you actually plan."
+    ]
+   },
+   {
+    "heading": "Liquidation preference and vesting",
+    "paragraphs": [
+     "A 1x non-participating liquidation preference means that if the company is sold, the investor first gets back what they put in, or converts to their share if that is worth more. Anything above 1x, or 'participating', favours the investor more.",
+     "Founder vesting means your shares are earned over time, commonly four years with a one-year cliff, so a co-founder who leaves early does not keep everything."
+    ]
+   },
+   {
+    "heading": "Before you sign",
+    "paragraphs": [
+     "Most of a term sheet is not legally binding, but confidentiality and exclusivity clauses usually are. Get a lawyer who has done startup deals to read it with you."
+    ]
+   }
+  ],
+  "lessons": [
+   "Post-money = pre-money + investment.",
+   "An option pool carved from pre-money dilutes founders.",
+   "Read liquidation preference carefully; 1x non-participating is the founder-friendly standard."
+  ],
+  "tryThis": [
+   "Work out your ownership after the round on paper.",
+   "Ask what the option pool is for and size it to real hires.",
+   "Have a startup lawyer review the term sheet."
+  ],
+  "sources": [
+   {
+    "title": "BizIn Words: funding terms",
+    "url": "https://navneetges-wq.github.io/bizin/jargon.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "basics-uniteconomics",
+  "kind": "lesson",
+  "order": 5,
+  "company": "Founder basics",
+  "title": "Unit economics on one page",
+  "industry": "Founder basics",
+  "topics": [
+   "Growth",
+   "Strategy"
+  ],
+  "summary": "Unit economics asks one question: do you make money on each customer? If not, growing faster only loses money faster. Four numbers answer it.",
+  "keyNumbers": [],
+  "sections": [
+   {
+    "heading": "The four numbers",
+    "paragraphs": [
+     "Customer acquisition cost (CAC): what you spend to win one customer, such as ads and offers divided by new customers.",
+     "Contribution per order: the price minus the cost of that order, including delivery and payment fees.",
+     "Orders per customer: how many times a customer buys before leaving.",
+     "Lifetime value (LTV): contribution per order multiplied by orders per customer."
+    ]
+   },
+   {
+    "heading": "A worked example",
+    "paragraphs": [
+     "Say you spend ₹500 to win a customer who orders 4 times a year and leaves ₹50 of contribution each time. That customer is worth ₹200 a year, so you need two and a half years just to earn back the ₹500.",
+     "Cut acquisition cost to ₹250, or raise contribution to ₹100 an order, and the payback falls to about a year."
+    ]
+   },
+   {
+    "heading": "What to watch",
+    "paragraphs": [
+     "A common rule of thumb is that lifetime value should be at least three times acquisition cost. Below one, every new customer loses money.",
+     "Dunzo and Housing.com grew fast while each order or listing cost more than it earned. Growth hid the problem until the money ran out."
+    ]
+   }
+  ],
+  "lessons": [
+   "If one customer loses money, growth loses more.",
+   "Track CAC, contribution, orders and LTV monthly.",
+   "Fix the numbers before spending on growth."
+  ],
+  "tryThis": [
+   "Work out your CAC from last month's spend and new customers.",
+   "Calculate contribution for one typical order.",
+   "Compare LTV with CAC and write the ratio down."
+  ],
+  "sources": [
+   {
+    "title": "BizIn story: Dunzo",
+    "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+   },
+   {
+    "title": "BizIn story: Housing.com 2015",
+    "url": "https://navneetges-wq.github.io/bizin/story/housingcom.html"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ {
   "id": "bisleri",
   "kind": "case",
   "brief": true,

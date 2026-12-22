@@ -1,0 +1,65 @@
+{
+ "id": "basics-idea",
+ "kind": "lesson",
+ "order": 1,
+ "company": "Founder basics",
+ "title": "Test the idea before you build it",
+ "industry": "Founder basics",
+ "topics": [
+  "Strategy",
+  "Customers"
+ ],
+ "summary": "The cheapest mistake is the one you catch before you build. Talk to possible customers, ask for a small commitment, and run the business by hand before you spend on an app or a shop.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "Why this comes first",
+   "paragraphs": [
+    "Many startups fail because too few people will pay for what they built. BizIn's Failure Wall has examples of companies that spent heavily before the business worked, such as Housing.com, which lost ₹279 crore on ₹5 crore of sales in 2015.",
+    "Testing early does not mean thinking small. It means learning what people want before your money and time are locked in."
+   ]
+  },
+  {
+   "heading": "Talk to 20 possible customers",
+   "paragraphs": [
+    "Find people who have the problem today. Ask what they do about it now, what it costs them and what annoys them most. Do not pitch your idea; listen.",
+    "Write down their exact words. If most of them do not care about the problem, that is the most useful thing you will learn all year."
+   ]
+  },
+  {
+   "heading": "Ask for a small commitment",
+   "paragraphs": [
+    "Praise is free, so it proves little. Ask for something that costs the customer a little: a pre-order, a small deposit, a signed letter of intent or a place on a waitlist with their phone number.",
+    "A clear yes with money attached is worth more than a hundred polite maybes."
+   ]
+  },
+  {
+   "heading": "Run it by hand first",
+   "paragraphs": [
+    "Before building software, deliver the service manually. A tiffin service can start with a WhatsApp group and a spreadsheet; a tutoring app can start with five students on video calls.",
+    "If people keep coming back to the manual version, build the real one. If they do not, change the idea while it is still cheap."
+   ]
+  }
+ ],
+ "lessons": [
+  "Learn from customers before you build.",
+  "A small payment or deposit is the best proof of demand.",
+  "Run the business by hand until people keep coming back."
+ ],
+ "tryThis": [
+  "List 20 people who have the problem and book 15-minute calls this week.",
+  "Write three questions about their problem, not your product.",
+  "Offer a pre-order or deposit to the five most interested."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Housing.com 2015",
+   "url": "https://navneetges-wq.github.io/bizin/story/housingcom.html"
+  },
+  {
+   "title": "BizIn story: Dunzo",
+   "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

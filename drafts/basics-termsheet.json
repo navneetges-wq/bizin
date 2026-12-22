@@ -1,0 +1,60 @@
+{
+ "id": "basics-termsheet",
+ "kind": "lesson",
+ "order": 10,
+ "company": "Founder basics",
+ "title": "How to read a term sheet",
+ "industry": "Founder basics",
+ "topics": [
+  "Funding",
+  "Ownership"
+ ],
+ "summary": "A term sheet sets out the main terms of an investment before the legal documents. Understand valuation, dilution, the option pool and liquidation preference before you sign.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "Valuation and dilution",
+   "paragraphs": [
+    "Pre-money valuation is what your company is worth before the new money; post-money is that plus the investment.",
+    "If an investor puts in ₹1 crore at a ₹4 crore pre-money valuation, the post-money valuation is ₹5 crore and the investor owns 20%. Your share is diluted by the same proportion."
+   ]
+  },
+  {
+   "heading": "The option pool",
+   "paragraphs": [
+    "Investors often ask for an employee stock option pool, say 10%, to be created before they invest. Because it comes out of the pre-money valuation, it dilutes the founders, not the investor.",
+    "Negotiate the pool size to match the hires you actually plan."
+   ]
+  },
+  {
+   "heading": "Liquidation preference and vesting",
+   "paragraphs": [
+    "A 1x non-participating liquidation preference means that if the company is sold, the investor first gets back what they put in, or converts to their share if that is worth more. Anything above 1x, or 'participating', favours the investor more.",
+    "Founder vesting means your shares are earned over time, commonly four years with a one-year cliff, so a co-founder who leaves early does not keep everything."
+   ]
+  },
+  {
+   "heading": "Before you sign",
+   "paragraphs": [
+    "Most of a term sheet is not legally binding, but confidentiality and exclusivity clauses usually are. Get a lawyer who has done startup deals to read it with you."
+   ]
+  }
+ ],
+ "lessons": [
+  "Post-money = pre-money + investment.",
+  "An option pool carved from pre-money dilutes founders.",
+  "Read liquidation preference carefully; 1x non-participating is the founder-friendly standard."
+ ],
+ "tryThis": [
+  "Work out your ownership after the round on paper.",
+  "Ask what the option pool is for and size it to real hires.",
+  "Have a startup lawyer review the term sheet."
+ ],
+ "sources": [
+  {
+   "title": "BizIn Words: funding terms",
+   "url": "https://navneetges-wq.github.io/bizin/jargon.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

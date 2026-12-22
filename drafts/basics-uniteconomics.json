@@ -1,0 +1,60 @@
+{
+ "id": "basics-uniteconomics",
+ "kind": "lesson",
+ "order": 5,
+ "company": "Founder basics",
+ "title": "Unit economics on one page",
+ "industry": "Founder basics",
+ "topics": [
+  "Growth",
+  "Strategy"
+ ],
+ "summary": "Unit economics asks one question: do you make money on each customer? If not, growing faster only loses money faster. Four numbers answer it.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "The four numbers",
+   "paragraphs": [
+    "Customer acquisition cost (CAC): what you spend to win one customer, such as ads and offers divided by new customers.",
+    "Contribution per order: the price minus the cost of that order, including delivery and payment fees.",
+    "Orders per customer: how many times a customer buys before leaving.",
+    "Lifetime value (LTV): contribution per order multiplied by orders per customer."
+   ]
+  },
+  {
+   "heading": "A worked example",
+   "paragraphs": [
+    "Say you spend ₹500 to win a customer who orders 4 times a year and leaves ₹50 of contribution each time. That customer is worth ₹200 a year, so you need two and a half years just to earn back the ₹500.",
+    "Cut acquisition cost to ₹250, or raise contribution to ₹100 an order, and the payback falls to about a year."
+   ]
+  },
+  {
+   "heading": "What to watch",
+   "paragraphs": [
+    "A common rule of thumb is that lifetime value should be at least three times acquisition cost. Below one, every new customer loses money.",
+    "Dunzo and Housing.com grew fast while each order or listing cost more than it earned. Growth hid the problem until the money ran out."
+   ]
+  }
+ ],
+ "lessons": [
+  "If one customer loses money, growth loses more.",
+  "Track CAC, contribution, orders and LTV monthly.",
+  "Fix the numbers before spending on growth."
+ ],
+ "tryThis": [
+  "Work out your CAC from last month's spend and new customers.",
+  "Calculate contribution for one typical order.",
+  "Compare LTV with CAC and write the ratio down."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Dunzo",
+   "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+  },
+  {
+   "title": "BizIn story: Housing.com 2015",
+   "url": "https://navneetges-wq.github.io/bizin/story/housingcom.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

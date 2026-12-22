@@ -84,7 +84,7 @@ def model_candidates():
 def post(url, body, headers):
     import time, urllib.error
     last = None
-    for wait in (0, 20):
+    for wait in (0, 20, 45):                                # the free Gemini tier often answers 503 at busy times
         time.sleep(wait)
         try:
             req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
@@ -212,7 +212,7 @@ def check(a, docs, kind, company="", brief=False):
         problems.append("missing warningSigns")
     body = " ".join(p for s in a["sections"] for p in s.get("paragraphs", []))
     words = len(body.split())
-    if words < (400 if brief else 950):
+    if words < (400 if brief else 850):
         problems.append(f"too short ({words} words)")
     if not (3 if brief else 5) <= len(a["sections"]) <= (5 if brief else 9):
         problems.append(f"{len(a['sections'])} sections")

@@ -1,0 +1,73 @@
+{
+ "id": "basics-structure",
+ "kind": "lesson",
+ "order": 2,
+ "company": "Founder basics",
+ "title": "Pick the right business structure",
+ "industry": "Founder basics",
+ "topics": [
+  "Ownership",
+  "Strategy"
+ ],
+ "summary": "Your business structure decides who is liable for debts, how you can raise money and how much paperwork you do. Most founders choose between a sole proprietorship, a partnership, an LLP and a private limited company.",
+ "keyNumbers": [
+  {
+   "label": "DPIIT recognition period",
+   "value": "10 years (20 for deep tech)"
+  },
+  {
+   "label": "DPIIT turnover ceiling, since Feb 2026",
+   "value": "₹200 crore (₹300 crore deep tech)"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The four common choices",
+   "paragraphs": [
+    "A sole proprietorship is you trading under a name. It is the simplest to start, but you are personally liable for every debt and you cannot sell shares to investors.",
+    "A partnership is two or more people sharing profits under a partnership deed. Partners are usually personally liable too.",
+    "A limited liability partnership (LLP) needs at least two designated partners. It limits personal liability and has fewer compliance tasks than a company, but equity investors rarely fund LLPs.",
+    "A private limited company needs at least two directors and two shareholders, keeps owners' liability limited, and can issue shares and employee stock options. Most venture investors expect this structure. A one person company (OPC) suits a single founder."
+   ]
+  },
+  {
+   "heading": "How to choose",
+   "paragraphs": [
+    "If you are testing an idea alone with little risk, a proprietorship is enough to start. If you plan to raise outside money or give staff shares, start as a private limited company to avoid converting later.",
+    "Two or three founders who will not raise equity soon often pick an LLP for its lighter compliance."
+   ]
+  },
+  {
+   "heading": "DPIIT startup recognition",
+   "paragraphs": [
+    "Private limited companies, registered partnerships and LLPs can apply for DPIIT startup recognition, which unlocks tax and procurement benefits. Since February 2026, a business qualifies for up to 10 years from incorporation if its turnover has never crossed ₹200 crore; deep tech startups get 20 years and ₹300 crore.",
+    "Rules change, so check the Startup India portal before you apply."
+   ]
+  }
+ ],
+ "lessons": [
+  "Liability and fundraising plans decide the structure.",
+  "Plan to raise equity? Start as a private limited company.",
+  "DPIIT recognition is open to companies, LLPs and registered partnerships."
+ ],
+ "tryThis": [
+  "Write down whether you will raise outside money in the next two years.",
+  "Compare compliance costs for an LLP and a private limited company with a CA.",
+  "Check DPIIT eligibility on the Startup India portal."
+ ],
+ "sources": [
+  {
+   "title": "PIB: revised startup recognition framework, 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069"
+  },
+  {
+   "title": "Startup India: benefits for DPIIT-recognised startups (April 2026)",
+   "url": "https://www.startupindia.gov.in/content/dam/invest-india/HomePage/Startup-Playbook-Exclusive-Benefits-for-DPIIT-Recognised-Startups-in-India-April-2026.pdf"
+  },
+  {
+   "title": "Ministry of Corporate Affairs",
+   "url": "https://www.mca.gov.in/"
+  }
+ ],
+ "checked": "2026-12-22"
+}

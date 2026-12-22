@@ -1,0 +1,63 @@
+{
+ "id": "basics-pricing",
+ "kind": "lesson",
+ "order": 4,
+ "company": "Founder basics",
+ "title": "Price it so you actually make money",
+ "industry": "Founder basics",
+ "topics": [
+  "Pricing",
+  "Strategy"
+ ],
+ "summary": "Price is the fastest lever on profit. Know your cost floor, price for the value customers get, and be careful with discounts: a small discount can wipe out most of your margin.",
+ "keyNumbers": [],
+ "sections": [
+  {
+   "heading": "Know your floor",
+   "paragraphs": [
+    "Add up what one more unit costs you: materials, packaging, delivery, payment fees. Selling below that number loses money on every sale, however many you sell.",
+    "Then add your monthly fixed costs, like rent and salaries, and work out how many units you must sell to cover them."
+   ]
+  },
+  {
+   "heading": "Three ways to set a price",
+   "paragraphs": [
+    "Cost-plus: your cost plus a margin. Simple, but it ignores what customers would pay.",
+    "Competitor-based: close to similar products. Safe, but it can trap you in a price war, as telecom companies found after Jio's free launch.",
+    "Value-based: what the result is worth to the customer. A tool that saves a shop owner two hours a day can charge more than its cost suggests."
+   ]
+  },
+  {
+   "heading": "The danger in discounts",
+   "paragraphs": [
+    "Suppose a product costs ₹60 and sells for ₹100, leaving ₹40 profit. A 20% discount cuts the price to ₹80 and the profit to ₹20, so you must sell twice as many just to earn the same.",
+    "Parle-G held its ₹5 price for years by changing the pack instead of the price; DMart keeps prices low by running stores efficiently and paying suppliers fast. Both protected margin without endless discounts."
+   ]
+  }
+ ],
+ "lessons": [
+  "Never price below your cost per unit.",
+  "Price for the value delivered, not only your costs.",
+  "Work out what a discount does to profit before offering it."
+ ],
+ "tryThis": [
+  "Write your cost per unit on one line, item by item.",
+  "Ask five customers what the result is worth to them.",
+  "Before your next discount, calculate how many extra sales it needs."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Parle-G and the ₹5 pack",
+   "url": "https://navneetges-wq.github.io/bizin/story/parleg.html"
+  },
+  {
+   "title": "BizIn story: DMart",
+   "url": "https://navneetges-wq.github.io/bizin/story/dmart.html"
+  },
+  {
+   "title": "BizIn story: Reliance Jio 2016",
+   "url": "https://navneetges-wq.github.io/bizin/story/jio.html"
+  }
+ ],
+ "checked": "2026-12-22"
+}

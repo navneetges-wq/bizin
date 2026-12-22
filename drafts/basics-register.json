@@ -1,0 +1,81 @@
+{
+ "id": "basics-register",
+ "kind": "lesson",
+ "order": 3,
+ "company": "Founder basics",
+ "title": "Register the basics: Udyam, GST and DPIIT",
+ "industry": "Founder basics",
+ "topics": [
+  "Operations",
+  "Strategy"
+ ],
+ "summary": "Three registrations matter most to a new Indian business: Udyam for MSME benefits, GST once you cross the turnover limit, and DPIIT recognition if you are a startup. Each is online.",
+ "keyNumbers": [
+  {
+   "label": "Micro enterprise, since 1 April 2025",
+   "value": "Up to ₹2.5 crore investment, ₹10 crore turnover"
+  },
+  {
+   "label": "GST registration limit, most states",
+   "value": "₹40 lakh goods, ₹20 lakh services"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Udyam registration",
+   "paragraphs": [
+    "Udyam is the free online registration for micro, small and medium enterprises. It gives you an Udyam number used for MSME schemes and bank programmes.",
+    "Since 1 April 2025, a micro enterprise can have up to ₹2.5 crore invested in plant and machinery and up to ₹10 crore turnover; a small one up to ₹25 crore and ₹100 crore; a medium one up to ₹125 crore and ₹500 crore. Both limits must be met."
+   ]
+  },
+  {
+   "heading": "GST registration",
+   "paragraphs": [
+    "You must register for GST once yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services in most states. Some special-category states have lower limits.",
+    "Some sellers must register earlier whatever their turnover, for example those selling goods to other states. Check the current rules or ask a CA before your first big order."
+   ]
+  },
+  {
+   "heading": "DPIIT recognition",
+   "paragraphs": [
+    "If you run a private limited company, LLP or registered partnership with a new product or service, you can apply for DPIIT startup recognition on the Startup India portal.",
+    "Since February 2026 the turnover ceiling is ₹200 crore and recognition lasts up to 10 years from incorporation."
+   ]
+  },
+  {
+   "heading": "Keep the basics in order",
+   "paragraphs": [
+    "Open a separate current account for the business, keep every invoice, and note filing dates in a calendar. Most early penalties come from missed dates, not from big mistakes."
+   ]
+  }
+ ],
+ "lessons": [
+  "Udyam is free and unlocks MSME schemes.",
+  "GST is compulsory above the turnover limit, and earlier for some sellers.",
+  "DPIIT recognition is for companies, LLPs and registered partnerships."
+ ],
+ "tryThis": [
+  "Register on the Udyam portal this week; it is free.",
+  "Track monthly turnover against the GST limit.",
+  "Put every filing date in a shared calendar."
+ ],
+ "sources": [
+  {
+   "title": "Udyam Registration portal",
+   "url": "https://udyamregistration.gov.in/"
+  },
+  {
+   "title": "All India Radio: revised MSME criteria notified",
+   "url": "https://newsonair.gov.in/govt-notifies-revised-criteria-for-classifying-msmes"
+  },
+  {
+   "title": "GST Council: registration under GST law",
+   "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf"
+  },
+  {
+   "title": "PIB: revised startup recognition framework, 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069"
+  }
+ ],
+ "checked": "2026-12-22"
+}
