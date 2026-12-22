@@ -164,6 +164,7 @@ function forYou() {
   const cards = shuffle([
     ...pick(CAT.filter(a => a.kind === "case"), 3).map(a => ({ k: `Story · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#reading` })),
     ...pick(CAT.filter(a => a.kind === "failure"), 3).map(a => ({ k: `Failure · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#failures` })),
+    ...pick(CAT.filter(a => a.kind === "lesson"), 1).map(a => ({ k: `Founder basics · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#basics` })),
     ...pick(WORDS, 3).map(w => ({ k: "Word", t: w[0], p: w[3], href: `jargon.html?q=${encodeURIComponent(w[0])}` })),
     ...pick(FX, 2).map(e => ({ k: "Psychology", t: e[0], p: e[2], href: "learn.html#psychology" })),
     ...pick(NEWS, 2).map(x => ({ k: "News", t: x.title, p: x.source, href: x.url, ext: true }))
