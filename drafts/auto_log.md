@@ -117,3 +117,5 @@
 - 2026-12-21 06:37 UTC: BharatPe: NOT published (too short (507 words))
 - 2026-12-21 16:03 UTC: Brief: today's brief already exists, skipped
 - 2026-12-21 18:54 UTC: Brief: today's brief already exists, skipped
+- 2026-12-22 06:57 UTC: Chose a new company from the news: Akasa Air
+- 2026-12-22 06:57 UTC: Akasa Air: published (479 words, 3 sources, model gemini-flash-lite-latest)

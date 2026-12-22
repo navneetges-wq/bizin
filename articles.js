@@ -2548,6 +2548,93 @@ window.ARTICLES = [
   "status": "Crisis"
  },
  {
+  "title": "Akasa Air's Expansion Strategy and Leadership Changes",
+  "industry": "Aviation",
+  "topics": [
+   "Growth",
+   "Operations",
+   "Leadership"
+  ],
+  "summary": "Akasa Air has appointed Abhishek Gupta as its new Chief Information Officer as part of its ongoing operational development. Meanwhile, the airline continues to pursue aggressive capacity growth and fleet expansion plans despite industry headwinds.",
+  "keyNumbers": [
+   {
+    "label": "Operating Revenue Increase",
+    "value": "37 per cent"
+   },
+   {
+    "label": "Domestic Market Share",
+    "value": "5.8 per cent"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Leadership and IT Modernisation",
+    "paragraphs": [
+     "Akasa Air has appointed Abhishek Gupta as its Chief Information Officer following his exit from Dish TV. Gupta previously served as the Corporate Head of IT at Dish TV and brings over two decades of experience in IT architecture and digital strategy. His appointment marks an important step in strengthening the airline's technological capabilities.",
+     "During his previous tenure, Gupta was heavily involved in IT modernisation, cloud adoption, and digital transformation initiatives. His background includes deploying artificial intelligence and technology infrastructure to support large-scale digital operations. He also held management roles at Orange Business Services and Ericsson.",
+     "Gupta holds an engineering degree from the Delhi College of Engineering and an MBA from the Indian Institute of Management Ahmedabad. His expertise is expected to support Akasa Air as the company scales its technological infrastructure alongside its rapid business growth. Industry sources reported the leadership transition following his departure from his former employer."
+    ]
+   },
+   {
+    "heading": "Aggressive Capacity and Fleet Growth",
+    "paragraphs": [
+     "Akasa Air plans to increase its capacity by more than 30 per cent in the financial year ending March 2027. Chief Financial Officer Ankur Goel stated that capacity growth is expected to remain in the 30 to 40 per cent range over the next five years. The airline operates a growing fleet of Boeing 737 MAX aircraft to support this rapid network expansion.",
+     "The carrier reported a 37 per cent increase in operating revenue for the financial year 2026, while capacity measured in available seat kilometres rose by 30 per cent. International operations accounted for about 25 per cent of total capacity during the year. Management expects this international share to increase to around 40 per cent in the coming years.",
+     "Despite industry-wide challenges such as higher fuel prices and aircraft delivery delays, the airline remains committed to its long-term growth strategy. Akasa maintains a domestic market share of about 5.8 per cent and a long-term order book of 226 aircraft. The carrier continues to expand services to destinations across the Gulf and Southeast Asia."
+    ]
+   },
+   {
+    "heading": "Financial Performance and Market Positioning",
+    "paragraphs": [
+     "The airline's financial metrics showed notable improvements as its unit revenues rose and operating costs declined. Akasa's net loss narrowed compared to the previous financial year, and the company turned earnings before interest, taxes, depreciation, and amortization positive for six months. These results reflect improved operational efficiency during a challenging economic period.",
+     "Akasa aims to launch an initial public offering in two to four years, provided it achieves specific financial milestones like profitability and robust cash flow. Executives noted that the airline is well capitalised to face short-term industry headwinds and maintain its momentum. Passenger demand has remained strong, with load factors staying high throughout the operational period.",
+     "The airline has secured new investors and additional capital commitments from existing backers to fund its ongoing expansion. Strategic investments from various financial entities have helped strengthen the company's financial foundation. Management emphasizes that the primary goal is building a sustainable business that creates long-term value."
+    ]
+   }
+  ],
+  "lessons": [
+   "Invest in experienced technology leadership to support rapid operational scaling.",
+   "Maintain a clear long-term growth strategy despite short-term industry headwinds.",
+   "Secure diverse funding sources and strategic investors to support capital-intensive expansion."
+  ],
+  "tryThis": [
+   "Audit your current technology infrastructure and identify areas where digital automation can reduce operating costs.",
+   "Evaluate your financial runway and seek strategic investors early to support your next phase of scaling."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You are managing a rapidly growing business facing sudden cost pressures and supply chain delays.",
+   "choices": [
+    "Halt all expansion plans immediately until market conditions stabilize.",
+    "Continue aggressive capacity expansion while investing in digital infrastructure and securing fresh capital.",
+    "Cut back on technology investments to preserve short-term cash."
+   ],
+   "actual": 1,
+   "what": "Akasa Air continued its aggressive capacity and fleet growth, appointed a new Chief Information Officer to drive digital transformation, and secured fresh capital from investors.",
+   "lesson": "Balancing aggressive business expansion with robust technology leadership and strong capital backing helps navigate industry headwinds successfully."
+  },
+  "sources": [
+   {
+    "title": "Business News | Akasa Air Appoints Ex-Dish TV Executive Abhishek Gupta as CIO | LatestLY",
+    "url": "https://www.latestly.com/agency-news/business-news-akasa-air-appoints-ex-dish-tv-executive-abhishek-gupta-as-cio-7614848.html"
+   },
+   {
+    "title": "Akasa Air Targets Over 30% Capacity Growth in FY27 Despite Industry Headwinds | Aviation India",
+    "url": "https://www.indianaviationnews.net/home/2026/06/akasa-air-targets-over-30-capacity-growth-in-fy27-despite-industry-headwinds.html"
+   },
+   {
+    "title": "Akasa Air aims 30-40% year-on-year capacity addition over the next 5 years",
+    "url": "https://www.newindianexpress.com/business/2026/Jun/23/akasa-air-aims-30-40-year-on-year-capacity-addition-over-the-next-5-years"
+   }
+  ],
+  "id": "akasaair-20261222",
+  "brief": true,
+  "kind": "case",
+  "company": "Akasa Air",
+  "auto": true,
+  "researched": "2026-12-22"
+ },
+ {
   "title": "Atomberg IPO and Growth Strategy",
   "industry": "Consumer Appliances",
   "topics": [
