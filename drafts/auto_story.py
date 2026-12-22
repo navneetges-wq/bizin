@@ -16,22 +16,29 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 LOG = HERE / "auto_log.md"
 DRY = "--dry-run" in sys.argv
+ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else ""   # write this queue id now
 BRIEF = "--brief" in sys.argv   # daily short brief (about 500 words, 3-4 sections) instead of the long weekly story
 
 # (id, company, kind, status for failures, industry hint)
 QUEUE = [
+    ("physicswallah", "Physics Wallah", "case", None, "Education"),
+    ("zepto", "Zepto", "case", None, "Quick commerce"),
+    ("lenskart", "Lenskart", "case", None, "Eyewear retail"),
+    ("meesho", "Meesho", "case", None, "E-commerce"),
+    ("urbancompany", "Urban Company", "case", None, "Home services"),
+    ("groww", "Groww", "case", None, "Investing app"),
     ("nykaa", "Nykaa", "case", None, "Beauty retail"),
+    ("rapido", "Rapido", "case", None, "Ride-hailing"),
+    ("paytm", "Paytm", "failure", "Crisis", "Payments"),
+    ("blusmart", "BluSmart", "failure", "Shut down", "EV ride-hailing"),
+    ("bira91", "Bira 91", "failure", "Crisis", "Beer"),
+    ("gomechanic", "GoMechanic", "failure", "Crisis", "Car services"),
     ("haldirams", "Haldiram's", "case", None, "Snacks"),
     ("stayzilla", "Stayzilla", "failure", "Shut down", "Travel"),
-    ("lenskart", "Lenskart", "case", None, "Eyewear retail"),
     ("peppertap", "PepperTap", "failure", "Shut down", "Online grocery"),
     ("chaayos", "Chaayos", "case", None, "Cafés"),
     ("tinyowl", "TinyOwl", "failure", "Shut down", "Food delivery"),
     ("paperboat", "Paper Boat", "case", None, "Beverages"),
-    ("gomechanic", "GoMechanic", "failure", "Crisis", "Car services"),
-    ("meesho", "Meesho", "case", None, "E-commerce"),
-    ("blusmart", "BluSmart", "failure", "Shut down", "EV ride-hailing"),
-    ("physicswallah", "Physics Wallah", "case", None, "Education"),
     ("hike", "Hike Messenger", "failure", "Shut down", "Messaging"),
     ("licious", "Licious", "case", None, "Meat delivery"),
     ("bharatpe", "BharatPe", "failure", "Crisis", "Fintech"),
@@ -235,6 +242,24 @@ def check(a, docs, kind, company="", brief=False):
     return problems, words
 
 
+def expand(a, docs, company):
+    """Second pass: the free Flash-Lite model often writes too little. Ask it to deepen every section, sources only."""
+    sources = "\n\n".join(f"[{i + 1}] {d['title']} ({d['url']})\n{d['text']}" for i, d in enumerate(docs))
+    draft = json.dumps({k: a.get(k) for k in ("title", "industry", "topics", "summary", "keyNumbers", "sections", "warningSigns", "lessons", "tryThis", "decision", "sources") if a.get(k) is not None}, ensure_ascii=False)
+    out = gemini_json(f"""This JSON case study about {company} is too short. Rewrite it LONGER and return the same JSON keys.
+- Keep every fact it has. Add more detail ONLY from the numbered sources below: dates, numbers, decisions, what changed and why.
+- Every section must have 3 or 4 paragraphs of 3 to 4 sentences. Use 6 or 7 sections. The body must be 1,100 to 1,400 words.
+- Plain English for Indian founders, short sentences, explain any jargon. No made-up people or quotes. Use "alleged" for allegations.
+- "sources" must list the numbers of the sources you used (at least 4).
+
+DRAFT
+{draft}
+
+SOURCES
+{sources}""")
+    return out if isinstance(out, dict) and out.get("sections") else a
+
+
 def gemini_json(prompt):
     key = os.environ["GEMINI_API_KEY"]
     for m in model_candidates():
@@ -277,7 +302,18 @@ HEADLINES
 
 
 def main():
-    have = {p.stem for p in HERE.glob("*.json")}
+    have = set()                                            # only long stories count: a short brief does not block a full story
+    for p in HERE.glob("*.json"):
+        try:
+            j = json.loads(p.read_text())
+        except Exception:
+            continue
+        if isinstance(j, dict) and j.get("sections") and (BRIEF or not j.get("brief")):
+            have.add(p.stem)
+    fails = {}
+    if LOG.exists():
+        for m in re.findall(r"UTC: ([^:]+?): NOT published", LOG.read_text()):
+            fails[m.strip().lower()] = fails.get(m.strip().lower(), 0) + 1
     if not os.environ.get("TAVILY_API_KEY") or not os.environ.get("GEMINI_API_KEY"):
         log("Skipped: TAVILY_API_KEY / GEMINI_API_KEY secrets are not set")
         return
@@ -286,7 +322,12 @@ def main():
         if list(HERE.glob(f"*-{today}.json")):
             log("Brief: today's brief already exists, skipped")
             return
-    todo = [q for q in QUEUE if q[0] not in have] if not BRIEF else []
+    todo = [q for q in QUEUE if q[0] not in have and fails.get(q[1].lower(), 0) < 2] if not BRIEF else []   # two failed tries: move on
+    if ONLY:
+        todo = [q for q in QUEUE if q[0] == ONLY]
+        if not todo:
+            log(f"--only {ONLY}: not in the queue")
+            return
     if not todo:
         found = discover(have, BRIEF)
         if not found:
@@ -303,7 +344,10 @@ def main():
     problems, words = check(a, docs, kind, company, BRIEF)
     if any(p.startswith("too short") for p in problems):
         a, model = write(company, kind, status, docs, longer=True, brief=BRIEF)
-        problems, words = check(a, docs, kind, company)
+        problems, words = check(a, docs, kind, company, BRIEF)
+    if not BRIEF and any(p.startswith("too short") for p in problems):
+        a = expand(a, docs, company)
+        problems, words = check(a, docs, kind, company, BRIEF)
     if problems:
         log(f"{company}: NOT published ({'; '.join(problems)})")
         return

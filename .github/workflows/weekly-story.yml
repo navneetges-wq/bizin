@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 1 * * 1"    # 06:30 IST every Monday
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Write the story for this queue id now (for example zepto). Leave empty for the next one."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -28,9 +33,11 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python3 -u drafts/auto_story.py
+          ONLY: ${{ github.event.inputs.only }}
+        run: python3 -u drafts/auto_story.py ${ONLY:+--only "$ONLY"}
 
       - name: Add new jargon terms from this week's headlines
+        if: ${{ github.event.inputs.only == '' || github.event.inputs.only == null }}
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
