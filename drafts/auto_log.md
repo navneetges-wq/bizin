@@ -127,3 +127,6 @@
 - 2026-12-22 15:21 UTC: Gemini gemini-flash-lite-latest failed while finding a company: HTTP Error 503: Service Unavailable
 - 2026-12-22 15:21 UTC: Lenskart: published (1340 words, 9 sources, model gemini-flash-lite-latest)
 - 2026-12-22 15:26 UTC: Urban Company: published (1134 words, 5 sources, model gemini-flash-lite-latest)
+- 2026-12-22 15:27 UTC: Gemini gemini-flash-lite-latest failed: HTTP Error 503: Service Unavailable
+- 2026-12-22 15:29 UTC: Gemini gemini-flash-lite-latest failed: HTTP Error 503: Service Unavailable
+- 2026-12-22 15:29 UTC: Groww: published (1003 words, 8 sources, model gemini-3.5-flash-lite)
