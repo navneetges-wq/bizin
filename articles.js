@@ -8096,110 +8096,139 @@ window.ARTICLES = [
   "researched": "2026-12-09"
  },
  {
-  "id": "physicswallah",
-  "kind": "case",
-  "brief": true,
-  "title": "PhysicsWallah: from free YouTube lessons to a listed edtech",
-  "industry": "Education",
+  "title": "Scaling Physics Wallah: From YouTube Channel to Public Edtech Giant",
+  "industry": "Edtech",
   "topics": [
-   "Pricing",
    "Growth",
-   "Strategy"
+   "Funding",
+   "Pricing",
+   "Competition"
   ],
-  "summary": "A physics teacher's free YouTube channel became PhysicsWallah, an edtech with ₹2,887 crore revenue in FY25. It added offline centres, turned EBITDA-positive and listed on the stock exchanges in November 2025.",
+  "summary": "Physics Wallah started as a humble YouTube physics channel in 2016 and expanded into a major Indian educational technology company offering online and offline courses. The company achieved unicorn status, raised millions in funding, and completed a major initial public offering in November 2025.",
   "keyNumbers": [
    {
-    "label": "FY25 operating revenue",
-    "value": "₹2,886.6 crore (up 49%)"
+    "label": "June 2022 Funding",
+    "value": "$100 million"
    },
    {
-    "label": "Offline centres, March 2025",
-    "value": "198 (up from 126)"
+    "label": "September 2024 Valuation",
+    "value": "$2.8 billion"
    },
    {
-    "label": "Online JEE/NEET courses start from",
-    "value": "₹2,999"
+    "label": "November 2025 IPO Size",
+    "value": "₹3,480 crore"
+   },
+   {
+    "label": "Offline Locations (May 2025)",
+    "value": "180"
    }
   ],
   "sections": [
    {
-    "heading": "From free lessons to a company",
+    "heading": "Humble Beginnings on YouTube",
     "paragraphs": [
-     "Alakh Pandey, a physics teacher from Prayagraj, began posting free lessons for JEE exam students on YouTube. Sources disagree on the year: Inc42 says 2014, Wikipedia says 2016. The company, PhysicsWallah (PW), was formally founded in 2020 with Prateek Boob, also written as Maheshwari. Its channel had already passed 2 million followers in 2019, according to Wikipedia.",
-     "PW launched an app for the JEE engineering and NEET medical entrance exams, with courses priced below competitors. PW's own fee page today lists online JEE and NEET courses from ₹2,999.",
-     "PW earns most of its money from coaching, but not all of it. In FY25 it also earned ₹259.3 crore from traded goods such as test-prep materials and ₹87.7 crore from student accommodation. Total enrolled students reached about 48 lakh, up 21% from 39.5 lakh."
+     "Physics Wallah was originally started in 2016 as a YouTube channel hosted by educator Alakh Pandey, who hailed from Prayagraj, Uttar Pradesh. The platform focused primarily on teaching physics for the Joint Entrance Examination and National Eligibility cum Entrance Test, aiming to help students who could not afford expensive traditional coaching. Due to Pandey's unique and accessible teaching style, the channel gained massive traction, surpassing 2 million followers by 2019 without spending money on marketing.",
+     "Building upon this organic reach, Pandey partnered with co-founder Prateek Maheshwari in 2020 to incorporate the venture as a formal company and launch the Physics Wallah app. The app introduced comprehensive online courses at significantly lower prices than competing options, charging around ₹1,000 to ₹4,000. This low-cost model resonated strongly with aspirational students across India, driving rapid initial user adoption and laying the groundwork for a broader educational enterprise.",
+     "By February 2025, the mobile application had been downloaded over 10 million times on the Google Play Store, while the main YouTube channel commanded 13.3 million subscribers. The founding team deliberately kept digital access wide and inclusive, scaling free vernacular content across numerous channel arms. This grassroots approach effectively eliminated early customer acquisition costs, allowing the company to retain cash and focus purely on educational delivery."
     ]
    },
    {
-    "heading": "Going offline",
+    "heading": "Transitioning to Hybrid and Offline Centers",
     "paragraphs": [
-     "PW became a unicorn (a startup valued above $1 billion) in June 2022. In September 2024 it raised $210 million at a $2.8 billion valuation, says Wikipedia. In 2022 it opened its first offline centre, Vidyapeeth, in Kota. By 31 March 2025 it had 198 centres, up from 126 a year before.",
-     "The per-student numbers show why. Online, PW had about 41.3 lakh students, earning roughly ₹3,683 each. Offline, it had about 3.3 lakh students, earning roughly ₹40,405 each. Offline revenue was ₹1,351.9 crore, close to online revenue of ₹1,404.1 crore.",
-     "Inc42 reports PW plans to spend about ₹548 crore on offline centres over three years. Marketing spend rose 41% to ₹276.2 crore in FY25, and about 22% of the IPO money was earmarked for marketing and brand visibility."
+     "While starting strictly online, Physics Wallah later expanded heavily into physical infrastructure to capture a larger share of the test-prep market. In June 2022, alongside raising its first major funding round, the company launched its inaugural offline coaching center, named Vidyapeeth, in Kota, Rajasthan. This marked a strategic pivot toward a hybrid model combining digital learning with traditional classrooms.",
+     "The offline network scaled rapidly over the subsequent years. By November 2023, the company had established 67 offline centers across 34 cities in India. This footprint continued to grow aggressively, reaching over 180 locations by May 2025, spanning across India and the United Arab Emirates. The company utilized both internal capital and strategic acquisitions to cement its presence across different regions.",
+     "In addition to building new real estate from scratch, Physics Wallah deployed strategic investments and acquisitions to expand its geographic footprint. The company acquired a 50 percent stake in Xylem Learning, a hybrid education platform in South India, to fortify its southern market presence. It also acquired a doubt-solving platform named FreeCo and various publishing startups to produce dedicated preparation books."
     ]
    },
    {
-    "heading": "Growth, with a loss still attached",
+    "heading": "Funding Rounds and Capital Strategy",
     "paragraphs": [
-     "In FY25 (April 2024 to March 2025), operating revenue rose 49% to ₹2,886.6 crore from ₹1,940.7 crore. The net loss fell 78% to about ₹243 crore. Inc42 cautions that after removing one-time FY24 costs, the fall is nearer 35%, leaving a loss near ₹376 crore.",
-     "EBITDA, which is operating profit before interest, tax and wear-and-tear costs, turned positive at ₹193.2 crore, a 6.7% margin.",
-     "Not every move worked. Revenue at the Kota hub fell nearly 40% because fewer students enrolled. JEE, NEET and foundation courses still make up 50 to 60% of revenue. PW has also bought several smaller coaching firms, and three of them (Xylem, Knowledge Planet and Utkarsh) together lose about ₹100 crore, Inc42 reports."
+     "Physics Wallah maintained an unusual trajectory by operating as a profitable entity long before accepting its first institutional capital. In June 2022, the company raised $100 million in its Series A funding round led by WestBridge Capital and GSV Ventures, crossing the threshold to become an edtech unicorn with a valuation over $1.1 billion. This initial infusion provided a strong cushion for early expansion.",
+     "Following the initial unicorn milestone, the company secured a $210 million Series B funding round in September 2024 led by Hornbill Capital alongside Lightspeed Venture Partners, GSV Ventures, and WestBridge Capital, pushing its valuation to $2.8 billion. This capital injection provided the necessary war chest to fund further offline expansions, server infrastructure improvements, and targeted company acquisitions.",
+     "Throughout these fundraising rounds, co-founders Alakh Pandey and Prateek Maheshwari retained firm control over the enterprise, holding dominant pre-IPO ownership stakes of roughly 40.31 percent each. Unlike other regional startups that burned through capital via debt-fueled takeovers, Physics Wallah maintained strict capital discipline. This financial prudence preserved stakeholder confidence and kept the business resilient amid shifting macroeconomic conditions."
     ]
    },
    {
-    "heading": "The listing",
+    "heading": "Financial Growth and Widening Expenses",
     "paragraphs": [
-     "PW's updated draft papers sought about ₹3,820 crore: ₹3,100 crore of new shares and ₹720 crore sold by existing holders. Wikipedia gives the final IPO size as ₹3,480 crore, so sources differ.",
-     "Shares listed in November 2025 with an issue price of ₹109. On the NSE they opened at ₹145, 33% above the issue price, and closed the first day at ₹155.24, up 42.4%. For July to September 2025, PW reported a profit of ₹69.7 crore on revenue of ₹1,051.2 crore."
+     "As Physics Wallah aggressively expanded its operations, its financial profile shifted significantly. In the fiscal year ending March 2024, the company recorded a major surge in operating revenue, jumping 2.6 times to reach ₹1,940.4 crore compared to ₹744.3 crore in the previous fiscal year. Over 90% of this revenue came directly from educational services, supplemented by product sales and financial interest gains.",
+     "However, total expenses outpaced revenue growth during this period, driven largely by a sharp increase in employee benefit expenses and non-cash accounting adjustments. Specifically, employee benefit costs spiked 180.9 percent to reach ₹1,159 crore, while the company also recorded a fair value loss of ₹756 crore related to compulsorily convertible preference shares. Consequently, net losses widened substantially to ₹1,131 crore for that fiscal year.",
+     "When excluding non-cash items such as the fair value loss of compulsorily convertible preference shares, the adjusted net losses stood closer to ₹375 crore, reflecting the heavy cost of scaling operations and integrating newly acquired entities. Despite the headline-grabbing net loss figures, the company maintained positive operational cash flows of ₹211.85 crore during the period, demonstrating healthy core cash generation."
+    ]
+   },
+   {
+    "heading": "Navigating Controversies and Faculty Departures",
+    "paragraphs": [
+     "Rapid scaling also exposed the company to internal and external friction. In March 2023, several teachers departed from Physics Wallah and launched an independent YouTube channel called 'Sankalp Bharat', alleging that the company had lost its original vision and that tuition fees at the Kota center did not match the educational quality provided.",
+     "In response to the departures, another Physics Wallah teacher alleged that the departing instructors had been offered large sums of money by a rival platform to resign and switch allegiance. While the departing teachers countered these bribery accusations in their own videos, the company chose not to comment on the validity of the claims, publicly dismissing the public disputes as a mere distraction from its core mission.",
+     "Despite the public noise surrounding these faculty exits and online disputes, student enrollment numbers and overall brand loyalty remained resilient. Management focused its energy on executing long-term expansion goals rather than engaging in prolonged public disputes. This steady leadership approach helped stabilize internal morale and preserved stakeholder trust heading into public market listings."
+    ]
+   },
+   {
+    "heading": "Reaching the Public Markets",
+    "paragraphs": [
+     "The culmination of Physics Wallah's rapid corporate evolution arrived in November 2025, when the company successfully went public on Indian stock exchanges through an initial public offering valued at ₹3,480 crore. The public offering comprised a fresh issue of shares worth ₹3,100 crore and an offer for sale amounting to ₹380 crore by the co-founders, trading under the ticker symbols NSE: PWL and BSE: 544609.",
+     "The IPO proceeds were earmarked for vital strategic initiatives, including capital expenditures for new offline and hybrid centers, lease payments, cloud and server infrastructure upgrades, and further investments in partner businesses like Utkarsh Classes and Xylem Learning. The successful listing marked a major institutional milestone for India's broader educational technology sector, valuing the company at over $3.5 billion.",
+     "Anchor investors for the public offering included major global institutions such as Goldman Sachs, Fidelity, and Franklin Templeton, alongside domestic Indian mutual funds. The strong institutional demand demonstrated deep market confidence in the company's hybrid operational model and sustainable financial roadmap. This public listing successfully transitioned the organization from a bootstrapped YouTube channel into a premier publicly traded edtech enterprise."
     ]
    }
   ],
   "lessons": [
-   "A free channel built an audience before PW charged anyone anything.",
-   "A premium in-person product can earn about ten times more per student than the cheap online one, but only if the seats fill.",
-   "Read the loss figure carefully: a 78% fall in reported loss was about 35% after adjusting for one-time costs.",
-   "Relying on two exams (JEE and NEET) for most revenue is a concentration risk."
+   "Building a strong organic audience on free platforms like YouTube can completely eliminate early customer acquisition costs.",
+   "Offering drastically lower price points can unlock massive underserved markets in price-sensitive sectors like education.",
+   "Transitioning from a purely digital model to a hybrid offline network can expand market reach but significantly increases capital expenditure.",
+   "Rapid organizational scaling often triggers internal friction, teacher departures, and public controversies that require careful reputation management.",
+   "Raising institutional capital and pursuing an IPO can provide the necessary liquidity to fund aggressive geographic and product expansion."
   ],
   "tryThis": [
-   "Share one useful free tip or short video every week, and count how many viewers later buy from you.",
-   "Sell a low-priced entry product and a premium in-person version, then compare the revenue per customer for each.",
-   "Before opening a second branch, track how full the first one is for three months."
+   "Build a loyal customer base by sharing free, high-value educational or informational content on social media before launching paid products.",
+   "Keep initial product pricing affordable to drive rapid adoption and viral word-of-mouth growth among budget-conscious consumers.",
+   "Carefully weigh the high overhead costs of physical real estate and leases before committing to offline expansion."
   ],
   "decision": {
    "year": "2022",
-   "situation": "You run a fast-growing online test-prep company. Your online courses sell from a few thousand rupees, and you have just become a unicorn. You must decide where the next rupee of growth comes from.",
+   "situation": "You have built a popular educational YouTube channel that has successfully transitioned into a high-growth, profitable edtech app with massive organic student demand.",
    "choices": [
-    "Stay online-only and keep cutting prices",
-    "Open physical centres under the same brand, starting in Kota",
-    "Sell the company to a larger education business"
+    "Reject outside venture capital, bootstrap entirely from operating cash flows, and grow strictly at your own organic pace.",
+    "Raise $100 million in venture capital at a unicorn valuation and aggressively expand into physical offline coaching centers and acquisitions.",
+    "Sell the company entirely to a larger, well-funded legacy educational conglomerate to avoid operational scaling risks."
    ],
    "actual": 1,
-   "what": "PW opened its first offline centre in Kota in 2022 and had 198 centres by March 2025. Offline revenue reached ₹1,351.9 crore in FY25, though the Kota hub's own revenue fell nearly 40%.",
-   "lesson": "A higher-priced offline product can double your revenue base, but each new centre needs enough students to pay for itself."
+   "what": "You raised $100 million in June 2022 from WestBridge Capital and GSV Ventures, achieving unicorn status and launching an aggressive offline and hybrid expansion strategy.",
+   "lesson": "External institutional capital enables founders to scale physical infrastructure rapidly, but it also introduces intense financial scrutiny and heavier operating expenses."
   },
   "sources": [
    {
-    "title": "Inc42: PhysicsWallah FY25: Loss Down 78% To INR 243 Cr, Revenue Nears INR 3,000 Cr Mark",
-    "url": "https://inc42.com/?p=530697"
+    "title": "Physics Wallah",
+    "url": "https://en.wikipedia.org/wiki/Physics_Wallah"
    },
    {
-    "title": "Inc42: Can PhysicsWallah Break The Indian Edtech Jinx With A Blockbuster IPO?",
-    "url": "https://inc42.com/?p=531240"
+    "title": "Physics Wallah - Wikigama",
+    "url": "https://wikigama.org/wiki/Physics_Wallah"
    },
    {
-    "title": "Outlook Business: PhysicsWallah's Q2 FY26 Profit Surge, Revenue Growth Trigger 5% Stock Upswing",
-    "url": "https://www.outlookbusiness.com/start-up/news/physicswallahs-q2-fy26-profit-surge-revenue-growth-trigger-5-stock-upswing"
+    "title": "PhysicsWallah Company Details- Founder and IPO",
+    "url": "https://www.registrationwala.com/knowledge-base/post/public-awareness/physicswallah-company-founder-and-ipo"
    },
    {
-    "title": "Wikipedia: PhysicsWallah",
-    "url": "https://en.wikipedia.org/wiki/PhysicsWallah"
+    "title": "Physics Wallah Startup Deep Dive: Funding, Model, Risks",
+    "url": "https://www.indianstartuptimes.com/startup-deep-dive/physics-wallah-deep-dive"
    },
    {
-    "title": "PW: Physics Wallah fee structure",
-    "url": "https://www.pw.live/exams/vidyapeeth/physics-wallah-fee-structure/"
+    "title": "Prateek Maheshwari: How He Co-Built Physics Wallah Into India's Profitable EdTech GiantThe Founder Nation",
+    "url": "https://www.thefoundernation.com/prateek-maheshwari-physics-wallah-founder-story"
+   },
+   {
+    "title": "PhysicsWallah revenue jumps 2.6X to Rs 2,015 Cr in FY24, slips into losses",
+    "url": "https://entrackr.com/fintrackr/physicswallah-revenue-crosses-rs-2000-cr-in-fy24-slips-into-losses"
    }
   ],
-  "company": "PhysicsWallah"
+  "id": "physicswallah",
+  "brief": false,
+  "kind": "case",
+  "company": "Physics Wallah",
+  "auto": true,
+  "researched": "2026-12-23"
  },
  {
   "id": "pidilite",
