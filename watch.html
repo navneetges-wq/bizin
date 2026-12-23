@@ -93,7 +93,7 @@ else {
     location.href = "myclips.html?url=" + encodeURIComponent(`https://youtu.be/${id}?t=${Math.floor(now)}`) + (ep.dur ? "&d=" + ep.dur : "") + "&src=podcast"; };
   $("yt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}&t=${from}s`;
   const paintSave = () => { const on = !!read(SAVE_KEY)[id]; $("save").innerHTML = `<svg viewBox="0 0 24 24" width="16" height="16" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>${on ? "Saved" : "Save"}`; $("save").classList.toggle("on", on); };
-  $("save").onclick = () => { const s = read(SAVE_KEY); if (s[id]) delete s[id]; else s[id] = { ...ep, saved: Date.now() }; localStorage.setItem(SAVE_KEY, JSON.stringify(s)); paintSave(); };
+  $("save").onclick = () => { const s = read(SAVE_KEY); if (s[id]) delete s[id]; else s[id] = { ...ep, saved: Date.now() }; try { localStorage.setItem(SAVE_KEY, JSON.stringify(s)); } catch (e) { alert("Couldn't save. Your browser's storage may be full or blocked."); } paintSave(); };
   paintSave();
   // up next: more from this show, then the same topic
   const same = ALL.filter(e => e.show === ep.show && e.id !== id), topic = ALL.filter(e => e.show !== ep.show && e.topic && e.topic === ep.topic);

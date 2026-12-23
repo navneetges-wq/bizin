@@ -6,7 +6,7 @@
 
   const KEY = "bizin.notes.v1";
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
-  const save = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch {} };
+  const save = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); return true; } catch { return false; } };
   const norm = s => s.replace(/\s+/g, " ").trim();
   const page = () => location.pathname.split("/").pop() || "index.html";
   const coarse = matchMedia("(pointer: coarse)").matches;
@@ -24,8 +24,8 @@
     const pg = page();
     const rb = el.closest("#readerBody");
     if (rb) {
-      const failure = rb.dataset.kind === "failure";
-      return { page: "learn.html", read: rb.dataset.article || "", label: (rb.querySelector("h2") || {}).textContent || "Story", group: failure ? "Failure" : "Story", tab: failure ? "failures" : "reading" };
+      const kind = rb.dataset.kind, failure = kind === "failure", lesson = kind === "lesson";
+      return { page: "learn.html", read: rb.dataset.article || "", label: (rb.querySelector("h2") || {}).textContent || "Story", group: failure ? "Failure" : lesson ? "Lesson" : "Story", tab: failure ? "failures" : lesson ? "basics" : "reading" };
     }
     if (pg === "jargon.html") {
       const t = el.closest(".term"), name = t ? t.querySelector("h3").firstChild.textContent.trim() : "";
@@ -33,7 +33,7 @@
     }
     if (pg === "learn.html") {
       const sec = el.closest("main > section"), tab = sec ? sec.id : "reading";
-      const groups = { reading: "Story", failures: "Failure", game: "Decision", latest: "News", psychology: "Psychology", podcasts: "Podcast", saved: "Saved" };
+      const groups = { reading: "Story", basics: "Lesson", failures: "Failure", game: "Decision", latest: "News", psychology: "Psychology", podcasts: "Podcast", saved: "Saved" };
       let label = groups[tab] || "Learn";
       const g = el.closest(".game");
       if (g) label = "Decision · " + [...g.querySelectorAll(".meta .tag")].map(t => t.textContent).join(" · ");
@@ -117,7 +117,7 @@
   bar.innerHTML = '<button type="button" data-a="add">Highlight</button><button type="button" data-a="remove" hidden>Remove</button><a href="notes.html">Notes</a>';
   document.body.appendChild(bar);
   const toastEl = document.createElement("div"); toastEl.id = "hl-toast"; toastEl.hidden = true; document.body.appendChild(toastEl);
-  let mode = "", curId = "", curRange = null, tt = 0;
+  let mode = "", curId = "", pending = null, tt = 0, pressAt = 0, lastAct = 0;   // pending = what you selected, kept even if the page changes
 
   const hostFor = node => { const el = node && (node.nodeType === 1 ? node : node.parentElement); return el && el.closest("dialog#reader") ? document.getElementById("reader") : document.body; };
   function show(rect, m, id, node) {
@@ -138,46 +138,56 @@
   function toast(msg, node) {
     const host = hostFor(node);
     if (toastEl.parentNode !== host) host.appendChild(toastEl);
-    toastEl.innerHTML = msg + ' <a href="notes.html">View notes</a>';
+    toastEl.innerHTML = msg + (/^Saved/.test(msg) ? ' <a href="notes.html">View notes</a>' : "");
     toastEl.hidden = false; clearTimeout(tt); tt = setTimeout(() => { toastEl.hidden = true; }, 2600);
   }
 
   function update() {
     const sel = getSelection();
-    if (!sel || sel.isCollapsed || !sel.rangeCount) { if (mode === "add") hide(); return; }
+    if (!sel || sel.isCollapsed || !sel.rangeCount) { if (mode === "add" && Date.now() - pressAt > 900) hide(); return; }   // a tap on the bar can clear the selection: keep the bar
     const r = sel.getRangeAt(0);
     if (!scoped(r.startContainer) || !scoped(r.endContainer) || norm(r.toString()).length < 3) { if (mode === "add") hide(); return; }
     const rect = r.getBoundingClientRect(); if (!rect.width && !rect.height) return;
-    curRange = r.cloneRange();
-    show(rect, "add", null, r.commonAncestorContainer);
+    const node = r.commonAncestorContainer;
+    pending = { range: r.cloneRange(), text: norm(r.toString()).slice(0, 1500), ctx: context(node), node };
+    show(rect, "add", null, node);
   }
   let st = 0;
   document.addEventListener("selectionchange", () => { clearTimeout(st); st = setTimeout(update, coarse ? 250 : 120); });
   let raf = 0;
   addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { if (mode === "add") update(); else if (mode) hide(); }); }, true);
+  /* Phones: act the moment the button is touched, before the phone clears the selection. Mouse: act on click. */
+  function act(b) {
+    if (!b || Date.now() - lastAct < 700) return;
+    lastAct = Date.now();
+    if (b.dataset.a === "add" && pending) addHighlight(pending);
+    if (b.dataset.a === "remove") removeHighlight(curId);
+  }
+  bar.addEventListener("pointerdown", e => { pressAt = Date.now(); const b = e.target.closest("button"); if (!b) return; e.preventDefault(); if (e.pointerType && e.pointerType !== "mouse") act(b); });
+  bar.addEventListener("touchstart", e => { pressAt = Date.now(); if (e.target.closest("button")) e.preventDefault(); }, { passive: false });
   bar.addEventListener("mousedown", e => e.preventDefault());   // keeps the selection while you click
 
-  function addHighlight(range) {
-    const text = norm(range.toString()); if (text.length < 3) return;
-    const all = load(); const node = range.commonAncestorContainer;
-    let h = all.find(x => x.page === page() && x.text === text.slice(0, 1500));
+  function addHighlight(p) {
+    const text = p.text; if (!text || text.length < 3) return;
+    const all = load();
+    let h = all.find(x => x.page === page() && x.text === text);
     if (!h) {
-      h = Object.assign({ id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text: text.slice(0, 1500) }, context(node), { t: Date.now(), note: "" });
+      h = Object.assign({ id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text }, p.ctx, { t: Date.now(), note: "" });
       all.push(h); save(all);
     }
-    wrapRange(range, h.id);
+    const ok = load().some(x => x.id === h.id);            // read it back: only say "saved" if it really is
+    let wrapped = 0;
+    try { wrapped = wrapRange(p.range, h.id); } catch (e) { /* the page changed under the selection */ }
+    if (!wrapped) applyAll();                              // find the text again and mark it
     const s = getSelection(); if (s) s.removeAllRanges();
-    hide(); toast("Saved to Notes", node);
+    pending = null; hide();
+    toast(ok ? "Saved to Notes" : "Couldn't save. Your browser's storage may be full or blocked.", p.node);
   }
   function removeHighlight(id) {
     if (!id) return;
-    save(load().filter(h => h.id !== id)); unwrap(id); hide();
+    save(load().filter(h => h.id !== id)); unwrap(id); hide(); toast("Removed from Notes", bar);
   }
-  bar.addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.a === "add" && curRange) addHighlight(curRange);
-    if (b.dataset.a === "remove") removeHighlight(curId);
-  });
+  bar.addEventListener("click", e => { const b = e.target.closest("button"); if (b) act(b); });
   document.addEventListener("click", e => {
     if (e.target.closest("#hl-bar")) return;
     const m = e.target.closest && e.target.closest("mark.hl"), sel = getSelection();
