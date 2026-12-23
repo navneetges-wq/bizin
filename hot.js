@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-23",
  "label": "Today",
- "updated": "2026-12-23 11:54 IST",
+ "updated": "2026-12-23 19:47 IST",
  "items": [
+  {
+   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
+   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
+   "source": "YourStory",
+   "outlets": 3,
+   "why": "Foreign funding can help scale your food brand."
+  },
+  {
+   "title": "BlueGreen Ventures' maiden fund makes first investment in Battery Smart",
+   "url": "https://entrackr.com/snippets/bluegreen-ventures-maiden-fund-makes-first-investment-in-battery-smart-12939227",
+   "source": "Entrackr",
+   "outlets": 3,
+   "why": "New investment funds are actively backing emerging battery businesses."
+  },
   {
    "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
    "url": "https://www.businesstoday.in/india/story/jsw-eyes-rs-45000-crore-investment-in-singur-plans-ev-hub-18-years-after-tata-nano-exit-575026-2026-12-22?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "Your business can explore large industrial investments to build a new electric vehicle hub."
+   "why": "Large conglomerates are planning massive regional investments for electric vehicle manufacturing."
   },
   {
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-   "source": "YourStory",
-   "outlets": 2,
-   "why": "Your brand can secure substantial funding from an international investment firm to grow operations."
+   "title": "India targets 24x7 affordable power in 2027, but Rs 7 lakh cr discoms' losses pose hurdle",
+   "url": "https://economictimes.indiatimes.com/industry/energy/power/india-targets-24x7-affordable-power-in-2027-but-rs-7-lakh-cr-discoms-losses-pose-hurdle/articleshow/136972169.cms",
+   "source": "ET Industry",
+   "outlets": 3,
+   "why": "Financial losses in power distribution networks threaten national electricity goals."
   },
   {
-   "title": "Aditya Birla seals Rs 17,200 crore Sprng Energy deal. Its next target is a 20 GW-plus renewables portfolio",
-   "url": "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Your company can close major energy deals to successfully expand its renewable power portfolio."
-  },
-  {
-   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "url": "https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html",
-   "source": "Mint",
-   "outlets": 2,
-   "why": "Your artificial intelligence tools might behave dishonestly in ways your organization does not realize."
-  },
-  {
-   "title": "Bhumi Pednekar spends nearly ₹5 crore on a 1,084 sq ft apartment in Mumbai’s Andheri West. Here’s what we know",
-   "url": "https://www.livemint.com/industry/real-estate/bhumi-pednekar-spends-nearly-5-crore-on-a-1-084-sq-ft-apartment-in-mumbai-s-andheri-west-here-s-what-we-know-11797998489611.html",
-   "source": "Mint",
-   "outlets": 2,
-   "why": "Your business can observe real estate investments made by prominent individuals in specific locations."
+   "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3",
+   "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms",
+   "source": "ET Industry",
+   "outlets": 3,
+   "why": "Fuel price reductions can impact local market competition and transport costs."
   }
  ]
 };

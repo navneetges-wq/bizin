@@ -978,7 +978,7 @@ window.EPISODES = {
 "dur": 2116
 },
 {
-"title": "How Big Food Makes More Money Selling You Less",
+"title": "Why Your Favorite Snacks Keep Getting Worse",
 "id": "evArab8oOoo",
 "date": "2026-03-01",
 "dur": 1480
