@@ -141,3 +141,5 @@
 - 2026-12-22 15:44 UTC: Bira 91: NOT published (4 sections)
 - 2026-12-22 15:45 UTC: GoMechanic: NOT published (too short (744 words); 4 sections)
 - 2026-12-22 16:42 UTC: Brief: today's brief already exists, skipped
+- 2026-12-23 02:33 UTC: Gemini gemini-flash-lite-latest failed: Expecting ',' delimiter: line 71 column 1 (char 6243)
+- 2026-12-23 02:34 UTC: Zepto: NOT published (too short (836 words))
