@@ -7862,11 +7862,10 @@ window.ARTICLES = [
   ],
   "id": "paytm",
   "brief": false,
-  "kind": "failure",
+  "kind": "case",
   "company": "Paytm",
   "auto": true,
-  "researched": "2026-12-22",
-  "status": "Crisis"
+  "researched": "2026-12-22"
  },
  {
   "id": "paytmpaymentsbank",
