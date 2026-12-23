@@ -3505,6 +3505,144 @@ window.ARTICLES = [
   "checked": "2026-12-22"
  },
  {
+  "title": "The Rise and Fall of Bira 91: A Craft Beer Crisis",
+  "industry": "Craft Beer & Beverage Manufacturing",
+  "topics": [
+   "Crisis",
+   "Operations",
+   "Debt",
+   "Growth"
+  ],
+  "summary": "Bira 91 transformed the Indian beer market with its quirky branding and flavorful craft offerings, growing rapidly with backing from major venture capitalists. However, a bureaucratic paperwork mistake during a corporate conversion triggered a devastating state-by-state license re-registration crisis, leading to severe financial collapse, multi-crore losses, and investor-led restructuring.",
+  "keyNumbers": [
+   {
+    "label": "FY24 Net Loss",
+    "value": "₹748 crore"
+   },
+   {
+    "label": "Total Debt",
+    "value": "~₹1,000 crore"
+   },
+   {
+    "label": "Cumulative Funding",
+    "value": "USD 210 million"
+   },
+   {
+    "label": "Accumulated Losses",
+    "value": "₹1,904 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Introduction and the Birth of a Craft Icon",
+    "paragraphs": [
+     "In 2015, a quirky brand featuring a yellow monkey mascot shook up India's beer market, which had long been dominated by high-alcohol industrial lagers. Founded by Ankur Jain under B9 Beverages, Bira 91 offered urban millennials a flavor-forward, premium wheat-based beer. The name cleverly combined 'bira', sounding like the Italian word for beer and a colloquial North Indian word for brother or friend, with 91, India's country code. This unique positioning allowed the company to capture the imagination of a new generation of consumers looking for alternatives to mass-market brews.",
+     "Ankur Jain was inspired by frequent visits to Brooklyn Brewery while running a health management startup in New York. Returning to India, he initially imported craft beers before launching domestic production under Cerana Beverages in 2012. Early experiments with serving imported beer on tap across ten bars and restaurants in Delhi created a massive twenty-fivefold surge in sales volumes, proving there was immense untapped urban demand for fresher, less bitter beer alternatives.",
+     "The early success of the brand relied heavily on word-of-mouth marketing and distinct taste profiles that avoided traditional bitterness. Offerings such as Bira 91 White, a low-bitterness wheat beer with citrus and coriander aromas, and Bira 91 Blonde, an extra hoppy craft lager, quickly gained popularity. This strong consumer pull established a solid foundation for the brand across major Indian cities without requiring heavy initial outlays on traditional advertising campaigns."
+    ]
+   },
+   {
+    "heading": "Rapid Expansion and Heavy Financial Commitments",
+    "paragraphs": [
+     "Following its initial success, Bira 91 experienced chronic under-supply because consumer demand quickly outstripped its contract-brewing setup in the Flanders region of Belgium. To fix this, the company raised a $6 million Series A in 2016 from Sequoia Capital—its first investment in the alcohol beverage sector—alongside prominent Indian angel investors. This capital helped fund a shift to domestic manufacturing at a brewery unit in Indore, significantly cutting lead times.",
+     "The brand continued its aggressive expansion, raising millions from institutional investors like Sofina and Kirin Holdings. Between 2015 and 2019, the company commissioned four breweries to boost capacity and later acquired cafe chains like The Beer Cafe to secure direct-to-consumer channels. While revenues grew initially, reaching hundreds of crores, fixed costs soared alongside mounting expenses for excise duties, raw materials, and an expanding workforce.",
+     "By FY23, operating revenue climbed to ₹824.3 crore, but overall expenditure also surged to ₹1,282.4 crore due to heavy investments and scaling operations. Raw material costs jumped significantly, and employee benefits rose to support a growing headcount of nearly 900 employees. This aggressive capital expenditure strategy laid the groundwork for future financial vulnerabilities as fixed obligations piled up."
+    ]
+   },
+   {
+    "heading": "The Bureaucratic Mistake That Triggered Disaster",
+    "paragraphs": [
+     "In early 2024, ahead of a planned initial public offering, B9 Beverages executed a corporate formality by changing its legal name from a private limited company to a public limited company. While seemingly minor, this legal name change triggered a catastrophic regulatory bottleneck. Because alcohol regulation in India is handled strictly state-by-state, the procedural change rendered existing state licenses invalid.",
+     "The company was forced to reapply for product and manufacturing registrations across multiple states, a painfully slow and bureaucratic process that lasted four to seven months. During this prolonged blackout, Bira 91 products went completely out of stock in key markets. Consumers easily switched to competing brands, and retail partners filled the empty shelf space with rival products, permanently damaging the brand's hard-won momentum.",
+     "This supply chain paralysis proved fatal in an industry where continuous product availability on retail shelves is essential for survival. The four to seven month distribution freeze caused massive inventory write-offs and an 80% revenue contraction in certain key markets. Management failed to anticipate that a standard corporate conversion would halt physical logistics entirely across India's complex regulatory landscape."
+    ]
+   },
+   {
+    "heading": "Financial Freefall and Severe Losses",
+    "paragraphs": [
+     "The supply chain paralysis dealt a crippling blow to the company's financials. In FY24, revenue dropped significantly to ₹638 crore, while net losses skyrocketed to ₹748 crore. Total accumulated losses ballooned to ₹1,904 crore, and total liabilities reached roughly ₹1,000 crore, leaving the company with fully eroded net worth where liabilities heavily exceeded assets.",
+     "Internal chaos quickly followed the financial downturn as negative cash flows intensified. Salaries were delayed, vendors went unpaid, employee unrest surfaced, and control over acquired subsidiaries like The Beer Cafe slipped away. Auditors issued a going-concern qualification due to the severe capital shortfall, and the much-anticipated public offering was quietly shelved as the business faced an existential cash crunch.",
+     "The stark discrepancy between shrinking revenue and exploding losses highlighted the unsustainable nature of the business model under stress. With negative working capital and mounting debt obligations, the company lost its ability to service lenders or fund basic operational overhead. Financial metrics deteriorated rapidly across all key parameters, trapping the firm in a vicious cycle of liquidity shortages."
+    ]
+   },
+   {
+    "heading": "Investor Takeover and Founder Exit",
+    "paragraphs": [
+     "As the financial crisis deepened, severe tensions erupted between the founder and major institutional investors, including Peak XV, Sofina, and debt provider Anicut Capital. Kirin Holdings, the largest investor holding a 20.1% stake, wrote down the value of its debt and equity holdings and began exploring a strategic exit. Friction over missed milestones and unpaid debts eroded trust among all participating stakeholders.",
+     "By mid-2026, founder Ankur Jain exited the company, surrendering his remaining 17.8% stake to resolve mounting disputes. Control of the beleaguered business shifted firmly to investor-dominated governance, with debt lender Anicut Capital stepping in to lead a difficult restructuring process. Strategic decisions were swiftly enacted by institutional backers to salvage whatever value remained from India's most prominent craft beer pioneer.",
+     "The intervention by major lenders and foreign investors marked the end of entrepreneurial control for the brand. Restructuring efforts focused heavily on stabilizing remaining operations, managing creditor claims, and assessing asset disposals. The transition underscored the harsh reality that venture-backed enterprises cannot survive severe governance and regulatory missteps without surrendering equity control to debt holders."
+    ]
+   }
+  ],
+  "warningSigns": [
+   "Treating legal or corporate name changes as mere paperwork without checking complex state-by-state regulatory approvals.",
+   "Relying entirely on brand hype and rapid top-line growth while accumulating massive fixed costs from heavy manufacturing buildouts.",
+   "Facing sudden, prolonged out-of-stock situations where competitors permanently capture critical retail shelf space.",
+   "Mounting liabilities and negative cash flows where losses vastly outpace total operating revenue."
+  ],
+  "lessons": [
+   "Never underestimate the destructive impact of regulatory red tape on physical inventory supply chains.",
+   "Rapid revenue growth cannot protect a business that ignores mounting fixed costs and debt servicing.",
+   "In retail and consumer goods, losing shelf space for even a few months can permanently destroy customer loyalty.",
+   "Governance failures and poor bureaucratic planning can cripple an otherwise beloved consumer brand.",
+   "When liabilities exceed assets, equity holders risk losing everything as control shifts to creditors and institutional investors."
+  ],
+  "tryThis": [
+   "Audit all state licenses and compliance registrations before initiating any corporate structure or name changes.",
+   "Maintain a cash reserve buffer specifically designed to survive multi-month regulatory distribution freezes.",
+   "Protect key retail shelf space by closely coordinating logistics with local distributors during any transition phase."
+  ],
+  "decision": {
+   "year": "2024",
+   "situation": "You are preparing your high-growth beverage company for a public stock market listing and need to convert your legal entity structure from a private limited company to a public limited company, which will require re-registering all products with state excise departments.",
+   "choices": [
+    "Proceed with the corporate name and entity change immediately to fast-track IPO filings, assuming state license updates are simple paperwork.",
+    "Pause the corporate restructuring until you have hired local regulatory liaisons in every operating state to handle simultaneous fast-track re-registrations.",
+    "Abandon the public listing plans entirely to avoid touching the corporate legal structure."
+   ],
+   "actual": 0,
+   "what": "The leadership proceeded with the corporate name change without anticipating the heavy state-by-state licensing bottlenecks, triggering a multi-month supply blackout.",
+   "lesson": "Never execute structural legal changes in highly regulated industries without a state-by-state operational continuity plan."
+  },
+  "sources": [
+   {
+    "title": "Bira 91",
+    "url": "https://en.wikipedia.org/wiki/Bira_91"
+   },
+   {
+    "title": "Bira 91 company profile: firmographics, business model, customers, competitors | akta.pro",
+    "url": "https://akta.pro/company-profiles/0000ttz/bira-91"
+   },
+   {
+    "title": "Bira 91: Brewing Success and Navigating Challenges in India’",
+    "url": "https://www.linkedin.com/pulse/bira-91-brewing-success-navigating-challenges-indias-qe9zc"
+   },
+   {
+    "title": "What is Brief History of Bira 91 Company? – businessmodelcanvastemplate.com",
+    "url": "https://businessmodelcanvastemplate.com/blogs/brief-history/bira-91-brief-history"
+   },
+   {
+    "title": "Beer brand Bira 91 reports losses climbs over 10% to Rs 445 crore In FY23",
+    "url": "https://indianstartupnews.com/news/beer-brand-bira-91-reports-losses-climbs-over-10-percent-to-rs-445-crore-in-fy23-1690704"
+   },
+   {
+    "title": "Bira 91's collapse: A governance failure | CA Jay Kumar Hotani posted on the topic | LinkedIn",
+    "url": "https://www.linkedin.com/posts/jayhotani_revenue-rs-638-cr-losses-rs-748-activity-7393852482973650944-AFJX"
+   },
+   {
+    "title": "Bira 91 B9 Beverages Unlisted Share Price 2026 | Buy sell",
+    "url": "https://www.armssecurities.com/company/Bnine-Beverages-Bira-Beer-Unlisted-Shares"
+   }
+  ],
+  "id": "bira91",
+  "brief": false,
+  "kind": "failure",
+  "company": "Bira 91",
+  "auto": true,
+  "researched": "2026-12-23",
+  "status": "Crisis"
+ },
+ {
   "id": "bisleri",
   "kind": "case",
   "brief": true,
