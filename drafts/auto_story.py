@@ -345,7 +345,7 @@ def main():
     if any(p.startswith("too short") for p in problems):
         a, model = write(company, kind, status, docs, longer=True, brief=BRIEF)
         problems, words = check(a, docs, kind, company, BRIEF)
-    if not BRIEF and any(p.startswith("too short") for p in problems):
+    if not BRIEF and any(p.startswith("too short") or p.endswith(" sections") for p in problems):   # short or too few sections: one deeper rewrite
         a = expand(a, docs, company)
         problems, words = check(a, docs, kind, company, BRIEF)
     if problems:
