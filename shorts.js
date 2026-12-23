@@ -123,6 +123,26 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How Post-Training Actually Works",
+"id": "VbF00nrg1s8",
+"show": "Lenny's Podcast",
+"date": "2026-12-21",
+"dur": 89,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "1 in 4 People Work in a Broken Organizational Hierarchy",
+"id": "EAqX2Gv1wac",
+"show": "Harvard Business Review",
+"date": "2026-12-21",
+"dur": 48,
+"cats": [
+"Leadership"
+]
+},
+{
 "title": "Ek baras 'aur' beet gaya",
 "id": "qzfyVBvTabU",
 "show": "Labour Law Advisor",
@@ -177,16 +197,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why You Can't Stop Shipping AI Slop",
-"id": "9eHF1QqbN1A",
-"show": "Lenny's Podcast",
-"date": "2026-12-19",
-"dur": 89,
-"cats": [
-"Startups & AI"
-]
-},
-{
 "title": "Sunny Leone Gets Real About Her Bigg Boss Days 😳",
 "id": "RUxo5eSKLPc",
 "show": "The Ranveer Show",
@@ -198,16 +208,6 @@ window.SHORTS = [
 ],
 "people": [
 "Ranveer Allahbadia"
-]
-},
-{
-"title": "Build a Business That Can Keep Reinventing Itself",
-"id": "3o-FG0hBaYU",
-"show": "Harvard Business Review",
-"date": "2026-12-18",
-"dur": 83,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -261,6 +261,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Bridgit Mendler’s advice for young founders",
+"id": "QxgbH4tW0-Q",
+"show": "a16z",
+"date": "2026-12-18",
+"dur": 29,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Why Startups Can Beat Giants | Sharad Sharma",
 "id": "R4T8IznEOWk",
 "show": "The Neon Show",
@@ -302,16 +312,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Go deep on one thing.",
-"id": "QLEO98fUQZY",
-"show": "a16z",
-"date": "2026-12-16",
-"dur": 22,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -604,11 +604,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Bad Is Japan's Loneliness Epidemic?",
-"id": "j0-ZTDelbRk",
+"title": "How 3 ladies turned Elf on the Shelf into $100M a year",
+"id": "_LNaJYAaaE4",
 "show": "My First Million",
-"date": "2026-12-20",
-"dur": 51,
+"date": "2026-12-21",
+"dur": 145,
 "cats": [
 "Business"
 ]
@@ -669,6 +669,26 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How Google Trains Their Models On Design",
+"id": "x8KhPIN4RrA",
+"show": "Lenny's Podcast",
+"date": "2026-12-20",
+"dur": 55,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Build a Business That Can Keep Reinventing Itself",
+"id": "3o-FG0hBaYU",
+"show": "Harvard Business Review",
+"date": "2026-12-18",
+"dur": 83,
+"cats": [
+"Leadership"
+]
+},
+{
 "title": "Masterstroke Masterstroke | #LLAShorts 1726",
 "id": "sWMSTlOupMY",
 "show": "Labour Law Advisor",
@@ -721,28 +741,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's A Third-World Product Culture?",
-"id": "zVh1oO0nC2M",
-"show": "Lenny's Podcast",
-"date": "2026-12-17",
-"dur": 55,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "The Subtle Marketing Tactics That Shape What We Buy",
-"id": "gUhdmVe0f0M",
-"show": "Harvard Business Review",
-"date": "2026-12-17",
-"dur": 91,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
 "title": "The Flea Theory",
 "id": "oLij2p56HGI",
 "show": "Codie Sanchez",
@@ -791,6 +789,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Go deep on one thing.",
+"id": "QLEO98fUQZY",
+"show": "a16z",
+"date": "2026-12-16",
+"dur": 22,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "What's Good for Investors Isn't Always Good for the Company",
 "id": "dDE4WRFkJ8k",
 "show": "The Neon Show",
@@ -832,17 +840,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "How a Bottle of Hot Sauce Started Instacart",
-"id": "2ajG3xHUcoU",
-"show": "a16z",
-"date": "2026-12-15",
-"dur": 34,
-"cats": [
-"Founders",
-"Startups & AI"
 ]
 },
 {
@@ -1103,14 +1100,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Can AI Actually Make Money on Its Own?",
-"id": "qf4MTk-XsNo",
+"title": "How Bad Is Japan's Loneliness Epidemic?",
+"id": "j0-ZTDelbRk",
 "show": "My First Million",
-"date": "2026-12-17",
-"dur": 50,
+"date": "2026-12-20",
+"dur": 51,
 "cats": [
-"Money",
-"Startups & AI"
+"Business"
 ]
 },
 {
@@ -1174,6 +1170,27 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Why You Can't Stop Shipping AI Slop",
+"id": "9eHF1QqbN1A",
+"show": "Lenny's Podcast",
+"date": "2026-12-19",
+"dur": 89,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "The Subtle Marketing Tactics That Shape What We Buy",
+"id": "gUhdmVe0f0M",
+"show": "Harvard Business Review",
+"date": "2026-12-17",
+"dur": 91,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Ladakh Petrol Scam? | #LLAShorts 1723",
 "id": "uIL6xPl53e0",
 "show": "Labour Law Advisor",
@@ -1229,26 +1246,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "PMs Should Be Like Doctors Not Waiters",
-"id": "2rtLhXSkILo",
-"show": "Lenny's Podcast",
-"date": "2026-12-16",
-"dur": 52,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: The Cost of Avoiding Difficult Conversations",
-"id": "o8e8curHz9Y",
-"show": "Harvard Business Review",
-"date": "2026-12-17",
-"dur": 42,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Someone Invented Food Dropshipping?",
 "id": "prbLCtQIYio",
 "show": "Codie Sanchez",
@@ -1297,6 +1294,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How a Bottle of Hot Sauce Started Instacart",
+"id": "2ajG3xHUcoU",
+"show": "a16z",
+"date": "2026-12-15",
+"dur": 34,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
 "title": "Why China Profits From India's Garment Industry",
 "id": "0mCJb22tPyw",
 "show": "The Neon Show",
@@ -1337,16 +1345,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Nobody could explain the quote, so Adam Neumann priced it himself",
-"id": "UD5QSH03xqE",
-"show": "a16z",
-"date": "2026-12-14",
-"dur": 48,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -1591,11 +1589,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why AI Agents Making Money Is Scarier Than You Think",
-"id": "FvgCYT7pV9Y",
+"title": "Can AI Actually Make Money on Its Own?",
+"id": "qf4MTk-XsNo",
 "show": "My First Million",
 "date": "2026-12-17",
-"dur": 58,
+"dur": 50,
 "cats": [
 "Money",
 "Startups & AI"
@@ -1640,6 +1638,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-18",
 "dur": 56,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The Best User Feedback Is On X",
+"id": "EjmTeMiDHXQ",
+"show": "Lenny's Podcast",
+"date": "2026-12-18",
+"dur": 52,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: The Cost of Avoiding Difficult Conversations",
+"id": "o8e8curHz9Y",
+"show": "Harvard Business Review",
+"date": "2026-12-17",
+"dur": 42,
 "cats": [
 "Leadership"
 ]
@@ -1699,26 +1717,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How FDEs Avoid Feature Bloat",
-"id": "ZiRbNb7coWA",
-"show": "Lenny's Podcast",
-"date": "2026-12-12",
-"dur": 61,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "The \"Human-in-the-Loop\" Fallacy at Work",
-"id": "C97LH3T77yM",
-"show": "Harvard Business Review",
-"date": "2026-12-16",
-"dur": 82,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Know These Terms If You Want To Get Rich",
 "id": "KbZOnpiJzU0",
 "show": "Codie Sanchez",
@@ -1767,6 +1765,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nobody could explain the quote, so Adam Neumann priced it himself",
+"id": "UD5QSH03xqE",
+"show": "a16z",
+"date": "2026-12-14",
+"dur": 48,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Need For Property & Inheritance Tax In India?",
 "id": "5oVqFpTmL-s",
 "show": "The Neon Show",
@@ -1808,16 +1816,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Not taking no for an answer",
-"id": "xkNcpnwD8zE",
-"show": "a16z",
-"date": "2026-12-14",
-"dur": 48,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -2033,13 +2031,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Carl Icahn Found the People Who Actually Contributed",
-"id": "iaYjDfAbkaA",
+"title": "Why AI Agents Making Money Is Scarier Than You Think",
+"id": "FvgCYT7pV9Y",
 "show": "My First Million",
-"date": "2026-12-16",
-"dur": 41,
+"date": "2026-12-17",
+"dur": 58,
 "cats": [
-"Business"
+"Money",
+"Startups & AI"
 ]
 },
 {
@@ -2078,6 +2077,27 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-16",
 "dur": 38,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "What's A Third-World Product Culture?",
+"id": "zVh1oO0nC2M",
+"show": "Lenny's Podcast",
+"date": "2026-12-17",
+"dur": 55,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The \"Human-in-the-Loop\" Fallacy at Work",
+"id": "C97LH3T77yM",
+"show": "Harvard Business Review",
+"date": "2026-12-16",
+"dur": 82,
 "cats": [
 "Leadership"
 ]
@@ -2140,27 +2160,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Is Everyone Hiring An FDE?",
-"id": "9RrGhiJ6XQc",
-"show": "Lenny's Podcast",
-"date": "2026-12-09",
-"dur": 62,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "Morris Chang on Building a Company the World Depends On",
-"id": "RIoTrvTh-hQ",
-"show": "Harvard Business Review",
-"date": "2026-12-16",
-"dur": 84,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "5 Levels Of Making Money",
 "id": "bPXjSzeznVI",
 "show": "Codie Sanchez",
@@ -2209,6 +2208,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Not taking no for an answer",
+"id": "xkNcpnwD8zE",
+"show": "a16z",
+"date": "2026-12-14",
+"dur": 48,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "AI Agents In 2 Weeks? It's Marketing",
 "id": "-eoISIw3niE",
 "show": "The Neon Show",
@@ -2251,16 +2260,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Ship before it feels ready",
-"id": "qrvfXwGx5n4",
-"show": "a16z",
-"date": "2026-12-10",
-"dur": 57,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -2476,16 +2475,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Buffett's One Wish Was About Compounding",
-"id": "tNyNQw8HN9c",
+"title": "How Carl Icahn Found the People Who Actually Contributed",
+"id": "iaYjDfAbkaA",
 "show": "My First Million",
-"date": "2026-12-15",
-"dur": 33,
+"date": "2026-12-16",
+"dur": 41,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Business"
 ]
 },
 {
@@ -2525,6 +2521,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-15",
 "dur": 29,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "PMs Should Be Like Doctors Not Waiters",
+"id": "2rtLhXSkILo",
+"show": "Lenny's Podcast",
+"date": "2026-12-16",
+"dur": 52,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Morris Chang on Building a Company the World Depends On",
+"id": "RIoTrvTh-hQ",
+"show": "Harvard Business Review",
+"date": "2026-12-16",
+"dur": 84,
 "cats": [
 "Leadership"
 ]
@@ -2585,26 +2601,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Hardest FDE Skill Is Product Sense",
-"id": "wlxIqjlcIBo",
-"show": "Lenny's Podcast",
-"date": "2026-12-09",
-"dur": 55,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: The Cost of Avoiding Difficult Conversations",
-"id": "ul7Qdyhls3U",
-"show": "Harvard Business Review",
-"date": "2026-12-14",
-"dur": 62,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How To Build A Personal Brand",
 "id": "GB3KTDR3nn4",
 "show": "Codie Sanchez",
@@ -2654,6 +2650,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Ship before it feels ready",
+"id": "qrvfXwGx5n4",
+"show": "a16z",
+"date": "2026-12-10",
+"dur": 57,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Building Businesses In The Core Sectors",
 "id": "9bkWCLXV1YY",
 "show": "The Neon Show",
@@ -2694,16 +2700,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Work like hell.",
-"id": "AMTfk4nUYsg",
-"show": "a16z",
-"date": "2026-12-09",
-"dur": 21,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -2902,13 +2898,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From $1M to $40M Selling Mahjong Tiles",
-"id": "BZ-0H9g7Dc8",
+"title": "Buffett's One Wish Was About Compounding",
+"id": "tNyNQw8HN9c",
 "show": "My First Million",
 "date": "2026-12-15",
-"dur": 36,
+"dur": 33,
 "cats": [
-"Sales & marketing"
+"Founders"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -2948,6 +2947,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-15",
 "dur": 37,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "How FDEs Avoid Feature Bloat",
+"id": "ZiRbNb7coWA",
+"show": "Lenny's Podcast",
+"date": "2026-12-12",
+"dur": 61,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: The Cost of Avoiding Difficult Conversations",
+"id": "ul7Qdyhls3U",
+"show": "Harvard Business Review",
+"date": "2026-12-14",
+"dur": 62,
 "cats": [
 "Leadership"
 ]
@@ -3007,26 +3026,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Are You Suffering From AI Mania?",
-"id": "Y-Gr-wmp9G4",
-"show": "Lenny's Podcast",
-"date": "2026-12-05",
-"dur": 74,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How CEOs Can Tell They're Losing the Board's Confidence",
-"id": "zfCHMtV8gVE",
-"show": "Harvard Business Review",
-"date": "2026-12-14",
-"dur": 86,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Pros Don't Negotiate Price",
 "id": "H1N8i_s3NZ4",
 "show": "Codie Sanchez",
@@ -3076,6 +3075,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Work like hell.",
+"id": "AMTfk4nUYsg",
+"show": "a16z",
+"date": "2026-12-09",
+"dur": 21,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "AI Automation In Medical Field | Aishwarya & Kiriti, LevelUp Labs",
 "id": "zOs7hd8qpkg",
 "show": "The Neon Show",
@@ -3118,16 +3127,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Mark Hyman rarely snacks.",
-"id": "HqgS4PBNJdY",
-"show": "a16z",
-"date": "2026-12-08",
-"dur": 46,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3328,16 +3327,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Buffett Made See's Candies 10x Bigger",
-"id": "HJccDc7lq2g",
+"title": "From $1M to $40M Selling Mahjong Tiles",
+"id": "BZ-0H9g7Dc8",
 "show": "My First Million",
-"date": "2026-12-14",
-"dur": 50,
+"date": "2026-12-15",
+"dur": 36,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Sales & marketing"
 ]
 },
 {
@@ -3378,6 +3374,27 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Why Is Everyone Hiring An FDE?",
+"id": "9RrGhiJ6XQc",
+"show": "Lenny's Podcast",
+"date": "2026-12-09",
+"dur": 62,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "How CEOs Can Tell They're Losing the Board's Confidence",
+"id": "zfCHMtV8gVE",
+"show": "Harvard Business Review",
+"date": "2026-12-14",
+"dur": 86,
+"cats": [
 "Leadership"
 ]
 },
@@ -3434,26 +3451,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Tables Have Turned For Engineers",
-"id": "oRzpme1oMng",
-"show": "Lenny's Podcast",
-"date": "2026-12-04",
-"dur": 55,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: Designing Experiences That Drive Results",
-"id": "2IKLp2VwKPU",
-"show": "Harvard Business Review",
-"date": "2026-12-11",
-"dur": 64,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How I'd Make $2.9 Million This Season",
 "id": "bcZlimHD6HA",
 "show": "Codie Sanchez",
@@ -3501,6 +3498,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Mark Hyman rarely snacks.",
+"id": "HqgS4PBNJdY",
+"show": "a16z",
+"date": "2026-12-08",
+"dur": 46,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "How a Physicist Built a $1.3B Voice AI Giant | Scott Stephenson, Deepgram",
 "id": "YKynZcdg1uQ",
 "show": "The Neon Show",
@@ -3543,16 +3550,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Sam Altman.",
-"id": "L3HA-SeP1wo",
-"show": "a16z",
-"date": "2026-12-07",
-"dur": 83,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3753,11 +3750,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Warren Buffett Broke Every Health Rule and Made It to 96",
-"id": "55moRB9mYnI",
+"title": "How Buffett Made See's Candies 10x Bigger",
+"id": "HJccDc7lq2g",
 "show": "My First Million",
-"date": "2026-12-11",
-"dur": 52,
+"date": "2026-12-14",
+"dur": 50,
 "cats": [
 "Founders"
 ],
@@ -3803,6 +3800,26 @@ window.SHORTS = [
 "dur": 37,
 "cats": [
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Hardest FDE Skill Is Product Sense",
+"id": "wlxIqjlcIBo",
+"show": "Lenny's Podcast",
+"date": "2026-12-09",
+"dur": 55,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: Designing Experiences That Drive Results",
+"id": "2IKLp2VwKPU",
+"show": "Harvard Business Review",
+"date": "2026-12-11",
+"dur": 64,
+"cats": [
 "Leadership"
 ]
 },
@@ -3862,26 +3879,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI Models Just Solved This Impossible Problem",
-"id": "NCLFx6cEHbI",
-"show": "Lenny's Podcast",
-"date": "2026-12-04",
-"dur": 58,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How to Build Influence with a New C-Suite Executive",
-"id": "l69vDfw7HXc",
-"show": "Harvard Business Review",
-"date": "2026-12-10",
-"dur": 80,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "The Goldfish Theory",
 "id": "D4TTkim_t_Q",
 "show": "Codie Sanchez",
@@ -3930,6 +3927,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Sam Altman.",
+"id": "L3HA-SeP1wo",
+"show": "a16z",
+"date": "2026-12-07",
+"dur": 83,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "India's Tea Economy | Rohit Sarin | Client Associates",
 "id": "9eJi7rRJGec",
 "show": "The Neon Show",
@@ -3971,16 +3978,6 @@ window.SHORTS = [
 "Money",
 "Sales & marketing",
 "India"
-]
-},
-{
-"title": "AI Is Changing the Future of Encryption",
-"id": "My0x4AyITVk",
-"show": "a16z",
-"date": "2026-12-07",
-"dur": 54,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4184,13 +4181,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Stories Make Products 10x More Expensive",
-"id": "MBAvyywBuwg",
+"title": "Warren Buffett Broke Every Health Rule and Made It to 96",
+"id": "55moRB9mYnI",
 "show": "My First Million",
 "date": "2026-12-11",
-"dur": 48,
+"dur": 52,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -4223,6 +4223,26 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Are You Suffering From AI Mania?",
+"id": "Y-Gr-wmp9G4",
+"show": "Lenny's Podcast",
+"date": "2026-12-05",
+"dur": 74,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How to Build Influence with a New C-Suite Executive",
+"id": "l69vDfw7HXc",
+"show": "Harvard Business Review",
+"date": "2026-12-10",
+"dur": 80,
+"cats": [
 "Leadership"
 ]
 },
@@ -4280,26 +4300,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"It Doesn't Get Easier, You Just Get Faster\"",
-"id": "f2GM8C1s0ew",
-"show": "Lenny's Podcast",
-"date": "2026-12-03",
-"dur": 59,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How to Balance Innovation with Company Strategy",
-"id": "rZKSPbvOrFU",
-"show": "Harvard Business Review",
-"date": "2026-12-09",
-"dur": 65,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Our Final IVF Results",
 "id": "UQbGXYJ46Jk",
 "show": "Codie Sanchez",
@@ -4347,6 +4347,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI Is Changing the Future of Encryption",
+"id": "My0x4AyITVk",
+"show": "a16z",
+"date": "2026-12-07",
+"dur": 54,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Zomato's Acquisition Of Blinkit (What Happened Behind The Scenes)",
 "id": "5xlo2mhS_uQ",
 "show": "The Neon Show",
@@ -4388,16 +4398,6 @@ window.SHORTS = [
 "Money",
 "Sales & marketing",
 "India"
-]
-},
-{
-"title": "Build something big.",
-"id": "-aL8XcfEbu0",
-"show": "a16z",
-"date": "2026-11-19",
-"dur": 20,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4566,11 +4566,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "$10M in 24 Hours From One Stanley Drop",
-"id": "f6953zaQaYI",
+"title": "How Stories Make Products 10x More Expensive",
+"id": "MBAvyywBuwg",
 "show": "My First Million",
 "date": "2026-12-11",
-"dur": 35,
+"dur": 48,
 "cats": [
 "Business"
 ]
@@ -4604,6 +4604,26 @@ window.SHORTS = [
 "dur": 49,
 "cats": [
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Tables Have Turned For Engineers",
+"id": "oRzpme1oMng",
+"show": "Lenny's Podcast",
+"date": "2026-12-04",
+"dur": 55,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How to Balance Innovation with Company Strategy",
+"id": "rZKSPbvOrFU",
+"show": "Harvard Business Review",
+"date": "2026-12-09",
+"dur": 65,
+"cats": [
 "Leadership"
 ]
 },
@@ -4660,30 +4680,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Surprising Winners Of AI Coding",
-"id": "teNenCF-q_E",
-"show": "Lenny's Podcast",
-"date": "2026-12-01",
-"dur": 76,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "What Made Warren Buffett a Trusted Leader",
-"id": "imyYW9DE-WY",
-"show": "Harvard Business Review",
-"date": "2026-12-07",
-"dur": 59,
-"cats": [
-"Founders",
-"Leadership"
-],
-"people": [
-"Warren Buffett"
-]
-},
-{
 "title": "How She Made $1M From Appliances",
 "id": "JCoSEcJg_34",
 "show": "Codie Sanchez",
@@ -4731,6 +4727,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Build something big.",
+"id": "-aL8XcfEbu0",
+"show": "a16z",
+"date": "2026-11-19",
+"dur": 20,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Hitachi's CEO Wakes Up At 4 AM To Study AI",
 "id": "fmm5o5nQHLU",
 "show": "The Neon Show",
@@ -4773,16 +4779,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "John Schulman on Getting AI Models to Tell the Truth",
-"id": "oRmAbrpECkQ",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 83,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4876,16 +4872,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How YETI Turned a Cooler Into a Status Symbol",
-"id": "vCoWmiv4BDI",
-"show": "How I Built This",
-"date": "2026-08-24",
-"dur": 130,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "From Earning ₹250 to Owning a Luxury Duplex",
 "id": "ple2AOfIpaY",
 "show": "Finance With Sharan",
@@ -4946,11 +4932,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Business That Pays You to Play Games",
-"id": "HFw3kwzGLB4",
+"title": "$10M in 24 Hours From One Stanley Drop",
+"id": "f6953zaQaYI",
 "show": "My First Million",
-"date": "2026-12-09",
-"dur": 32,
+"date": "2026-12-11",
+"dur": 35,
 "cats": [
 "Business"
 ]
@@ -4983,6 +4969,30 @@ window.SHORTS = [
 "dur": 16,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "AI Models Just Solved This Impossible Problem",
+"id": "NCLFx6cEHbI",
+"show": "Lenny's Podcast",
+"date": "2026-12-04",
+"dur": 58,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "What Made Warren Buffett a Trusted Leader",
+"id": "imyYW9DE-WY",
+"show": "Harvard Business Review",
+"date": "2026-12-07",
+"dur": 59,
+"cats": [
+"Founders",
+"Leadership"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -5043,26 +5053,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Paradox Of AI Coding",
-"id": "QT_0SA-8EtQ",
-"show": "Lenny's Podcast",
-"date": "2026-12-01",
-"dur": 75,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: Build the Mindset that Keeps Your Team Moving Forward",
-"id": "OOhRpcWtrUI",
-"show": "Harvard Business Review",
-"date": "2026-12-04",
-"dur": 56,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Books Under $30 That Will Teach You More Than AN MBA",
 "id": "gxCNSQw2dVc",
 "show": "Codie Sanchez",
@@ -5098,6 +5088,16 @@ window.SHORTS = [
 ],
 "people": [
 "Gary Vaynerchuk"
+]
+},
+{
+"title": "John Schulman on Getting AI Models to Tell the Truth",
+"id": "oRmAbrpECkQ",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 83,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -5144,16 +5144,6 @@ window.SHORTS = [
 "Money",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "Ben Silbermann on when a product is ready to ship.",
-"id": "yvUZevBjdXg",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 57,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5297,13 +5287,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Investing in software? Watch this first.",
-"id": "H57maAGM_4c",
+"title": "The Business That Pays You to Play Games",
+"id": "HFw3kwzGLB4",
 "show": "My First Million",
 "date": "2026-12-09",
-"dur": 70,
+"dur": 32,
 "cats": [
-"Money"
+"Business"
 ]
 },
 {
@@ -5333,6 +5323,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-10",
 "dur": 29,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "\"It Doesn't Get Easier, You Just Get Faster\"",
+"id": "f2GM8C1s0ew",
+"show": "Lenny's Podcast",
+"date": "2026-12-03",
+"dur": 59,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: Build the Mindset that Keeps Your Team Moving Forward",
+"id": "OOhRpcWtrUI",
+"show": "Harvard Business Review",
+"date": "2026-12-04",
+"dur": 56,
 "cats": [
 "Leadership"
 ]
@@ -5392,26 +5402,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Most Important Task A PM Can Do",
-"id": "VsfzasDVzgQ",
-"show": "Lenny's Podcast",
-"date": "2026-11-27",
-"dur": 61,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Jack Dorsey on Turning a Company into an Intelligence",
-"id": "AdPvlvKXmTo",
-"show": "Harvard Business Review",
-"date": "2026-12-03",
-"dur": 111,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How COPYING An App Made $130 Million",
 "id": "7ZWqS8W6ehU",
 "show": "Codie Sanchez",
@@ -5447,6 +5437,16 @@ window.SHORTS = [
 ],
 "people": [
 "Gary Vaynerchuk"
+]
+},
+{
+"title": "Ben Silbermann on when a product is ready to ship.",
+"id": "yvUZevBjdXg",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 57,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -5491,16 +5491,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models",
-"id": "5OszlMNUZD0",
-"show": "a16z",
-"date": "2026-11-18",
-"dur": 68,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5633,16 +5623,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Side of Warren Buffett You Never Heard Of",
-"id": "9LOdZHkd2IY",
+"title": "Investing in software? Watch this first.",
+"id": "H57maAGM_4c",
 "show": "My First Million",
-"date": "2026-12-08",
-"dur": 36,
+"date": "2026-12-09",
+"dur": 70,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Money"
 ]
 },
 {
@@ -5672,6 +5659,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-06",
 "dur": 21,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The Surprising Winners Of AI Coding",
+"id": "teNenCF-q_E",
+"show": "Lenny's Podcast",
+"date": "2026-12-01",
+"dur": 76,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Jack Dorsey on Turning a Company into an Intelligence",
+"id": "AdPvlvKXmTo",
+"show": "Harvard Business Review",
+"date": "2026-12-03",
+"dur": 111,
 "cats": [
 "Leadership"
 ]
@@ -5732,26 +5739,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why \"Everyone's An AI Builder\" Is A Myth",
-"id": "H1gRkTkEo7I",
-"show": "Lenny's Podcast",
-"date": "2026-11-26",
-"dur": 69,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Most CEOs Join the Board When They Step Down. That's a Mistake.",
-"id": "tk0pJDuz60U",
-"show": "Harvard Business Review",
-"date": "2026-12-01",
-"dur": 134,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How Ben Affleck Made $587 Million From AI",
 "id": "WP1HpNAU86g",
 "show": "Codie Sanchez",
@@ -5771,6 +5758,16 @@ window.SHORTS = [
 "show": "Invest Like the Best",
 "date": "2026-10-12",
 "dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "OpenAI’s Mark Chen: The Future Is Models Aligning Models",
+"id": "5OszlMNUZD0",
+"show": "a16z",
+"date": "2026-11-18",
+"dur": 68,
 "cats": [
 "Startups & AI"
 ]
@@ -5818,16 +5815,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "did the intern cook?",
-"id": "OrQX4dH4t40",
-"show": "a16z",
-"date": "2026-11-17",
-"dur": 13,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5961,13 +5948,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Airbnb didn't really Invent Anything",
-"id": "t-DYsFPs4F8",
+"title": "The Side of Warren Buffett You Never Heard Of",
+"id": "9LOdZHkd2IY",
 "show": "My First Million",
 "date": "2026-12-08",
-"dur": 39,
+"dur": 36,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -5999,6 +5989,26 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Paradox Of AI Coding",
+"id": "QT_0SA-8EtQ",
+"show": "Lenny's Podcast",
+"date": "2026-12-01",
+"dur": 75,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Most CEOs Join the Board When They Step Down. That's a Mistake.",
+"id": "tk0pJDuz60U",
+"show": "Harvard Business Review",
+"date": "2026-12-01",
+"dur": 134,
+"cats": [
 "Leadership"
 ]
 },
@@ -6056,26 +6066,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Muse Has Jolly",
-"id": "lTOV04EGkOA",
-"show": "Lenny's Podcast",
-"date": "2026-11-25",
-"dur": 66,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: Designing Experiences That Drive Results",
-"id": "y_G7MwLctHY",
-"show": "Harvard Business Review",
-"date": "2026-11-27",
-"dur": 70,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Steal This GENIUS Strategy",
 "id": "rLYa6SuuDDE",
 "show": "Codie Sanchez",
@@ -6094,6 +6084,16 @@ window.SHORTS = [
 "show": "Invest Like the Best",
 "date": "2026-10-09",
 "dur": 52,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "did the intern cook?",
+"id": "OrQX4dH4t40",
+"show": "a16z",
+"date": "2026-11-17",
+"dur": 13,
 "cats": [
 "Startups & AI"
 ]
@@ -6140,16 +6140,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Can AI build AI?",
-"id": "ArJTup6HNRA",
-"show": "a16z",
-"date": "2026-11-17",
-"dur": 53,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6284,16 +6274,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Warren Buffett's First Business at 15",
-"id": "ohQzAozy9qc",
+"title": "Airbnb didn't really Invent Anything",
+"id": "t-DYsFPs4F8",
 "show": "My First Million",
-"date": "2026-12-06",
-"dur": 153,
+"date": "2026-12-08",
+"dur": 39,
 "cats": [
-"Founders"
-],
-"people": [
-"Warren Buffett"
+"Business"
 ]
 },
 {
@@ -6324,6 +6311,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-12-01",
 "dur": 35,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The Most Important Task A PM Can Do",
+"id": "VsfzasDVzgQ",
+"show": "Lenny's Podcast",
+"date": "2026-11-27",
+"dur": 61,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: Designing Experiences That Drive Results",
+"id": "y_G7MwLctHY",
+"show": "Harvard Business Review",
+"date": "2026-11-27",
+"dur": 70,
 "cats": [
 "Leadership"
 ]
@@ -6381,26 +6388,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Build For Future Models",
-"id": "iYwlU_nVg-M",
-"show": "Lenny's Podcast",
-"date": "2026-11-24",
-"dur": 65,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Are You Promoting the Wrong People into Management?",
-"id": "ctEoY7hGYb0",
-"show": "Harvard Business Review",
-"date": "2026-11-26",
-"dur": 67,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Which \"Boring\" Business Will Make You Rich In 2027",
 "id": "3o0S0kZpagY",
 "show": "Codie Sanchez",
@@ -6420,6 +6407,16 @@ window.SHORTS = [
 "show": "Invest Like the Best",
 "date": "2026-10-06",
 "dur": 42,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Can AI build AI?",
+"id": "ArJTup6HNRA",
+"show": "a16z",
+"date": "2026-11-17",
+"dur": 53,
 "cats": [
 "Startups & AI"
 ]
@@ -6465,16 +6462,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "The story of Uber.",
-"id": "97SWpLlTgdQ",
-"show": "a16z",
-"date": "2026-11-16",
-"dur": 33,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6590,11 +6577,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Warren Buffett's wife left him. Here's what she did next",
-"id": "C_F99x5yL4o",
+"title": "Warren Buffett's First Business at 15",
+"id": "ohQzAozy9qc",
 "show": "My First Million",
 "date": "2026-12-06",
-"dur": 47,
+"dur": 153,
 "cats": [
 "Founders"
 ],
@@ -6628,6 +6615,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-11-30",
 "dur": 85,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Why \"Everyone's An AI Builder\" Is A Myth",
+"id": "H1gRkTkEo7I",
+"show": "Lenny's Podcast",
+"date": "2026-11-26",
+"dur": 69,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Are You Promoting the Wrong People into Management?",
+"id": "ctEoY7hGYb0",
+"show": "Harvard Business Review",
+"date": "2026-11-26",
+"dur": 67,
 "cats": [
 "Leadership"
 ]
@@ -6688,26 +6695,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Teams Still Need Junior Workers",
-"id": "HGG7dgmcWHg",
-"show": "Lenny's Podcast",
-"date": "2026-11-24",
-"dur": 67,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Masterclass: Build the Mindset that Keeps Your Team Moving Forward",
-"id": "QjSuumiu3Zs",
-"show": "Harvard Business Review",
-"date": "2026-11-25",
-"dur": 57,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Nobody will advocate for you more than you",
 "id": "y4q_GyBAOYg",
 "show": "Codie Sanchez",
@@ -6726,6 +6713,16 @@ window.SHORTS = [
 "show": "Invest Like the Best",
 "date": "2026-10-05",
 "dur": 150,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "The story of Uber.",
+"id": "97SWpLlTgdQ",
+"show": "a16z",
+"date": "2026-11-16",
+"dur": 33,
 "cats": [
 "Startups & AI"
 ]
@@ -6771,16 +6768,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "How to find the next billion-dollar game.",
-"id": "Xk96rASVKh0",
-"show": "a16z",
-"date": "2026-11-12",
-"dur": 40,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6879,16 +6866,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Vanessa Van Edwards says that Elon Musk is actually a warm person. Here's why.",
-"id": "N3BUEgfz_qY",
+"title": "Warren Buffett's wife left him. Here's what she did next",
+"id": "C_F99x5yL4o",
 "show": "My First Million",
-"date": "2026-12-03",
-"dur": 76,
+"date": "2026-12-06",
+"dur": 47,
 "cats": [
 "Founders"
 ],
 "people": [
-"Elon Musk"
+"Warren Buffett"
 ]
 },
 {
@@ -6920,6 +6907,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-11-30",
 "dur": 87,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Why Muse Has Jolly",
+"id": "lTOV04EGkOA",
+"show": "Lenny's Podcast",
+"date": "2026-11-25",
+"dur": 66,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Masterclass: Build the Mindset that Keeps Your Team Moving Forward",
+"id": "QjSuumiu3Zs",
+"show": "Harvard Business Review",
+"date": "2026-11-25",
+"dur": 57,
 "cats": [
 "Leadership"
 ]
@@ -6978,26 +6985,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Surprising Muse Use Case",
-"id": "ivjraoHQb4o",
-"show": "Lenny's Podcast",
-"date": "2026-11-23",
-"dur": 30,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "What to Do When You Disagree with the Company's Strategy",
-"id": "-cZob5-S_k8",
-"show": "Harvard Business Review",
-"date": "2026-11-24",
-"dur": 66,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How To Make $1B",
 "id": "Lsrc8uSFUSE",
 "show": "Codie Sanchez",
@@ -7016,6 +7003,16 @@ window.SHORTS = [
 "show": "Invest Like the Best",
 "date": "2026-10-02",
 "dur": 97,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How to find the next billion-dollar game.",
+"id": "Xk96rASVKh0",
+"show": "a16z",
+"date": "2026-11-12",
+"dur": 40,
 "cats": [
 "Startups & AI"
 ]
@@ -7063,16 +7060,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "3 Ways to Improve Cognitive Performance",
-"id": "5beqvCwiO_Y",
-"show": "a16z",
-"date": "2026-11-11",
-"dur": 50,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7139,16 +7126,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Partnership That Shaped Warren Buffett's Thinking",
-"id": "d-VBkVnGjGo",
+"title": "Vanessa Van Edwards says that Elon Musk is actually a warm person. Here's why.",
+"id": "N3BUEgfz_qY",
 "show": "My First Million",
 "date": "2026-12-03",
-"dur": 40,
+"dur": 76,
 "cats": [
 "Founders"
 ],
 "people": [
-"Warren Buffett"
+"Elon Musk"
 ]
 },
 {
@@ -7180,6 +7167,26 @@ window.SHORTS = [
 "dur": 73,
 "cats": [
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "How To Build For Future Models",
+"id": "iYwlU_nVg-M",
+"show": "Lenny's Podcast",
+"date": "2026-11-24",
+"dur": 65,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "What to Do When You Disagree with the Company's Strategy",
+"id": "-cZob5-S_k8",
+"show": "Harvard Business Review",
+"date": "2026-11-24",
+"dur": 66,
+"cats": [
 "Leadership"
 ]
 },
@@ -7236,27 +7243,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Best Marketers Are Allergic To AI",
-"id": "52zX-vp0Ags",
-"show": "Lenny's Podcast",
-"date": "2026-11-22",
-"dur": 59,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "What Makes Someone Good at Managing AI Agents?",
-"id": "IARP5mTvNIU",
-"show": "Harvard Business Review",
-"date": "2026-11-23",
-"dur": 59,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "How To Build A $100M Company",
 "id": "THiS7_aEpdQ",
 "show": "Codie Sanchez",
@@ -7267,6 +7253,16 @@ window.SHORTS = [
 ],
 "people": [
 "Codie Sanchez"
+]
+},
+{
+"title": "3 Ways to Improve Cognitive Performance",
+"id": "5beqvCwiO_Y",
+"show": "a16z",
+"date": "2026-11-11",
+"dur": 50,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -7302,16 +7298,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "Andrew Hubermans Best Advice He Ever Got",
-"id": "x6wHXZXGruY",
-"show": "a16z",
-"date": "2026-11-05",
-"dur": 75,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7364,13 +7350,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Software Is About to Become Worthless?",
-"id": "_x9hDMwHdsg",
+"title": "The Partnership That Shaped Warren Buffett's Thinking",
+"id": "d-VBkVnGjGo",
 "show": "My First Million",
-"date": "2026-12-02",
+"date": "2026-12-03",
 "dur": 40,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Warren Buffett"
 ]
 },
 {
@@ -7402,6 +7391,27 @@ window.SHORTS = [
 "dur": 25,
 "cats": [
 "Money",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Why Teams Still Need Junior Workers",
+"id": "HGG7dgmcWHg",
+"show": "Lenny's Podcast",
+"date": "2026-11-24",
+"dur": 67,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "What Makes Someone Good at Managing AI Agents?",
+"id": "IARP5mTvNIU",
+"show": "Harvard Business Review",
+"date": "2026-11-23",
+"dur": 59,
+"cats": [
 "Startups & AI",
 "Leadership"
 ]
@@ -7460,27 +7470,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Genius Of Wispr Flow's UGC Model",
-"id": "c41UFN4GXRY",
-"show": "Lenny's Podcast",
-"date": "2026-11-21",
-"dur": 78,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How Leaders Should Talk About AI Uncertainty",
-"id": "1r4UspAb2A4",
-"show": "Harvard Business Review",
-"date": "2026-11-20",
-"dur": 65,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "I Tried The \"Easiest\" AI Bot To Make Money From",
 "id": "yfYD6v1Wkis",
 "show": "Codie Sanchez",
@@ -7493,6 +7482,16 @@ window.SHORTS = [
 ],
 "people": [
 "Codie Sanchez"
+]
+},
+{
+"title": "Andrew Hubermans Best Advice He Ever Got",
+"id": "x6wHXZXGruY",
+"show": "a16z",
+"date": "2026-11-05",
+"dur": 75,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -7527,16 +7526,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "What happens when you're a serial entrepreneur",
-"id": "ASEdkRI7YEM",
-"show": "a16z",
-"date": "2026-10-28",
-"dur": 23,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7589,11 +7578,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Moving Fast is the Secret",
-"id": "7V3BRBVhvUo",
+"title": "Software Is About to Become Worthless?",
+"id": "_x9hDMwHdsg",
 "show": "My First Million",
-"date": "2026-11-30",
-"dur": 45,
+"date": "2026-12-02",
+"dur": 40,
 "cats": [
 "Business"
 ]
@@ -7626,6 +7615,27 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-11-25",
 "dur": 72,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Surprising Muse Use Case",
+"id": "ivjraoHQb4o",
+"show": "Lenny's Podcast",
+"date": "2026-11-23",
+"dur": 30,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How Leaders Should Talk About AI Uncertainty",
+"id": "1r4UspAb2A4",
+"show": "Harvard Business Review",
+"date": "2026-11-20",
+"dur": 65,
 "cats": [
 "Startups & AI",
 "Leadership"
@@ -7684,27 +7694,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Story Of How Muse Began",
-"id": "IFrrJHGnee8",
-"show": "Lenny's Podcast",
-"date": "2026-11-21",
-"dur": 85,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Why Leaders Need Humility to Understand Customers",
-"id": "xwalFe0v49o",
-"show": "Harvard Business Review",
-"date": "2026-11-18",
-"dur": 47,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
 "title": "Books For Great Leaders",
 "id": "wXlvyRKA8T4",
 "show": "Codie Sanchez",
@@ -7716,6 +7705,16 @@ window.SHORTS = [
 ],
 "people": [
 "Codie Sanchez"
+]
+},
+{
+"title": "What happens when you're a serial entrepreneur",
+"id": "ASEdkRI7YEM",
+"show": "a16z",
+"date": "2026-10-28",
+"dur": 23,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -7738,16 +7737,6 @@ window.SHORTS = [
 "cats": [
 "Money",
 "India"
-]
-},
-{
-"title": "DoorDash's first version of the company",
-"id": "c7bH0PVMEZs",
-"show": "a16z",
-"date": "2026-10-26",
-"dur": 36,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7799,11 +7788,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "if SpaceX and Tesla both died, this is what Elon would do.",
-"id": "aeQhobXQbig",
+"title": "Why Moving Fast is the Secret",
+"id": "7V3BRBVhvUo",
 "show": "My First Million",
 "date": "2026-11-30",
-"dur": 87,
+"dur": 45,
 "cats": [
 "Business"
 ]
@@ -7838,6 +7827,27 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Best Marketers Are Allergic To AI",
+"id": "52zX-vp0Ags",
+"show": "Lenny's Podcast",
+"date": "2026-11-22",
+"dur": 59,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Why Leaders Need Humility to Understand Customers",
+"id": "xwalFe0v49o",
+"show": "Harvard Business Review",
+"date": "2026-11-18",
+"dur": 47,
+"cats": [
+"Sales & marketing",
 "Leadership"
 ]
 },
@@ -7896,16 +7906,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why CEOs Wait Too Long to Change Their Teams",
-"id": "33aR4Ew86PQ",
-"show": "Harvard Business Review",
-"date": "2026-11-16",
-"dur": 110,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How Do You Deal With Haters?",
 "id": "Xt3X7oO3r4k",
 "show": "Codie Sanchez",
@@ -7916,6 +7916,16 @@ window.SHORTS = [
 ],
 "people": [
 "Codie Sanchez"
+]
+},
+{
+"title": "DoorDash's first version of the company",
+"id": "c7bH0PVMEZs",
+"show": "a16z",
+"date": "2026-10-26",
+"dur": 36,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -7989,13 +7999,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The dark side of AI nobody talks about",
-"id": "8WP_oW4IrWU",
+"title": "if SpaceX and Tesla both died, this is what Elon would do.",
+"id": "aeQhobXQbig",
 "show": "My First Million",
-"date": "2026-11-27",
-"dur": 51,
+"date": "2026-11-30",
+"dur": 87,
 "cats": [
-"Startups & AI"
+"Business"
 ]
 },
 {
@@ -8026,6 +8036,26 @@ window.SHORTS = [
 "dur": 39,
 "cats": [
 "Founders",
+"Leadership"
+]
+},
+{
+"title": "The Genius Of Wispr Flow's UGC Model",
+"id": "c41UFN4GXRY",
+"show": "Lenny's Podcast",
+"date": "2026-11-21",
+"dur": 78,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Why CEOs Wait Too Long to Change Their Teams",
+"id": "33aR4Ew86PQ",
+"show": "Harvard Business Review",
+"date": "2026-11-16",
+"dur": 110,
+"cats": [
 "Leadership"
 ]
 },
@@ -8081,16 +8111,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "When Leaders Trust Experience Over Data",
-"id": "jh04YgvFuZk",
-"show": "Harvard Business Review",
-"date": "2026-11-16",
-"dur": 67,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -8165,16 +8185,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Elon Musk caught a company leaker",
-"id": "yBZQ_GdpQOY",
+"title": "The dark side of AI nobody talks about",
+"id": "8WP_oW4IrWU",
 "show": "My First Million",
-"date": "2026-11-26",
-"dur": 33,
+"date": "2026-11-27",
+"dur": 51,
 "cats": [
-"Founders"
-],
-"people": [
-"Elon Musk"
+"Startups & AI"
 ]
 },
 {
@@ -8204,6 +8221,26 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-11-21",
 "dur": 91,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The Story Of How Muse Began",
+"id": "IFrrJHGnee8",
+"show": "Lenny's Podcast",
+"date": "2026-11-21",
+"dur": 85,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "When Leaders Trust Experience Over Data",
+"id": "jh04YgvFuZk",
+"show": "Harvard Business Review",
+"date": "2026-11-16",
+"dur": 67,
 "cats": [
 "Leadership"
 ]
@@ -8262,16 +8299,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Leaders, Here's How to Prevent Envy on Your Team",
-"id": "sxMz8viBWSg",
-"show": "Harvard Business Review",
-"date": "2026-11-12",
-"dur": 70,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Finding a Dream Job in 2026",
 "id": "ENpW-gCD3H4",
 "show": "Codie Sanchez",
@@ -8321,13 +8348,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From fringe to mainstream.",
-"id": "PAZB_WRNLM0",
+"title": "How Elon Musk caught a company leaker",
+"id": "yBZQ_GdpQOY",
 "show": "My First Million",
-"date": "2026-11-24",
-"dur": 94,
+"date": "2026-11-26",
+"dur": 33,
 "cats": [
-"Business"
+"Founders"
+],
+"people": [
+"Elon Musk"
 ]
 },
 {
@@ -8357,6 +8387,16 @@ window.SHORTS = [
 "show": "McKinsey & Company",
 "date": "2026-11-18",
 "dur": 37,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Leaders, Here's How to Prevent Envy on Your Team",
+"id": "sxMz8viBWSg",
+"show": "Harvard Business Review",
+"date": "2026-11-12",
+"dur": 70,
 "cats": [
 "Leadership"
 ]
@@ -8414,16 +8454,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why You Shouldn't Ignore Envy at Work",
-"id": "2oWsRcQBQnQ",
-"show": "Harvard Business Review",
-"date": "2026-11-04",
-"dur": 85,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Most Unhinged Advice to Someone Graduating",
 "id": "qeCw_JsYZCc",
 "show": "Codie Sanchez",
@@ -8472,11 +8502,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Inside China’s $400/month fat-loss camps",
-"id": "IO7aBlyyVjg",
+"title": "From fringe to mainstream.",
+"id": "PAZB_WRNLM0",
 "show": "My First Million",
 "date": "2026-11-24",
-"dur": 42,
+"dur": 94,
 "cats": [
 "Business"
 ]
@@ -8499,6 +8529,16 @@ window.SHORTS = [
 "dur": 35,
 "cats": [
 "Founders",
+"Leadership"
+]
+},
+{
+"title": "Why You Shouldn't Ignore Envy at Work",
+"id": "2oWsRcQBQnQ",
+"show": "Harvard Business Review",
+"date": "2026-11-04",
+"dur": 85,
+"cats": [
 "Leadership"
 ]
 },
@@ -8582,13 +8622,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The $40K/month business built for influencers",
-"id": "lnyMGkTyfZ8",
+"title": "Inside China’s $400/month fat-loss camps",
+"id": "IO7aBlyyVjg",
 "show": "My First Million",
-"date": "2026-11-23",
-"dur": 36,
+"date": "2026-11-24",
+"dur": 42,
 "cats": [
-"Founders"
+"Business"
 ]
 },
 {
@@ -8680,11 +8720,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The $15M founder who went to work at McDonald’s",
-"id": "p3JLhym3iE0",
+"title": "The $40K/month business built for influencers",
+"id": "lnyMGkTyfZ8",
 "show": "My First Million",
-"date": "2026-11-20",
-"dur": 53,
+"date": "2026-11-23",
+"dur": 36,
 "cats": [
 "Founders"
 ]
@@ -8765,6 +8805,16 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "The $15M founder who went to work at McDonald’s",
+"id": "p3JLhym3iE0",
+"show": "My First Million",
+"date": "2026-11-20",
+"dur": 53,
+"cats": [
+"Founders"
 ]
 },
 {
@@ -10075,28 +10125,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "When Alex and I first met",
-"id": "aW3noGYeOWo",
-"show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 39,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "The most ridiculous thing I ever splurged on",
-"id": "zhWElK4UNGg",
-"show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 41,
-"cats": [
-"Sales & marketing",
 "Leadership"
 ]
 }

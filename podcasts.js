@@ -183,6 +183,24 @@ window.EPISODES = {
 ],
 "My First Million": [
 {
+"title": "7 business ideas we'd steal in a heartbeat",
+"id": "wjqB-pOGdeg",
+"date": "2026-12-21",
+"dur": 3055
+},
+{
+"title": "I just made $55M cash. Here’s what I’m doing with it.",
+"id": "kUzw26RfbZs",
+"date": "2026-12-18",
+"dur": 3939
+},
+{
+"title": "The marketing strategy of the business that makes $2.7M per day",
+"id": "PVT5a9PuYXg",
+"date": "2026-12-16",
+"dur": 3047
+},
+{
 "title": "Is AI coming for me and the boys?",
 "id": "L58bijT-v1E",
 "date": "2026-12-11",
@@ -283,6 +301,12 @@ window.EPISODES = {
 }
 ],
 "Founders": [
+{
+"title": "How Mike Tyson Was Brainwashed Into Greatness",
+"id": "ipqc-ooMFng",
+"date": "2026-12-18",
+"dur": 2590
+},
 {
 "title": "The Mind of Warren Buffett",
 "id": "DgozY2GqWGo",
@@ -413,6 +437,12 @@ window.EPISODES = {
 }
 ],
 "Lenny's Podcast": [
+{
+"title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+"id": "jYb8SDka3aw",
+"date": "2026-12-22",
+"dur": 4362
+},
 {
 "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
 "id": "fWtz2rP38vs",
@@ -968,6 +998,12 @@ window.EPISODES = {
 ],
 "Company Man": [
 {
+"title": "The Decline of Staples...What Happened?",
+"id": "0CyfXDRycDU",
+"date": "2026-12-16",
+"dur": 697
+},
+{
 "title": "The Pizza Wars",
 "id": "WoORgZijkXU",
 "date": "2026-12-09",
@@ -1091,6 +1127,12 @@ window.EPISODES = {
 }
 ],
 "Wendover Productions": [
+{
+"title": "China’s Growing Influence in the Amazon",
+"id": "s03YMVDpryA",
+"date": "2026-12-16",
+"dur": 1159
+},
 {
 "title": "The Decay of the National Park Service",
 "id": "uyCqyj-MDNg",
@@ -1397,6 +1439,12 @@ window.EPISODES = {
 }
 ],
 "The Plain Bagel": [
+{
+"title": "2026 Finance Year in Review",
+"id": "3m4YYczUUQ0",
+"date": "2026-12-21",
+"dur": 1091
+},
 {
 "title": "Investment Analyst Reacts to Finance TikToks - Santa's Back",
 "id": "IFJK6zQ_ouc",
@@ -2129,6 +2177,36 @@ window.EPISODES = {
 ],
 "Matt Abrahams": [],
 "a16z": [
+{
+"title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+"id": "6XL5RtYNyTc",
+"date": "2026-12-22",
+"dur": 3155
+},
+{
+"title": "What a Former Roblox CPO and YouTube VP Sees Coming in AI",
+"id": "8KrSnQMZtqY",
+"date": "2026-12-21",
+"dur": 2805
+},
+{
+"title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+"id": "TBuAG_EuwH4",
+"date": "2026-12-18",
+"dur": 2984
+},
+{
+"title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
+"id": "3lLpaKWWtYQ",
+"date": "2026-12-17",
+"dur": 3141
+},
+{
+"title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+"id": "GYrXuzZLoP4",
+"date": "2026-12-16",
+"dur": 1450
+},
 {
 "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
 "id": "1VSE7szTivg",

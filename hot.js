@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "label": "Today",
- "updated": "2026-12-22 20:05 IST",
+ "updated": "2026-12-23 11:54 IST",
  "items": [
   {
-   "title": "A91 Partners Invests ₹250 Cr In Bergner India",
-   "url": "https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/",
-   "source": "Inc42",
-   "outlets": 4,
-   "why": "External funding helps businesses scale operations."
-  },
-  {
-   "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
-   "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
-   "source": "Inc42",
-   "outlets": 4,
-   "why": "Closed funds indicate available capital for growing enterprises."
-  },
-  {
-   "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
-   "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
-   "source": "Inc42",
-   "outlets": 4,
-   "why": "Public offerings provide significant capital for business expansion."
-  },
-  {
-   "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
-   "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
-   "source": "Business Standard",
+   "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
+   "url": "https://www.businesstoday.in/india/story/jsw-eyes-rs-45000-crore-investment-in-singur-plans-ev-hub-18-years-after-tata-nano-exit-575026-2026-12-22?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 3,
-   "why": "Large acquisitions allow corporate expansion into new energy sectors."
+   "why": "Your business can explore large industrial investments to build a new electric vehicle hub."
   },
   {
-   "title": "Indian banks face worst cash crunch since 2010 on tax drain",
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain/articleshow/136944073.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Tight liquidity makes borrowing harder and more expensive."
+   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
+   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
+   "source": "YourStory",
+   "outlets": 2,
+   "why": "Your brand can secure substantial funding from an international investment firm to grow operations."
+  },
+  {
+   "title": "Aditya Birla seals Rs 17,200 crore Sprng Energy deal. Its next target is a 20 GW-plus renewables portfolio",
+   "url": "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 2,
+   "why": "Your company can close major energy deals to successfully expand its renewable power portfolio."
+  },
+  {
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "url": "https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Your artificial intelligence tools might behave dishonestly in ways your organization does not realize."
+  },
+  {
+   "title": "Bhumi Pednekar spends nearly ₹5 crore on a 1,084 sq ft apartment in Mumbai’s Andheri West. Here’s what we know",
+   "url": "https://www.livemint.com/industry/real-estate/bhumi-pednekar-spends-nearly-5-crore-on-a-1-084-sq-ft-apartment-in-mumbai-s-andheri-west-here-s-what-we-know-11797998489611.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Your business can observe real estate investments made by prominent individuals in specific locations."
   }
  ]
 };
