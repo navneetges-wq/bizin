@@ -1,18 +1,53 @@
 /* Business YouTube Shorts (under 3 minutes) for the Shorts feed. Updated by drafts/build_podcasts.py */
 window.SHORTS = [
 {
-"title": "Do Good-Looking People Earn More Money?",
-"id": "xpWSng3Qfsw",
+"title": "Unbeatable get shit done combo:",
+"id": "GQoH7GojINk",
+"show": "Alex Hormozi",
+"date": "2026-12-24",
+"dur": 99,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "AI is Making You Dumb",
+"id": "6k6M8D4gCVE",
 "show": "Finance With Sharan",
-"date": "2026-12-22",
-"dur": 34,
+"date": "2026-12-24",
+"dur": 51,
 "cats": [
 "Founders",
 "Money",
+"Startups & AI",
 "India"
 ],
 "people": [
 "Sharan Hegde"
+]
+},
+{
+"title": "Doctors VS Salespeople...",
+"id": "pVOepvY8SWI",
+"show": "Jeremy Miner",
+"date": "2026-12-23",
+"dur": 36,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Good, Better, Best (AI EDITION)",
+"id": "dfxrttlPIhA",
+"show": "Dan Martell",
+"date": "2026-12-23",
+"dur": 56,
+"cats": [
+"Startups & AI"
 ]
 },
 {
@@ -37,37 +72,23 @@ window.SHORTS = [
 ]
 },
 {
-"title": "3 gifts to make more money (people always forget #3)",
-"id": "30sV3V1yKIQ",
-"show": "Dan Martell",
+"title": "We Caught Someone FAKE Their Own Kidnapping 💀",
+"id": "jmEJyzRpfdU",
+"show": "Chris Voss",
 "date": "2026-12-22",
-"dur": 45,
+"dur": 64,
 "cats": [
-"Money"
+"Negotiation"
 ]
 },
 {
-"title": "Get rid of these generic questions...",
-"id": "XnkR3B8my8c",
-"show": "Jeremy Miner",
-"date": "2026-12-21",
-"dur": 29,
+"title": "Which ideas from 2026 deserve a place in your 2027 business plans?",
+"id": "WqmYJl7LJ-0",
+"show": "McKinsey & Company",
+"date": "2026-12-22",
+"dur": 35,
 "cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "You can always build another business. But not another reputation.",
-"id": "cvKwZGkPM6E",
-"show": "Alex Hormozi",
-"date": "2026-12-21",
-"dur": 68,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Leadership"
 ]
 },
 {
@@ -102,16 +123,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Getting Kidnapped In USA Is Dangerous! 🇺🇸",
-"id": "7KbE6JWNGDg",
-"show": "Chris Voss",
-"date": "2026-12-21",
-"dur": 35,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "True Leaders Take Care of Others",
 "id": "MfM_GQtFmDA",
 "show": "Simon Sinek",
@@ -134,16 +145,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's your favorite Coca-Cola moment in pop culture?",
-"id": "cNi6iHCUhnk",
-"show": "McKinsey & Company",
-"date": "2026-12-21",
-"dur": 82,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "How Post-Training Actually Works",
 "id": "VbF00nrg1s8",
 "show": "Lenny's Podcast",
@@ -161,6 +162,35 @@ window.SHORTS = [
 "dur": 48,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How To Make More Money Than You Deserve In 2027",
+"id": "F80jtyujoyU",
+"show": "Codie Sanchez",
+"date": "2026-12-21",
+"dur": 62,
+"cats": [
+"Founders",
+"Money"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "I let OpenAI's Skydive play DOTA 2",
+"id": "XWuIw4FcDLk",
+"show": "Varun Mayya",
+"date": "2026-12-21",
+"dur": 143,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -222,21 +252,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Calculate Your Dream Salary Sales Numbers",
-"id": "kq7oBP1pVMs",
-"show": "Codie Sanchez",
-"date": "2026-12-18",
-"dur": 29,
-"cats": [
-"Founders",
-"Money",
-"Sales & marketing"
-],
-"people": [
-"Codie Sanchez"
-]
-},
-{
 "title": "California Is Limiting AI Doctors. Here's Why",
 "id": "CxBhPO-ZeRg",
 "show": "Wharton School",
@@ -292,6 +307,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nikhil Kamath And Razorpay Founder Share The Same Dad Story",
+"id": "gMKw-evH87M",
+"show": "Nikhil Kamath",
+"date": "2026-12-17",
+"dur": 22,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Sharks की हँसी क्यों बंद नहीं हो रही Pitcher की बात सुनकर? | Funny Moment |",
 "id": "tvxD26WsOkM",
 "show": "Shark Tank India",
@@ -332,35 +361,6 @@ window.SHORTS = [
 "dur": 119,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Nikhil Explains \"The Foundery\"",
-"id": "7k5T_zp2Z2M",
-"show": "Nikhil Kamath",
-"date": "2026-12-15",
-"dur": 36,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "OpenAI just launched Skydive",
-"id": "SBOarpDAc9s",
-"show": "Varun Mayya",
-"date": "2026-12-14",
-"dur": 88,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -543,11 +543,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Makes A ₹10 Lakh/ Night Hotel Worth It",
-"id": "Zb0C8HZIQME",
+"title": "Marketing makes promises.",
+"id": "KpnxK4HtTX8",
+"show": "Alex Hormozi",
+"date": "2026-12-23",
+"dur": 97,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Do Good-Looking People Earn More Money?",
+"id": "xpWSng3Qfsw",
 "show": "Finance With Sharan",
-"date": "2026-12-15",
-"dur": 75,
+"date": "2026-12-22",
+"dur": 34,
 "cats": [
 "Founders",
 "Money",
@@ -555,6 +569,26 @@ window.SHORTS = [
 ],
 "people": [
 "Sharan Hegde"
+]
+},
+{
+"title": "Get rid of these generic questions...",
+"id": "XnkR3B8my8c",
+"show": "Jeremy Miner",
+"date": "2026-12-21",
+"dur": 29,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "3 gifts to make more money (people always forget #3)",
+"id": "30sV3V1yKIQ",
+"show": "Dan Martell",
+"date": "2026-12-22",
+"dur": 45,
+"cats": [
+"Money"
 ]
 },
 {
@@ -580,37 +614,23 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI vs Human (Is your job safe?)",
-"id": "8nSkMnM3vv0",
-"show": "Dan Martell",
+"title": "Why Getting Kidnapped In USA Is Dangerous! 🇺🇸",
+"id": "7KbE6JWNGDg",
+"show": "Chris Voss",
 "date": "2026-12-21",
-"dur": 26,
+"dur": 35,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "Lunch breaks are costing you deals...",
-"id": "TbBgDcYoE14",
-"show": "Jeremy Miner",
-"date": "2026-12-18",
-"dur": 33,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "You got the card that means you have to work twice as hard.",
-"id": "fYK9t4UIJUs",
-"show": "Alex Hormozi",
+"title": "What's your favorite Coca-Cola moment in pop culture?",
+"id": "cNi6iHCUhnk",
+"show": "McKinsey & Company",
 "date": "2026-12-21",
-"dur": 30,
+"dur": 82,
 "cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Leadership"
 ]
 },
 {
@@ -646,17 +666,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Be A GREAT CEO! 🏆",
-"id": "IFwThdnbbbk",
-"show": "Chris Voss",
-"date": "2026-12-17",
-"dur": 32,
-"cats": [
-"Founders",
-"Negotiation"
-]
-},
-{
 "title": "Scopely Co-CEO's Leadership Lesson | Walter Driver + Simon Sinek | A Bit of Optimism Podcast",
 "id": "I4ExtVeXzqA",
 "show": "Simon Sinek",
@@ -679,17 +688,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why AI infrastructure players need to earn public trust",
-"id": "qHz2AG-xyjA",
-"show": "McKinsey & Company",
-"date": "2026-12-20",
-"dur": 47,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "How Google Trains Their Models On Design",
 "id": "x8KhPIN4RrA",
 "show": "Lenny's Podcast",
@@ -707,6 +705,36 @@ window.SHORTS = [
 "dur": 83,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Calculate Your Dream Salary Sales Numbers",
+"id": "kq7oBP1pVMs",
+"show": "Codie Sanchez",
+"date": "2026-12-18",
+"dur": 29,
+"cats": [
+"Founders",
+"Money",
+"Sales & marketing"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "I Challenged a Dropout vs an Engineer to Build Games, Loser Gets Punished",
+"id": "bwl0guyxKaY",
+"show": "Varun Mayya",
+"date": "2026-12-18",
+"dur": 176,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -749,19 +777,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "The Flea Theory",
-"id": "oLij2p56HGI",
-"show": "Codie Sanchez",
-"date": "2026-12-16",
-"dur": 54,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -820,6 +835,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nikhil Explains \"The Foundery\"",
+"id": "7k5T_zp2Z2M",
+"show": "Nikhil Kamath",
+"date": "2026-12-15",
+"dur": 36,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "‘P-TAL’ को सभी Sharks ने दिए Back-to-Back Offers | Pitcher Moment |",
 "id": "XekMAQEpDnE",
 "show": "Shark Tank India",
@@ -860,36 +889,6 @@ window.SHORTS = [
 "dur": 98,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Are We Getting Dumber Because Of AI?",
-"id": "7yaS1CROu3w",
-"show": "Nikhil Kamath",
-"date": "2026-12-13",
-"dur": 37,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "How I Save 2 Lakhs a Month Using AI",
-"id": "Q1rjtQi5K3c",
-"show": "Varun Mayya",
-"date": "2026-12-08",
-"dur": 79,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -1040,11 +1039,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Does an ₹80 Lakh Holiday Look Like?",
-"id": "fg7yjskrCUM",
+"title": "\"What Should I Sell?\"",
+"id": "uJxsJd-TjkY",
+"show": "Alex Hormozi",
+"date": "2026-12-22",
+"dur": 44,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What Makes A ₹10 Lakh/ Night Hotel Worth It",
+"id": "Zb0C8HZIQME",
 "show": "Finance With Sharan",
-"date": "2026-12-12",
-"dur": 64,
+"date": "2026-12-15",
+"dur": 75,
 "cats": [
 "Founders",
 "Money",
@@ -1055,14 +1068,34 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What's Good for Investors Isn't Always Good for the Company",
-"id": "dDE4WRFkJ8k",
+"title": "Lunch breaks are costing you deals...",
+"id": "TbBgDcYoE14",
+"show": "Jeremy Miner",
+"date": "2026-12-18",
+"dur": 33,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "AI vs Human (Is your job safe?)",
+"id": "8nSkMnM3vv0",
+"show": "Dan Martell",
+"date": "2026-12-21",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "The Voice AI Market Is About to Explode | Scott Stephenson, Deepgram",
+"id": "YJcyCLDeJZU",
 "show": "The Neon Show",
-"date": "2026-12-16",
-"dur": 28,
+"date": "2026-12-17",
+"dur": 30,
 "cats": [
 "Founders",
-"Money",
+"Startups & AI",
 "India"
 ]
 },
@@ -1077,47 +1110,35 @@ window.SHORTS = [
 ]
 },
 {
-"title": "NEVER say these words",
-"id": "eUrE6yH2Y0I",
-"show": "Dan Martell",
-"date": "2026-12-21",
-"dur": 22,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Being polite is costing you deals...",
-"id": "k17v9Zdn0bU",
-"show": "Jeremy Miner",
-"date": "2026-12-16",
-"dur": 27,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "Sometimes you have to enjoy what you saved up for.",
-"id": "V1YNaHOUEgU",
-"show": "Alex Hormozi",
-"date": "2026-12-20",
-"dur": 27,
+"title": "How To Be A GREAT CEO! 🏆",
+"id": "IFwThdnbbbk",
+"show": "Chris Voss",
+"date": "2026-12-17",
+"dur": 32,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Negotiation"
 ]
 },
 {
-"title": "Hidden Risks Every OYO Investor Must Know!",
-"id": "GJKC6m5b7CY",
-"show": "Think School",
-"date": "2026-12-10",
-"dur": 34,
+"title": "Why AI infrastructure players need to earn public trust",
+"id": "qHz2AG-xyjA",
+"show": "McKinsey & Company",
+"date": "2026-12-20",
+"dur": 47,
 "cats": [
-"Money",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "How to sell to the TOP 1%: Luxury Selling Masterclas",
+"id": "c0M8I-y4Y6U",
+"show": "Think School",
+"date": "2026-12-20",
+"dur": 78,
+"cats": [
+"Sales & marketing",
 "India"
 ]
 },
@@ -1140,16 +1161,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "Startups & AI"
-]
-},
-{
-"title": "How We Caught This Bank Robber 💀",
-"id": "enIT3oHL95U",
-"show": "Chris Voss",
-"date": "2026-12-16",
-"dur": 110,
-"cats": [
-"Negotiation"
 ]
 },
 {
@@ -1180,18 +1191,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Even a $1 billion AI investment doesn’t guarantee results",
-"id": "mGWiYFaOs2Y",
-"show": "McKinsey & Company",
-"date": "2026-12-20",
-"dur": 47,
-"cats": [
-"Money",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Why You Can't Stop Shipping AI Slop",
 "id": "9eHF1QqbN1A",
 "show": "Lenny's Podcast",
@@ -1210,6 +1209,34 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "The Flea Theory",
+"id": "oLij2p56HGI",
+"show": "Codie Sanchez",
+"date": "2026-12-16",
+"dur": 54,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "OpenAI just launched Skydive",
+"id": "SBOarpDAc9s",
+"show": "Varun Mayya",
+"date": "2026-12-14",
+"dur": 88,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -1253,19 +1280,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Someone Invented Food Dropshipping?",
-"id": "prbLCtQIYio",
-"show": "Codie Sanchez",
-"date": "2026-12-15",
-"dur": 41,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -1325,6 +1339,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Are We Getting Dumber Because Of AI?",
+"id": "7yaS1CROu3w",
+"show": "Nikhil Kamath",
+"date": "2026-12-13",
+"dur": 37,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Goenchi Ka Market Size Kitna Hai? | Pitcher Moment |",
 "id": "nhxST3ej9LA",
 "show": "Shark Tank India",
@@ -1366,35 +1395,6 @@ window.SHORTS = [
 "dur": 63,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Hotel Is A Happening Place",
-"id": "XU5TahP5ggA",
-"show": "Nikhil Kamath",
-"date": "2026-12-12",
-"dur": 21,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "US and Top AI labs urge new Encryption after AI finds a Flaw",
-"id": "IRiGu6K4rA4",
-"show": "Varun Mayya",
-"date": "2026-12-03",
-"dur": 85,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -1528,11 +1528,26 @@ window.SHORTS = [
 ]
 },
 {
-"title": "No rich parents, CEO at 36 with ₹1Cr Salary",
-"id": "eA6VDVsU_lI",
+"title": "Solve rich people’s problems. They pay better.",
+"id": "3We0vgIhvbE",
+"show": "Alex Hormozi",
+"date": "2026-12-22",
+"dur": 26,
+"cats": [
+"Founders",
+"Money",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What Does an ₹80 Lakh Holiday Look Like?",
+"id": "fg7yjskrCUM",
 "show": "Finance With Sharan",
-"date": "2026-12-10",
-"dur": 61,
+"date": "2026-12-12",
+"dur": 64,
 "cats": [
 "Founders",
 "Money",
@@ -1543,68 +1558,77 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why China Profits From India's Garment Industry",
-"id": "0mCJb22tPyw",
+"title": "Being polite is costing you deals...",
+"id": "k17v9Zdn0bU",
+"show": "Jeremy Miner",
+"date": "2026-12-16",
+"dur": 27,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "NEVER say these words",
+"id": "eUrE6yH2Y0I",
+"show": "Dan Martell",
+"date": "2026-12-21",
+"dur": 22,
+"cats": [
+"Business"
+]
+},
+{
+"title": "What's Good for Investors Isn't Always Good for the Company",
+"id": "dDE4WRFkJ8k",
 "show": "The Neon Show",
-"date": "2026-12-15",
-"dur": 39,
+"date": "2026-12-16",
+"dur": 28,
 "cats": [
 "Founders",
+"Money",
 "India"
 ]
 },
 {
-"title": "Why Harvey and Legora Are Spending Big on Sports Ads",
-"id": "JUIPQAX_R8U",
+"title": "OpenAI’s IPO, Nvidia’s Fall & the Future of AI",
+"id": "qoStmKPR09s",
 "show": "20VC",
+"date": "2026-12-17",
+"dur": 58,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How We Caught This Bank Robber 💀",
+"id": "enIT3oHL95U",
+"show": "Chris Voss",
 "date": "2026-12-16",
-"dur": 32,
+"dur": 110,
 "cats": [
-"Sales & marketing",
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "AI DOs vs DON'Ts",
-"id": "YAwbmUYdJck",
-"show": "Dan Martell",
+"title": "Even a $1 billion AI investment doesn’t guarantee results",
+"id": "mGWiYFaOs2Y",
+"show": "McKinsey & Company",
 "date": "2026-12-20",
-"dur": 39,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Leave the flashy watch at home...",
-"id": "byXC-rqLX6Y",
-"show": "Jeremy Miner",
-"date": "2026-12-15",
 "dur": 47,
 "cats": [
-"Sales & marketing"
+"Money",
+"Startups & AI",
+"Leadership"
 ]
 },
 {
-"title": "Learning is the same condition, new behavior.",
-"id": "E-iIpl4kE44",
-"show": "Alex Hormozi",
-"date": "2026-12-19",
-"dur": 43,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "How OYO Became a Billion-Dollar Company!",
-"id": "pDYp0UyaAK4",
+"title": "Hidden Risks Every OYO Investor Must Know!",
+"id": "GJKC6m5b7CY",
 "show": "Think School",
 "date": "2026-12-10",
-"dur": 42,
+"dur": 34,
 "cats": [
+"Money",
 "India"
 ]
 },
@@ -1632,16 +1656,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why People Are Scared To Say \"Yes\"",
-"id": "57E1k6KruYw",
-"show": "Chris Voss",
-"date": "2026-12-15",
-"dur": 39,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "What Makes Good Customer Service",
 "id": "DahtzHvSA7U",
 "show": "Simon Sinek",
@@ -1649,16 +1663,6 @@ window.SHORTS = [
 "dur": 89,
 "cats": [
 "Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "The problem with fear during business transformation",
-"id": "baDff1TgecY",
-"show": "McKinsey & Company",
-"date": "2026-12-18",
-"dur": 56,
-"cats": [
 "Leadership"
 ]
 },
@@ -1680,6 +1684,34 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Someone Invented Food Dropshipping?",
+"id": "prbLCtQIYio",
+"show": "Codie Sanchez",
+"date": "2026-12-15",
+"dur": 41,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "How I Save 2 Lakhs a Month Using AI",
+"id": "Q1rjtQi5K3c",
+"show": "Varun Mayya",
+"date": "2026-12-08",
+"dur": 79,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -1724,20 +1756,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "Know These Terms If You Want To Get Rich",
-"id": "KbZOnpiJzU0",
-"show": "Codie Sanchez",
-"date": "2026-12-14",
-"dur": 72,
-"cats": [
-"Founders",
-"Money"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -1795,6 +1813,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Hotel Is A Happening Place",
+"id": "XU5TahP5ggA",
+"show": "Nikhil Kamath",
+"date": "2026-12-12",
+"dur": 21,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Loss Ki Kahani Bhi Founder Ne Haste-Haste Sunayi! | Pitcher Moment |",
 "id": "dmLJYQS3pf8",
 "show": "Shark Tank India",
@@ -1836,35 +1868,6 @@ window.SHORTS = [
 "dur": 117,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "The Coonoor Club Stories",
-"id": "jNNtPM7tKgo",
-"show": "Nikhil Kamath",
-"date": "2026-12-11",
-"dur": 31,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "A developer claims GTA VI is running on a Mac at 30fps",
-"id": "T9v_qiZySBQ",
-"show": "Varun Mayya",
-"date": "2026-12-01",
-"dur": 95,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -1968,11 +1971,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From ₹3000 To CEO At Times Group Earning ₹1 Cr At 36",
-"id": "MbRtoQLTuDE",
+"title": "You can always build another business. But not another reputation.",
+"id": "cvKwZGkPM6E",
+"show": "Alex Hormozi",
+"date": "2026-12-21",
+"dur": 68,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "No rich parents, CEO at 36 with ₹1Cr Salary",
+"id": "eA6VDVsU_lI",
 "show": "Finance With Sharan",
-"date": "2026-12-06",
-"dur": 59,
+"date": "2026-12-10",
+"dur": 61,
 "cats": [
 "Founders",
 "Money",
@@ -1983,71 +2000,74 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Need For Property & Inheritance Tax In India?",
-"id": "5oVqFpTmL-s",
+"title": "Leave the flashy watch at home...",
+"id": "byXC-rqLX6Y",
+"show": "Jeremy Miner",
+"date": "2026-12-15",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "AI DOs vs DON'Ts",
+"id": "YAwbmUYdJck",
+"show": "Dan Martell",
+"date": "2026-12-20",
+"dur": 39,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Why China Profits From India's Garment Industry",
+"id": "0mCJb22tPyw",
 "show": "The Neon Show",
-"date": "2026-12-14",
-"dur": 34,
+"date": "2026-12-15",
+"dur": 39,
 "cats": [
 "Founders",
-"Money",
 "India"
 ]
 },
 {
-"title": "How Factory Built a Clari Alternative With AI in 35 Minutes",
-"id": "5sfQGmnZTfc",
+"title": "Why Harvey and Legora Are Spending Big on Sports Ads",
+"id": "JUIPQAX_R8U",
 "show": "20VC",
-"date": "2026-12-15",
-"dur": 35,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
-"title": "ADHD + ChatGPT Skydive will make you a weapon",
-"id": "ksgcaknECVY",
-"show": "Dan Martell",
-"date": "2026-12-19",
-"dur": 41,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "A lambo for 15k... you'd find the money",
-"id": "gfqp1y6WeeY",
-"show": "Jeremy Miner",
-"date": "2026-12-15",
-"dur": 37,
-"cats": [
-"Money",
-"Sales & marketing"
-]
-},
-{
-"title": "Recover your costs in 30 days so you can go get another customer.",
-"id": "Uh0ZqZppIy0",
-"show": "Alex Hormozi",
-"date": "2026-12-19",
+"date": "2026-12-16",
 "dur": 32,
 "cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Sales & marketing",
+"Startups & AI"
 ]
 },
 {
-"title": "India's $100 Billion AI Opportunity | What Should Entrepreneurs Build Next?",
-"id": "xOcxdHJoeLg",
-"show": "Think School",
-"date": "2026-12-05",
-"dur": 68,
+"title": "Why People Are Scared To Say \"Yes\"",
+"id": "57E1k6KruYw",
+"show": "Chris Voss",
+"date": "2026-12-15",
+"dur": 39,
 "cats": [
-"Startups & AI",
+"Negotiation"
+]
+},
+{
+"title": "The problem with fear during business transformation",
+"id": "baDff1TgecY",
+"show": "McKinsey & Company",
+"date": "2026-12-18",
+"dur": 56,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "How OYO Became a Billion-Dollar Company!",
+"id": "pDYp0UyaAK4",
+"show": "Think School",
+"date": "2026-12-10",
+"dur": 42,
+"cats": [
 "India"
 ]
 },
@@ -2073,31 +2093,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ben Affleck FELT This FBI Trick",
-"id": "0lkVuP0dJYo",
-"show": "Chris Voss",
-"date": "2026-12-15",
-"dur": 32,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "How To Stand Out In Today's Competitve Market: The HUMAN Factor | Simon Sinek",
 "id": "olRaT72xkfQ",
 "show": "Simon Sinek",
 "date": "2026-12-11",
 "dur": 112,
-"cats": [
-"Leadership"
-]
-},
-{
-"title": "Why McKinsey predicts more jobs by 2035",
-"id": "zfCe3crmaXs",
-"show": "McKinsey & Company",
-"date": "2026-12-16",
-"dur": 38,
 "cats": [
 "Leadership"
 ]
@@ -2121,6 +2121,35 @@ window.SHORTS = [
 "dur": 82,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Know These Terms If You Want To Get Rich",
+"id": "KbZOnpiJzU0",
+"show": "Codie Sanchez",
+"date": "2026-12-14",
+"dur": 72,
+"cats": [
+"Founders",
+"Money"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "US and Top AI labs urge new Encryption after AI finds a Flaw",
+"id": "IRiGu6K4rA4",
+"show": "Varun Mayya",
+"date": "2026-12-03",
+"dur": 85,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -2156,28 +2185,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Indian Coffee Is Taking Over",
-"id": "amgAY4n7UFg",
+"title": "Why premium cafés won't sell ₹100 coffee",
+"id": "-gDhMgbiCIQ",
 "show": "WTF is…",
-"date": "2026-12-15",
-"dur": 30,
+"date": "2026-12-16",
+"dur": 26,
 "cats": [
 "Founders",
+"Sales & marketing",
 "India"
-]
-},
-{
-"title": "5 Levels Of Making Money",
-"id": "bPXjSzeznVI",
-"show": "Codie Sanchez",
-"date": "2026-12-13",
-"dur": 52,
-"cats": [
-"Founders",
-"Money"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -2235,6 +2251,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The Coonoor Club Stories",
+"id": "jNNtPM7tKgo",
+"show": "Nikhil Kamath",
+"date": "2026-12-11",
+"dur": 31,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "'Arata' Ke Founders Ne Growth Ke Liye Kiya Zordaar Struggle! | Pitcher Moment |",
 "id": "V5yAoXsrZAA",
 "show": "Shark Tank India",
@@ -2246,7 +2276,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From 150%+ Rally to Trading Halt: What Went Wrong With This Company? | CA Rachana Ranade | #short",
+"title": "From 150%+ Rally to Trading Halt: What Went Wrong With This Company? | CA Rachana Ranade |",
 "id": "-o8mI0DEjM8",
 "show": "CA Rachana Ranade",
 "date": "2026-12-11",
@@ -2276,35 +2306,6 @@ window.SHORTS = [
 "dur": 116,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Kannauj Is Like The Perfume Capital Of India",
-"id": "HnAC4hvIf4w",
-"show": "Nikhil Kamath",
-"date": "2026-12-10",
-"dur": 21,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "4 Claude Skills That Turn Claude Code Into A Completely Different Tool.",
-"id": "fQ4Q3LTNK4Y",
-"show": "Varun Mayya",
-"date": "2026-11-28",
-"dur": 84,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -2409,11 +2410,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What House Does ₹20 Crore Get You In Bangalore",
-"id": "CD3IPMZRyUI",
+"title": "You got the card that means you have to work twice as hard.",
+"id": "fYK9t4UIJUs",
+"show": "Alex Hormozi",
+"date": "2026-12-21",
+"dur": 30,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "From ₹3000 To CEO At Times Group Earning ₹1 Cr At 36",
+"id": "MbRtoQLTuDE",
 "show": "Finance With Sharan",
-"date": "2026-12-03",
-"dur": 45,
+"date": "2026-12-06",
+"dur": 59,
 "cats": [
 "Founders",
 "Money",
@@ -2424,71 +2439,77 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI Agents In 2 Weeks? It's Marketing",
-"id": "-eoISIw3niE",
+"title": "A lambo for 15k... you'd find the money",
+"id": "gfqp1y6WeeY",
+"show": "Jeremy Miner",
+"date": "2026-12-15",
+"dur": 37,
+"cats": [
+"Money",
+"Sales & marketing"
+]
+},
+{
+"title": "ADHD + ChatGPT Skydive will make you a weapon",
+"id": "ksgcaknECVY",
+"show": "Dan Martell",
+"date": "2026-12-19",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Need For Property & Inheritance Tax In India?",
+"id": "5oVqFpTmL-s",
 "show": "The Neon Show",
-"date": "2026-12-13",
-"dur": 36,
+"date": "2026-12-14",
+"dur": 34,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Startups & AI",
+"Money",
 "India"
 ]
 },
 {
-"title": "Why Factory’s CRO Stopped Asking Sales Reps About Their Biggest Deal",
-"id": "_2cn92NEgAA",
+"title": "How Factory Built a Clari Alternative With AI in 35 Minutes",
+"id": "5sfQGmnZTfc",
 "show": "20VC",
 "date": "2026-12-15",
-"dur": 43,
-"cats": [
-"Sales & marketing",
-"Startups & AI"
-]
-},
-{
-"title": "AI will replace these 3 jobs in 2027",
-"id": "y5JZQz9SqiI",
-"show": "Dan Martell",
-"date": "2026-12-19",
-"dur": 44,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "What does it actually mean...",
-"id": "KcABJTzw7F8",
-"show": "Jeremy Miner",
-"date": "2026-12-10",
-"dur": 34,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "People complained, but they didn't stop buying.",
-"id": "hSDW6bF7N5U",
-"show": "Alex Hormozi",
-"date": "2026-12-18",
-"dur": 38,
+"dur": 35,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Startups & AI"
 ]
 },
 {
-"title": "One Debate Every Investor Must Watch!",
-"id": "hFoQRTRGukg",
-"show": "Think School",
-"date": "2026-12-02",
+"title": "Ben Affleck FELT This FBI Trick",
+"id": "0lkVuP0dJYo",
+"show": "Chris Voss",
+"date": "2026-12-15",
 "dur": 32,
 "cats": [
-"Money",
+"Negotiation"
+]
+},
+{
+"title": "Why McKinsey predicts more jobs by 2035",
+"id": "zfCe3crmaXs",
+"show": "McKinsey & Company",
+"date": "2026-12-16",
+"dur": 38,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "India's $100 Billion AI Opportunity | What Should Entrepreneurs Build Next?",
+"id": "xOcxdHJoeLg",
+"show": "Think School",
+"date": "2026-12-05",
+"dur": 68,
+"cats": [
+"Startups & AI",
 "India"
 ]
 },
@@ -2514,31 +2535,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "3 Reasons People Keep Ghosting You!",
-"id": "MrTXr1No4s8",
-"show": "Chris Voss",
-"date": "2026-12-14",
-"dur": 63,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "The New Boss Who Asked to Start Over | A Bit of Optimism Podcast",
 "id": "xEVvk4rn6P0",
 "show": "Simon Sinek",
 "date": "2026-12-10",
 "dur": 91,
-"cats": [
-"Leadership"
-]
-},
-{
-"title": "What is Davos? The World Economic Forum explained",
-"id": "NVbjewKd_aw",
-"show": "McKinsey & Company",
-"date": "2026-12-15",
-"dur": 29,
 "cats": [
 "Leadership"
 ]
@@ -2561,6 +2562,35 @@ window.SHORTS = [
 "dur": 84,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "5 Levels Of Making Money",
+"id": "bPXjSzeznVI",
+"show": "Codie Sanchez",
+"date": "2026-12-13",
+"dur": 52,
+"cats": [
+"Founders",
+"Money"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "A developer claims GTA VI is running on a Mac at 30fps",
+"id": "T9v_qiZySBQ",
+"show": "Varun Mayya",
+"date": "2026-12-01",
+"dur": 95,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -2596,31 +2626,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Kiran Mazumdar-Shaw: \"My Father Created Kingfisher\"",
-"id": "f37YueT3zDk",
+"title": "Indian Coffee Is Taking Over",
+"id": "amgAY4n7UFg",
 "show": "WTF is…",
-"date": "2026-12-14",
-"dur": 24,
+"date": "2026-12-15",
+"dur": 30,
 "cats": [
 "Founders",
 "India"
-],
-"people": [
-"Kiran Mazumdar-Shaw"
-]
-},
-{
-"title": "How To Build A Personal Brand",
-"id": "GB3KTDR3nn4",
-"show": "Codie Sanchez",
-"date": "2026-12-12",
-"dur": 63,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -2679,6 +2692,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Kannauj Is Like The Perfume Capital Of India",
+"id": "HnAC4hvIf4w",
+"show": "Nikhil Kamath",
+"date": "2026-12-10",
+"dur": 21,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "New Shark Alert! 🦈 | Shark Tank India Season 6",
 "id": "eq10LjKCuJk",
 "show": "Shark Tank India",
@@ -2719,35 +2746,6 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "My Delay Gratification Tattoo | Nikhil Kamath",
-"id": "c6BegMM0syE",
-"show": "Nikhil Kamath",
-"date": "2026-12-09",
-"dur": 20,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Microsoft’s Agent 365 Manages over 50 million AI",
-"id": "43GXiwAoGEQ",
-"show": "Varun Mayya",
-"date": "2026-11-26",
-"dur": 72,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -2836,11 +2834,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Psychology Trick That Makes You Spend More Money",
-"id": "BBr2V2mDS4s",
+"title": "Sometimes you have to enjoy what you saved up for.",
+"id": "V1YNaHOUEgU",
+"show": "Alex Hormozi",
+"date": "2026-12-20",
+"dur": 27,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What House Does ₹20 Crore Get You In Bangalore",
+"id": "CD3IPMZRyUI",
 "show": "Finance With Sharan",
-"date": "2026-12-01",
-"dur": 38,
+"date": "2026-12-03",
+"dur": 45,
 "cats": [
 "Founders",
 "Money",
@@ -2851,67 +2863,75 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Building Businesses In The Core Sectors",
-"id": "9bkWCLXV1YY",
-"show": "The Neon Show",
-"date": "2026-12-12",
+"title": "What does it actually mean...",
+"id": "KcABJTzw7F8",
+"show": "Jeremy Miner",
+"date": "2026-12-10",
 "dur": 34,
 "cats": [
-"Founders",
-"India"
+"Sales & marketing"
 ]
 },
 {
-"title": "Why AI Chips and Space Tech Are Catching Investors’ Attention",
-"id": "UM5ho3icOfY",
-"show": "20VC",
-"date": "2026-12-14",
-"dur": 61,
+"title": "AI will replace these 3 jobs in 2027",
+"id": "y5JZQz9SqiI",
+"show": "Dan Martell",
+"date": "2026-12-19",
+"dur": 44,
 "cats": [
-"Money",
 "Startups & AI"
 ]
 },
 {
-"title": "6 Christmas gifts under $100 to make you hyper productive",
-"id": "n8TE0ouhaAY",
-"show": "Dan Martell",
-"date": "2026-12-18",
+"title": "AI Agents In 2 Weeks? It's Marketing",
+"id": "-eoISIw3niE",
+"show": "The Neon Show",
+"date": "2026-12-13",
+"dur": 36,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "Why Factory’s CRO Stopped Asking Sales Reps About Their Biggest Deal",
+"id": "_2cn92NEgAA",
+"show": "20VC",
+"date": "2026-12-15",
+"dur": 43,
+"cats": [
+"Sales & marketing",
+"Startups & AI"
+]
+},
+{
+"title": "3 Reasons People Keep Ghosting You!",
+"id": "MrTXr1No4s8",
+"show": "Chris Voss",
+"date": "2026-12-14",
 "dur": 63,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "What is Davos? The World Economic Forum explained",
+"id": "NVbjewKd_aw",
+"show": "McKinsey & Company",
+"date": "2026-12-15",
+"dur": 29,
 "cats": [
 "Leadership"
 ]
 },
 {
-"title": "Your script sucks... try this one instead.",
-"id": "bnrGsRQBldo",
-"show": "Jeremy Miner",
-"date": "2026-12-09",
-"dur": 66,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "No one's even thinking about you.",
-"id": "eA-RyxSHsCQ",
-"show": "Alex Hormozi",
-"date": "2026-12-17",
-"dur": 58,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "Is India on the Verge of a Once-in-a-Decade Investment Opportunity?",
-"id": "FLDVh2M8GeQ",
+"title": "One Debate Every Investor Must Watch!",
+"id": "hFoQRTRGukg",
 "show": "Think School",
-"date": "2026-11-29",
-"dur": 56,
+"date": "2026-12-02",
+"dur": 32,
 "cats": [
 "Money",
 "India"
@@ -2942,31 +2962,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Win 93% of the Time With the Best Methodology!",
-"id": "r9PKhjQq--M",
-"show": "Chris Voss",
-"date": "2026-12-14",
-"dur": 48,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "How To Get the Most Out of a Job You Hate",
 "id": "V92OtkkCav4",
 "show": "Simon Sinek",
 "date": "2026-12-09",
 "dur": 85,
-"cats": [
-"Leadership"
-]
-},
-{
-"title": "Could data centers heat our cities?",
-"id": "RCheWrp_I_U",
-"show": "McKinsey & Company",
-"date": "2026-12-15",
-"dur": 37,
 "cats": [
 "Leadership"
 ]
@@ -2989,6 +2989,35 @@ window.SHORTS = [
 "dur": 62,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How To Build A Personal Brand",
+"id": "GB3KTDR3nn4",
+"show": "Codie Sanchez",
+"date": "2026-12-12",
+"dur": 63,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "4 Claude Skills That Turn Claude Code Into A Completely Different Tool.",
+"id": "fQ4Q3LTNK4Y",
+"show": "Varun Mayya",
+"date": "2026-11-28",
+"dur": 84,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -3024,30 +3053,17 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why India's Black Money Always Ends Up in Real Estate",
-"id": "lQEez_mS6XE",
+"title": "Kiran Mazumdar-Shaw: \"My Father Created Kingfisher\"",
+"id": "f37YueT3zDk",
 "show": "WTF is…",
 "date": "2026-12-14",
-"dur": 31,
+"dur": 24,
 "cats": [
 "Founders",
-"Money",
 "India"
-]
-},
-{
-"title": "Pros Don't Negotiate Price",
-"id": "H1N8i_s3NZ4",
-"show": "Codie Sanchez",
-"date": "2026-12-12",
-"dur": 51,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Negotiation"
 ],
 "people": [
-"Codie Sanchez"
+"Kiran Mazumdar-Shaw"
 ]
 },
 {
@@ -3106,6 +3122,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "My Delay Gratification Tattoo | Nikhil Kamath",
+"id": "c6BegMM0syE",
+"show": "Nikhil Kamath",
+"date": "2026-12-09",
+"dur": 20,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Anupam Ki Search History Hui Leak! | Shark Tank India Season 6",
 "id": "_65bkcFkZ3Q",
 "show": "Shark Tank India",
@@ -3146,35 +3176,6 @@ window.SHORTS = [
 "dur": 27,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Nobody Has All the Answers",
-"id": "J0mPyQqNFeA",
-"show": "Nikhil Kamath",
-"date": "2026-12-08",
-"dur": 20,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Claude Can Now Build And Install Your App In One Click.",
-"id": "BTBluda2pZI",
-"show": "Varun Mayya",
-"date": "2026-11-25",
-"dur": 47,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -3266,11 +3267,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Does a ₹1 Cr, ₹10 Cr & ₹20 Cr House Look Like In Blr?",
-"id": "JmIP-GmFpXs",
+"title": "Learning is the same condition, new behavior.",
+"id": "E-iIpl4kE44",
+"show": "Alex Hormozi",
+"date": "2026-12-19",
+"dur": 43,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "The Psychology Trick That Makes You Spend More Money",
+"id": "BBr2V2mDS4s",
 "show": "Finance With Sharan",
-"date": "2026-11-28",
-"dur": 67,
+"date": "2026-12-01",
+"dur": 38,
 "cats": [
 "Founders",
 "Money",
@@ -3281,67 +3296,73 @@ window.SHORTS = [
 ]
 },
 {
-"title": "AI Automation In Medical Field | Aishwarya & Kiriti, LevelUp Labs",
-"id": "zOs7hd8qpkg",
+"title": "Your script sucks... try this one instead.",
+"id": "bnrGsRQBldo",
+"show": "Jeremy Miner",
+"date": "2026-12-09",
+"dur": 66,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "6 Christmas gifts under $100 to make you hyper productive",
+"id": "n8TE0ouhaAY",
+"show": "Dan Martell",
+"date": "2026-12-18",
+"dur": 63,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Building Businesses In The Core Sectors",
+"id": "9bkWCLXV1YY",
 "show": "The Neon Show",
-"date": "2026-12-11",
-"dur": 33,
+"date": "2026-12-12",
+"dur": 34,
 "cats": [
 "Founders",
-"Startups & AI",
 "India"
 ]
 },
 {
-"title": "Can Too Much Human Feedback Make AI Worse at Reasoning?",
-"id": "23R4jYwh1wg",
+"title": "Why AI Chips and Space Tech Are Catching Investors’ Attention",
+"id": "UM5ho3icOfY",
 "show": "20VC",
-"date": "2026-12-11",
-"dur": 53,
+"date": "2026-12-14",
+"dur": 61,
 "cats": [
+"Money",
 "Startups & AI"
 ]
 },
 {
-"title": "You need to STACK your AI",
-"id": "Dj3c_7lEmJk",
-"show": "Dan Martell",
-"date": "2026-12-18",
-"dur": 30,
+"title": "Win 93% of the Time With the Best Methodology!",
+"id": "r9PKhjQq--M",
+"show": "Chris Voss",
+"date": "2026-12-14",
+"dur": 48,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "How to cold call in 2026...",
-"id": "8dQ77hWBebs",
-"show": "Jeremy Miner",
-"date": "2026-12-09",
-"dur": 38,
+"title": "Could data centers heat our cities?",
+"id": "RCheWrp_I_U",
+"show": "McKinsey & Company",
+"date": "2026-12-15",
+"dur": 37,
 "cats": [
-"Sales & marketing"
+"Leadership"
 ]
 },
 {
-"title": "Most business problems get fixed with better people.",
-"id": "Z3ck4B312I8",
-"show": "Alex Hormozi",
-"date": "2026-12-17",
-"dur": 100,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "Is India About to Enter Its Golden Decade of Wealth Creation?",
-"id": "CpV4CJ1M4pY",
+"title": "Is India on the Verge of a Once-in-a-Decade Investment Opportunity?",
+"id": "FLDVh2M8GeQ",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 36,
+"dur": 56,
 "cats": [
 "Money",
 "India"
@@ -3358,7 +3379,7 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How to know if you're on the right path #inspiration #career #success",
+"title": "How to know if you're on the right path",
 "id": "RrROkxDEXCo",
 "show": "Masters of Scale",
 "date": "2026-12-10",
@@ -3368,33 +3389,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To INSTANTLY Control Anyone's Mood",
-"id": "-S7IXv4JqL8",
-"show": "Chris Voss",
-"date": "2026-12-13",
-"dur": 31,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "Same Employee, COMPLETELY Different Results",
 "id": "V87zmG4P6ks",
 "show": "Simon Sinek",
 "date": "2026-11-30",
 "dur": 64,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "If AI does the junior work, how will anyone become senior?",
-"id": "DbhqYO5aLVQ",
-"show": "McKinsey & Company",
-"date": "2026-12-14",
-"dur": 75,
-"cats": [
-"Startups & AI",
 "Leadership"
 ]
 },
@@ -3417,6 +3417,36 @@ window.SHORTS = [
 "dur": 86,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Pros Don't Negotiate Price",
+"id": "H1N8i_s3NZ4",
+"show": "Codie Sanchez",
+"date": "2026-12-12",
+"dur": 51,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Negotiation"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Microsoft’s Agent 365 Manages over 50 million AI",
+"id": "43GXiwAoGEQ",
+"show": "Varun Mayya",
+"date": "2026-11-26",
+"dur": 72,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -3451,28 +3481,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"More Money Doesn't Bring Happiness\"",
-"id": "IJPg8nkcSIk",
+"title": "Why India's Black Money Always Ends Up in Real Estate",
+"id": "lQEez_mS6XE",
 "show": "WTF is…",
 "date": "2026-12-14",
-"dur": 22,
+"dur": 31,
 "cats": [
 "Founders",
 "Money",
 "India"
-]
-},
-{
-"title": "How I'd Make $2.9 Million This Season",
-"id": "bcZlimHD6HA",
-"show": "Codie Sanchez",
-"date": "2026-12-10",
-"dur": 47,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -3530,6 +3547,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Nobody Has All the Answers",
+"id": "J0mPyQqNFeA",
+"show": "Nikhil Kamath",
+"date": "2026-12-08",
+"dur": 20,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "\"I Love The Name Of The Brand!\" Kis Shark Ne Kaha Aisa? | Pitcher Moment |",
 "id": "VqHrpYYHFD0",
 "show": "Shark Tank India",
@@ -3571,36 +3602,6 @@ window.SHORTS = [
 "dur": 32,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "A New Startup City In India Soon?",
-"id": "7sMP3MCpuBo",
-"show": "Nikhil Kamath",
-"date": "2026-12-07",
-"dur": 41,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Tesla FSD v15 Is Just Insane",
-"id": "3wGUQM8QMbM",
-"show": "Varun Mayya",
-"date": "2026-11-24",
-"dur": 67,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -3690,11 +3691,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Is Gen Z Taking So Many Loans",
-"id": "RnU8MtrVafs",
+"title": "Recover your costs in 30 days so you can go get another customer.",
+"id": "Uh0ZqZppIy0",
+"show": "Alex Hormozi",
+"date": "2026-12-19",
+"dur": 32,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What Does a ₹1 Cr, ₹10 Cr & ₹20 Cr House Look Like In Blr?",
+"id": "JmIP-GmFpXs",
 "show": "Finance With Sharan",
-"date": "2026-11-26",
-"dur": 48,
+"date": "2026-11-28",
+"dur": 67,
 "cats": [
 "Founders",
 "Money",
@@ -3705,11 +3720,31 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How a Physicist Built a $1.3B Voice AI Giant | Scott Stephenson, Deepgram",
-"id": "YKynZcdg1uQ",
+"title": "How to cold call in 2026...",
+"id": "8dQ77hWBebs",
+"show": "Jeremy Miner",
+"date": "2026-12-09",
+"dur": 38,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "You need to STACK your AI",
+"id": "Dj3c_7lEmJk",
+"show": "Dan Martell",
+"date": "2026-12-18",
+"dur": 30,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "AI Automation In Medical Field | Aishwarya & Kiriti, LevelUp Labs",
+"id": "zOs7hd8qpkg",
 "show": "The Neon Show",
-"date": "2026-12-10",
-"dur": 76,
+"date": "2026-12-11",
+"dur": 33,
 "cats": [
 "Founders",
 "Startups & AI",
@@ -3717,56 +3752,44 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Betting Against Elon is ALWAYS a mistake",
-"id": "dvijKFFQpXQ",
+"title": "Can Too Much Human Feedback Make AI Worse at Reasoning?",
+"id": "23R4jYwh1wg",
 "show": "20VC",
 "date": "2026-12-11",
-"dur": 27,
+"dur": 53,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "The $100M AI Stack",
-"id": "3uKyu2xw7Tk",
-"show": "Dan Martell",
-"date": "2026-12-17",
-"dur": 52,
+"title": "How To INSTANTLY Control Anyone's Mood",
+"id": "-S7IXv4JqL8",
+"show": "Chris Voss",
+"date": "2026-12-13",
+"dur": 31,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "Competitor is cheaper than you... now what?",
-"id": "ai9Zuhv65Fk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 46,
+"title": "If AI does the junior work, how will anyone become senior?",
+"id": "DbhqYO5aLVQ",
+"show": "McKinsey & Company",
+"date": "2026-12-14",
+"dur": 75,
 "cats": [
-"Sales & marketing"
+"Startups & AI",
+"Leadership"
 ]
 },
 {
-"title": "There's only one way you go in service, which is up.",
-"id": "nkqbZygvHNM",
-"show": "Alex Hormozi",
-"date": "2026-12-17",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "Is India About to Enter Its Next Big Bull Run?",
-"id": "DdcPPC_HAxI",
+"title": "Is India About to Enter Its Golden Decade of Wealth Creation?",
+"id": "CpV4CJ1M4pY",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 42,
+"dur": 36,
 "cats": [
+"Money",
 "India"
 ]
 },
@@ -3794,33 +3817,12 @@ window.SHORTS = [
 ]
 },
 {
-"title": "NEVER Fight Back Against A Narcissist",
-"id": "UAWZ6ci135Y",
-"show": "Chris Voss",
-"date": "2026-12-13",
-"dur": 30,
-"cats": [
-"Negotiation"
-]
-},
-{
 "title": "Great Leaders Have Great Courage | Simon Sinek",
 "id": "KxAJd-vdJTY",
 "show": "Simon Sinek",
 "date": "2026-11-27",
 "dur": 108,
 "cats": [
-"Leadership"
-]
-},
-{
-"title": "Why genAI isn’t the only type of AI that can drive value",
-"id": "1D0iz6scxgM",
-"show": "McKinsey & Company",
-"date": "2026-12-12",
-"dur": 37,
-"cats": [
-"Startups & AI",
 "Leadership"
 ]
 },
@@ -3842,6 +3844,34 @@ window.SHORTS = [
 "dur": 64,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How I'd Make $2.9 Million This Season",
+"id": "bcZlimHD6HA",
+"show": "Codie Sanchez",
+"date": "2026-12-10",
+"dur": 47,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Claude Can Now Build And Install Your App In One Click.",
+"id": "BTBluda2pZI",
+"show": "Varun Mayya",
+"date": "2026-11-25",
+"dur": 47,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -3877,27 +3907,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "THE INDIAN DREAM",
-"id": "GXTp1cs9Xkg",
+"title": "\"More Money Doesn't Bring Happiness\"",
+"id": "IJPg8nkcSIk",
 "show": "WTF is…",
-"date": "2026-12-13",
-"dur": 25,
+"date": "2026-12-14",
+"dur": 22,
 "cats": [
 "Founders",
+"Money",
 "India"
-]
-},
-{
-"title": "The Goldfish Theory",
-"id": "D4TTkim_t_Q",
-"show": "Codie Sanchez",
-"date": "2026-12-09",
-"dur": 46,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -3956,6 +3974,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "A New Startup City In India Soon?",
+"id": "7sMP3MCpuBo",
+"show": "Nikhil Kamath",
+"date": "2026-12-07",
+"dur": 41,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Suna Hai, Tank Mein Nayi Shark Aayi Hai! | Shark Tank India Season 6",
 "id": "NY2f621xZ1E",
 "show": "Shark Tank India",
@@ -3997,36 +4030,6 @@ window.SHORTS = [
 "dur": 159,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "AI In Trading",
-"id": "hRb6ZxtNgGc",
-"show": "Nikhil Kamath",
-"date": "2026-12-05",
-"dur": 18,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Jensen Huang Is Back",
-"id": "j13UpkZMX9w",
-"show": "Varun Mayya",
-"date": "2026-11-23",
-"dur": 71,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -4119,11 +4122,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Instagram is making GenZ poor",
-"id": "tkKk374YC_o",
+"title": "40 VS 333 Stores?",
+"id": "oy68bZKF6lI",
+"show": "Alex Hormozi",
+"date": "2026-12-19",
+"dur": 172,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Why Is Gen Z Taking So Many Loans",
+"id": "RnU8MtrVafs",
 "show": "Finance With Sharan",
-"date": "2026-11-23",
-"dur": 41,
+"date": "2026-11-26",
+"dur": 48,
 "cats": [
 "Founders",
 "Money",
@@ -4134,68 +4151,75 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India's Tea Economy | Rohit Sarin | Client Associates",
-"id": "9eJi7rRJGec",
-"show": "The Neon Show",
+"title": "Competitor is cheaper than you... now what?",
+"id": "ai9Zuhv65Fk",
+"show": "Jeremy Miner",
 "date": "2026-12-08",
-"dur": 38,
+"dur": 46,
 "cats": [
-"Founders",
-"India"
+"Sales & marketing"
 ]
 },
 {
-"title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done",
-"id": "_1jYdrQMfeQ",
-"show": "20VC",
-"date": "2026-12-10",
-"dur": 54,
+"title": "The $100M AI Stack",
+"id": "3uKyu2xw7Tk",
+"show": "Dan Martell",
+"date": "2026-12-17",
+"dur": 52,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "How to sell to ANYONE",
-"id": "avTthCnRIbE",
-"show": "Dan Martell",
-"date": "2026-12-17",
-"dur": 21,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "5 core tonalities to master...",
-"id": "h3QzfxGqSBk",
-"show": "Jeremy Miner",
-"date": "2026-12-08",
-"dur": 58,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "$1 Billion A Year Doesn't Sound Bad..",
-"id": "eOUqaM7WrmU",
-"show": "Alex Hormozi",
-"date": "2026-12-16",
-"dur": 54,
+"title": "How a Physicist Built a $1.3B Voice AI Giant | Scott Stephenson, Deepgram",
+"id": "YKynZcdg1uQ",
+"show": "The Neon Show",
+"date": "2026-12-10",
+"dur": 76,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Startups & AI",
+"India"
 ]
 },
 {
-"title": "Who Is Really Making Money in India's Stock Market?",
-"id": "mFMc52jodGM",
+"title": "Betting Against Elon is ALWAYS a mistake",
+"id": "dvijKFFQpXQ",
+"show": "20VC",
+"date": "2026-12-11",
+"dur": 27,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "NEVER Fight Back Against A Narcissist",
+"id": "UAWZ6ci135Y",
+"show": "Chris Voss",
+"date": "2026-12-13",
+"dur": 30,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Why genAI isn’t the only type of AI that can drive value",
+"id": "1D0iz6scxgM",
+"show": "McKinsey & Company",
+"date": "2026-12-12",
+"dur": 37,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Is India About to Enter Its Next Big Bull Run?",
+"id": "DdcPPC_HAxI",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 33,
+"dur": 42,
 "cats": [
-"Money",
 "India"
 ]
 },
@@ -4224,28 +4248,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "STOP Talking To Win Any Argument",
-"id": "lxaLDMqpKzk",
-"show": "Chris Voss",
-"date": "2026-12-13",
-"dur": 38,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "Could AI data centers be built in space?",
-"id": "mDHvK2NpOWI",
-"show": "McKinsey & Company",
-"date": "2026-12-12",
-"dur": 18,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Are You Suffering From AI Mania?",
 "id": "Y-Gr-wmp9G4",
 "show": "Lenny's Podcast",
@@ -4263,6 +4265,34 @@ window.SHORTS = [
 "dur": 80,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "The Goldfish Theory",
+"id": "D4TTkim_t_Q",
+"show": "Codie Sanchez",
+"date": "2026-12-09",
+"dur": 46,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Tesla FSD v15 Is Just Insane",
+"id": "3wGUQM8QMbM",
+"show": "Varun Mayya",
+"date": "2026-11-24",
+"dur": 67,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -4297,29 +4327,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Is AI Good For Luxury Brands?",
-"id": "c5clGd7HFeU",
+"title": "THE INDIAN DREAM",
+"id": "GXTp1cs9Xkg",
 "show": "WTF is…",
 "date": "2026-12-13",
-"dur": 20,
+"dur": 25,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Startups & AI",
 "India"
-]
-},
-{
-"title": "Our Final IVF Results",
-"id": "UQbGXYJ46Jk",
-"show": "Codie Sanchez",
-"date": "2026-12-08",
-"dur": 23,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -4377,6 +4392,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI In Trading",
+"id": "hRb6ZxtNgGc",
+"show": "Nikhil Kamath",
+"date": "2026-12-05",
+"dur": 18,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Shark Tank India Season 6 Is Now Filming! | Shark Tank India Season 6",
 "id": "w6yT4yYz7yQ",
 "show": "Shark Tank India",
@@ -4407,35 +4437,6 @@ window.SHORTS = [
 "dur": 41,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Balaji Srinivasan x Nikhil Kamath",
-"id": "r2nW4XoSuVA",
-"show": "Nikhil Kamath",
-"date": "2026-12-03",
-"dur": 22,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Riemann Hypothesis finally solved ?",
-"id": "Ev885r_TPd0",
-"show": "Varun Mayya",
-"date": "2026-11-21",
-"dur": 79,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -4504,11 +4505,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why GenZ Wont Be Rich",
-"id": "0M4TL-B8AxU",
+"title": "People complained, but they didn't stop buying.",
+"id": "hSDW6bF7N5U",
+"show": "Alex Hormozi",
+"date": "2026-12-18",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Instagram is making GenZ poor",
+"id": "tkKk374YC_o",
 "show": "Finance With Sharan",
-"date": "2026-11-21",
-"dur": 65,
+"date": "2026-11-23",
+"dur": 41,
 "cats": [
 "Founders",
 "Money",
@@ -4519,66 +4534,74 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Zomato's Acquisition Of Blinkit (What Happened Behind The Scenes)",
-"id": "5xlo2mhS_uQ",
+"title": "5 core tonalities to master...",
+"id": "h3QzfxGqSBk",
+"show": "Jeremy Miner",
+"date": "2026-12-08",
+"dur": 58,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "How to sell to ANYONE",
+"id": "avTthCnRIbE",
+"show": "Dan Martell",
+"date": "2026-12-17",
+"dur": 21,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "India's Tea Economy | Rohit Sarin | Client Associates",
+"id": "9eJi7rRJGec",
 "show": "The Neon Show",
 "date": "2026-12-08",
-"dur": 33,
+"dur": 38,
 "cats": [
 "Founders",
 "India"
 ]
 },
 {
-"title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT",
-"id": "-63o0g7JNkE",
+"title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done",
+"id": "_1jYdrQMfeQ",
 "show": "20VC",
 "date": "2026-12-10",
-"dur": 51,
+"dur": 54,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "AI Life Hacks",
-"id": "PeB2CwYsxBk",
-"show": "Dan Martell",
-"date": "2026-12-16",
-"dur": 51,
+"title": "STOP Talking To Win Any Argument",
+"id": "lxaLDMqpKzk",
+"show": "Chris Voss",
+"date": "2026-12-13",
+"dur": 38,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "Most people lose the deal here...",
-"id": "P_DZVpqtWhw",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 47,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "Get clear on what good looks like in practice.",
-"id": "QWW2EHEu1-M",
-"show": "Alex Hormozi",
-"date": "2026-12-16",
-"dur": 82,
+"title": "Could AI data centers be built in space?",
+"id": "mDHvK2NpOWI",
+"show": "McKinsey & Company",
+"date": "2026-12-12",
+"dur": 18,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Startups & AI",
+"Leadership"
 ]
 },
 {
-"title": "Are Indian Banks Making Money at Your Expense?",
-"id": "t7VXIvyxiGk",
+"title": "Who Is Really Making Money in India's Stock Market?",
+"id": "mFMc52jodGM",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 43,
+"dur": 33,
 "cats": [
 "Money",
 "India"
@@ -4605,28 +4628,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Discipline Can Show In Your Brain Scan! 🤯",
-"id": "UyYvCknx7rQ",
-"show": "Chris Voss",
-"date": "2026-12-12",
-"dur": 21,
-"cats": [
-"Negotiation",
-"Leadership"
-]
-},
-{
-"title": "Is AI an existential threat to consulting?",
-"id": "sq0fDuVhFAA",
-"show": "McKinsey & Company",
-"date": "2026-12-11",
-"dur": 49,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "The Tables Have Turned For Engineers",
 "id": "oRzpme1oMng",
 "show": "Lenny's Podcast",
@@ -4644,6 +4645,34 @@ window.SHORTS = [
 "dur": 65,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Our Final IVF Results",
+"id": "UQbGXYJ46Jk",
+"show": "Codie Sanchez",
+"date": "2026-12-08",
+"dur": 23,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Jensen Huang Is Back",
+"id": "j13UpkZMX9w",
+"show": "Varun Mayya",
+"date": "2026-11-23",
+"dur": 71,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -4678,28 +4707,16 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India's Next Big Habit Change",
-"id": "VyYzatbMSb8",
+"title": "Is AI Good For Luxury Brands?",
+"id": "c5clGd7HFeU",
 "show": "WTF is…",
 "date": "2026-12-13",
-"dur": 24,
+"dur": 20,
 "cats": [
 "Founders",
-"Leadership",
+"Sales & marketing",
+"Startups & AI",
 "India"
-]
-},
-{
-"title": "How She Made $1M From Appliances",
-"id": "JCoSEcJg_34",
-"show": "Codie Sanchez",
-"date": "2026-12-07",
-"dur": 65,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -4758,6 +4775,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Balaji Srinivasan x Nikhil Kamath",
+"id": "r2nW4XoSuVA",
+"show": "Nikhil Kamath",
+"date": "2026-12-03",
+"dur": 22,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Big Ideas & New Shark Alert! 🦈 | Shark Tank India Season 6",
 "id": "SSp7pUCpFV0",
 "show": "Shark Tank India",
@@ -4787,35 +4818,6 @@ window.SHORTS = [
 "dur": 69,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "One year, one podcast, ONE photoshoot and many “coffees” later…",
-"id": "_L8xhZXnw1k",
-"show": "Nikhil Kamath",
-"date": "2026-12-02",
-"dur": 44,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "The average Anthropic employee is now worth $ 44 million",
-"id": "H6gxWe94Yss",
-"show": "Varun Mayya",
-"date": "2026-11-20",
-"dur": 75,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -4870,11 +4872,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From Earning ₹250 to Owning a Luxury Duplex",
-"id": "ple2AOfIpaY",
+"title": "No one's even thinking about you.",
+"id": "eA-RyxSHsCQ",
+"show": "Alex Hormozi",
+"date": "2026-12-17",
+"dur": 58,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Why GenZ Wont Be Rich",
+"id": "0M4TL-B8AxU",
 "show": "Finance With Sharan",
-"date": "2026-11-19",
-"dur": 68,
+"date": "2026-11-21",
+"dur": 65,
 "cats": [
 "Founders",
 "Money",
@@ -4885,70 +4901,76 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Hitachi's CEO Wakes Up At 4 AM To Study AI",
-"id": "fmm5o5nQHLU",
-"show": "The Neon Show",
+"title": "Most people lose the deal here...",
+"id": "P_DZVpqtWhw",
+"show": "Jeremy Miner",
 "date": "2026-12-07",
-"dur": 29,
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "AI Life Hacks",
+"id": "PeB2CwYsxBk",
+"show": "Dan Martell",
+"date": "2026-12-16",
+"dur": 51,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Zomato's Acquisition Of Blinkit (What Happened Behind The Scenes)",
+"id": "5xlo2mhS_uQ",
+"show": "The Neon Show",
+"date": "2026-12-08",
+"dur": 33,
 "cats": [
 "Founders",
-"Startups & AI",
 "India"
 ]
 },
 {
-"title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
-"id": "S_BFYJ7uN0w",
+"title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT",
+"id": "-63o0g7JNkE",
 "show": "20VC",
-"date": "2026-12-08",
-"dur": 39,
+"date": "2026-12-10",
+"dur": 51,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "You NEED to try ChatGPT SKYDIVE",
-"id": "nsJCrKU1THI",
-"show": "Dan Martell",
-"date": "2026-12-16",
-"dur": 46,
+"title": "Discipline Can Show In Your Brain Scan! 🤯",
+"id": "UyYvCknx7rQ",
+"show": "Chris Voss",
+"date": "2026-12-12",
+"dur": 21,
 "cats": [
-"Startups & AI"
+"Negotiation",
+"Leadership"
 ]
 },
 {
-"title": "4 Deadly sales phrases...",
-"id": "cYFCrBTZrKI",
-"show": "Jeremy Miner",
-"date": "2026-12-07",
-"dur": 40,
+"title": "Is AI an existential threat to consulting?",
+"id": "sq0fDuVhFAA",
+"show": "McKinsey & Company",
+"date": "2026-12-11",
+"dur": 49,
 "cats": [
-"Sales & marketing"
+"Startups & AI",
+"Leadership"
 ]
 },
 {
-"title": "You will never be legitimate to the ignorant.",
-"id": "mWI1WHlDU7o",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 37,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "What If the AI Revolution Is Bad News for Indian Investors?",
-"id": "4XdjFcauEmk",
+"title": "Are Indian Banks Making Money at Your Expense?",
+"id": "t7VXIvyxiGk",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 42,
+"dur": 43,
 "cats": [
 "Money",
-"Startups & AI",
 "India"
 ]
 },
@@ -4973,26 +4995,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why People Blow Up Over \"Small\" Things",
-"id": "hbHV6C0hl2w",
-"show": "Chris Voss",
-"date": "2026-12-11",
-"dur": 26,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "The opportunity for business strategy today",
-"id": "4bX_9AB131o",
-"show": "McKinsey & Company",
-"date": "2026-12-11",
-"dur": 16,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "AI Models Just Solved This Impossible Problem",
 "id": "NCLFx6cEHbI",
 "show": "Lenny's Podcast",
@@ -5014,6 +5016,34 @@ window.SHORTS = [
 ],
 "people": [
 "Warren Buffett"
+]
+},
+{
+"title": "How She Made $1M From Appliances",
+"id": "JCoSEcJg_34",
+"show": "Codie Sanchez",
+"date": "2026-12-07",
+"dur": 65,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Riemann Hypothesis finally solved ?",
+"id": "Ev885r_TPd0",
+"show": "Varun Mayya",
+"date": "2026-11-21",
+"dur": 79,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5049,27 +5079,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Funniest Short You'll Watch Today",
-"id": "LSf5MU2U-1g",
+"title": "India's Next Big Habit Change",
+"id": "VyYzatbMSb8",
 "show": "WTF is…",
-"date": "2026-12-12",
-"dur": 34,
+"date": "2026-12-13",
+"dur": 24,
 "cats": [
 "Founders",
+"Leadership",
 "India"
-]
-},
-{
-"title": "Books Under $30 That Will Teach You More Than AN MBA",
-"id": "gxCNSQw2dVc",
-"show": "Codie Sanchez",
-"date": "2026-12-05",
-"dur": 51,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -5118,6 +5136,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "One year, one podcast, ONE photoshoot and many “coffees” later…",
+"id": "_L8xhZXnw1k",
+"show": "Nikhil Kamath",
+"date": "2026-12-02",
+"dur": 44,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Sahil Khattar Is Overjoyed to Host the New Shark Tank Show! | Shark Tank India Season 6",
 "id": "LGZuU2XpWtE",
 "show": "Shark Tank India",
@@ -5148,35 +5180,6 @@ window.SHORTS = [
 "dur": 33,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Craze For Indian Superfoods Abroad",
-"id": "HRnDZJX37PI",
-"show": "Nikhil Kamath",
-"date": "2026-12-01",
-"dur": 30,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "There’s a fat killing injection in Phase 3 trials, and it only works where you inject it.",
-"id": "_cd38tmh4Jw",
-"show": "Varun Mayya",
-"date": "2026-11-19",
-"dur": 77,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -5221,11 +5224,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
-"id": "0wLUN_EI-rs",
+"title": "Most business problems get fixed with better people.",
+"id": "Z3ck4B312I8",
+"show": "Alex Hormozi",
+"date": "2026-12-17",
+"dur": 100,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "From Earning ₹250 to Owning a Luxury Duplex",
+"id": "ple2AOfIpaY",
 "show": "Finance With Sharan",
-"date": "2026-11-16",
-"dur": 50,
+"date": "2026-11-19",
+"dur": 68,
 "cats": [
 "Founders",
 "Money",
@@ -5236,74 +5253,76 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Selling In India Vs Selling In The US | Observe AI",
-"id": "8C1LGjkdaLs",
+"title": "4 Deadly sales phrases...",
+"id": "cYFCrBTZrKI",
+"show": "Jeremy Miner",
+"date": "2026-12-07",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "You NEED to try ChatGPT SKYDIVE",
+"id": "nsJCrKU1THI",
+"show": "Dan Martell",
+"date": "2026-12-16",
+"dur": 46,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Hitachi's CEO Wakes Up At 4 AM To Study AI",
+"id": "fmm5o5nQHLU",
 "show": "The Neon Show",
-"date": "2026-12-06",
-"dur": 39,
+"date": "2026-12-07",
+"dur": 29,
 "cats": [
 "Founders",
-"Sales & marketing",
 "Startups & AI",
 "India"
 ]
 },
 {
-"title": "Is Elon Musk Right About What’s Next and Wrong About When?",
-"id": "bVuQfDjC9Q0",
+"title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
+"id": "S_BFYJ7uN0w",
 "show": "20VC",
-"date": "2026-12-07",
-"dur": 53,
+"date": "2026-12-08",
+"dur": 39,
 "cats": [
-"Founders",
 "Startups & AI"
-],
-"people": [
-"Elon Musk"
 ]
 },
 {
-"title": "Shutting down the office for Dunesday?",
-"id": "znPE9ZZmQKg",
-"show": "Dan Martell",
-"date": "2026-12-15",
-"dur": 55,
+"title": "Why People Blow Up Over \"Small\" Things",
+"id": "hbHV6C0hl2w",
+"show": "Chris Voss",
+"date": "2026-12-11",
+"dur": 26,
 "cats": [
-"Business"
+"Negotiation"
 ]
 },
 {
-"title": "How to sound less boring...",
-"id": "2gI7zIsSDYk",
-"show": "Jeremy Miner",
-"date": "2026-12-04",
-"dur": 31,
+"title": "The opportunity for business strategy today",
+"id": "4bX_9AB131o",
+"show": "McKinsey & Company",
+"date": "2026-12-11",
+"dur": 16,
 "cats": [
-"Sales & marketing"
+"Leadership"
 ]
 },
 {
-"title": "You don’t need cheaper traffic.",
-"id": "cWnHXhJP8-U",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 49,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "Is India Missing Out on the Next Wave of Wealth Creation?",
-"id": "me8EziIhgaM",
+"title": "What If the AI Revolution Is Bad News for Indian Investors?",
+"id": "4XdjFcauEmk",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 29,
+"dur": 42,
 "cats": [
 "Money",
+"Startups & AI",
 "India"
 ]
 },
@@ -5329,26 +5348,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Conversation HACK!",
-"id": "m5G8C1nDJWs",
-"show": "Chris Voss",
-"date": "2026-12-11",
-"dur": 30,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "OpenAI chief economist: What leaders should be thinking about",
-"id": "ztB3dB3OQWg",
-"show": "McKinsey & Company",
-"date": "2026-12-10",
-"dur": 29,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "\"It Doesn't Get Easier, You Just Get Faster\"",
 "id": "f2GM8C1s0ew",
 "show": "Lenny's Podcast",
@@ -5366,6 +5365,34 @@ window.SHORTS = [
 "dur": 56,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Books Under $30 That Will Teach You More Than AN MBA",
+"id": "gxCNSQw2dVc",
+"show": "Codie Sanchez",
+"date": "2026-12-05",
+"dur": 51,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "The average Anthropic employee is now worth $ 44 million",
+"id": "H6gxWe94Yss",
+"show": "Varun Mayya",
+"date": "2026-11-20",
+"dur": 75,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5401,27 +5428,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "What Makes Plaksha University Different?",
-"id": "OSElpbjwcOc",
+"title": "The Funniest Short You'll Watch Today",
+"id": "LSf5MU2U-1g",
 "show": "WTF is…",
 "date": "2026-12-12",
-"dur": 28,
+"dur": 34,
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "How COPYING An App Made $130 Million",
-"id": "7ZWqS8W6ehU",
-"show": "Codie Sanchez",
-"date": "2026-12-04",
-"dur": 55,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -5470,6 +5484,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Craze For Indian Superfoods Abroad",
+"id": "HRnDZJX37PI",
+"show": "Nikhil Kamath",
+"date": "2026-12-01",
+"dur": 30,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "New Shark Alert: Meet Rahul Joseph! 🦈| Shark Tank India Season 6",
 "id": "k4slxuLx1cM",
 "show": "Shark Tank India",
@@ -5499,35 +5527,6 @@ window.SHORTS = [
 "dur": 65,
 "cats": [
 "Startups & AI"
-]
-},
-{
-"title": "Why We Start Seeing Everyone As Guilty",
-"id": "lkMw7SjNWic",
-"show": "Nikhil Kamath",
-"date": "2026-11-30",
-"dur": 17,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "GTA VI is finally out!",
-"id": "hf7OIuo4BlU",
-"show": "Varun Mayya",
-"date": "2026-11-18",
-"dur": 71,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
 ]
 },
 {
@@ -5562,11 +5561,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "From Sleeping at a Railway Station to Financial Freedom",
-"id": "-vbnWYqCajI",
+"title": "There's only one way you go in service, which is up.",
+"id": "nkqbZygvHNM",
+"show": "Alex Hormozi",
+"date": "2026-12-17",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Becoming a Millionaire Is Easier Than You Think  Here's Why",
+"id": "0wLUN_EI-rs",
 "show": "Finance With Sharan",
-"date": "2026-11-14",
-"dur": 67,
+"date": "2026-11-16",
+"dur": 50,
 "cats": [
 "Founders",
 "Money",
@@ -5577,67 +5590,78 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Biggest Risk Facing AI App Startups | Anshuman Singh, Arcfront & Scaler",
-"id": "_GIzf_Vr-0A",
-"show": "The Neon Show",
-"date": "2026-12-06",
-"dur": 26,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-]
-},
-{
-"title": "Agents Will Change SaaS FOREVER",
-"id": "jEMDrKTcQKg",
-"show": "20VC",
+"title": "How to sound less boring...",
+"id": "2gI7zIsSDYk",
+"show": "Jeremy Miner",
 "date": "2026-12-04",
-"dur": 24,
+"dur": 31,
 "cats": [
-"Startups & AI"
+"Sales & marketing"
 ]
 },
 {
-"title": "Are these jobs chill, or do they give you emotional scarring?",
-"id": "w8pB303n3BU",
+"title": "Shutting down the office for Dunesday?",
+"id": "znPE9ZZmQKg",
 "show": "Dan Martell",
 "date": "2026-12-15",
-"dur": 41,
+"dur": 55,
 "cats": [
 "Business"
 ]
 },
 {
-"title": "Try this on your next cold call...",
-"id": "6ONbIKGX4AY",
-"show": "Jeremy Miner",
-"date": "2026-12-03",
-"dur": 40,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "If somebody else can figure it out, so can you.",
-"id": "lZmJ0KW1RY4",
-"show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 37,
+"title": "Selling In India Vs Selling In The US | Observe AI",
+"id": "8C1LGjkdaLs",
+"show": "The Neon Show",
+"date": "2026-12-06",
+"dur": 39,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Sales & marketing",
+"Startups & AI",
+"India"
 ]
 },
 {
-"title": "Is India Still the Best Place for Indians to Invest?",
-"id": "Ak3pZRFgKok",
+"title": "Is Elon Musk Right About What’s Next and Wrong About When?",
+"id": "bVuQfDjC9Q0",
+"show": "20VC",
+"date": "2026-12-07",
+"dur": 53,
+"cats": [
+"Founders",
+"Startups & AI"
+],
+"people": [
+"Elon Musk"
+]
+},
+{
+"title": "The Conversation HACK!",
+"id": "m5G8C1nDJWs",
+"show": "Chris Voss",
+"date": "2026-12-11",
+"dur": 30,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "OpenAI chief economist: What leaders should be thinking about",
+"id": "ztB3dB3OQWg",
+"show": "McKinsey & Company",
+"date": "2026-12-10",
+"dur": 29,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "Is India Missing Out on the Next Wave of Wealth Creation?",
+"id": "me8EziIhgaM",
 "show": "Think School",
 "date": "2026-11-29",
-"dur": 40,
+"dur": 29,
 "cats": [
 "Money",
 "India"
@@ -5665,26 +5689,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "STOP Saying \"How Are You?\"",
-"id": "xtiUSSBLA6s",
-"show": "Chris Voss",
-"date": "2026-12-11",
-"dur": 39,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "Marketers have a new audience",
-"id": "BDvmBTtei1g",
-"show": "McKinsey & Company",
-"date": "2026-12-06",
-"dur": 21,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "The Surprising Winners Of AI Coding",
 "id": "teNenCF-q_E",
 "show": "Lenny's Podcast",
@@ -5702,6 +5706,34 @@ window.SHORTS = [
 "dur": 111,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How COPYING An App Made $130 Million",
+"id": "7ZWqS8W6ehU",
+"show": "Codie Sanchez",
+"date": "2026-12-04",
+"dur": 55,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "There’s a fat killing injection in Phase 3 trials, and it only works where you inject it.",
+"id": "_cd38tmh4Jw",
+"show": "Varun Mayya",
+"date": "2026-11-19",
+"dur": 77,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -5736,29 +5768,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Nikita Bier Sold Two Viral Social Apps to Facebook and Discord",
-"id": "8qv6tsI62ek",
+"title": "What Makes Plaksha University Different?",
+"id": "OSElpbjwcOc",
 "show": "WTF is…",
-"date": "2026-12-11",
-"dur": 27,
+"date": "2026-12-12",
+"dur": 28,
 "cats": [
 "Founders",
-"Sales & marketing",
 "India"
-]
-},
-{
-"title": "How Ben Affleck Made $587 Million From AI",
-"id": "WP1HpNAU86g",
-"show": "Codie Sanchez",
-"date": "2026-12-03",
-"dur": 46,
-"cats": [
-"Founders",
-"Startups & AI"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -5789,6 +5806,20 @@ window.SHORTS = [
 "dur": 52,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Why We Start Seeing Everyone As Guilty",
+"id": "lkMw7SjNWic",
+"show": "Nikhil Kamath",
+"date": "2026-11-30",
+"dur": 17,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -5825,36 +5856,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Your 3 Favourite Animals Reveal Your Personality?",
-"id": "NHbk_Ti3tg0",
-"show": "Nikhil Kamath",
-"date": "2026-11-26",
-"dur": 40,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Surprised my game dev team with a stack of art books from NYC.",
-"id": "i5-MGa9FFC8",
-"show": "Varun Mayya",
-"date": "2026-11-17",
-"dur": 124,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Online payment scams are on the rise. Here's how to stay safe while using Apple Pay in India.",
 "id": "wrtlIJHq_x0",
 "show": "Zerodha Varsity",
@@ -5886,11 +5887,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Real Estate Secret Making The Ultra Rich Crores",
-"id": "r6DegOi0d9M",
+"title": "$1 Billion A Year Doesn't Sound Bad..",
+"id": "eOUqaM7WrmU",
+"show": "Alex Hormozi",
+"date": "2026-12-16",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "From Sleeping at a Railway Station to Financial Freedom",
+"id": "-vbnWYqCajI",
 "show": "Finance With Sharan",
-"date": "2026-11-13",
-"dur": 63,
+"date": "2026-11-14",
+"dur": 67,
 "cats": [
 "Founders",
 "Money",
@@ -5901,11 +5916,31 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why AI Cracked Coding First | Anshuman Singh, Arcfront & Scaler",
-"id": "y-h5FbBUXzk",
+"title": "Try this on your next cold call...",
+"id": "6ONbIKGX4AY",
+"show": "Jeremy Miner",
+"date": "2026-12-03",
+"dur": 40,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Are these jobs chill, or do they give you emotional scarring?",
+"id": "w8pB303n3BU",
+"show": "Dan Martell",
+"date": "2026-12-15",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Biggest Risk Facing AI App Startups | Anshuman Singh, Arcfront & Scaler",
+"id": "_GIzf_Vr-0A",
 "show": "The Neon Show",
-"date": "2026-12-04",
-"dur": 32,
+"date": "2026-12-06",
+"dur": 26,
 "cats": [
 "Founders",
 "Startups & AI",
@@ -5913,56 +5948,43 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Early DPI is just NOISE",
-"id": "Dvhui0VzJiM",
+"title": "Agents Will Change SaaS FOREVER",
+"id": "jEMDrKTcQKg",
 "show": "20VC",
-"date": "2026-12-01",
-"dur": 34,
+"date": "2026-12-04",
+"dur": 24,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "How can you tell if I'm AI?",
-"id": "yKn09OvDcUM",
-"show": "Dan Martell",
-"date": "2026-12-15",
-"dur": 52,
+"title": "STOP Saying \"How Are You?\"",
+"id": "xtiUSSBLA6s",
+"show": "Chris Voss",
+"date": "2026-12-11",
+"dur": 39,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "What makes a salesperson pushy...",
-"id": "diRxa4cO8f8",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 65,
+"title": "Marketers have a new audience",
+"id": "BDvmBTtei1g",
+"show": "McKinsey & Company",
+"date": "2026-12-06",
+"dur": 21,
 "cats": [
-"Sales & marketing"
+"Leadership"
 ]
 },
 {
-"title": "Let Your People Know",
-"id": "p2mj3WMmSbE",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 23,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "EXPECT this from EQUITY  Market or DIE in  LOSSES",
-"id": "S6nT6OJWhNk",
+"title": "Is India Still the Best Place for Indians to Invest?",
+"id": "Ak3pZRFgKok",
 "show": "Think School",
-"date": "2026-11-06",
-"dur": 49,
+"date": "2026-11-29",
+"dur": 40,
 "cats": [
+"Money",
 "India"
 ]
 },
@@ -5991,27 +6013,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Talk To A Narcissist",
-"id": "Gw5l88ORGTg",
-"show": "Chris Voss",
-"date": "2026-12-11",
-"dur": 46,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "The new opportunity for marketers in the AI era",
-"id": "-BFb8tXu31w",
-"show": "McKinsey & Company",
-"date": "2026-12-04",
-"dur": 33,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "The Paradox Of AI Coding",
 "id": "QT_0SA-8EtQ",
 "show": "Lenny's Podcast",
@@ -6029,6 +6030,35 @@ window.SHORTS = [
 "dur": 134,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How Ben Affleck Made $587 Million From AI",
+"id": "WP1HpNAU86g",
+"show": "Codie Sanchez",
+"date": "2026-12-03",
+"dur": 46,
+"cats": [
+"Founders",
+"Startups & AI"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "GTA VI is finally out!",
+"id": "hf7OIuo4BlU",
+"show": "Varun Mayya",
+"date": "2026-11-18",
+"dur": 71,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -6063,30 +6093,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "1 Opportunity That Changed Ritesh Agarwal's Life",
-"id": "99Plmx-RO_A",
+"title": "How Nikita Bier Sold Two Viral Social Apps to Facebook and Discord",
+"id": "8qv6tsI62ek",
 "show": "WTF is…",
 "date": "2026-12-11",
-"dur": 32,
+"dur": 27,
 "cats": [
 "Founders",
+"Sales & marketing",
 "India"
-],
-"people": [
-"Ritesh Agarwal"
-]
-},
-{
-"title": "Steal This GENIUS Strategy",
-"id": "rLYa6SuuDDE",
-"show": "Codie Sanchez",
-"date": "2026-12-02",
-"dur": 63,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -6117,6 +6132,20 @@ window.SHORTS = [
 "dur": 47,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Your 3 Favourite Animals Reveal Your Personality?",
+"id": "NHbk_Ti3tg0",
+"show": "Nikhil Kamath",
+"date": "2026-11-26",
+"dur": 40,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6153,35 +6182,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why I Admire SRK The Most - Netflix Co-CEO",
-"id": "w0E4BGSthfY",
-"show": "Nikhil Kamath",
-"date": "2026-11-25",
-"dur": 26,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Someone Just Reverse Engineered Tik Tok",
-"id": "K6MZWyuiEg4",
-"show": "Varun Mayya",
-"date": "2026-11-16",
-"dur": 87,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "Do you know about the 33X Retirement Rule?",
 "id": "JwW874WoVgo",
 "show": "Zerodha Varsity",
@@ -6213,10 +6213,24 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Rich People Don’t Wait For Visa",
-"id": "YEKpcAhlaFo",
+"title": "Get clear on what good looks like in practice.",
+"id": "QWW2EHEu1-M",
+"show": "Alex Hormozi",
+"date": "2026-12-16",
+"dur": 82,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "The Real Estate Secret Making The Ultra Rich Crores",
+"id": "r6DegOi0d9M",
 "show": "Finance With Sharan",
-"date": "2026-11-06",
+"date": "2026-11-13",
 "dur": 63,
 "cats": [
 "Founders",
@@ -6228,66 +6242,74 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ex-OpenAI, AWS Founders | Aishwarya & Kiriti | Neon Show",
-"id": "gefO-9MdMtA",
-"show": "The Neon Show",
-"date": "2026-12-04",
-"dur": 43,
+"title": "What makes a salesperson pushy...",
+"id": "diRxa4cO8f8",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 65,
 "cats": [
-"Founders",
-"India"
+"Sales & marketing"
 ]
 },
 {
-"title": "The biggest red flag in a VC firm?",
-"id": "8fMD1wAWthE",
-"show": "20VC",
-"date": "2026-11-30",
-"dur": 53,
+"title": "How can you tell if I'm AI?",
+"id": "yKn09OvDcUM",
+"show": "Dan Martell",
+"date": "2026-12-15",
+"dur": 52,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "Who wants to be a millionaire?",
-"id": "Ho3rS8VGFoE",
-"show": "Dan Martell",
-"date": "2026-12-14",
-"dur": 68,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Salespeople shouldn't sound like this...",
-"id": "UxkEgPbZubQ",
-"show": "Jeremy Miner",
-"date": "2026-12-02",
-"dur": 29,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "Learn what one person can teach you, then go learn from the next.",
-"id": "dplx0vHq7zQ",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 48,
+"title": "Why AI Cracked Coding First | Anshuman Singh, Arcfront & Scaler",
+"id": "y-h5FbBUXzk",
+"show": "The Neon Show",
+"date": "2026-12-04",
+"dur": 32,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Startups & AI",
+"India"
 ]
 },
 {
-"title": "How Real Estate Tricks your Brain!",
-"id": "7R747kVWvZY",
+"title": "Early DPI is just NOISE",
+"id": "Dvhui0VzJiM",
+"show": "20VC",
+"date": "2026-12-01",
+"dur": 34,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How To Talk To A Narcissist",
+"id": "Gw5l88ORGTg",
+"show": "Chris Voss",
+"date": "2026-12-11",
+"dur": 46,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "The new opportunity for marketers in the AI era",
+"id": "-BFb8tXu31w",
+"show": "McKinsey & Company",
+"date": "2026-12-04",
+"dur": 33,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "EXPECT this from EQUITY  Market or DIE in  LOSSES",
+"id": "S6nT6OJWhNk",
 "show": "Think School",
 "date": "2026-11-06",
-"dur": 39,
+"dur": 49,
 "cats": [
 "India"
 ]
@@ -6314,27 +6336,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Get A RAISE Without Asking For One",
-"id": "N9cvbjvGtOY",
-"show": "Chris Voss",
-"date": "2026-12-10",
-"dur": 30,
-"cats": [
-"Negotiation",
-"Startups & AI"
-]
-},
-{
-"title": "Disrupt yourself first",
-"id": "kfOUSEkuNt4",
-"show": "McKinsey & Company",
-"date": "2026-12-01",
-"dur": 35,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "The Most Important Task A PM Can Do",
 "id": "VsfzasDVzgQ",
 "show": "Lenny's Podcast",
@@ -6352,6 +6353,35 @@ window.SHORTS = [
 "dur": 70,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Steal This GENIUS Strategy",
+"id": "rLYa6SuuDDE",
+"show": "Codie Sanchez",
+"date": "2026-12-02",
+"dur": 63,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Surprised my game dev team with a stack of art books from NYC.",
+"id": "i5-MGa9FFC8",
+"show": "Varun Mayya",
+"date": "2026-11-17",
+"dur": 124,
+"cats": [
+"Founders",
+"Startups & AI",
+"Leadership",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -6386,29 +6416,17 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Anuuj Became Part of OYO's Founding Team",
-"id": "DmTLZ2enh8Y",
+"title": "1 Opportunity That Changed Ritesh Agarwal's Life",
+"id": "99Plmx-RO_A",
 "show": "WTF is…",
 "date": "2026-12-11",
-"dur": 37,
+"dur": 32,
 "cats": [
 "Founders",
-"Leadership",
 "India"
-]
-},
-{
-"title": "Which \"Boring\" Business Will Make You Rich In 2027",
-"id": "3o0S0kZpagY",
-"show": "Codie Sanchez",
-"date": "2026-12-01",
-"dur": 34,
-"cats": [
-"Founders",
-"Money"
 ],
 "people": [
-"Codie Sanchez"
+"Ritesh Agarwal"
 ]
 },
 {
@@ -6439,6 +6457,20 @@ window.SHORTS = [
 "dur": 45,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Why I Admire SRK The Most - Netflix Co-CEO",
+"id": "w0E4BGSthfY",
+"show": "Nikhil Kamath",
+"date": "2026-11-25",
+"dur": 26,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6474,35 +6506,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Asking Celebrities A Tough Question About VIP Darshans",
-"id": "BGRg7-w6FP8",
-"show": "Nikhil Kamath",
-"date": "2026-11-24",
-"dur": 31,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "SpaceX just caught a Starship returning from orbit",
-"id": "CuRo0FduFYY",
-"show": "Varun Mayya",
-"date": "2026-11-15",
-"dur": 83,
-"cats": [
-"Founders",
-"Startups & AI",
-"India"
-],
-"people": [
-"Varun Mayya"
-]
-},
-{
 "title": "2 years of negative market returns, how are you dealing with your investments right now?",
 "id": "nQMMjQ2TPJE",
 "show": "Zerodha Varsity",
@@ -6514,11 +6517,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How Ultra Wealthy Indians Manage Their Finances",
-"id": "Q2kZaH3kYCc",
+"title": "You will never be legitimate to the ignorant.",
+"id": "mWI1WHlDU7o",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Rich People Don’t Wait For Visa",
+"id": "YEKpcAhlaFo",
 "show": "Finance With Sharan",
-"date": "2026-11-03",
-"dur": 54,
+"date": "2026-11-06",
+"dur": 63,
 "cats": [
 "Founders",
 "Money",
@@ -6529,69 +6546,74 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India’s Phone Industry Changed After This Policy Intervention",
-"id": "2XSzwnonGXM",
+"title": "Salespeople shouldn't sound like this...",
+"id": "UxkEgPbZubQ",
+"show": "Jeremy Miner",
+"date": "2026-12-02",
+"dur": 29,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Who wants to be a millionaire?",
+"id": "Ho3rS8VGFoE",
+"show": "Dan Martell",
+"date": "2026-12-14",
+"dur": 68,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Ex-OpenAI, AWS Founders | Aishwarya & Kiriti | Neon Show",
+"id": "gefO-9MdMtA",
 "show": "The Neon Show",
-"date": "2026-12-01",
-"dur": 55,
+"date": "2026-12-04",
+"dur": 43,
 "cats": [
 "Founders",
 "India"
 ]
 },
 {
-"title": "Do you still need a CRM?",
-"id": "omD70Gdw6BY",
+"title": "The biggest red flag in a VC firm?",
+"id": "8fMD1wAWthE",
 "show": "20VC",
-"date": "2026-11-27",
-"dur": 40,
+"date": "2026-11-30",
+"dur": 53,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "Is Prompting AI dead in 2027?",
-"id": "XTpK91ve2TA",
-"show": "Dan Martell",
-"date": "2026-12-14",
-"dur": 26,
+"title": "How To Get A RAISE Without Asking For One",
+"id": "N9cvbjvGtOY",
+"show": "Chris Voss",
+"date": "2026-12-10",
+"dur": 30,
 "cats": [
+"Negotiation",
 "Startups & AI"
 ]
 },
 {
-"title": "Don't sound like an amateur...",
-"id": "mPfCgPUXAM4",
-"show": "Jeremy Miner",
+"title": "Disrupt yourself first",
+"id": "kfOUSEkuNt4",
+"show": "McKinsey & Company",
 "date": "2026-12-01",
-"dur": 47,
+"dur": 35,
 "cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "A four-person team is harder to lose than one person with all the customers.",
-"id": "Rd2I6WolGUw",
-"show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 19,
-"cats": [
-"Founders",
-"Sales & marketing",
 "Leadership"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
-"title": "Bonds vs Stocks vs FDs: Which Is Best in a Falling Market?",
-"id": "sRkT4jzfkaw",
+"title": "How Real Estate Tricks your Brain!",
+"id": "7R747kVWvZY",
 "show": "Think School",
-"date": "2026-11-05",
-"dur": 71,
+"date": "2026-11-06",
+"dur": 39,
 "cats": [
-"Money",
 "India"
 ]
 },
@@ -6619,26 +6641,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "NEVER answer \"How are you?\" like this",
-"id": "-PMAswMu9us",
-"show": "Chris Voss",
-"date": "2026-12-09",
-"dur": 45,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "The value in deciding what not to do",
-"id": "wykIE0f78-s",
-"show": "McKinsey & Company",
-"date": "2026-11-30",
-"dur": 85,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Why \"Everyone's An AI Builder\" Is A Myth",
 "id": "H1gRkTkEo7I",
 "show": "Lenny's Podcast",
@@ -6656,6 +6658,35 @@ window.SHORTS = [
 "dur": 67,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Which \"Boring\" Business Will Make You Rich In 2027",
+"id": "3o0S0kZpagY",
+"show": "Codie Sanchez",
+"date": "2026-12-01",
+"dur": 34,
+"cats": [
+"Founders",
+"Money"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "Someone Just Reverse Engineered Tik Tok",
+"id": "K6MZWyuiEg4",
+"show": "Varun Mayya",
+"date": "2026-11-16",
+"dur": 87,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -6690,27 +6721,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I Spent 18 Months Trying To Build A New City",
-"id": "tN37_7y-JVU",
+"title": "How Anuuj Became Part of OYO's Founding Team",
+"id": "DmTLZ2enh8Y",
 "show": "WTF is…",
-"date": "2026-12-10",
-"dur": 38,
+"date": "2026-12-11",
+"dur": 37,
 "cats": [
 "Founders",
+"Leadership",
 "India"
-]
-},
-{
-"title": "Nobody will advocate for you more than you",
-"id": "y4q_GyBAOYg",
-"show": "Codie Sanchez",
-"date": "2026-11-27",
-"dur": 49,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -6741,6 +6760,20 @@ window.SHORTS = [
 "dur": 19,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Asking Celebrities A Tough Question About VIP Darshans",
+"id": "BGRg7-w6FP8",
+"show": "Nikhil Kamath",
+"date": "2026-11-24",
+"dur": 31,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -6776,20 +6809,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Are you that guy who gifts poems?",
-"id": "0lCS9hA9s0g",
-"show": "Nikhil Kamath",
-"date": "2026-11-23",
-"dur": 25,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
 "title": "What is an HUF and who all are a part of it?",
 "id": "hW_fVVXDLzc",
 "show": "Zerodha Varsity",
@@ -6801,10 +6820,24 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Real Reason Rich People Buy Luxury Homes",
-"id": "-RIK64YjaR4",
+"title": "You don’t need cheaper traffic.",
+"id": "cWnHXhJP8-U",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 49,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "How Ultra Wealthy Indians Manage Their Finances",
+"id": "Q2kZaH3kYCc",
 "show": "Finance With Sharan",
-"date": "2026-10-31",
+"date": "2026-11-03",
 "dur": 54,
 "cats": [
 "Founders",
@@ -6816,70 +6849,74 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I Honestly Answered Everything In An Interview And Got The Job | Manav Garg",
-"id": "MLhkuVznBdU",
+"title": "Don't sound like an amateur...",
+"id": "mPfCgPUXAM4",
+"show": "Jeremy Miner",
+"date": "2026-12-01",
+"dur": 47,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Is Prompting AI dead in 2027?",
+"id": "XTpK91ve2TA",
+"show": "Dan Martell",
+"date": "2026-12-14",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "India’s Phone Industry Changed After This Policy Intervention",
+"id": "2XSzwnonGXM",
 "show": "The Neon Show",
 "date": "2026-12-01",
-"dur": 46,
+"dur": 55,
 "cats": [
 "Founders",
 "India"
 ]
 },
 {
-"title": "Why Nvidia Needed Jensen to Step Down",
-"id": "t85E7CrXZpc",
+"title": "Do you still need a CRM?",
+"id": "omD70Gdw6BY",
 "show": "20VC",
 "date": "2026-11-27",
-"dur": 31,
+"dur": 40,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "AI can do pretty much everything, except THIS",
-"id": "bw2MTx62aBc",
-"show": "Dan Martell",
-"date": "2026-12-13",
-"dur": 42,
+"title": "NEVER answer \"How are you?\" like this",
+"id": "-PMAswMu9us",
+"show": "Chris Voss",
+"date": "2026-12-09",
+"dur": 45,
 "cats": [
-"Startups & AI"
+"Negotiation"
 ]
 },
 {
-"title": "Quit saying this...",
-"id": "LqABxE0MmIo",
-"show": "Jeremy Miner",
+"title": "The value in deciding what not to do",
+"id": "wykIE0f78-s",
+"show": "McKinsey & Company",
 "date": "2026-11-30",
-"dur": 36,
+"dur": 85,
 "cats": [
-"Sales & marketing"
+"Leadership"
 ]
 },
 {
-"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
-"id": "pNbs2IqpO-k",
-"show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 62,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Startups & AI"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "How to build a ₹100 crore brand in India!",
-"id": "rmBNnDlJrYk",
+"title": "Bonds vs Stocks vs FDs: Which Is Best in a Falling Market?",
+"id": "sRkT4jzfkaw",
 "show": "Think School",
-"date": "2026-11-02",
-"dur": 157,
+"date": "2026-11-05",
+"dur": 71,
 "cats": [
 "Money",
-"Sales & marketing",
 "India"
 ]
 },
@@ -6910,26 +6947,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Be MORE Emotionally Intelligent",
-"id": "3Z7KI_-lLCs",
-"show": "Chris Voss",
-"date": "2026-12-09",
-"dur": 28,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "Why even great strategies can't guarantee success",
-"id": "EeX5tgLvbcY",
-"show": "McKinsey & Company",
-"date": "2026-11-30",
-"dur": 87,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Why Muse Has Jolly",
 "id": "lTOV04EGkOA",
 "show": "Lenny's Podcast",
@@ -6947,6 +6964,34 @@ window.SHORTS = [
 "dur": 57,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Nobody will advocate for you more than you",
+"id": "y4q_GyBAOYg",
+"show": "Codie Sanchez",
+"date": "2026-11-27",
+"dur": 49,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
+]
+},
+{
+"title": "SpaceX just caught a Starship returning from orbit",
+"id": "CuRo0FduFYY",
+"show": "Varun Mayya",
+"date": "2026-11-15",
+"dur": 83,
+"cats": [
+"Founders",
+"Startups & AI",
+"India"
+],
+"people": [
+"Varun Mayya"
 ]
 },
 {
@@ -6981,30 +7026,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Funny Story Of OYO Founder Ritesh Agarwal At The US Embassy",
-"id": "y5GrRebbcVs",
+"title": "I Spent 18 Months Trying To Build A New City",
+"id": "tN37_7y-JVU",
 "show": "WTF is…",
 "date": "2026-12-10",
-"dur": 45,
+"dur": 38,
 "cats": [
 "Founders",
 "India"
-],
-"people": [
-"Ritesh Agarwal"
-]
-},
-{
-"title": "How To Make $1B",
-"id": "Lsrc8uSFUSE",
-"show": "Codie Sanchez",
-"date": "2026-11-26",
-"dur": 55,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -7039,6 +7068,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Are you that guy who gifts poems?",
+"id": "0lCS9hA9s0g",
+"show": "Nikhil Kamath",
+"date": "2026-11-23",
+"dur": 25,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
+]
+},
+{
 "title": "Founder Ne Sharks Ko Bataya Parkinson’s Ke Baare Mein! | Pitcher Moment |",
 "id": "Xh49RZKxfM8",
 "show": "Shark Tank India",
@@ -7061,25 +7104,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Having A Plan B Could Be A Superpower In Your Career",
-"id": "5jBXaBAARaE",
-"show": "Nikhil Kamath",
-"date": "2026-11-22",
-"dur": 27,
+"title": "If somebody else can figure it out, so can you.",
+"id": "lZmJ0KW1RY4",
+"show": "Alex Hormozi",
+"date": "2026-12-15",
+"dur": 37,
 "cats": [
 "Founders",
-"India"
+"Sales & marketing"
 ],
 "people": [
-"Nikhil Kamath"
+"Alex Hormozi"
 ]
 },
 {
-"title": "How He Makes ₹4 Lakh/Month Without a Job",
-"id": "QzaAlKeN0Fc",
+"title": "The Real Reason Rich People Buy Luxury Homes",
+"id": "-RIK64YjaR4",
 "show": "Finance With Sharan",
-"date": "2026-10-29",
-"dur": 55,
+"date": "2026-10-31",
+"dur": 54,
 "cats": [
 "Founders",
 "Money",
@@ -7090,69 +7133,75 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"I Was Part Of The Team That Built Facebook Messenger\" – Anshuman Singh | Arcfront & Scaler",
-"id": "pqbh-F2VHME",
-"show": "The Neon Show",
+"title": "Quit saying this...",
+"id": "LqABxE0MmIo",
+"show": "Jeremy Miner",
 "date": "2026-11-30",
-"dur": 33,
+"dur": 36,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "AI can do pretty much everything, except THIS",
+"id": "bw2MTx62aBc",
+"show": "Dan Martell",
+"date": "2026-12-13",
+"dur": 42,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "I Honestly Answered Everything In An Interview And Got The Job | Manav Garg",
+"id": "MLhkuVznBdU",
+"show": "The Neon Show",
+"date": "2026-12-01",
+"dur": 46,
 "cats": [
 "Founders",
-"Leadership",
 "India"
 ]
 },
 {
-"title": "JENSEN IS BACK...NOW WHAT?",
-"id": "EZ9CZ0y6_KA",
+"title": "Why Nvidia Needed Jensen to Step Down",
+"id": "t85E7CrXZpc",
 "show": "20VC",
-"date": "2026-11-26",
-"dur": 26,
+"date": "2026-11-27",
+"dur": 31,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "3 skills AI cant replace",
-"id": "tFVd1m4uIhc",
-"show": "Dan Martell",
-"date": "2026-12-13",
-"dur": 35,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Personal brand advice (they didn't listen)",
-"id": "_7ApLNzPD9U",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 26,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "No one wants to buy software, but everyone wants their problems to go away.",
-"id": "vopNJmlwhF0",
-"show": "Alex Hormozi",
-"date": "2026-12-13",
+"title": "How To Be MORE Emotionally Intelligent",
+"id": "3Z7KI_-lLCs",
+"show": "Chris Voss",
+"date": "2026-12-09",
 "dur": 28,
 "cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Negotiation"
 ]
 },
 {
-"title": "Sri Lanka vs Mumbai: Where Should You Invest?",
-"id": "po0sAV_QCNM",
+"title": "Why even great strategies can't guarantee success",
+"id": "EeX5tgLvbcY",
+"show": "McKinsey & Company",
+"date": "2026-11-30",
+"dur": 87,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "How to build a ₹100 crore brand in India!",
+"id": "rmBNnDlJrYk",
 "show": "Think School",
-"date": "2026-10-30",
-"dur": 61,
+"date": "2026-11-02",
+"dur": 157,
 "cats": [
 "Money",
+"Sales & marketing",
 "India"
 ]
 },
@@ -7181,27 +7230,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Your emails have NO tone. That's the problem",
-"id": "0gAsTBxy6ec",
-"show": "Chris Voss",
-"date": "2026-12-09",
-"dur": 43,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "AI is not a strategy",
-"id": "_faPZMDNqoU",
-"show": "McKinsey & Company",
-"date": "2026-11-28",
-"dur": 73,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "How To Build For Future Models",
 "id": "iYwlU_nVg-M",
 "show": "Lenny's Podcast",
@@ -7219,6 +7247,19 @@ window.SHORTS = [
 "dur": 66,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How To Make $1B",
+"id": "Lsrc8uSFUSE",
+"show": "Codie Sanchez",
+"date": "2026-11-26",
+"dur": 55,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -7253,28 +7294,17 @@ window.SHORTS = [
 ]
 },
 {
-"title": "$34 Billion Deal That Brings Dubai's Money to Egypt's Mediterranean Coast",
-"id": "VGUzr1ukiIo",
+"title": "Funny Story Of OYO Founder Ritesh Agarwal At The US Embassy",
+"id": "y5GrRebbcVs",
 "show": "WTF is…",
-"date": "2026-12-09",
-"dur": 36,
+"date": "2026-12-10",
+"dur": 45,
 "cats": [
 "Founders",
-"Money",
 "India"
-]
-},
-{
-"title": "How To Build A $100M Company",
-"id": "THiS7_aEpdQ",
-"show": "Codie Sanchez",
-"date": "2026-11-25",
-"dur": 39,
-"cats": [
-"Founders"
 ],
 "people": [
-"Codie Sanchez"
+"Ritesh Agarwal"
 ]
 },
 {
@@ -7285,6 +7315,20 @@ window.SHORTS = [
 "dur": 50,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "Having A Plan B Could Be A Superpower In Your Career",
+"id": "5jBXaBAARaE",
+"show": "Nikhil Kamath",
+"date": "2026-11-22",
+"dur": 27,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -7310,75 +7354,106 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India's Fragrance Market",
-"id": "pw7LTWAGLdI",
-"show": "Nikhil Kamath",
-"date": "2026-11-20",
-"dur": 24,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Why AI Models Have No Customer Loyalty | Anshuman Singh, Arcfront & Scaler",
-"id": "8M_XJ-1We1g",
-"show": "The Neon Show",
-"date": "2026-11-29",
-"dur": 22,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Startups & AI",
-"India"
-]
-},
-{
-"title": "Are Silicon Valley’s 2021 Valuations Still Real?",
-"id": "2n3a7iyCd3w",
-"show": "20VC",
-"date": "2026-11-26",
-"dur": 41,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Should you trust AI to do these? (rapid fire)",
-"id": "Myo0ThAlNFA",
-"show": "Dan Martell",
-"date": "2026-12-12",
-"dur": 47,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "How it all started",
-"id": "WDEc2t3FkVo",
-"show": "Jeremy Miner",
-"date": "2026-11-28",
-"dur": 54,
-"cats": [
-"Founders",
-"Sales & marketing"
-]
-},
-{
-"title": "Learn something that people want to buy from you.",
-"id": "TEdFn_zfaUw",
+"title": "Let Your People Know",
+"id": "p2mj3WMmSbE",
 "show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 31,
+"date": "2026-12-14",
+"dur": 23,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "How He Makes ₹4 Lakh/Month Without a Job",
+"id": "QzaAlKeN0Fc",
+"show": "Finance With Sharan",
+"date": "2026-10-29",
+"dur": 55,
+"cats": [
+"Founders",
+"Money",
+"India"
+],
+"people": [
+"Sharan Hegde"
+]
+},
+{
+"title": "Personal brand advice (they didn't listen)",
+"id": "_7ApLNzPD9U",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "3 skills AI cant replace",
+"id": "tFVd1m4uIhc",
+"show": "Dan Martell",
+"date": "2026-12-13",
+"dur": 35,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "\"I Was Part Of The Team That Built Facebook Messenger\" – Anshuman Singh | Arcfront & Scaler",
+"id": "pqbh-F2VHME",
+"show": "The Neon Show",
+"date": "2026-11-30",
+"dur": 33,
+"cats": [
+"Founders",
+"Leadership",
+"India"
+]
+},
+{
+"title": "JENSEN IS BACK...NOW WHAT?",
+"id": "EZ9CZ0y6_KA",
+"show": "20VC",
+"date": "2026-11-26",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Your emails have NO tone. That's the problem",
+"id": "0gAsTBxy6ec",
+"show": "Chris Voss",
+"date": "2026-12-09",
+"dur": 43,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "AI is not a strategy",
+"id": "_faPZMDNqoU",
+"show": "McKinsey & Company",
+"date": "2026-11-28",
+"dur": 73,
+"cats": [
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "Sri Lanka vs Mumbai: Where Should You Invest?",
+"id": "po0sAV_QCNM",
+"show": "Think School",
+"date": "2026-10-30",
+"dur": 61,
+"cats": [
+"Money",
+"India"
 ]
 },
 {
@@ -7406,28 +7481,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The 3-word question that gets a \"no\" to turn into a yes",
-"id": "WBZ4YfahrLI",
-"show": "Chris Voss",
-"date": "2026-12-08",
-"dur": 40,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "How to prioritize AI investments for greater impact",
-"id": "UwTWcTrqSNI",
-"show": "McKinsey & Company",
-"date": "2026-11-27",
-"dur": 25,
-"cats": [
-"Money",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "Why Teams Still Need Junior Workers",
 "id": "HGG7dgmcWHg",
 "show": "Lenny's Podcast",
@@ -7446,6 +7499,19 @@ window.SHORTS = [
 "cats": [
 "Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "How To Build A $100M Company",
+"id": "THiS7_aEpdQ",
+"show": "Codie Sanchez",
+"date": "2026-11-25",
+"dur": 39,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -7481,29 +7547,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Simplicity is your single biggest weapon...",
-"id": "54SPsQmvVEM",
+"title": "$34 Billion Deal That Brings Dubai's Money to Egypt's Mediterranean Coast",
+"id": "VGUzr1ukiIo",
 "show": "WTF is…",
 "date": "2026-12-09",
-"dur": 37,
-"cats": [
-"Founders",
-"India"
-]
-},
-{
-"title": "I Tried The \"Easiest\" AI Bot To Make Money From",
-"id": "yfYD6v1Wkis",
-"show": "Codie Sanchez",
-"date": "2026-11-24",
-"dur": 83,
+"dur": 36,
 "cats": [
 "Founders",
 "Money",
-"Startups & AI"
-],
-"people": [
-"Codie Sanchez"
+"India"
 ]
 },
 {
@@ -7514,6 +7566,20 @@ window.SHORTS = [
 "dur": 75,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "India's Fragrance Market",
+"id": "pw7LTWAGLdI",
+"show": "Nikhil Kamath",
+"date": "2026-11-20",
+"dur": 24,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -7539,74 +7605,83 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why AR Rahman Drives A Mahindra Electric Car",
-"id": "QP5TjpTNcN8",
-"show": "Nikhil Kamath",
-"date": "2026-11-19",
-"dur": 26,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Why Costco Customers Keep Coming Back",
-"id": "8Y3Dv16TWjo",
-"show": "The Neon Show",
-"date": "2026-11-29",
-"dur": 38,
-"cats": [
-"Founders",
-"Sales & marketing",
-"India"
-]
-},
-{
-"title": "Why AI Agents Could Make the iPhone Duo Worth It",
-"id": "N1f3LuNl514",
-"show": "20VC",
-"date": "2026-11-25",
-"dur": 41,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Do the reps until it would be unreasonable not to win.",
-"id": "1kT6Nvt0jxk",
-"show": "Dan Martell",
-"date": "2026-12-12",
-"dur": 25,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Rich VS Poor salespeople....",
-"id": "9sgX8f5oJY8",
-"show": "Jeremy Miner",
-"date": "2026-11-26",
-"dur": 26,
-"cats": [
-"Money",
-"Sales & marketing"
-]
-},
-{
-"title": "Don't reach out to one person and decide it doesn't work.",
-"id": "y1WghyQ34ys",
+"title": "Learn what one person can teach you, then go learn from the next.",
+"id": "dplx0vHq7zQ",
 "show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 33,
+"date": "2026-12-14",
+"dur": 48,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "How it all started",
+"id": "WDEc2t3FkVo",
+"show": "Jeremy Miner",
+"date": "2026-11-28",
+"dur": 54,
+"cats": [
+"Founders",
+"Sales & marketing"
+]
+},
+{
+"title": "Should you trust AI to do these? (rapid fire)",
+"id": "Myo0ThAlNFA",
+"show": "Dan Martell",
+"date": "2026-12-12",
+"dur": 47,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Why AI Models Have No Customer Loyalty | Anshuman Singh, Arcfront & Scaler",
+"id": "8M_XJ-1We1g",
+"show": "The Neon Show",
+"date": "2026-11-29",
+"dur": 22,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Startups & AI",
+"India"
+]
+},
+{
+"title": "Are Silicon Valley’s 2021 Valuations Still Real?",
+"id": "2n3a7iyCd3w",
+"show": "20VC",
+"date": "2026-11-26",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "The 3-word question that gets a \"no\" to turn into a yes",
+"id": "WBZ4YfahrLI",
+"show": "Chris Voss",
+"date": "2026-12-08",
+"dur": 40,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "How to prioritize AI investments for greater impact",
+"id": "UwTWcTrqSNI",
+"show": "McKinsey & Company",
+"date": "2026-11-27",
+"dur": 25,
+"cats": [
+"Money",
+"Startups & AI",
+"Leadership"
 ]
 },
 {
@@ -7631,28 +7706,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "FBI Negotiator Gives Sales Training!",
-"id": "DjWPjPiOpw8",
-"show": "Chris Voss",
-"date": "2026-12-08",
-"dur": 96,
-"cats": [
-"Sales & marketing",
-"Negotiation"
-]
-},
-{
-"title": "Why AI is changing expectations for the C-suite",
-"id": "pRkyxykgIaI",
-"show": "McKinsey & Company",
-"date": "2026-11-25",
-"dur": 72,
-"cats": [
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "The Surprising Muse Use Case",
 "id": "ivjraoHQb4o",
 "show": "Lenny's Podcast",
@@ -7671,6 +7724,21 @@ window.SHORTS = [
 "cats": [
 "Startups & AI",
 "Leadership"
+]
+},
+{
+"title": "I Tried The \"Easiest\" AI Bot To Make Money From",
+"id": "yfYD6v1Wkis",
+"show": "Codie Sanchez",
+"date": "2026-11-24",
+"dur": 83,
+"cats": [
+"Founders",
+"Money",
+"Startups & AI"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -7705,28 +7773,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Magic Number Is 10,644",
-"id": "i9JQNvs68F4",
+"title": "Simplicity is your single biggest weapon...",
+"id": "54SPsQmvVEM",
 "show": "WTF is…",
 "date": "2026-12-09",
-"dur": 32,
+"dur": 37,
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Books For Great Leaders",
-"id": "wXlvyRKA8T4",
-"show": "Codie Sanchez",
-"date": "2026-11-23",
-"dur": 51,
-"cats": [
-"Founders",
-"Leadership"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -7737,6 +7791,20 @@ window.SHORTS = [
 "dur": 23,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "Why AR Rahman Drives A Mahindra Electric Car",
+"id": "QP5TjpTNcN8",
+"show": "Nikhil Kamath",
+"date": "2026-11-19",
+"dur": 26,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -7762,61 +7830,83 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Coffee Over Green Tea",
-"id": "Z84RbGM3LlI",
-"show": "Nikhil Kamath",
-"date": "2026-11-18",
-"dur": 21,
-"cats": [
-"Founders",
-"India"
-],
-"people": [
-"Nikhil Kamath"
-]
-},
-{
-"title": "Most VCs Are Just Glorified Bankers",
-"id": "kbU6pc9nO_4",
-"show": "20VC",
-"date": "2026-11-24",
-"dur": 48,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Make $1M with AI in 2027 (5 steps)",
-"id": "gJ8sWTjjoCw",
-"show": "Dan Martell",
-"date": "2026-12-11",
-"dur": 88,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Pain is needed in sales...",
-"id": "ars3KWD9BoQ",
-"show": "Jeremy Miner",
-"date": "2026-11-24",
-"dur": 26,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "Learn. To. Sell.",
-"id": "eTuqlke7txo",
+"title": "A four-person team is harder to lose than one person with all the customers.",
+"id": "Rd2I6WolGUw",
 "show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 54,
+"date": "2026-12-14",
+"dur": 19,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "Rich VS Poor salespeople....",
+"id": "9sgX8f5oJY8",
+"show": "Jeremy Miner",
+"date": "2026-11-26",
+"dur": 26,
+"cats": [
+"Money",
+"Sales & marketing"
+]
+},
+{
+"title": "Do the reps until it would be unreasonable not to win.",
+"id": "1kT6Nvt0jxk",
+"show": "Dan Martell",
+"date": "2026-12-12",
+"dur": 25,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Why Costco Customers Keep Coming Back",
+"id": "8Y3Dv16TWjo",
+"show": "The Neon Show",
+"date": "2026-11-29",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing",
+"India"
+]
+},
+{
+"title": "Why AI Agents Could Make the iPhone Duo Worth It",
+"id": "N1f3LuNl514",
+"show": "20VC",
+"date": "2026-11-25",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "FBI Negotiator Gives Sales Training!",
+"id": "DjWPjPiOpw8",
+"show": "Chris Voss",
+"date": "2026-12-08",
+"dur": 96,
+"cats": [
+"Sales & marketing",
+"Negotiation"
+]
+},
+{
+"title": "Why AI is changing expectations for the C-suite",
+"id": "pRkyxykgIaI",
+"show": "McKinsey & Company",
+"date": "2026-11-25",
+"dur": 72,
+"cats": [
+"Startups & AI",
+"Leadership"
 ]
 },
 {
@@ -7840,29 +7930,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Salary Pays Your Bills, But it Doesn't Build Your Career!",
-"id": "3bqenSQfEFQ",
-"show": "Chris Voss",
-"date": "2026-12-08",
-"dur": 33,
-"cats": [
-"Money",
-"Negotiation"
-]
-},
-{
-"title": "Equinix CEO Adaire Fox-Martin: A neutral AI platform matters",
-"id": "N2bb9nfAvwE",
-"show": "McKinsey & Company",
-"date": "2026-11-24",
-"dur": 29,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
 "title": "The Best Marketers Are Allergic To AI",
 "id": "52zX-vp0Ags",
 "show": "Lenny's Podcast",
@@ -7881,6 +7948,20 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Books For Great Leaders",
+"id": "wXlvyRKA8T4",
+"show": "Codie Sanchez",
+"date": "2026-11-23",
+"dur": 51,
+"cats": [
+"Founders",
+"Leadership"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -7916,27 +7997,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Dubai Refutes the Biggest Myth About Indian Cities",
-"id": "d_6rz7e4E1s",
+"title": "The Magic Number Is 10,644",
+"id": "i9JQNvs68F4",
 "show": "WTF is…",
-"date": "2026-12-08",
-"dur": 38,
+"date": "2026-12-09",
+"dur": 32,
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "How Do You Deal With Haters?",
-"id": "Xt3X7oO3r4k",
-"show": "Codie Sanchez",
-"date": "2026-11-21",
-"dur": 60,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -7947,6 +8015,20 @@ window.SHORTS = [
 "dur": 36,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "Coffee Over Green Tea",
+"id": "Z84RbGM3LlI",
+"show": "Nikhil Kamath",
+"date": "2026-11-18",
+"dur": 21,
+"cats": [
+"Founders",
+"India"
+],
+"people": [
+"Nikhil Kamath"
 ]
 },
 {
@@ -7972,61 +8054,71 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Indians Are Not Coming Back",
-"id": "6uLKDLYHMuE",
-"show": "Nikhil Kamath",
-"date": "2026-11-17",
-"dur": 27,
+"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
+"id": "pNbs2IqpO-k",
+"show": "Alex Hormozi",
+"date": "2026-12-13",
+"dur": 62,
 "cats": [
 "Founders",
-"India"
+"Sales & marketing",
+"Startups & AI"
 ],
 "people": [
-"Nikhil Kamath"
+"Alex Hormozi"
 ]
 },
 {
-"title": "Why American AI Labs Can’t Access Their Own Compute | Anjney Midha",
-"id": "vFGrw-dfoSk",
-"show": "20VC",
-"date": "2026-11-23",
-"dur": 38,
+"title": "Pain is needed in sales...",
+"id": "ars3KWD9BoQ",
+"show": "Jeremy Miner",
+"date": "2026-11-24",
+"dur": 26,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Make $1M with AI in 2027 (5 steps)",
+"id": "gJ8sWTjjoCw",
+"show": "Dan Martell",
+"date": "2026-12-11",
+"dur": 88,
 "cats": [
 "Startups & AI"
 ]
 },
 {
-"title": "Would you take $20 or a Mystery Box?",
-"id": "VfYWWPTHlrE",
-"show": "Dan Martell",
-"date": "2026-12-11",
-"dur": 41,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Partying is losing you sales...",
-"id": "xs-e1P1AsI0",
-"show": "Jeremy Miner",
+"title": "Most VCs Are Just Glorified Bankers",
+"id": "kbU6pc9nO_4",
+"show": "20VC",
 "date": "2026-11-24",
-"dur": 22,
+"dur": 48,
 "cats": [
-"Sales & marketing"
+"Startups & AI"
 ]
 },
 {
-"title": "Do these four walls work without you?",
-"id": "OfE-cibNmCQ",
-"show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 54,
+"title": "Salary Pays Your Bills, But it Doesn't Build Your Career!",
+"id": "3bqenSQfEFQ",
+"show": "Chris Voss",
+"date": "2026-12-08",
+"dur": 33,
+"cats": [
+"Money",
+"Negotiation"
+]
+},
+{
+"title": "Equinix CEO Adaire Fox-Martin: A neutral AI platform matters",
+"id": "N2bb9nfAvwE",
+"show": "McKinsey & Company",
+"date": "2026-11-24",
+"dur": 29,
 "cats": [
 "Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
+"Startups & AI",
+"Leadership"
 ]
 },
 {
@@ -8050,27 +8142,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Most People FAIL At This 60% Of The Time",
-"id": "maSwXoT-MzE",
-"show": "Chris Voss",
-"date": "2026-12-08",
-"dur": 48,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "What if you started a company today?",
-"id": "zB5Pi7rtEjQ",
-"show": "McKinsey & Company",
-"date": "2026-11-24",
-"dur": 39,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "The Genius Of Wispr Flow's UGC Model",
 "id": "c41UFN4GXRY",
 "show": "Lenny's Podcast",
@@ -8088,6 +8159,19 @@ window.SHORTS = [
 "dur": 110,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "How Do You Deal With Haters?",
+"id": "Xt3X7oO3r4k",
+"show": "Codie Sanchez",
+"date": "2026-11-21",
+"dur": 60,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -8123,28 +8207,28 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Balaji Srinivasan Explains Why He Never Chased Money",
-"id": "uDVt1OQPZ5A",
+"title": "Why Dubai Refutes the Biggest Myth About Indian Cities",
+"id": "d_6rz7e4E1s",
 "show": "WTF is…",
-"date": "2026-12-07",
-"dur": 33,
+"date": "2026-12-08",
+"dur": 38,
 "cats": [
 "Founders",
-"Money",
 "India"
 ]
 },
 {
-"title": "The Hidden GTA VI Cash Cow",
-"id": "yb5MSmJ6WBM",
-"show": "Codie Sanchez",
-"date": "2026-11-19",
-"dur": 67,
+"title": "Why Indians Are Not Coming Back",
+"id": "6uLKDLYHMuE",
+"show": "Nikhil Kamath",
+"date": "2026-11-17",
+"dur": 27,
 "cats": [
-"Founders"
+"Founders",
+"India"
 ],
 "people": [
-"Codie Sanchez"
+"Nikhil Kamath"
 ]
 },
 {
@@ -8172,48 +8256,68 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Who Really Makes Money From AI? | Kush Bavaria",
-"id": "pWFpTDLY7bA",
-"show": "20VC",
-"date": "2026-11-21",
-"dur": 55,
-"cats": [
-"Money",
-"Startups & AI"
-]
-},
-{
-"title": "How to free up your time with AI in 2027",
-"id": "0lQVR7voOyg",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 68,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "D2D Horror story...",
-"id": "BLM6B4M42H8",
-"show": "Jeremy Miner",
-"date": "2026-11-21",
-"dur": 64,
-"cats": [
-"Sales & marketing"
-]
-},
-{
-"title": "Software is not inherently valuable.",
-"id": "K6M0BfcAaZQ",
+"title": "No one wants to buy software, but everyone wants their problems to go away.",
+"id": "vopNJmlwhF0",
 "show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 34,
+"date": "2026-12-13",
+"dur": 28,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "Partying is losing you sales...",
+"id": "xs-e1P1AsI0",
+"show": "Jeremy Miner",
+"date": "2026-11-24",
+"dur": 22,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "Would you take $20 or a Mystery Box?",
+"id": "VfYWWPTHlrE",
+"show": "Dan Martell",
+"date": "2026-12-11",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Why American AI Labs Can’t Access Their Own Compute | Anjney Midha",
+"id": "vFGrw-dfoSk",
+"show": "20VC",
+"date": "2026-11-23",
+"dur": 38,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Most People FAIL At This 60% Of The Time",
+"id": "maSwXoT-MzE",
+"show": "Chris Voss",
+"date": "2026-12-08",
+"dur": 48,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "What if you started a company today?",
+"id": "zB5Pi7rtEjQ",
+"show": "McKinsey & Company",
+"date": "2026-11-24",
+"dur": 39,
+"cats": [
+"Founders",
+"Leadership"
 ]
 },
 {
@@ -8237,27 +8341,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Ask For A 40% Raise!",
-"id": "6ucImmoR5qc",
-"show": "Chris Voss",
-"date": "2026-12-07",
-"dur": 58,
-"cats": [
-"Negotiation",
-"Startups & AI"
-]
-},
-{
-"title": "Three reasons CEOs play a key role in strategy",
-"id": "nDIH4uzbFo8",
-"show": "McKinsey & Company",
-"date": "2026-11-21",
-"dur": 91,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "The Story Of How Muse Began",
 "id": "IFrrJHGnee8",
 "show": "Lenny's Podcast",
@@ -8275,6 +8358,19 @@ window.SHORTS = [
 "dur": 67,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "The Hidden GTA VI Cash Cow",
+"id": "yb5MSmJ6WBM",
+"show": "Codie Sanchez",
+"date": "2026-11-19",
+"dur": 67,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -8310,27 +8406,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "None Of What Society Makes You Chase Actually Matters",
-"id": "g2Gpmm1WU6o",
+"title": "Balaji Srinivasan Explains Why He Never Chased Money",
+"id": "uDVt1OQPZ5A",
 "show": "WTF is…",
 "date": "2026-12-07",
-"dur": 39,
+"dur": 33,
 "cats": [
 "Founders",
+"Money",
 "India"
-]
-},
-{
-"title": "Finding a Dream Job in 2026",
-"id": "ENpW-gCD3H4",
-"show": "Codie Sanchez",
-"date": "2026-11-18",
-"dur": 50,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -8345,37 +8429,69 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Nvidia needs Jensen, but can he return?",
-"id": "ZZEseOhghdo",
-"show": "20VC",
-"date": "2026-11-20",
-"dur": 19,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "I bought my best employee his dream car",
-"id": "XQBeCpOoyDI",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 74,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Sell the solution, then solve the problem as fast as you can.",
-"id": "4VNzxy5Bqio",
+"title": "Learn something that people want to buy from you.",
+"id": "TEdFn_zfaUw",
 "show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 43,
+"date": "2026-12-13",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "D2D Horror story...",
+"id": "BLM6B4M42H8",
+"show": "Jeremy Miner",
+"date": "2026-11-21",
+"dur": 64,
+"cats": [
+"Sales & marketing"
+]
+},
+{
+"title": "How to free up your time with AI in 2027",
+"id": "0lQVR7voOyg",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 68,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Who Really Makes Money From AI? | Kush Bavaria",
+"id": "pWFpTDLY7bA",
+"show": "20VC",
+"date": "2026-11-21",
+"dur": 55,
+"cats": [
+"Money",
+"Startups & AI"
+]
+},
+{
+"title": "How To Ask For A 40% Raise!",
+"id": "6ucImmoR5qc",
+"show": "Chris Voss",
+"date": "2026-12-07",
+"dur": 58,
+"cats": [
+"Negotiation",
+"Startups & AI"
+]
+},
+{
+"title": "Three reasons CEOs play a key role in strategy",
+"id": "nDIH4uzbFo8",
+"show": "McKinsey & Company",
+"date": "2026-11-21",
+"dur": 91,
+"cats": [
+"Leadership"
 ]
 },
 {
@@ -8403,26 +8519,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
-"id": "5OsB0hOTuj4",
-"show": "Chris Voss",
-"date": "2026-12-05",
-"dur": 38,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "Where travel leaders should look next",
-"id": "zhtAFiSUmS4",
-"show": "McKinsey & Company",
-"date": "2026-11-18",
-"dur": 37,
-"cats": [
-"Leadership"
-]
-},
-{
 "title": "Leaders, Here's How to Prevent Envy on Your Team",
 "id": "sxMz8viBWSg",
 "show": "Harvard Business Review",
@@ -8430,6 +8526,19 @@ window.SHORTS = [
 "dur": 70,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Finding a Dream Job in 2026",
+"id": "ENpW-gCD3H4",
+"show": "Codie Sanchez",
+"date": "2026-11-18",
+"dur": 50,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -8464,27 +8573,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Game of Capitalism Has No Finish Line",
-"id": "vparGIcUn3o",
+"title": "None Of What Society Makes You Chase Actually Matters",
+"id": "g2Gpmm1WU6o",
 "show": "WTF is…",
 "date": "2026-12-07",
-"dur": 25,
+"dur": 39,
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Most Unhinged Advice to Someone Graduating",
-"id": "qeCw_JsYZCc",
-"show": "Codie Sanchez",
-"date": "2026-11-17",
-"dur": 31,
-"cats": [
-"Founders"
-],
-"people": [
-"Codie Sanchez"
 ]
 },
 {
@@ -8499,37 +8595,57 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Anthropic is the biggest winner from Jensen's Exit",
-"id": "7uqCc2gCf6Q",
-"show": "20VC",
-"date": "2026-11-19",
-"dur": 38,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "POV: you're at a luxury Christmas Parade",
-"id": "dT2Y-_yTGLI",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 15,
-"cats": [
-"Business"
-]
-},
-{
-"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
-"id": "-O2RK8yWd-k",
+"title": "Don't reach out to one person and decide it doesn't work.",
+"id": "y1WghyQ34ys",
 "show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 99,
+"date": "2026-12-12",
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "I bought my best employee his dream car",
+"id": "XQBeCpOoyDI",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 74,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Nvidia needs Jensen, but can he return?",
+"id": "ZZEseOhghdo",
+"show": "20VC",
+"date": "2026-11-20",
+"dur": 19,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "He Tried FBI Negotiation Tactics On His Wife 😭",
+"id": "5OsB0hOTuj4",
+"show": "Chris Voss",
+"date": "2026-12-05",
+"dur": 38,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Where travel leaders should look next",
+"id": "zhtAFiSUmS4",
+"show": "McKinsey & Company",
+"date": "2026-11-18",
+"dur": 37,
+"cats": [
+"Leadership"
 ]
 },
 {
@@ -8543,27 +8659,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Capitalism Is Great!",
-"id": "kPMu8zTbitY",
-"show": "Chris Voss",
-"date": "2026-12-04",
-"dur": 41,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "What has being a founder taught you?",
-"id": "W1NcW9SG5WA",
-"show": "McKinsey & Company",
-"date": "2026-11-17",
-"dur": 35,
-"cats": [
-"Founders",
-"Leadership"
-]
-},
-{
 "title": "Why You Shouldn't Ignore Envy at Work",
 "id": "2oWsRcQBQnQ",
 "show": "Harvard Business Review",
@@ -8571,6 +8666,19 @@ window.SHORTS = [
 "dur": 85,
 "cats": [
 "Leadership"
+]
+},
+{
+"title": "Most Unhinged Advice to Someone Graduating",
+"id": "qeCw_JsYZCc",
+"show": "Codie Sanchez",
+"date": "2026-11-17",
+"dur": 31,
+"cats": [
+"Founders"
+],
+"people": [
+"Codie Sanchez"
 ]
 },
 {
@@ -8595,11 +8703,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Is It Tough To Make Friends In Your Position?",
-"id": "5ptV-NiD8no",
+"title": "The Game of Capitalism Has No Finish Line",
+"id": "vparGIcUn3o",
 "show": "WTF is…",
-"date": "2026-12-06",
-"dur": 36,
+"date": "2026-12-07",
+"dur": 25,
 "cats": [
 "Founders",
 "India"
@@ -8617,40 +8725,58 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why This AI Founder Won't Hire From OpenAI",
-"id": "Qopc3Q6LuV0",
-"show": "20VC",
-"date": "2026-11-17",
-"dur": 68,
-"cats": [
-"Founders",
-"Startups & AI",
-"Leadership"
-]
-},
-{
-"title": "$100M CEO ranks AI tasks from easy to hard",
-"id": "vTxuc9n5zgo",
-"show": "Dan Martell",
-"date": "2026-12-09",
-"dur": 57,
-"cats": [
-"Founders",
-"Startups & AI"
-]
-},
-{
-"title": "You can’t wish for both growth and comfort.",
-"id": "ELeTUVOpels",
+"title": "Learn. To. Sell.",
+"id": "eTuqlke7txo",
 "show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 71,
+"date": "2026-12-12",
+"dur": 54,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "POV: you're at a luxury Christmas Parade",
+"id": "dT2Y-_yTGLI",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 15,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Anthropic is the biggest winner from Jensen's Exit",
+"id": "7uqCc2gCf6Q",
+"show": "20VC",
+"date": "2026-11-19",
+"dur": 38,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Why Capitalism Is Great!",
+"id": "kPMu8zTbitY",
+"show": "Chris Voss",
+"date": "2026-12-04",
+"dur": 41,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "What has being a founder taught you?",
+"id": "W1NcW9SG5WA",
+"show": "McKinsey & Company",
+"date": "2026-11-17",
+"dur": 35,
+"cats": [
+"Founders",
+"Leadership"
 ]
 },
 {
@@ -8661,27 +8787,6 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Business"
-]
-},
-{
-"title": "The Worst Lyft Ride In My Life 😭",
-"id": "z28rKGyWWUY",
-"show": "Chris Voss",
-"date": "2026-12-03",
-"dur": 47,
-"cats": [
-"Negotiation"
-]
-},
-{
-"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
-"id": "ASQO1S0o-MM",
-"show": "McKinsey & Company",
-"date": "2026-11-16",
-"dur": 23,
-"cats": [
-"Founders",
-"Leadership"
 ]
 },
 {
@@ -8706,11 +8811,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The Tradition Of Sunday Champi",
-"id": "CF14i3y_4So",
+"title": "Is It Tough To Make Friends In Your Position?",
+"id": "5ptV-NiD8no",
 "show": "WTF is…",
 "date": "2026-12-06",
-"dur": 23,
+"dur": 36,
 "cats": [
 "Founders",
 "India"
@@ -8728,27 +8833,61 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I’ve been keeping a secret…",
-"id": "goojKkAct_U",
-"show": "Dan Martell",
-"date": "2026-12-09",
-"dur": 68,
-"cats": [
-"Business"
-]
-},
-{
-"title": "It's the stack of skills that creates exceptional outcomes.",
-"id": "vXUXeUyKHEo",
+"title": "Do these four walls work without you?",
+"id": "OfE-cibNmCQ",
 "show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 30,
+"date": "2026-12-12",
+"dur": 54,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "$100M CEO ranks AI tasks from easy to hard",
+"id": "vTxuc9n5zgo",
+"show": "Dan Martell",
+"date": "2026-12-09",
+"dur": 57,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Why This AI Founder Won't Hire From OpenAI",
+"id": "Qopc3Q6LuV0",
+"show": "20VC",
+"date": "2026-11-17",
+"dur": 68,
+"cats": [
+"Founders",
+"Startups & AI",
+"Leadership"
+]
+},
+{
+"title": "The Worst Lyft Ride In My Life 😭",
+"id": "z28rKGyWWUY",
+"show": "Chris Voss",
+"date": "2026-12-03",
+"dur": 47,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Great teams need two types of people | Prenuvo CEO Andrew Lacy",
+"id": "ASQO1S0o-MM",
+"show": "McKinsey & Company",
+"date": "2026-11-16",
+"dur": 23,
+"cats": [
+"Founders",
+"Leadership"
 ]
 },
 {
@@ -8759,16 +8898,6 @@ window.SHORTS = [
 "dur": 36,
 "cats": [
 "Founders"
-]
-},
-{
-"title": "How To Control Peoples Emotions.....",
-"id": "6zEZ0RDx-dM",
-"show": "Chris Voss",
-"date": "2026-12-02",
-"dur": 53,
-"cats": [
-"Negotiation"
 ]
 },
 {
@@ -8793,11 +8922,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Authentic Local Stories Resonate",
-"id": "cLpkgMrt6p4",
+"title": "The Tradition Of Sunday Champi",
+"id": "CF14i3y_4So",
 "show": "WTF is…",
 "date": "2026-12-06",
-"dur": 19,
+"dur": 23,
 "cats": [
 "Founders",
 "India"
@@ -8815,27 +8944,37 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Who are you giving back to this Christmas?",
-"id": "8yDaXY0nMo8",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 63,
-"cats": [
-"Business"
-]
-},
-{
-"title": "You can start a local business with almost no dollars out of pocket.",
-"id": "MCW41p7-6jU",
+"title": "Software is not inherently valuable.",
+"id": "K6M0BfcAaZQ",
 "show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 36,
+"date": "2026-12-11",
+"dur": 34,
 "cats": [
 "Founders",
 "Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
+]
+},
+{
+"title": "I’ve been keeping a secret…",
+"id": "goojKkAct_U",
+"show": "Dan Martell",
+"date": "2026-12-09",
+"dur": 68,
+"cats": [
+"Business"
+]
+},
+{
+"title": "How To Control Peoples Emotions.....",
+"id": "6zEZ0RDx-dM",
+"show": "Chris Voss",
+"date": "2026-12-02",
+"dur": 53,
+"cats": [
+"Negotiation"
 ]
 },
 {
@@ -8846,16 +8985,6 @@ window.SHORTS = [
 "dur": 53,
 "cats": [
 "Founders"
-]
-},
-{
-"title": "How I Got Into Harvard Law 💀",
-"id": "LsLxDbkGRsA",
-"show": "Chris Voss",
-"date": "2026-12-01",
-"dur": 85,
-"cats": [
-"Negotiation"
 ]
 },
 {
@@ -8880,11 +9009,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
-"id": "-Ri2emwiSQg",
+"title": "Why Authentic Local Stories Resonate",
+"id": "cLpkgMrt6p4",
 "show": "WTF is…",
-"date": "2026-12-04",
-"dur": 36,
+"date": "2026-12-06",
+"dur": 19,
 "cats": [
 "Founders",
 "India"
@@ -8903,36 +9032,35 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You should hire young go getters for your business, no experience needed",
-"id": "yb_3paHZ00A",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 34,
-"cats": [
-"Leadership"
-]
-},
-{
-"title": "The team that gets better the fastest wins.",
-"id": "3EgsWKDlHNk",
+"title": "Sell the solution, then solve the problem as fast as you can.",
+"id": "4VNzxy5Bqio",
 "show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 37,
+"date": "2026-12-11",
+"dur": 43,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "The PERFECT Icebreaker To Ask Strangers",
-"id": "_-7coZfZOjs",
+"title": "Who are you giving back to this Christmas?",
+"id": "8yDaXY0nMo8",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 63,
+"cats": [
+"Business"
+]
+},
+{
+"title": "How I Got Into Harvard Law 💀",
+"id": "LsLxDbkGRsA",
 "show": "Chris Voss",
-"date": "2026-11-30",
-"dur": 47,
+"date": "2026-12-01",
+"dur": 85,
 "cats": [
 "Negotiation"
 ]
@@ -8960,11 +9088,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
-"id": "cDlIe1vJzGU",
+"title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
+"id": "-Ri2emwiSQg",
 "show": "WTF is…",
 "date": "2026-12-04",
-"dur": 39,
+"dur": 36,
 "cats": [
 "Founders",
 "India"
@@ -8982,21 +9110,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Ranking the best use cases for AI in business",
-"id": "ngRlq-VJ_zY",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 47,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "State the facts and tell the truth.",
-"id": "OyC3KF8Q7AU",
+"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
+"id": "-O2RK8yWd-k",
 "show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 72,
+"date": "2026-12-11",
+"dur": 99,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9006,11 +9124,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How I Got Into The FBI",
-"id": "1VAV5GUeN3M",
+"title": "You should hire young go getters for your business, no experience needed",
+"id": "yb_3paHZ00A",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 34,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "The PERFECT Icebreaker To Ask Strangers",
+"id": "_-7coZfZOjs",
 "show": "Chris Voss",
-"date": "2026-11-29",
-"dur": 43,
+"date": "2026-11-30",
+"dur": 47,
 "cats": [
 "Negotiation"
 ]
@@ -9038,11 +9166,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India's Growth Is More Visible In Snapshots",
-"id": "7tqDOO5Z67Q",
+"title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
+"id": "cDlIe1vJzGU",
 "show": "WTF is…",
 "date": "2026-12-04",
-"dur": 31,
+"dur": 39,
 "cats": [
 "Founders",
 "India"
@@ -9060,21 +9188,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "GrokBot can run your whole business",
-"id": "H8ezCVwm-C4",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 66,
-"cats": [
-"Business"
-]
-},
-{
-"title": "I will not get into a business with less than 80% gross margins.",
-"id": "6h8m7BmoHiE",
+"title": "You can’t wish for both growth and comfort.",
+"id": "ELeTUVOpels",
 "show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 40,
+"date": "2026-12-10",
+"dur": 71,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9084,11 +9202,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why I Left The NYPD For The FBI....",
-"id": "vxNJuRJ7XMc",
+"title": "Ranking the best use cases for AI in business",
+"id": "ngRlq-VJ_zY",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 47,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "How I Got Into The FBI",
+"id": "1VAV5GUeN3M",
 "show": "Chris Voss",
-"date": "2026-11-28",
-"dur": 35,
+"date": "2026-11-29",
+"dur": 43,
 "cats": [
 "Negotiation"
 ]
@@ -9115,11 +9243,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "India Could Be The Next Destination For Global Talent",
-"id": "1obJ2HSoMDw",
+"title": "India's Growth Is More Visible In Snapshots",
+"id": "7tqDOO5Z67Q",
 "show": "WTF is…",
-"date": "2026-12-03",
-"dur": 25,
+"date": "2026-12-04",
+"dur": 31,
 "cats": [
 "Founders",
 "India"
@@ -9137,21 +9265,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You won't get replaced by AI (if you build these skills)",
-"id": "4xdU8spRc_A",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 63,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "The key to everything:",
-"id": "zuC92A9c_mc",
+"title": "It's the stack of skills that creates exceptional outcomes.",
+"id": "vXUXeUyKHEo",
 "show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 45,
+"date": "2026-12-10",
+"dur": 30,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9161,11 +9279,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Some Countries Don't Like The Police 🚨",
-"id": "RXd0sG7lnZ4",
+"title": "GrokBot can run your whole business",
+"id": "H8ezCVwm-C4",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 66,
+"cats": [
+"Business"
+]
+},
+{
+"title": "Why I Left The NYPD For The FBI....",
+"id": "vxNJuRJ7XMc",
 "show": "Chris Voss",
-"date": "2026-11-27",
-"dur": 23,
+"date": "2026-11-28",
+"dur": 35,
 "cats": [
 "Negotiation"
 ]
@@ -9193,50 +9321,47 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Building A Startup City In India",
-"id": "hes_6rYSuU0",
+"title": "India Could Be The Next Destination For Global Talent",
+"id": "1obJ2HSoMDw",
 "show": "WTF is…",
 "date": "2026-12-03",
-"dur": 41,
+"dur": 25,
 "cats": [
 "Founders",
-"Startups & AI",
 "India"
 ]
 },
 {
-"title": "AI just killed Virtual Assistants",
-"id": "dfhvdYvgV5k",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 32,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "Focus first on what people do, not why you think they do it.",
-"id": "oFdDKBZXDPU",
+"title": "You can start a local business with almost no dollars out of pocket.",
+"id": "MCW41p7-6jU",
 "show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 82,
+"date": "2026-12-10",
+"dur": 36,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "A Good CEO Is HARD To Negotiate With 😭",
-"id": "KVvITj1FmGQ",
-"show": "Chris Voss",
-"date": "2026-11-26",
-"dur": 21,
+"title": "You won't get replaced by AI (if you build these skills)",
+"id": "4xdU8spRc_A",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 63,
 "cats": [
-"Founders",
+"Startups & AI"
+]
+},
+{
+"title": "Why Some Countries Don't Like The Police 🚨",
+"id": "RXd0sG7lnZ4",
+"show": "Chris Voss",
+"date": "2026-11-27",
+"dur": 23,
+"cats": [
 "Negotiation"
 ]
 },
@@ -9262,47 +9387,50 @@ window.SHORTS = [
 ]
 },
 {
-"title": "How To Make India Attractive For Global Indian Talent",
-"id": "ptZwLWUNYdI",
+"title": "Building A Startup City In India",
+"id": "hes_6rYSuU0",
 "show": "WTF is…",
-"date": "2026-12-02",
-"dur": 24,
+"date": "2026-12-03",
+"dur": 41,
 "cats": [
 "Founders",
+"Startups & AI",
 "India"
 ]
 },
 {
-"title": "ADHD actually makes you more money (if you do this)",
-"id": "4nX-iRBfRf4",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 46,
-"cats": [
-"Money"
-]
-},
-{
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
+"title": "The team that gets better the fastest wins.",
+"id": "3EgsWKDlHNk",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
+"date": "2026-12-09",
+"dur": 37,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
 ]
 },
 {
-"title": "The CRAZY Way I Met My Fiancé ❤️",
-"id": "UPOutLt-tjs",
-"show": "Chris Voss",
-"date": "2026-11-25",
-"dur": 46,
+"title": "AI just killed Virtual Assistants",
+"id": "dfhvdYvgV5k",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 32,
 "cats": [
+"Startups & AI"
+]
+},
+{
+"title": "A Good CEO Is HARD To Negotiate With 😭",
+"id": "KVvITj1FmGQ",
+"show": "Chris Voss",
+"date": "2026-11-26",
+"dur": 21,
+"cats": [
+"Founders",
 "Negotiation"
 ]
 },
@@ -9328,32 +9456,22 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Humanoid Robots Are Starting To Look Scary",
-"id": "YvFbVlLFgwY",
+"title": "How To Make India Attractive For Global Indian Talent",
+"id": "ptZwLWUNYdI",
 "show": "WTF is…",
 "date": "2026-12-02",
-"dur": 37,
+"dur": 24,
 "cats": [
 "Founders",
 "India"
 ]
 },
 {
-"title": "3 Prompts that find you money",
-"id": "og7Pdm7k0YM",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 57,
-"cats": [
-"Money"
-]
-},
-{
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
+"title": "State the facts and tell the truth.",
+"id": "OyC3KF8Q7AU",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 31,
+"date": "2026-12-09",
+"dur": 72,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9363,11 +9481,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Why Tiger Woods Was The GOAT ⛳",
-"id": "-ql55ZlnD00",
+"title": "ADHD actually makes you more money (if you do this)",
+"id": "4nX-iRBfRf4",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 46,
+"cats": [
+"Money"
+]
+},
+{
+"title": "The CRAZY Way I Met My Fiancé ❤️",
+"id": "UPOutLt-tjs",
 "show": "Chris Voss",
-"date": "2026-11-24",
-"dur": 45,
+"date": "2026-11-25",
+"dur": 46,
 "cats": [
 "Negotiation"
 ]
@@ -9394,32 +9522,22 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"You Don't Choose Who You Fall In Love With\"",
-"id": "vlJwDGF9JaI",
+"title": "Why Humanoid Robots Are Starting To Look Scary",
+"id": "YvFbVlLFgwY",
 "show": "WTF is…",
-"date": "2026-12-01",
-"dur": 36,
+"date": "2026-12-02",
+"dur": 37,
 "cats": [
 "Founders",
 "India"
 ]
 },
 {
-"title": "What Is A Man's Greatest Flex",
-"id": "_VC8gi9UBIw",
-"show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 41,
-"cats": [
-"Business"
-]
-},
-{
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
+"title": "I will not get into a business with less than 80% gross margins.",
+"id": "6h8m7BmoHiE",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
+"date": "2026-12-08",
+"dur": 40,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9429,11 +9547,21 @@ window.SHORTS = [
 ]
 },
 {
-"title": "STOP Telling People Your Last Name!",
-"id": "o-2cFSLYrx8",
+"title": "3 Prompts that find you money",
+"id": "og7Pdm7k0YM",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 57,
+"cats": [
+"Money"
+]
+},
+{
+"title": "Why Tiger Woods Was The GOAT ⛳",
+"id": "-ql55ZlnD00",
 "show": "Chris Voss",
-"date": "2026-11-23",
-"dur": 56,
+"date": "2026-11-24",
+"dur": 45,
 "cats": [
 "Negotiation"
 ]
@@ -9461,6 +9589,62 @@ window.SHORTS = [
 ]
 },
 {
+"title": "\"You Don't Choose Who You Fall In Love With\"",
+"id": "vlJwDGF9JaI",
+"show": "WTF is…",
+"date": "2026-12-01",
+"dur": 36,
+"cats": [
+"Founders",
+"India"
+]
+},
+{
+"title": "The key to everything:",
+"id": "zuC92A9c_mc",
+"show": "Alex Hormozi",
+"date": "2026-12-08",
+"dur": 45,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "What Is A Man's Greatest Flex",
+"id": "_VC8gi9UBIw",
+"show": "Dan Martell",
+"date": "2026-12-04",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
+"title": "STOP Telling People Your Last Name!",
+"id": "o-2cFSLYrx8",
+"show": "Chris Voss",
+"date": "2026-11-23",
+"dur": 56,
+"cats": [
+"Negotiation"
+]
+},
+{
+"title": "Just because you can fit something into your",
+"id": "tfcDr31vw20",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 58,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
 "title": "Could You Build A Network State In India? | Balaji Srinivasan",
 "id": "JWGjdJmV0nA",
 "show": "WTF is…",
@@ -9472,6 +9656,21 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
+"show": "Alex Hormozi",
+"date": "2026-12-08",
+"dur": 82,
+"cats": [
+"Founders",
+"Sales & marketing",
+"Leadership"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "3 AI Tools to make $1M",
 "id": "W8yQlc83Eh8",
 "show": "Dan Martell",
@@ -9479,6 +9678,122 @@ window.SHORTS = [
 "dur": 42,
 "cats": [
 "Startups & AI"
+]
+},
+{
+"title": "Fuck your mood, follow the plan",
+"id": "3cTXUOBfnhc",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 37,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
+"show": "Alex Hormozi",
+"date": "2026-12-07",
+"dur": 39,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Should you keep these tasks or delegate them?",
+"id": "UOJOvFRXkeE",
+"show": "Dan Martell",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Business"
+]
+},
+{
+"title": "The people who are obsessed are the ones",
+"id": "itciJiYRS0o",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 49,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
+"show": "Alex Hormozi",
+"date": "2026-12-07",
+"dur": 31,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "End of the year AI Tools ranked",
+"id": "I2ZZGSctU7U",
+"show": "Dan Martell",
+"date": "2026-12-03",
+"dur": 59,
+"cats": [
+"Startups & AI"
+]
+},
+{
+"title": "Let compounding keep working over time",
+"id": "4TMydbcDxfU",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 50,
+"cats": [
+"Sales & marketing",
+"Leadership"
+]
+},
+{
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
+"show": "Alex Hormozi",
+"date": "2026-12-06",
+"dur": 84,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
+"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
+"id": "5h52RqgQsHM",
+"show": "Dan Martell",
+"date": "2026-12-02",
+"dur": 50,
+"cats": [
+"Leadership"
+]
+},
+{
+"title": "How many Lamborghinis have you seen in any",
+"id": "qVUmhBtEnlM",
+"show": "Leila Hormozi",
+"date": "2026-12-11",
+"dur": 33,
+"cats": [
+"Sales & marketing",
+"Leadership"
 ]
 },
 {
@@ -9496,24 +9811,25 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Just because you can fit something into your",
-"id": "tfcDr31vw20",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 58,
+"title": "You NEED to set these Grok Bots up",
+"id": "zBjv4LE_XwI",
+"show": "Dan Martell",
+"date": "2026-12-02",
+"dur": 53,
 "cats": [
-"Sales & marketing",
-"Leadership"
+"Business"
 ]
 },
 {
-"title": "Should you keep these tasks or delegate them?",
-"id": "UOJOvFRXkeE",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 38,
+"title": "Make privacy part of the conversation when setting up your trust",
+"id": "WDnZfhtKX_w",
+"show": "Leila Hormozi",
+"date": "2026-12-10",
+"dur": 32,
 "cats": [
-"Business"
+"Sales & marketing",
+"Negotiation",
+"Leadership"
 ]
 },
 {
@@ -9531,24 +9847,24 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Fuck your mood, follow the plan",
-"id": "3cTXUOBfnhc",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 37,
+"title": "Would you train or fire these employees?",
+"id": "Ev7_yDn0uzI",
+"show": "Dan Martell",
+"date": "2026-12-01",
+"dur": 49,
 "cats": [
-"Sales & marketing",
-"Leadership"
+"Business"
 ]
 },
 {
-"title": "End of the year AI Tools ranked",
-"id": "I2ZZGSctU7U",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 59,
+"title": "An LLC needs separate business records",
+"id": "o-AwZd0tmWM",
+"show": "Leila Hormozi",
+"date": "2026-12-10",
+"dur": 63,
 "cats": [
-"Startups & AI"
+"Sales & marketing",
+"Leadership"
 ]
 },
 {
@@ -9566,23 +9882,23 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The people who are obsessed are the ones",
-"id": "itciJiYRS0o",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 49,
+"title": "Stop using AI to do dumb things faster",
+"id": "-rqe3kT6w-Y",
+"show": "Dan Martell",
+"date": "2026-12-01",
+"dur": 27,
 "cats": [
-"Sales & marketing",
-"Leadership"
+"Startups & AI"
 ]
 },
 {
-"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
-"id": "5h52RqgQsHM",
-"show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 50,
+"title": "What's the most important decision you're going to",
+"id": "VgRFJoKY7Go",
+"show": "Leila Hormozi",
+"date": "2026-12-09",
+"dur": 54,
 "cats": [
+"Sales & marketing",
 "Leadership"
 ]
 },
@@ -9601,123 +9917,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Let compounding keep working over time",
-"id": "4TMydbcDxfU",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 50,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "You NEED to set these Grok Bots up",
-"id": "zBjv4LE_XwI",
-"show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 53,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Industry averages are a great way to be average.",
-"id": "zHh-2XQ5U6k",
-"show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 86,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "How many Lamborghinis have you seen in any",
-"id": "qVUmhBtEnlM",
-"show": "Leila Hormozi",
-"date": "2026-12-11",
-"dur": 33,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Would you train or fire these employees?",
-"id": "Ev7_yDn0uzI",
-"show": "Dan Martell",
-"date": "2026-12-01",
-"dur": 49,
-"cats": [
-"Business"
-]
-},
-{
-"title": "Compare the profit per click, not just the commission.",
-"id": "LxI-rEu4HDA",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 42,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "Make privacy part of the conversation when setting up your trust",
-"id": "WDnZfhtKX_w",
-"show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 32,
-"cats": [
-"Sales & marketing",
-"Negotiation",
-"Leadership"
-]
-},
-{
-"title": "Stop using AI to do dumb things faster",
-"id": "-rqe3kT6w-Y",
-"show": "Dan Martell",
-"date": "2026-12-01",
-"dur": 27,
-"cats": [
-"Startups & AI"
-]
-},
-{
-"title": "10,000 cold calls will teach you more about sales than any book will.",
-"id": "ayRJUnJR3Uc",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 75,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "An LLC needs separate business records",
-"id": "o-AwZd0tmWM",
-"show": "Leila Hormozi",
-"date": "2026-12-10",
-"dur": 63,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
 "title": "I don't care if you work 40 hours a week",
 "id": "eskEBAbOalY",
 "show": "Dan Martell",
@@ -9725,45 +9924,6 @@ window.SHORTS = [
 "dur": 25,
 "cats": [
 "Business"
-]
-},
-{
-"title": "The faster they pay, the faster they get it.",
-"id": "Vb8sSf8x_Cw",
-"show": "Alex Hormozi",
-"date": "2026-12-04",
-"dur": 61,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
-]
-},
-{
-"title": "What's the most important decision you're going to",
-"id": "VgRFJoKY7Go",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 54,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Of the original 100 customers, how many stayed?",
-"id": "GXr2XIcEUWs",
-"show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 52,
-"cats": [
-"Founders",
-"Sales & marketing"
-],
-"people": [
-"Alex Hormozi"
 ]
 },
 {
@@ -9779,11 +9939,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The cost of settling is higher than the price of ambition.",
-"id": "Jki4axjUbcI",
+"title": "Industry averages are a great way to be average.",
+"id": "zHh-2XQ5U6k",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 38,
+"date": "2026-12-05",
+"dur": 86,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9804,11 +9964,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Your net margins cannot exceed your gross margins.",
-"id": "nKo8cXjOzkE",
+"title": "Compare the profit per click, not just the commission.",
+"id": "LxI-rEu4HDA",
 "show": "Alex Hormozi",
-"date": "2026-12-03",
-"dur": 37,
+"date": "2026-12-04",
+"dur": 42,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9829,6 +9989,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "10,000 cold calls will teach you more about sales than any book will.",
+"id": "ayRJUnJR3Uc",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 75,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Combining boring service businesses",
 "id": "3b3EX70YND8",
 "show": "Leila Hormozi",
@@ -9837,6 +10011,20 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "The faster they pay, the faster they get it.",
+"id": "Vb8sSf8x_Cw",
+"show": "Alex Hormozi",
+"date": "2026-12-04",
+"dur": 61,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
 ]
 },
 {
@@ -9851,6 +10039,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Of the original 100 customers, how many stayed?",
+"id": "GXr2XIcEUWs",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 52,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Ask your CPA how existing losses may affect a future taxable gain",
 "id": "8o8FmHrxvGM",
 "show": "Leila Hormozi",
@@ -9862,6 +10064,20 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The cost of settling is higher than the price of ambition.",
+"id": "Jki4axjUbcI",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 38,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
+]
+},
+{
 "title": "Lazy people don't know how to start",
 "id": "PUKevgYz3Ko",
 "show": "Leila Hormozi",
@@ -9870,6 +10086,20 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Leadership"
+]
+},
+{
+"title": "Your net margins cannot exceed your gross margins.",
+"id": "nKo8cXjOzkE",
+"show": "Alex Hormozi",
+"date": "2026-12-03",
+"dur": 37,
+"cats": [
+"Founders",
+"Sales & marketing"
+],
+"people": [
+"Alex Hormozi"
 ]
 },
 {
@@ -9922,206 +10152,6 @@ window.SHORTS = [
 "show": "Leila Hormozi",
 "date": "2026-12-09",
 "dur": 31,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Why Sharran watches the Treasury yield",
-"id": "zOIOBbnuayo",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 39,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "We have to hire people now",
-"id": "dv3wQPHr8V8",
-"show": "Leila Hormozi",
-"date": "2026-12-09",
-"dur": 67,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "The faster they pay, the faster they get it",
-"id": "L8qMH7NL8jQ",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 61,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "There's nothing more frustrating for an entrepreneur than",
-"id": "1PQDN_M0BuY",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 26,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Don't look for the next opportunity until you've",
-"id": "43tKK_k_HZk",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 37,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Hire when the workload demands it and your team can train the new people",
-"id": "jIh8tKZlPBQ",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 45,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "The four ETFs in Sharran’s cash strategy",
-"id": "j3d0lY0R_8o",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 81,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "I had a leader in my company",
-"id": "dfp-odB9ISo",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 48,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "If you don't have the life you want",
-"id": "iFvj0D7ARa8",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 18,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Alex had a bunch of little things he",
-"id": "b6AwPXQXnNI",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 32,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Preparing the night before",
-"id": "76622UhdNo0",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 21,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "The biggest lie that people tell themselves is",
-"id": "qPdoXRLJ9f0",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 52,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "If you're trying to get in shape",
-"id": "xrnAVsT1UF0",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 24,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Clarify the role and expectations before deciding someone cannot do the job",
-"id": "Vbz-q4z19VE",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 31,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Keep the founder’s knowledge in the business",
-"id": "GrBarzl-AfQ",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 52,
-"cats": [
-"Founders",
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "Do you have like any business ideas?",
-"id": "D8vPjDwQLE4",
-"show": "Leila Hormozi",
-"date": "2026-12-08",
-"dur": 28,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "You're working on the wrong shit",
-"id": "sxROEACLc3A",
-"show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 38,
-"cats": [
-"Sales & marketing",
-"Leadership"
-]
-},
-{
-"title": "People in our world",
-"id": "828UF8oAKb8",
-"show": "Leila Hormozi",
-"date": "2026-12-07",
-"dur": 41,
 "cats": [
 "Sales & marketing",
 "Leadership"

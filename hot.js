@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-24",
  "label": "Today",
- "updated": "2026-12-24 12:03 IST",
+ "updated": "2026-12-24 19:51 IST",
  "items": [
   {
-   "title": "IFBA seeks regulatory action against misleading ‘No Palm Oil’ claims on food labels",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/ifba-seeks-regulatory-action-against-misleading-no-palm-oil-claims-on-food-labels/article71851600.ece",
-   "source": "BusinessLine",
+   "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+   "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+   "source": "Inc42",
+   "outlets": 4,
+   "why": "High technology expenses can directly increase your net financial losses over time."
+  },
+  {
+   "title": "India weighs easing pilot, fleet rules for new airlines: Report",
+   "url": "https://www.livemint.com/industry/india-weighs-easing-pilot-fleet-rules-for-new-airlines-report-11798092302923.html",
+   "source": "Mint",
+   "outlets": 4,
+   "why": "Potential regulatory changes could make it easier for new competitors to enter your market."
+  },
+  {
+   "title": "Banks seek to expand cyber insurance as AI risks mount",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms",
+   "source": "ET Industry",
    "outlets": 3,
-   "why": "Prevent competitors from using deceptive food labeling claims that could unfairly impact your market share."
+   "why": "Growing digital threats mean you may need broader insurance coverage to protect your operations."
   },
   {
-   "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
-   "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
-   "source": "Inc42",
-   "outlets": 2,
-   "why": "Stay informed about new artificial intelligence investment funds launched by industry peers for potential market opportunities."
+   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
+   "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
+   "source": "Entrackr",
+   "outlets": 3,
+   "why": "Early stage funding can help accelerate the growth and development of emerging enterprises."
   },
   {
-   "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
-   "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
-   "source": "The Hindu Business",
-   "outlets": 2,
-   "why": "Monitor official tax demands and regulatory compliance issues to protect your company from financial liabilities."
-  },
-  {
-   "title": "Aditya Birla seals Rs 17,200 crore Sprng Energy deal. Its next target is a 20 GW-plus renewables portfolio",
-   "url": "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Track major corporate acquisitions and strategic expansion plans to anticipate shifts in the renewable energy sector."
-  },
-  {
-   "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
-   "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/",
-   "source": "Inc42",
-   "outlets": 2,
-   "why": "Understand how sudden updates to payment system regulations can directly affect your transaction revenues."
+   "title": "Swara Baby Products crosses Rs 400 Cr revenue in Q2 FY27, profit rises 35%",
+   "url": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628",
+   "source": "Entrackr",
+   "outlets": 3,
+   "why": "Strong quarterly revenue and profit growth indicate your business model can scale successfully."
   }
  ]
 };
