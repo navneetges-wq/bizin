@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "label": "Today",
- "updated": "2026-12-23 19:47 IST",
+ "updated": "2026-12-24 12:03 IST",
  "items": [
   {
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-   "source": "YourStory",
+   "title": "IFBA seeks regulatory action against misleading ‘No Palm Oil’ claims on food labels",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/ifba-seeks-regulatory-action-against-misleading-no-palm-oil-claims-on-food-labels/article71851600.ece",
+   "source": "BusinessLine",
    "outlets": 3,
-   "why": "Foreign funding can help scale your food brand."
+   "why": "Prevent competitors from using deceptive food labeling claims that could unfairly impact your market share."
   },
   {
-   "title": "BlueGreen Ventures' maiden fund makes first investment in Battery Smart",
-   "url": "https://entrackr.com/snippets/bluegreen-ventures-maiden-fund-makes-first-investment-in-battery-smart-12939227",
-   "source": "Entrackr",
-   "outlets": 3,
-   "why": "New investment funds are actively backing emerging battery businesses."
+   "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+   "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Stay informed about new artificial intelligence investment funds launched by industry peers for potential market opportunities."
   },
   {
-   "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
-   "url": "https://www.businesstoday.in/india/story/jsw-eyes-rs-45000-crore-investment-in-singur-plans-ev-hub-18-years-after-tata-nano-exit-575026-2026-12-22?utm_source=rssfeed",
+   "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
+   "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
+   "source": "The Hindu Business",
+   "outlets": 2,
+   "why": "Monitor official tax demands and regulatory compliance issues to protect your company from financial liabilities."
+  },
+  {
+   "title": "Aditya Birla seals Rs 17,200 crore Sprng Energy deal. Its next target is a 20 GW-plus renewables portfolio",
+   "url": "https://www.businesstoday.in/industry/story/aditya-birla-seals-rs-17200-crore-sprng-energy-deal-its-next-target-is-a-20-gw-plus-renewables-portfolio-575147-2026-12-22?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 3,
-   "why": "Large conglomerates are planning massive regional investments for electric vehicle manufacturing."
+   "outlets": 2,
+   "why": "Track major corporate acquisitions and strategic expansion plans to anticipate shifts in the renewable energy sector."
   },
   {
-   "title": "India targets 24x7 affordable power in 2027, but Rs 7 lakh cr discoms' losses pose hurdle",
-   "url": "https://economictimes.indiatimes.com/industry/energy/power/india-targets-24x7-affordable-power-in-2027-but-rs-7-lakh-cr-discoms-losses-pose-hurdle/articleshow/136972169.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Financial losses in power distribution networks threaten national electricity goals."
-  },
-  {
-   "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3",
-   "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Fuel price reductions can impact local market competition and transport costs."
+   "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
+   "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Understand how sudden updates to payment system regulations can directly affect your transaction revenues."
   }
  ]
 };
