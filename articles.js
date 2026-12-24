@@ -6140,6 +6140,97 @@ window.ARTICLES = [
   "company": "Housing.com 2015"
  },
  {
+  "title": "ICICI Bank's Third-Quarter Profit Misses Forecasts",
+  "industry": "Banking",
+  "topics": [
+   "Growth",
+   "Operations",
+   "Strategy"
+  ],
+  "summary": "ICICI Bank missed profit expectations for the third quarter after increasing provisions for bad loans following a supervisory review by the Reserve Bank of India. Meanwhile, the bank's board approved the reappointment of current chief executive Sandeep Bakshi for another two years starting in October 2026.",
+  "keyNumbers": [
+   {
+    "label": "Standalone net profit",
+    "value": "113.18 billion Indian rupees"
+   },
+   {
+    "label": "Provisions",
+    "value": "25.56 billion rupees"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Recent Financial Performance and Profit Miss",
+    "paragraphs": [
+     "ICICI Bank reported a lower-than-expected standalone net profit of 113.18 billion Indian rupees for the three months ending in December. This figure fell short compared to the 117.92 billion rupees recorded during the same period a year earlier. Analysts had anticipated a higher profit of 123.54 billion rupees based on compiled data.",
+     "The primary reason for the profit miss was a sharp increase in financial provisions. Provisions more than doubled to reach 25.56 billion rupees for the quarter. This increase followed an annual supervisory review conducted by the Reserve Bank of India, which required the bank to boost contingencies.",
+     "Despite the profit shortfall, the institution experienced positive momentum in other financial areas. The bank's net interest income rose by 7.7% to 219.32 billion rupees, supported by an 11.5% increase in domestic loans. Furthermore, customer deposits grew by 9.2% during the same three-month period."
+    ]
+   },
+   {
+    "heading": "Regulatory Review and Asset Classification Issues",
+    "paragraphs": [
+     "The Reserve Bank of India's annual supervisory review uncovered specific classification issues within the bank's asset portfolio. Regulators found that certain assets previously classified as agriculture and eligible for priority sector status did not meet the required criteria. Loans belonging to these economic sectors typically carry lower capital and provisioning requirements.",
+     "According to ICICI executive director Sandeep Batra, loans worth between 200 billion and 250 billion rupees were found to be inaccurately classified. However, the bank emphasized that these specific loans were not delinquent. The institution successfully made the entire additional provision required by the banking regulator.",
+     "Prior to this review, the bank maintained a rural lending portfolio totaling 771 billion rupees as of September. The regulatory intervention highlights the strict oversight applied to asset categorization and priority sector lending compliance across major Indian financial institutions."
+    ]
+   },
+   {
+    "heading": "Leadership Continuity and Strategic Framework",
+    "paragraphs": [
+     "Amid these financial developments, the bank's board of directors approved the reappointment of current chief executive Sandeep Bakshi. His tenure has been extended for a further two years starting in October 2026. Bakshi has successfully led the institution since 2018.",
+     "The bank operates under a long-term strategy focused on risk-calibrated profitable growth rather than rapid balance sheet expansion. Its core operating philosophy rests on five guiding principles, which include return of capital, fair treatment for customers and the bank, agile risk management, and compliance with conscience.",
+     "To maintain operational efficiency and scalability, the institution continues to invest heavily in digital platforms and technology. Tools such as mobile applications and digital onboarding help keep acquisition and processing costs low while deepening customer relationships across retail and corporate segments."
+    ]
+   }
+  ],
+  "lessons": [
+   "Always maintain strict internal compliance checks for asset classifications to avoid unexpected regulatory provisions.",
+   "Prioritize risk-calibrated profitable growth over aggressive balance sheet expansion to ensure long-term resilience.",
+   "Invest consistently in digital platforms to streamline customer acquisition and lower operational processing costs."
+  ],
+  "tryThis": [
+   "Review your asset and categorization records regularly to ensure compliance with current industry regulations.",
+   "Implement digital onboarding tools to reduce transaction friction and lower operational overhead."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You face a sudden regulatory review that requires doubling your provisions for misclassified assets.",
+   "choices": [
+    "Absorb the required provisions immediately and strengthen internal compliance audits.",
+    "Contest the regulatory findings publicly and delay making additional financial provisions.",
+    "Curtail all lending activities entirely until market conditions stabilize completely."
+   ],
+   "actual": 0,
+   "what": "ICICI Bank made the entire additional provision required by the regulator while confirming that the affected loans were not delinquent.",
+   "lesson": "Proactively addressing regulatory requirements protects your institutional reputation and maintains stakeholder trust."
+  },
+  "sources": [
+   {
+    "title": "India's ICICI Bank misses quarterly profit expectations; reappoints CEO",
+    "url": "https://finance.yahoo.com/news/indias-icici-bank-misses-quarterly-113650973.html"
+   },
+   {
+    "title": "ICICI Bank Business Strategy in 2026 - The Strategy Story",
+    "url": "https://thestrategystory.com/blog/icici-bank-business-strategy-in-2026"
+   },
+   {
+    "title": "ICICI Bank's Corporate Strategy Drives Exceptional Growth | CA Aneesha Maloo posted on the topic | LinkedIn",
+    "url": "https://www.linkedin.com/posts/ca-aneesha-maloo-91a727243_banking-finance-corporatestrategy-activity-7472343118411931648-926i"
+   },
+   {
+    "title": "What is Growth Strategy and Future Prospects of ICICI Bank Company? – PortersFiveForce.com",
+    "url": "https://portersfiveforce.com/blogs/growth-strategy/icicibank"
+   }
+  ],
+  "id": "icicibank-20261224",
+  "brief": true,
+  "kind": "case",
+  "company": "ICICI Bank",
+  "auto": true,
+  "researched": "2026-12-24"
+ },
+ {
   "id": "ilfs",
   "kind": "failure",
   "status": "In insolvency",
