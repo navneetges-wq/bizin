@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "label": "Today",
- "updated": "2026-12-24 19:51 IST",
+ "updated": "2026-12-25 12:13 IST",
  "items": [
   {
-   "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
-   "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
-   "source": "Inc42",
-   "outlets": 4,
-   "why": "High technology expenses can directly increase your net financial losses over time."
-  },
-  {
-   "title": "India weighs easing pilot, fleet rules for new airlines: Report",
-   "url": "https://www.livemint.com/industry/india-weighs-easing-pilot-fleet-rules-for-new-airlines-report-11798092302923.html",
-   "source": "Mint",
-   "outlets": 4,
-   "why": "Potential regulatory changes could make it easier for new competitors to enter your market."
-  },
-  {
-   "title": "Banks seek to expand cyber insurance as AI risks mount",
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms",
-   "source": "ET Industry",
+   "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+   "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+   "source": "YourStory",
    "outlets": 3,
-   "why": "Growing digital threats mean you may need broader insurance coverage to protect your operations."
+   "why": "Smaller cities, AI, and quick commerce will expand retail."
   },
   {
-   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
-   "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
-   "source": "Entrackr",
+   "title": "India Weighs Easing Aviation Rules To Encourage New Airlines And Boost Competition | Reuters Report",
+   "url": "https://www.businesstoday.in/bt-tv/market-today/video/india-weighs-easing-aviation-rules-to-encourage-new-airlines-and-boost-competition-reuters-report-575555-2026-12-24?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 3,
-   "why": "Early stage funding can help accelerate the growth and development of emerging enterprises."
+   "why": "Easier aviation rules encourage new airlines and market competition."
   },
   {
-   "title": "Swara Baby Products crosses Rs 400 Cr revenue in Q2 FY27, profit rises 35%",
-   "url": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628",
-   "source": "Entrackr",
-   "outlets": 3,
-   "why": "Strong quarterly revenue and profit growth indicate your business model can scale successfully."
+   "title": "Dr Reddy’s CEO Erez Israeli resigns, to step down on March 31, 2027",
+   "url": "https://www.thehindubusinessline.com/companies/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027/article71855519.ece",
+   "source": "BusinessLine",
+   "outlets": 2,
+   "why": "The chief executive's departure brings leadership change."
+  },
+  {
+   "title": "Zouk raises Rs 135 crore led by Tata Capital to expand offline retail",
+   "url": "https://www.thehindubusinessline.com/companies/zouk-raises-rs-135-crore-led-by-tata-capital-to-expand-offline-retail/article71855433.ece",
+   "source": "BusinessLine",
+   "outlets": 2,
+   "why": "New funding helps grow physical retail stores."
+  },
+  {
+   "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+   "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
+   "source": "BusinessLine",
+   "outlets": 2,
+   "why": "Meeting clean energy targets requires massive yearly investments."
   }
  ]
 };

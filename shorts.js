@@ -533,16 +533,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The connection between Ichiro Suzuki and Disney+",
-"id": "6tlDEpIrfBc",
-"show": "Acquired",
-"date": "2026-08-26",
-"dur": 103,
-"cats": [
-"Business"
-]
-},
-{
 "title": "Marketing makes promises.",
 "id": "KpnxK4HtTX8",
 "show": "Alex Hormozi",
