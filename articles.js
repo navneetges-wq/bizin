@@ -3986,6 +3986,98 @@ window.ARTICLES = [
   "status": "Shut down"
  },
  {
+  "title": "Cars24 Scales Up: Profitability, AI, and IPO Plans",
+  "industry": "AutoTech / Used Vehicles",
+  "topics": [
+   "Growth",
+   "Operations",
+   "Strategy"
+  ],
+  "summary": "Cars24 has posted strong growth numbers with an annualised transaction GMV of roughly ₹11,000 crore while remaining EBITDA-positive. The used-vehicle platform is also leveraging artificial intelligence across its operations and preparing to file IPO papers after a reverse flip to India.",
+  "keyNumbers": [
+   {
+    "label": "August Transaction GMV",
+    "value": "₹937 crore"
+   },
+   {
+    "label": "Annualised GMV Run Rate",
+    "value": "₹11,000 crore"
+   },
+   {
+    "label": "Loan Disbursements in August",
+    "value": "₹415 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Strong Growth and Revenue Expansion",
+    "paragraphs": [
+     "Cars24 reported a robust performance in August, with transaction gross merchandise value reaching ₹937 crore. This figure represents a 37 percent increase compared to the same period in the previous year and an 11.1 percent jump from the prior month. These monthly results put the company on an annualised transaction run rate of approximately ₹11,000 crore.",
+     "Adjusted net revenue grew even faster than transaction volume, reaching ₹173 crore in August. This metric marks a 46 percent year-on-year growth rate and places the company's annualised net revenue run rate at over ₹2,000 crore. Executives noted that this faster revenue growth stems from expanding into the broader ownership journey, which includes vehicle financing, insurance, and additional services.",
+     "The lending arm of the business also expanded rapidly during the period under review. Cars24 disbursed ₹415 crore in loans during August, marking a 70 percent increase year-on-year. This lending activity establishes an annualised financing run rate of approximately ₹5,000 crore for the platform."
+    ]
+   },
+   {
+    "heading": "Artificial Intelligence and Operational Efficiency",
+    "paragraphs": [
+     "Artificial intelligence plays a central role in driving operating leverage across the company's various markets. Technology deployment has improved productivity metrics significantly, with revenue per full-time employee increasing by 52.3 percent year-on-year. Furthermore, artificial intelligence now writes 90 percent of the company's code and handles 100 percent of review coverage.",
+     "The firm has actively built internal micro-agents to streamline organizational workflows and map problems to personnel. During August alone, internal teams created 128 micro-agents such as Atlas, AIRO, and Chronicle. Leadership notes that these technological implementations allow the business to scale transaction volumes without proportionally increasing its cost base.",
+     "Chief financial officer Shivanshu Makkar emphasized that efficiency must accompany scale. The integration of advanced technological tools ensures that the company grows net revenue faster than operating costs. This strategy supports ongoing profitability across core markets while maintaining rigorous quality checks."
+    ]
+   },
+   {
+    "heading": "International Footprint and Upcoming IPO",
+    "paragraphs": [
+     "Beyond its domestic operations in India, Cars24 maintains active presences in international territories including the UAE and Australia. In the UAE market, the company remained profitable and captured roughly 7 percent of the used-car sector. Meanwhile, operations in Australia achieved steady growth of about 30 percent, with electric vehicles accounting for roughly 25 percent of that regional business.",
+     "The company is now preparing for a major corporate milestone following a reverse flip to India. According to its chief financial officer, the used-vehicle reseller expects to file its initial public offering papers by April. This move follows years of scaling its full-stack retail model, refurbishment laboratories, and financing infrastructure.",
+     "Founders and small business owners can observe how structured ecosystem expansion supports public market readiness. By evolving from a basic classifieds marketplace into a full-stack provider of credit, insurance, and inspections, Cars24 built a diversified revenue model capable of attracting public investors."
+    ]
+   }
+  ],
+  "lessons": [
+   "Expanding service offerings beyond basic transactions can increase net revenue faster than gross merchandise value.",
+   "Integrating financial services like vehicle loans at checkout creates high-value recurring revenue streams.",
+   "Deploying artificial intelligence tools for internal workflows can drastically improve employee productivity and operating leverage.",
+   "Transitioning from a pure marketplace to a full-stack model gives businesses tighter control over quality and margins."
+  ],
+  "tryThis": [
+   "Identify auxiliary services your customers need after purchasing your primary product and bundle them into your checkout flow.",
+   "Audit your daily operational bottlenecks to see where basic automation or AI tools can reduce manual effort and lower overhead costs."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You operate a growing retail business and need to decide how to allocate capital between geographical expansion and deepening financial services for existing customers.",
+   "choices": [
+    "Spread capital thin by launching retail storefronts in fifty new cities simultaneously.",
+    "Focus on depth over breadth by integrating financing and value-added services for current customers while scaling efficiently.",
+    "Pause all marketing initiatives and rely entirely on organic word-of-mouth growth."
+   ],
+   "actual": 1,
+   "what": "Cars24 chose to focus on depth over breadth, improving unit economics by layering credit, insurance, and refurbishment into the core purchase journey.",
+   "lesson": "Deepening customer lifetime value through integrated financial services yields healthier unit economics than reckless geographic expansion."
+  },
+  "sources": [
+   {
+    "title": "Cars24 expects to file IPO papers by April after reverse flip to India: CFO | IPO - Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/ipo/cars24-expects-to-file-ipo-papers-by-april-after-reverse-flip-to-india-cfo-126092700129_1.html"
+   },
+   {
+    "title": "Business News | Cars24 Annualised Transaction GMV Crosses RS.11,000 Crore as Profitable Growth and AI-led Operating Leverage Strengthen Across Markets | LatestLY",
+    "url": "https://www.latestly.com/agency-news/business-news-cars24-annualised-transaction-gmv-crosses-rs-11000-crore-as-profitable-growth-and-ai-led-operating-leverage-strengthen-across-markets-7601569.html/amp"
+   },
+   {
+    "title": "What is Growth Strategy and Future Prospects of CARS24 Company? – businessmodelcanvastemplate.com",
+    "url": "https://businessmodelcanvastemplate.com/blogs/growth-strategy/cars24-growth-strategy"
+   }
+  ],
+  "id": "cars24-20261225",
+  "brief": true,
+  "kind": "case",
+  "company": "cars24",
+  "auto": true,
+  "researched": "2026-12-25"
+ },
+ {
   "id": "chaayos",
   "kind": "case",
   "brief": true,
