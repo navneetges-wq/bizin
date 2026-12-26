@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-25",
- "label": "Yesterday",
- "updated": "2026-12-26 11:57 IST",
+ "date": "2026-12-26",
+ "label": "Today",
+ "updated": "2026-12-26 19:14 IST",
  "items": [
   {
-   "title": "Sarvam AI FY26 results: Net loss widens to ₹366 crore as GPU and infrastructure spending surges six-fold",
-   "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html",
-   "source": "Mint",
-   "outlets": 6,
-   "why": "Heavy spending on technology infrastructure can significantly increase your company's net losses."
-  },
-  {
-   "title": "Skyroot to invest Rs 400 crore in 295-acre campus in Tirupati to scale up rocket production",
-   "url": "https://economictimes.indiatimes.com/tech/funding/skyroot-to-invest-rs-400-crore-in-295-acre-campus-in-tirupati-to-scale-up-rocket-production/articleshow/137043589.cms",
-   "source": "ET Startups",
-   "outlets": 4,
-   "why": "Making major capital investments in facilities allows you to scale up production capacity."
-  },
-  {
-   "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-   "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+   "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
+   "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
    "source": "YourStory",
-   "outlets": 3,
-   "why": "Emerging markets and new technologies can drive steady growth in the retail sector."
+   "outlets": 2,
+   "why": "Security threats can suddenly make important government websites unavailable."
   },
   {
-   "title": "India needs Rs 2.5 lakh crore annual investment in renewables from 2027 to meet 500-GW target",
-   "url": "https://economictimes.indiatimes.com/industry/renewables/india-needs-rs-2-5-lakh-crore-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/articleshow/137034083.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Meeting renewable energy targets requires massive annual capital investment."
-  },
-  {
-   "title": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital; ₹700 cr fund to back AI and deeptech startups",
-   "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html",
+   "title": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
+   "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html",
    "source": "Mint",
-   "outlets": 3,
-   "why": "Founders can launch new venture capital funds to invest in emerging technology startups."
+   "outlets": 2,
+   "why": "Financial disputes and unpaid employee wages can create operational uncertainty."
+  },
+  {
+   "title": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
+   "url": "https://www.livemint.com/companies/news/spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-vacate-office-space-at-some-airports-what-we-know-so-far-11798266986202.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "A cash shortage can force businesses to lose their office spaces."
+  },
+  {
+   "title": "Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said",
+   "url": "https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Real estate sales can generate significant revenue through government auctions."
+  },
+  {
+   "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+   "url": "https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece",
+   "source": "BusinessLine Tech",
+   "outlets": 2,
+   "why": "Immigration application trends can shift dramatically between different years."
   }
  ]
 };
