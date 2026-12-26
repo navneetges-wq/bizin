@@ -1528,11 +1528,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "\"What Should I Sell?\"",
-"id": "uJxsJd-TjkY",
+"title": "I call it the C.L.O.S.E.R Framework.",
+"id": "WGBxiocevNQ",
 "show": "Alex Hormozi",
-"date": "2026-12-22",
-"dur": 44,
+"date": "2026-12-23",
+"dur": 76,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -1967,14 +1967,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Solve rich people’s problems. They pay better.",
-"id": "3We0vgIhvbE",
+"title": "\"What Should I Sell?\"",
+"id": "uJxsJd-TjkY",
 "show": "Alex Hormozi",
 "date": "2026-12-22",
-"dur": 26,
+"dur": 44,
 "cats": [
 "Founders",
-"Money",
 "Sales & marketing"
 ],
 "people": [
@@ -2409,13 +2408,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You can always build another business. But not another reputation.",
-"id": "cvKwZGkPM6E",
+"title": "Solve rich people’s problems. They pay better.",
+"id": "3We0vgIhvbE",
 "show": "Alex Hormozi",
-"date": "2026-12-21",
-"dur": 68,
+"date": "2026-12-22",
+"dur": 26,
 "cats": [
 "Founders",
+"Money",
 "Sales & marketing"
 ],
 "people": [
@@ -2832,11 +2832,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You got the card that means you have to work twice as hard.",
-"id": "fYK9t4UIJUs",
+"title": "You can always build another business. But not another reputation.",
+"id": "cvKwZGkPM6E",
 "show": "Alex Hormozi",
 "date": "2026-12-21",
-"dur": 30,
+"dur": 68,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3263,11 +3263,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Sometimes you have to enjoy what you saved up for.",
-"id": "V1YNaHOUEgU",
+"title": "You got the card that means you have to work twice as hard.",
+"id": "fYK9t4UIJUs",
 "show": "Alex Hormozi",
-"date": "2026-12-20",
-"dur": 27,
+"date": "2026-12-21",
+"dur": 30,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -3687,11 +3687,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Learning is the same condition, new behavior.",
-"id": "E-iIpl4kE44",
+"title": "Sometimes you have to enjoy what you saved up for.",
+"id": "V1YNaHOUEgU",
 "show": "Alex Hormozi",
-"date": "2026-12-19",
-"dur": 43,
+"date": "2026-12-20",
+"dur": 27,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4119,11 +4119,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Recover your costs in 30 days so you can go get another customer.",
-"id": "Uh0ZqZppIy0",
+"title": "Learning is the same condition, new behavior.",
+"id": "E-iIpl4kE44",
 "show": "Alex Hormozi",
 "date": "2026-12-19",
-"dur": 32,
+"dur": 43,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4499,11 +4499,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "40 VS 333 Stores?",
-"id": "oy68bZKF6lI",
+"title": "Recover your costs in 30 days so you can go get another customer.",
+"id": "Uh0ZqZppIy0",
 "show": "Alex Hormozi",
 "date": "2026-12-19",
-"dur": 172,
+"dur": 32,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -4868,11 +4868,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "People complained, but they didn't stop buying.",
-"id": "hSDW6bF7N5U",
+"title": "40 VS 333 Stores?",
+"id": "oy68bZKF6lI",
 "show": "Alex Hormozi",
-"date": "2026-12-18",
-"dur": 38,
+"date": "2026-12-19",
+"dur": 172,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5229,11 +5229,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "No one's even thinking about you.",
-"id": "eA-RyxSHsCQ",
+"title": "People complained, but they didn't stop buying.",
+"id": "hSDW6bF7N5U",
 "show": "Alex Hormozi",
-"date": "2026-12-17",
-"dur": 58,
+"date": "2026-12-18",
+"dur": 38,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5570,11 +5570,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Most business problems get fixed with better people.",
-"id": "Z3ck4B312I8",
+"title": "No one's even thinking about you.",
+"id": "eA-RyxSHsCQ",
 "show": "Alex Hormozi",
 "date": "2026-12-17",
-"dur": 100,
+"dur": 58,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -5892,11 +5892,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "There's only one way you go in service, which is up.",
-"id": "nkqbZygvHNM",
+"title": "Most business problems get fixed with better people.",
+"id": "Z3ck4B312I8",
 "show": "Alex Hormozi",
 "date": "2026-12-17",
-"dur": 54,
+"dur": 100,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -6222,10 +6222,10 @@ window.SHORTS = [
 ]
 },
 {
-"title": "$1 Billion A Year Doesn't Sound Bad..",
-"id": "eOUqaM7WrmU",
+"title": "There's only one way you go in service, which is up.",
+"id": "nkqbZygvHNM",
 "show": "Alex Hormozi",
-"date": "2026-12-16",
+"date": "2026-12-17",
 "dur": 54,
 "cats": [
 "Founders",
@@ -6524,11 +6524,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Get clear on what good looks like in practice.",
-"id": "QWW2EHEu1-M",
+"title": "$1 Billion A Year Doesn't Sound Bad..",
+"id": "eOUqaM7WrmU",
 "show": "Alex Hormozi",
 "date": "2026-12-16",
-"dur": 82,
+"dur": 54,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -6825,11 +6825,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You will never be legitimate to the ignorant.",
-"id": "mWI1WHlDU7o",
+"title": "Get clear on what good looks like in practice.",
+"id": "QWW2EHEu1-M",
 "show": "Alex Hormozi",
-"date": "2026-12-15",
-"dur": 37,
+"date": "2026-12-16",
+"dur": 82,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7121,11 +7121,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You don’t need cheaper traffic.",
-"id": "cWnHXhJP8-U",
+"title": "You will never be legitimate to the ignorant.",
+"id": "mWI1WHlDU7o",
 "show": "Alex Hormozi",
 "date": "2026-12-15",
-"dur": 49,
+"dur": 37,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7368,11 +7368,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If somebody else can figure it out, so can you.",
-"id": "lZmJ0KW1RY4",
+"title": "You don’t need cheaper traffic.",
+"id": "cWnHXhJP8-U",
 "show": "Alex Hormozi",
 "date": "2026-12-15",
-"dur": 37,
+"dur": 49,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7622,11 +7622,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Let Your People Know",
-"id": "p2mj3WMmSbE",
+"title": "If somebody else can figure it out, so can you.",
+"id": "lZmJ0KW1RY4",
 "show": "Alex Hormozi",
-"date": "2026-12-14",
-"dur": 23,
+"date": "2026-12-15",
+"dur": 37,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -7843,11 +7843,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Learn what one person can teach you, then go learn from the next.",
-"id": "dplx0vHq7zQ",
+"title": "Let Your People Know",
+"id": "p2mj3WMmSbE",
 "show": "Alex Hormozi",
 "date": "2026-12-14",
-"dur": 48,
+"dur": 23,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8067,15 +8067,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "A four-person team is harder to lose than one person with all the customers.",
-"id": "Rd2I6WolGUw",
+"title": "Learn what one person can teach you, then go learn from the next.",
+"id": "dplx0vHq7zQ",
 "show": "Alex Hormozi",
 "date": "2026-12-14",
-"dur": 19,
+"dur": 48,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
@@ -8274,15 +8273,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
-"id": "pNbs2IqpO-k",
+"title": "A four-person team is harder to lose than one person with all the customers.",
+"id": "Rd2I6WolGUw",
 "show": "Alex Hormozi",
-"date": "2026-12-13",
-"dur": 62,
+"date": "2026-12-14",
+"dur": 19,
 "cats": [
 "Founders",
 "Sales & marketing",
-"Startups & AI"
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
@@ -8461,14 +8460,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "No one wants to buy software, but everyone wants their problems to go away.",
-"id": "vopNJmlwhF0",
+"title": "In a world of infinite AI labor and intelligence, the last valuable thing a human will get paid to",
+"id": "pNbs2IqpO-k",
 "show": "Alex Hormozi",
 "date": "2026-12-13",
-"dur": 28,
+"dur": 62,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Startups & AI"
 ],
 "people": [
 "Alex Hormozi"
@@ -8626,11 +8626,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Learn something that people want to buy from you.",
-"id": "TEdFn_zfaUw",
+"title": "No one wants to buy software, but everyone wants their problems to go away.",
+"id": "vopNJmlwhF0",
 "show": "Alex Hormozi",
 "date": "2026-12-13",
-"dur": 31,
+"dur": 28,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8779,11 +8779,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Don't reach out to one person and decide it doesn't work.",
-"id": "y1WghyQ34ys",
+"title": "Learn something that people want to buy from you.",
+"id": "TEdFn_zfaUw",
 "show": "Alex Hormozi",
-"date": "2026-12-12",
-"dur": 33,
+"date": "2026-12-13",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -8910,11 +8910,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Learn. To. Sell.",
-"id": "eTuqlke7txo",
+"title": "Don't reach out to one person and decide it doesn't work.",
+"id": "y1WghyQ34ys",
 "show": "Alex Hormozi",
 "date": "2026-12-12",
-"dur": 54,
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9018,8 +9018,8 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do these four walls work without you?",
-"id": "OfE-cibNmCQ",
+"title": "Learn. To. Sell.",
+"id": "eTuqlke7txo",
 "show": "Alex Hormozi",
 "date": "2026-12-12",
 "dur": 54,
@@ -9130,11 +9130,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Software is not inherently valuable.",
-"id": "K6M0BfcAaZQ",
+"title": "Do these four walls work without you?",
+"id": "OfE-cibNmCQ",
 "show": "Alex Hormozi",
-"date": "2026-12-11",
-"dur": 34,
+"date": "2026-12-12",
+"dur": 54,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9219,11 +9219,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Sell the solution, then solve the problem as fast as you can.",
-"id": "4VNzxy5Bqio",
+"title": "Software is not inherently valuable.",
+"id": "K6M0BfcAaZQ",
 "show": "Alex Hormozi",
 "date": "2026-12-11",
-"dur": 43,
+"dur": 34,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9297,11 +9297,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
-"id": "-O2RK8yWd-k",
+"title": "Sell the solution, then solve the problem as fast as you can.",
+"id": "4VNzxy5Bqio",
 "show": "Alex Hormozi",
 "date": "2026-12-11",
-"dur": 99,
+"dur": 43,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9374,11 +9374,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You can’t wish for both growth and comfort.",
-"id": "ELeTUVOpels",
+"title": "I’ll send you our scaling roadmap just comment “map” to see at what level you need help scaling your",
+"id": "-O2RK8yWd-k",
 "show": "Alex Hormozi",
-"date": "2026-12-10",
-"dur": 71,
+"date": "2026-12-11",
+"dur": 99,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9441,11 +9441,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "It's the stack of skills that creates exceptional outcomes.",
-"id": "vXUXeUyKHEo",
+"title": "You can’t wish for both growth and comfort.",
+"id": "ELeTUVOpels",
 "show": "Alex Hormozi",
 "date": "2026-12-10",
-"dur": 30,
+"dur": 71,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9507,11 +9507,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You can start a local business with almost no dollars out of pocket.",
-"id": "MCW41p7-6jU",
+"title": "It's the stack of skills that creates exceptional outcomes.",
+"id": "vXUXeUyKHEo",
 "show": "Alex Hormozi",
 "date": "2026-12-10",
-"dur": 36,
+"dur": 30,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9573,15 +9573,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The team that gets better the fastest wins.",
-"id": "3EgsWKDlHNk",
+"title": "You can start a local business with almost no dollars out of pocket.",
+"id": "MCW41p7-6jU",
 "show": "Alex Hormozi",
-"date": "2026-12-09",
-"dur": 37,
+"date": "2026-12-10",
+"dur": 36,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
@@ -9641,14 +9640,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "State the facts and tell the truth.",
-"id": "OyC3KF8Q7AU",
+"title": "The team that gets better the fastest wins.",
+"id": "3EgsWKDlHNk",
 "show": "Alex Hormozi",
 "date": "2026-12-09",
-"dur": 72,
+"dur": 37,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
@@ -9708,11 +9708,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "I will not get into a business with less than 80% gross margins.",
-"id": "6h8m7BmoHiE",
+"title": "State the facts and tell the truth.",
+"id": "OyC3KF8Q7AU",
 "show": "Alex Hormozi",
-"date": "2026-12-08",
-"dur": 40,
+"date": "2026-12-09",
+"dur": 72,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9765,11 +9765,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "The key to everything:",
-"id": "zuC92A9c_mc",
+"title": "I will not get into a business with less than 80% gross margins.",
+"id": "6h8m7BmoHiE",
 "show": "Alex Hormozi",
 "date": "2026-12-08",
-"dur": 45,
+"dur": 40,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9821,15 +9821,14 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Focus first on what people do, not why you think they do it.",
-"id": "oFdDKBZXDPU",
+"title": "The key to everything:",
+"id": "zuC92A9c_mc",
 "show": "Alex Hormozi",
 "date": "2026-12-08",
-"dur": 82,
+"dur": 45,
 "cats": [
 "Founders",
-"Sales & marketing",
-"Leadership"
+"Sales & marketing"
 ],
 "people": [
 "Alex Hormozi"
@@ -9868,14 +9867,15 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Stop selling out of your own wallet.",
-"id": "h19diIw8Le0",
+"title": "Focus first on what people do, not why you think they do it.",
+"id": "oFdDKBZXDPU",
 "show": "Alex Hormozi",
-"date": "2026-12-07",
-"dur": 39,
+"date": "2026-12-08",
+"dur": 82,
 "cats": [
 "Founders",
-"Sales & marketing"
+"Sales & marketing",
+"Leadership"
 ],
 "people": [
 "Alex Hormozi"
@@ -9914,11 +9914,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Squeeze your pipeline when the calendar is full, too.",
-"id": "9JLSLgjUgdQ",
+"title": "Stop selling out of your own wallet.",
+"id": "h19diIw8Le0",
 "show": "Alex Hormozi",
 "date": "2026-12-07",
-"dur": 31,
+"dur": 39,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9960,11 +9960,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "You cannot have it all. You have to make trades.",
-"id": "UOLv6nWmvVc",
+"title": "Squeeze your pipeline when the calendar is full, too.",
+"id": "9JLSLgjUgdQ",
 "show": "Alex Hormozi",
-"date": "2026-12-06",
-"dur": 84,
+"date": "2026-12-07",
+"dur": 31,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -9996,11 +9996,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do only one thing + do it for a very long time = getting whatever you want",
-"id": "o-hKd8TCnOE",
+"title": "You cannot have it all. You have to make trades.",
+"id": "UOLv6nWmvVc",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 35,
+"dur": 84,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -10031,11 +10031,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Diminishing returns are still returns.",
-"id": "whrC1TA46Ok",
+"title": "Do only one thing + do it for a very long time = getting whatever you want",
+"id": "o-hKd8TCnOE",
 "show": "Alex Hormozi",
 "date": "2026-12-06",
-"dur": 33,
+"dur": 35,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -10066,11 +10066,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Make prepaying faster, easier, or less risky.",
-"id": "F4LitbfStNM",
+"title": "Diminishing returns are still returns.",
+"id": "whrC1TA46Ok",
 "show": "Alex Hormozi",
-"date": "2026-12-05",
-"dur": 69,
+"date": "2026-12-06",
+"dur": 33,
 "cats": [
 "Founders",
 "Sales & marketing"
@@ -10102,11 +10102,11 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Do so much volume it would be unreasonable for you to fail.",
-"id": "k6QnyQh-WN8",
+"title": "Make prepaying faster, easier, or less risky.",
+"id": "F4LitbfStNM",
 "show": "Alex Hormozi",
 "date": "2026-12-05",
-"dur": 100,
+"dur": 69,
 "cats": [
 "Founders",
 "Sales & marketing"
