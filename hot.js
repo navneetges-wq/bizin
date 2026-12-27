@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "label": "Today",
- "updated": "2026-12-26 19:14 IST",
+ "updated": "2026-12-27 11:47 IST",
  "items": [
   {
-   "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
-   "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
-   "source": "YourStory",
-   "outlets": 2,
-   "why": "Security threats can suddenly make important government websites unavailable."
-  },
-  {
-   "title": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
-   "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html",
+   "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+   "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "Financial disputes and unpaid employee wages can create operational uncertainty."
+   "why": "Regulatory approval lets you buy a lending business completely."
   },
   {
-   "title": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
-   "url": "https://www.livemint.com/companies/news/spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-vacate-office-space-at-some-airports-what-we-know-so-far-11798266986202.html",
+   "title": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now",
+   "url": "https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "A cash shortage can force businesses to lose their office spaces."
+   "why": "Litigation changes allow you to seek different outcomes from courts."
   },
   {
-   "title": "Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said",
-   "url": "https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html",
+   "title": "Tesla delivers first steering-wheel-less Cybercab: Why YouTuber MKBHD says Musk hasn't won their bet yet",
+   "url": "https://www.livemint.com/companies/people/tesla-delivers-first-steering-wheel-less-cybercab-why-youtuber-mkbhd-says-musk-hasnt-won-their-bet-yet-11798345657009.html",
    "source": "Mint",
-   "outlets": 2,
-   "why": "Real estate sales can generate significant revenue through government auctions."
+   "outlets": 1,
+   "why": "Product design shifts without steering wheels spark ongoing public wagers."
   },
   {
-   "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
-   "url": "https://www.thehindubusinessline.com/info-tech/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71858633.ece",
-   "source": "BusinessLine Tech",
-   "outlets": 2,
-   "why": "Immigration application trends can shift dramatically between different years."
+   "title": "Not a criminal case under Section 420: NoBroker wins cheating lawsuit against property broker; here's what happened",
+   "url": "https://www.livemint.com/companies/news/not-a-criminal-case-under-section-420-nobroker-wins-cheating-lawsuit-against-property-broker-heres-what-happened-11798345921649.html",
+   "source": "Mint",
+   "outlets": 1,
+   "why": "Legal victories clear your company name of cheating accusations."
+  },
+  {
+   "title": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
+   "url": "https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html",
+   "source": "Mint",
+   "outlets": 1,
+   "why": "Massive financial hurdles exist when expanding artificial intelligence operations."
   }
  ]
 };

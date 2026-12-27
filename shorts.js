@@ -15,6 +15,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "My kids' school grades",
+"id": "n6Oqqfl7wTI",
+"show": "Dan Martell",
+"date": "2026-12-26",
+"dur": 24,
+"cats": [
+"Business"
+]
+},
+{
 "title": "What Went Wrong With Goa's Tourism Culture?",
 "id": "cXDwKh1KnIM",
 "show": "WTF is…",
@@ -24,16 +34,6 @@ window.SHORTS = [
 "Founders",
 "Leadership",
 "India"
-]
-},
-{
-"title": "I asked ChatGPT how it would destroy young men",
-"id": "dIQdFODxKmo",
-"show": "Dan Martell",
-"date": "2026-12-25",
-"dur": 55,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -547,6 +547,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I asked ChatGPT how it would destroy young men",
+"id": "dIQdFODxKmo",
+"show": "Dan Martell",
+"date": "2026-12-25",
+"dur": 55,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Building Something Is An Act Of Creation",
 "id": "sAqTWHgnSXQ",
 "show": "WTF is…",
@@ -555,16 +565,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "How to improve your life (this is what I tell my kids)",
-"id": "If9vil10SGk",
-"show": "Dan Martell",
-"date": "2026-12-24",
-"dur": 26,
-"cats": [
-"Business"
 ]
 },
 {
@@ -1041,6 +1041,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to improve your life (this is what I tell my kids)",
+"id": "If9vil10SGk",
+"show": "Dan Martell",
+"date": "2026-12-24",
+"dur": 26,
+"cats": [
+"Business"
+]
+},
+{
 "title": "We Wanted To Build A Unicorn Before 30",
 "id": "lU223oh_CuI",
 "show": "WTF is…",
@@ -1050,16 +1060,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "Good, Better, Best (AI EDITION)",
-"id": "dfxrttlPIhA",
-"show": "Dan Martell",
-"date": "2026-12-23",
-"dur": 56,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -1531,6 +1531,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Good, Better, Best (AI EDITION)",
+"id": "dfxrttlPIhA",
+"show": "Dan Martell",
+"date": "2026-12-23",
+"dur": 56,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Thanks For Doing A Panel Like This | WTF is the Other Side of Entrepreneurship?",
 "id": "ukkSBhUvEw8",
 "show": "WTF is…",
@@ -1539,16 +1549,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "3 gifts to make more money (people always forget #3)",
-"id": "30sV3V1yKIQ",
-"show": "Dan Martell",
-"date": "2026-12-22",
-"dur": 45,
-"cats": [
-"Money"
 ]
 },
 {
@@ -1969,6 +1969,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "$20 or a Mystery Box? (he sent us a video later)",
+"id": "ZWu9RV6U998",
+"show": "Dan Martell",
+"date": "2026-12-23",
+"dur": 39,
+"cats": [
+"Business"
+]
+},
+{
 "title": "The Best Independent Coffee Shops In India",
 "id": "0am64zw2RPg",
 "show": "WTF is…",
@@ -1977,16 +1987,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "AI vs Human (Is your job safe?)",
-"id": "8nSkMnM3vv0",
-"show": "Dan Martell",
-"date": "2026-12-21",
-"dur": 26,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -2409,6 +2409,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "3 gifts to make more money (people always forget #3)",
+"id": "30sV3V1yKIQ",
+"show": "Dan Martell",
+"date": "2026-12-22",
+"dur": 45,
+"cats": [
+"Money"
+]
+},
+{
 "title": "How to Hire Staff for Your Coffee Shop",
 "id": "Oc2XHeEozG8",
 "show": "WTF is…",
@@ -2418,16 +2428,6 @@ window.SHORTS = [
 "Founders",
 "Leadership",
 "India"
-]
-},
-{
-"title": "NEVER say these words",
-"id": "eUrE6yH2Y0I",
-"show": "Dan Martell",
-"date": "2026-12-21",
-"dur": 22,
-"cats": [
-"Business"
 ]
 },
 {
@@ -2832,6 +2832,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI vs Human (Is your job safe?)",
+"id": "8nSkMnM3vv0",
+"show": "Dan Martell",
+"date": "2026-12-21",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "What Would You Do With $100 Million?",
 "id": "_t7K4tS25Xw",
 "show": "WTF is…",
@@ -2840,16 +2850,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "AI DOs vs DON'Ts",
-"id": "YAwbmUYdJck",
-"show": "Dan Martell",
-"date": "2026-12-20",
-"dur": 39,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3265,6 +3265,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "NEVER say these words",
+"id": "eUrE6yH2Y0I",
+"show": "Dan Martell",
+"date": "2026-12-21",
+"dur": 22,
+"cats": [
+"Business"
+]
+},
+{
 "title": "How I Co-founded Blue Tokai | Matt Chitaranjan",
 "id": "sLR_GI-9XAY",
 "show": "WTF is…",
@@ -3273,16 +3283,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "ADHD + ChatGPT Skydive will make you a weapon",
-"id": "ksgcaknECVY",
-"show": "Dan Martell",
-"date": "2026-12-19",
-"dur": 41,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -3688,6 +3688,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI DOs vs DON'Ts",
+"id": "YAwbmUYdJck",
+"show": "Dan Martell",
+"date": "2026-12-20",
+"dur": 39,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "AI Is Changing the Value of Original Writing",
 "id": "YsUVnhKSBTM",
 "show": "WTF is…",
@@ -3697,16 +3707,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "AI will replace these 3 jobs in 2027",
-"id": "y5JZQz9SqiI",
-"show": "Dan Martell",
-"date": "2026-12-19",
-"dur": 44,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4120,6 +4120,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "ADHD + ChatGPT Skydive will make you a weapon",
+"id": "ksgcaknECVY",
+"show": "Dan Martell",
+"date": "2026-12-19",
+"dur": 41,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Why premium cafés won't sell ₹100 coffee",
 "id": "-gDhMgbiCIQ",
 "show": "WTF is…",
@@ -4129,16 +4139,6 @@ window.SHORTS = [
 "Founders",
 "Sales & marketing",
 "India"
-]
-},
-{
-"title": "6 Christmas gifts under $100 to make you hyper productive",
-"id": "n8TE0ouhaAY",
-"show": "Dan Martell",
-"date": "2026-12-18",
-"dur": 63,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -4503,6 +4503,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI will replace these 3 jobs in 2027",
+"id": "y5JZQz9SqiI",
+"show": "Dan Martell",
+"date": "2026-12-19",
+"dur": 44,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Indian Coffee Is Taking Over",
 "id": "amgAY4n7UFg",
 "show": "WTF is…",
@@ -4511,16 +4521,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "You need to STACK your AI",
-"id": "Dj3c_7lEmJk",
-"show": "Dan Martell",
-"date": "2026-12-18",
-"dur": 30,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -4869,6 +4869,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "6 Christmas gifts under $100 to make you hyper productive",
+"id": "n8TE0ouhaAY",
+"show": "Dan Martell",
+"date": "2026-12-18",
+"dur": 63,
+"cats": [
+"Leadership"
+]
+},
+{
 "title": "Kiran Mazumdar-Shaw: \"My Father Created Kingfisher\"",
 "id": "f37YueT3zDk",
 "show": "WTF is…",
@@ -4880,16 +4890,6 @@ window.SHORTS = [
 ],
 "people": [
 "Kiran Mazumdar-Shaw"
-]
-},
-{
-"title": "The $100M AI Stack",
-"id": "3uKyu2xw7Tk",
-"show": "Dan Martell",
-"date": "2026-12-17",
-"dur": 52,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5230,6 +5230,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You need to STACK your AI",
+"id": "Dj3c_7lEmJk",
+"show": "Dan Martell",
+"date": "2026-12-18",
+"dur": 30,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Why India's Black Money Always Ends Up in Real Estate",
 "id": "lQEez_mS6XE",
 "show": "WTF is…",
@@ -5239,16 +5249,6 @@ window.SHORTS = [
 "Founders",
 "Money",
 "India"
-]
-},
-{
-"title": "How to sell to ANYONE",
-"id": "avTthCnRIbE",
-"show": "Dan Martell",
-"date": "2026-12-17",
-"dur": 21,
-"cats": [
-"Sales & marketing"
 ]
 },
 {
@@ -5571,6 +5571,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "The $100M AI Stack",
+"id": "3uKyu2xw7Tk",
+"show": "Dan Martell",
+"date": "2026-12-17",
+"dur": 52,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "\"More Money Doesn't Bring Happiness\"",
 "id": "IJPg8nkcSIk",
 "show": "WTF is…",
@@ -5580,16 +5590,6 @@ window.SHORTS = [
 "Founders",
 "Money",
 "India"
-]
-},
-{
-"title": "AI Life Hacks",
-"id": "PeB2CwYsxBk",
-"show": "Dan Martell",
-"date": "2026-12-16",
-"dur": 51,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -5893,6 +5893,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to sell to ANYONE",
+"id": "avTthCnRIbE",
+"show": "Dan Martell",
+"date": "2026-12-17",
+"dur": 21,
+"cats": [
+"Sales & marketing"
+]
+},
+{
 "title": "THE INDIAN DREAM",
 "id": "GXTp1cs9Xkg",
 "show": "WTF is…",
@@ -5901,16 +5911,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "You NEED to try ChatGPT SKYDIVE",
-"id": "nsJCrKU1THI",
-"show": "Dan Martell",
-"date": "2026-12-16",
-"dur": 46,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -6217,6 +6217,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI Life Hacks",
+"id": "PeB2CwYsxBk",
+"show": "Dan Martell",
+"date": "2026-12-16",
+"dur": 51,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Is AI Good For Luxury Brands?",
 "id": "c5clGd7HFeU",
 "show": "WTF is…",
@@ -6227,16 +6237,6 @@ window.SHORTS = [
 "Sales & marketing",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "Shutting down the office for Dunesday?",
-"id": "znPE9ZZmQKg",
-"show": "Dan Martell",
-"date": "2026-12-15",
-"dur": 55,
-"cats": [
-"Business"
 ]
 },
 {
@@ -6525,6 +6525,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You NEED to try ChatGPT SKYDIVE",
+"id": "nsJCrKU1THI",
+"show": "Dan Martell",
+"date": "2026-12-16",
+"dur": 46,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "India's Next Big Habit Change",
 "id": "VyYzatbMSb8",
 "show": "WTF is…",
@@ -6534,16 +6544,6 @@ window.SHORTS = [
 "Founders",
 "Leadership",
 "India"
-]
-},
-{
-"title": "Are these jobs chill, or do they give you emotional scarring?",
-"id": "w8pB303n3BU",
-"show": "Dan Martell",
-"date": "2026-12-15",
-"dur": 41,
-"cats": [
-"Business"
 ]
 },
 {
@@ -6829,6 +6829,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Shutting down the office for Dunesday?",
+"id": "znPE9ZZmQKg",
+"show": "Dan Martell",
+"date": "2026-12-15",
+"dur": 55,
+"cats": [
+"Business"
+]
+},
+{
 "title": "The Funniest Short You'll Watch Today",
 "id": "LSf5MU2U-1g",
 "show": "WTF is…",
@@ -6837,16 +6847,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "How can you tell if I'm AI?",
-"id": "yKn09OvDcUM",
-"show": "Dan Martell",
-"date": "2026-12-15",
-"dur": 52,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7134,6 +7134,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Are these jobs chill, or do they give you emotional scarring?",
+"id": "w8pB303n3BU",
+"show": "Dan Martell",
+"date": "2026-12-15",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
 "title": "What Makes Plaksha University Different?",
 "id": "OSElpbjwcOc",
 "show": "WTF is…",
@@ -7142,16 +7152,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Who wants to be a millionaire?",
-"id": "Ho3rS8VGFoE",
-"show": "Dan Martell",
-"date": "2026-12-14",
-"dur": 68,
-"cats": [
-"Business"
 ]
 },
 {
@@ -7382,6 +7382,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How can you tell if I'm AI?",
+"id": "yKn09OvDcUM",
+"show": "Dan Martell",
+"date": "2026-12-15",
+"dur": 52,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "How Nikita Bier Sold Two Viral Social Apps to Facebook and Discord",
 "id": "8qv6tsI62ek",
 "show": "WTF is…",
@@ -7391,16 +7401,6 @@ window.SHORTS = [
 "Founders",
 "Sales & marketing",
 "India"
-]
-},
-{
-"title": "Is Prompting AI dead in 2027?",
-"id": "XTpK91ve2TA",
-"show": "Dan Martell",
-"date": "2026-12-14",
-"dur": 26,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7630,6 +7630,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Who wants to be a millionaire?",
+"id": "Ho3rS8VGFoE",
+"show": "Dan Martell",
+"date": "2026-12-14",
+"dur": 68,
+"cats": [
+"Business"
+]
+},
+{
 "title": "1 Opportunity That Changed Ritesh Agarwal's Life",
 "id": "99Plmx-RO_A",
 "show": "WTF is…",
@@ -7641,16 +7651,6 @@ window.SHORTS = [
 ],
 "people": [
 "Ritesh Agarwal"
-]
-},
-{
-"title": "AI can do pretty much everything, except THIS",
-"id": "bw2MTx62aBc",
-"show": "Dan Martell",
-"date": "2026-12-13",
-"dur": 42,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -7854,6 +7854,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Is Prompting AI dead in 2027?",
+"id": "XTpK91ve2TA",
+"show": "Dan Martell",
+"date": "2026-12-14",
+"dur": 26,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "How Anuuj Became Part of OYO's Founding Team",
 "id": "DmTLZ2enh8Y",
 "show": "WTF is…",
@@ -7863,16 +7873,6 @@ window.SHORTS = [
 "Founders",
 "Leadership",
 "India"
-]
-},
-{
-"title": "3 skills AI cant replace",
-"id": "tFVd1m4uIhc",
-"show": "Dan Martell",
-"date": "2026-12-13",
-"dur": 35,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -8079,6 +8079,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI can do pretty much everything, except THIS",
+"id": "bw2MTx62aBc",
+"show": "Dan Martell",
+"date": "2026-12-13",
+"dur": 42,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "I Spent 18 Months Trying To Build A New City",
 "id": "tN37_7y-JVU",
 "show": "WTF is…",
@@ -8087,16 +8097,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Should you trust AI to do these? (rapid fire)",
-"id": "Myo0ThAlNFA",
-"show": "Dan Martell",
-"date": "2026-12-12",
-"dur": 47,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -8302,6 +8302,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "3 skills AI cant replace",
+"id": "tFVd1m4uIhc",
+"show": "Dan Martell",
+"date": "2026-12-13",
+"dur": 35,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Funny Story Of OYO Founder Ritesh Agarwal At The US Embassy",
 "id": "y5GrRebbcVs",
 "show": "WTF is…",
@@ -8313,16 +8323,6 @@ window.SHORTS = [
 ],
 "people": [
 "Ritesh Agarwal"
-]
-},
-{
-"title": "Do the reps until it would be unreasonable not to win.",
-"id": "1kT6Nvt0jxk",
-"show": "Dan Martell",
-"date": "2026-12-12",
-"dur": 25,
-"cats": [
-"Business"
 ]
 },
 {
@@ -8492,6 +8492,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Should you trust AI to do these? (rapid fire)",
+"id": "Myo0ThAlNFA",
+"show": "Dan Martell",
+"date": "2026-12-12",
+"dur": 47,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "$34 Billion Deal That Brings Dubai's Money to Egypt's Mediterranean Coast",
 "id": "VGUzr1ukiIo",
 "show": "WTF is…",
@@ -8501,16 +8511,6 @@ window.SHORTS = [
 "Founders",
 "Money",
 "India"
-]
-},
-{
-"title": "Make $1M with AI in 2027 (5 steps)",
-"id": "gJ8sWTjjoCw",
-"show": "Dan Martell",
-"date": "2026-12-11",
-"dur": 88,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -8660,6 +8660,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Do the reps until it would be unreasonable not to win.",
+"id": "1kT6Nvt0jxk",
+"show": "Dan Martell",
+"date": "2026-12-12",
+"dur": 25,
+"cats": [
+"Business"
+]
+},
+{
 "title": "Simplicity is your single biggest weapon...",
 "id": "54SPsQmvVEM",
 "show": "WTF is…",
@@ -8668,16 +8678,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Would you take $20 or a Mystery Box?",
-"id": "VfYWWPTHlrE",
-"show": "Dan Martell",
-"date": "2026-12-11",
-"dur": 41,
-"cats": [
-"Business"
 ]
 },
 {
@@ -8823,6 +8823,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Make $1M with AI in 2027 (5 steps)",
+"id": "gJ8sWTjjoCw",
+"show": "Dan Martell",
+"date": "2026-12-11",
+"dur": 88,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "The Magic Number Is 10,644",
 "id": "i9JQNvs68F4",
 "show": "WTF is…",
@@ -8831,16 +8841,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "How to free up your time with AI in 2027",
-"id": "0lQVR7voOyg",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 68,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -8955,6 +8955,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Would you take $20 or a Mystery Box?",
+"id": "VfYWWPTHlrE",
+"show": "Dan Martell",
+"date": "2026-12-11",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
 "title": "Why Dubai Refutes the Biggest Myth About Indian Cities",
 "id": "d_6rz7e4E1s",
 "show": "WTF is…",
@@ -8963,16 +8973,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "I bought my best employee his dream car",
-"id": "XQBeCpOoyDI",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 74,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9073,6 +9073,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "How to free up your time with AI in 2027",
+"id": "0lQVR7voOyg",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 68,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Balaji Srinivasan Explains Why He Never Chased Money",
 "id": "uDVt1OQPZ5A",
 "show": "WTF is…",
@@ -9082,16 +9092,6 @@ window.SHORTS = [
 "Founders",
 "Money",
 "India"
-]
-},
-{
-"title": "POV: you're at a luxury Christmas Parade",
-"id": "dT2Y-_yTGLI",
-"show": "Dan Martell",
-"date": "2026-12-10",
-"dur": 15,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9181,6 +9181,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I bought my best employee his dream car",
+"id": "XQBeCpOoyDI",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 74,
+"cats": [
+"Business"
+]
+},
+{
 "title": "None Of What Society Makes You Chase Actually Matters",
 "id": "g2Gpmm1WU6o",
 "show": "WTF is…",
@@ -9189,17 +9199,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "$100M CEO ranks AI tasks from easy to hard",
-"id": "vTxuc9n5zgo",
-"show": "Dan Martell",
-"date": "2026-12-09",
-"dur": 57,
-"cats": [
-"Founders",
-"Startups & AI"
 ]
 },
 {
@@ -9283,6 +9282,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "POV: you're at a luxury Christmas Parade",
+"id": "dT2Y-_yTGLI",
+"show": "Dan Martell",
+"date": "2026-12-10",
+"dur": 15,
+"cats": [
+"Business"
+]
+},
+{
 "title": "The Game of Capitalism Has No Finish Line",
 "id": "vparGIcUn3o",
 "show": "WTF is…",
@@ -9291,16 +9300,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "I’ve been keeping a secret…",
-"id": "goojKkAct_U",
-"show": "Dan Martell",
-"date": "2026-12-09",
-"dur": 68,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9373,6 +9372,17 @@ window.SHORTS = [
 ]
 },
 {
+"title": "$100M CEO ranks AI tasks from easy to hard",
+"id": "vTxuc9n5zgo",
+"show": "Dan Martell",
+"date": "2026-12-09",
+"dur": 57,
+"cats": [
+"Founders",
+"Startups & AI"
+]
+},
+{
 "title": "Is It Tough To Make Friends In Your Position?",
 "id": "5ptV-NiD8no",
 "show": "WTF is…",
@@ -9381,16 +9391,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Who are you giving back to this Christmas?",
-"id": "8yDaXY0nMo8",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 63,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9450,6 +9450,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "I’ve been keeping a secret…",
+"id": "goojKkAct_U",
+"show": "Dan Martell",
+"date": "2026-12-09",
+"dur": 68,
+"cats": [
+"Business"
+]
+},
+{
 "title": "The Tradition Of Sunday Champi",
 "id": "CF14i3y_4So",
 "show": "WTF is…",
@@ -9458,16 +9468,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "You should hire young go getters for your business, no experience needed",
-"id": "yb_3paHZ00A",
-"show": "Dan Martell",
-"date": "2026-12-08",
-"dur": 34,
-"cats": [
-"Leadership"
 ]
 },
 {
@@ -9528,6 +9528,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Who are you giving back to this Christmas?",
+"id": "8yDaXY0nMo8",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 63,
+"cats": [
+"Business"
+]
+},
+{
 "title": "Why Authentic Local Stories Resonate",
 "id": "cLpkgMrt6p4",
 "show": "WTF is…",
@@ -9536,16 +9546,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Ranking the best use cases for AI in business",
-"id": "ngRlq-VJ_zY",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 47,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -9605,6 +9605,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You should hire young go getters for your business, no experience needed",
+"id": "yb_3paHZ00A",
+"show": "Dan Martell",
+"date": "2026-12-08",
+"dur": 34,
+"cats": [
+"Leadership"
+]
+},
+{
 "title": "Why China Is The Ultimate Land Power | Balaji Srinivasan",
 "id": "-Ri2emwiSQg",
 "show": "WTF is…",
@@ -9613,16 +9623,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "GrokBot can run your whole business",
-"id": "H8ezCVwm-C4",
-"show": "Dan Martell",
-"date": "2026-12-07",
-"dur": 66,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9671,6 +9671,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "Ranking the best use cases for AI in business",
+"id": "ngRlq-VJ_zY",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 47,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "\"India Is Like California In Reverse\" - Balaji Srinivasan",
 "id": "cDlIe1vJzGU",
 "show": "WTF is…",
@@ -9679,16 +9689,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "You won't get replaced by AI (if you build these skills)",
-"id": "4xdU8spRc_A",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 63,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -9738,6 +9738,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "GrokBot can run your whole business",
+"id": "H8ezCVwm-C4",
+"show": "Dan Martell",
+"date": "2026-12-07",
+"dur": 66,
+"cats": [
+"Business"
+]
+},
+{
 "title": "India's Growth Is More Visible In Snapshots",
 "id": "7tqDOO5Z67Q",
 "show": "WTF is…",
@@ -9746,16 +9756,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "AI just killed Virtual Assistants",
-"id": "dfhvdYvgV5k",
-"show": "Dan Martell",
-"date": "2026-12-06",
-"dur": 32,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -9805,6 +9805,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "You won't get replaced by AI (if you build these skills)",
+"id": "4xdU8spRc_A",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 63,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "India Could Be The Next Destination For Global Talent",
 "id": "1obJ2HSoMDw",
 "show": "WTF is…",
@@ -9813,16 +9823,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "ADHD actually makes you more money (if you do this)",
-"id": "4nX-iRBfRf4",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 46,
-"cats": [
-"Money"
 ]
 },
 {
@@ -9862,6 +9862,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "AI just killed Virtual Assistants",
+"id": "dfhvdYvgV5k",
+"show": "Dan Martell",
+"date": "2026-12-06",
+"dur": 32,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Building A Startup City In India",
 "id": "hes_6rYSuU0",
 "show": "WTF is…",
@@ -9871,16 +9881,6 @@ window.SHORTS = [
 "Founders",
 "Startups & AI",
 "India"
-]
-},
-{
-"title": "3 Prompts that find you money",
-"id": "og7Pdm7k0YM",
-"show": "Dan Martell",
-"date": "2026-12-05",
-"dur": 57,
-"cats": [
-"Money"
 ]
 },
 {
@@ -9919,6 +9919,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "ADHD actually makes you more money (if you do this)",
+"id": "4nX-iRBfRf4",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 46,
+"cats": [
+"Money"
+]
+},
+{
 "title": "How To Make India Attractive For Global Indian Talent",
 "id": "ptZwLWUNYdI",
 "show": "WTF is…",
@@ -9927,16 +9937,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "What Is A Man's Greatest Flex",
-"id": "_VC8gi9UBIw",
-"show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 41,
-"cats": [
-"Business"
 ]
 },
 {
@@ -9965,6 +9965,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "3 Prompts that find you money",
+"id": "og7Pdm7k0YM",
+"show": "Dan Martell",
+"date": "2026-12-05",
+"dur": 57,
+"cats": [
+"Money"
+]
+},
+{
 "title": "Why Humanoid Robots Are Starting To Look Scary",
 "id": "YvFbVlLFgwY",
 "show": "WTF is…",
@@ -9973,16 +9983,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "3 AI Tools to make $1M",
-"id": "W8yQlc83Eh8",
-"show": "Dan Martell",
-"date": "2026-12-04",
-"dur": 42,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -10012,6 +10012,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "What Is A Man's Greatest Flex",
+"id": "_VC8gi9UBIw",
+"show": "Dan Martell",
+"date": "2026-12-04",
+"dur": 41,
+"cats": [
+"Business"
+]
+},
+{
 "title": "\"You Don't Choose Who You Fall In Love With\"",
 "id": "vlJwDGF9JaI",
 "show": "WTF is…",
@@ -10020,16 +10030,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "Should you keep these tasks or delegate them?",
-"id": "UOJOvFRXkeE",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 38,
-"cats": [
-"Business"
 ]
 },
 {
@@ -10058,6 +10058,16 @@ window.SHORTS = [
 ]
 },
 {
+"title": "3 AI Tools to make $1M",
+"id": "W8yQlc83Eh8",
+"show": "Dan Martell",
+"date": "2026-12-04",
+"dur": 42,
+"cats": [
+"Startups & AI"
+]
+},
+{
 "title": "Could You Build A Network State In India? | Balaji Srinivasan",
 "id": "JWGjdJmV0nA",
 "show": "WTF is…",
@@ -10066,16 +10076,6 @@ window.SHORTS = [
 "cats": [
 "Founders",
 "India"
-]
-},
-{
-"title": "End of the year AI Tools ranked",
-"id": "I2ZZGSctU7U",
-"show": "Dan Martell",
-"date": "2026-12-03",
-"dur": 59,
-"cats": [
-"Startups & AI"
 ]
 },
 {
@@ -10104,13 +10104,13 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Matters, Doesn't Matter, or HURTFUL: Success Habits",
-"id": "5h52RqgQsHM",
+"title": "Should you keep these tasks or delegate them?",
+"id": "UOJOvFRXkeE",
 "show": "Dan Martell",
-"date": "2026-12-02",
-"dur": 50,
+"date": "2026-12-03",
+"dur": 38,
 "cats": [
-"Leadership"
+"Business"
 ]
 },
 {
