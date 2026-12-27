@@ -2,6 +2,18 @@
 window.EPISODES = {
 "Figuring Out": [
 {
+"title": "How Credit Scores Shape Your Financial Future | Bhavesh Jain | FO606 Raj Shamani",
+"id": "YRCwfsryyLg",
+"date": "2026-12-26",
+"dur": 3549
+},
+{
+"title": "Peyush Bansal On Startup, IPO, Business, Money & India | Lenskart | FO604 Raj Shamani",
+"id": "EOikDa1Yuho",
+"date": "2026-12-22",
+"dur": 14939
+},
+{
 "title": "Inside The AI Revolution: AMD, Nvidia & The Future Of Computing | Vinay Sinha | FO601 Raj Shamani",
 "id": "w-9tTQZm1Zk",
 "date": "2026-12-15",
@@ -62,6 +74,48 @@ window.EPISODES = {
 ],
 "The Ranveer Show": [],
 "Think School": [
+{
+"title": "World Emergency: Why Are Governments and Banks Suddenly Under Threat?",
+"id": "j0avbl-spJg",
+"date": "2026-12-26",
+"dur": 873
+},
+{
+"title": "If You're in your 20's and Broke, WATCH THIS | 4 Founders on Making Your First ₹1 Crore!",
+"id": "LarhufNWGIc",
+"date": "2026-12-24",
+"dur": 7742
+},
+{
+"title": "Blinkit Can Make or Break You! | What Every D2C Founder Must Know About Quick Commerce",
+"id": "WR9PUCWXT94",
+"date": "2026-12-22",
+"dur": 4644
+},
+{
+"title": "Selling to the Super-Rich: The Art of Building a Million-Dollar Service Business",
+"id": "7LRf51uMizY",
+"date": "2026-12-20",
+"dur": 3693
+},
+{
+"title": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Biggest Win or Biggest Mistake",
+"id": "sRrRYdHVOlk",
+"date": "2026-12-18",
+"dur": 1009
+},
+{
+"title": "Raise Money From Your CUSTOMERS! | Ex-Wall Street Trader on Funding a Business Without VCs or Banks",
+"id": "0hPSmYEwIRU",
+"date": "2026-12-17",
+"dur": 2670
+},
+{
+"title": "Marvel's Biggest Crisis | How Greed Almost Destroyed Marvel Long Before Doomsday!",
+"id": "NNl2SzmeKpQ",
+"date": "2026-12-16",
+"dur": 1279
+},
 {
 "title": "ELON LOST THE DEAL OF THE CENTURY | Why the $3.5 Trillion Musk Merger Collapsed",
 "id": "kWLt9hJJmlM",
@@ -143,6 +197,12 @@ window.EPISODES = {
 ],
 "The Neon Show": [
 {
+"title": "Druva CEO on Raising $350M+ From Top VCs While Keeping Acquirers Off the Cap Table | Jaspreet Singh",
+"id": "zETkby3ybJo",
+"date": "2026-12-24",
+"dur": 4035
+},
+{
 "title": "How Google & Microsoft’s Biggest Blind Spot Sparked a $1.3B Voice AI Company | Scott S, Deepgram",
 "id": "gjZMUGn9jEs",
 "date": "2026-12-12",
@@ -163,10 +223,28 @@ window.EPISODES = {
 ],
 "Ankur Warikoo": [
 {
+"title": "How Much Money Did We Make in 2026? My Last Income Reveal",
+"id": "nzZpubTCXZQ",
+"date": "2026-12-26",
+"dur": 2103
+},
+{
+"title": "How I’d Invest My Salary in 2027 at ₹30K, ₹75K and ₹1.5 Lakh a Month",
+"id": "_y__ffMeWO0",
+"date": "2026-12-23",
+"dur": 1631
+},
+{
 "title": "6 Places to Check for Forgotten Money Before 2027",
 "id": "8-o4enbPoEE",
 "date": "2026-12-19",
 "dur": 1160
+},
+{
+"title": "I Compared the Cost of Living Around the World in Months of Salary",
+"id": "AsqudcuhGiY",
+"date": "2026-12-16",
+"dur": 1559
 },
 {
 "title": "I Checked 10 Viral Money Hacks. Which Ones Are Worth Your Time?",
@@ -188,6 +266,12 @@ window.EPISODES = {
 }
 ],
 "My First Million": [
+{
+"title": "How to stay dangerous in the AI era",
+"id": "YdjjKdAgkpk",
+"date": "2026-12-23",
+"dur": 3576
+},
 {
 "title": "7 business ideas we'd steal in a heartbeat",
 "id": "wjqB-pOGdeg",
@@ -307,6 +391,12 @@ window.EPISODES = {
 }
 ],
 "Founders": [
+{
+"title": "The Life of Jesus",
+"id": "37ipQzeNOL4",
+"date": "2026-12-24",
+"dur": 2065
+},
 {
 "title": "How Mike Tyson Was Brainwashed Into Greatness",
 "id": "ipqc-ooMFng",
@@ -567,6 +657,12 @@ window.EPISODES = {
 }
 ],
 "Invest Like the Best": [
+{
+"title": "Why the Best in the World Obsess Over the Details",
+"id": "RtpUypVOF_I",
+"date": "2026-12-22",
+"dur": 4724
+},
 {
 "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
 "id": "YYp8i_GjTSA",
@@ -954,7 +1050,7 @@ window.EPISODES = {
 "dur": 1876
 },
 {
-"title": "How MLMs Make Money When Their Sellers Don't",
+"title": "How MLMs Make Billions From People Who Lose Money",
 "id": "_LFOH9PGvv0",
 "date": "2026-06-28",
 "dur": 2507
