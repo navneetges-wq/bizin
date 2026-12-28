@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "label": "Today",
- "updated": "2026-12-27 19:25 IST",
+ "updated": "2026-12-28 12:41 IST",
  "items": [
   {
-   "title": "Generics & innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds",
-   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms",
-   "source": "ET Industry",
-   "outlets": 3,
-   "why": "Your industry can shift toward higher value despite international challenges."
-  },
-  {
-   "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
-   "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
-   "source": "Mint",
-   "outlets": 2,
-   "why": "Your company might pursue regulatory approval to fully acquire financial businesses."
-  },
-  {
-   "title": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-   "url": "https://www.thehindubusinessline.com/economy/retail-sector-eyes-10-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion/article71855630.ece",
-   "source": "BusinessLine",
-   "outlets": 2,
-   "why": "Your retail business can target faster growth driven by emerging technology and markets."
-  },
-  {
-   "title": "AI-driven cyberattacks cut across sectors in 2026",
-   "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+   "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+   "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
    "source": "YourStory",
-   "outlets": 2,
-   "why": "Your operations across various sectors face increased digital threats."
+   "outlets": 3,
+   "why": "Knowing visa approval leaders helps track top tech employer trends."
   },
   {
-   "title": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now",
-   "url": "https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html",
-   "source": "Mint",
+   "title": "Olectra Greentech shares surged 8% on BMTC order for 700 electric buses; key details",
+   "url": "https://www.businesstoday.in/markets/stocks/story/olectra-greentech-shares-surged-8-on-bmtc-order-for-700-electric-buses-key-details-575837-2026-12-28?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 2,
-   "why": "Your organization may request legal modifications regarding ongoing lawsuits."
+   "why": "Major vehicle orders can significantly boost share value."
+  },
+  {
+   "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+   "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+   "source": "Inc42",
+   "outlets": 2,
+   "why": "Cyberattacks on financial institutions highlight the urgent need for better security."
+  },
+  {
+   "title": "Swan Defence to build four more tugs for Denmark's Svitzer",
+   "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/swan-defence-to-build-four-more-tugs-for-denmarks-svitzer/articleshow/137099277.cms",
+   "source": "ET Industry",
+   "outlets": 2,
+   "why": "Securing shipbuilding contracts demonstrates growing manufacturing capabilities."
+  },
+  {
+   "title": "Govt eyes $85 trn preferential market access as trade pacts loom in 2027",
+   "url": "https://www.business-standard.com/economy/news/govt-eyes-85-trn-preferential-market-access-as-trade-pacts-loom-in-2027-126122800249_1.html",
+   "source": "Business Standard",
+   "outlets": 2,
+   "why": "Upcoming trade agreements may create major new market access opportunities."
   }
  ]
 };
