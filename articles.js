@@ -11481,6 +11481,105 @@ window.ARTICLES = [
   "researched": "2026-12-15"
  },
  {
+  "title": "Ultraviolette Breaks Ground on ₹779 Crore Plant in Hosur",
+  "industry": "Electric Vehicles",
+  "topics": [
+   "Growth",
+   "Funding",
+   "Operations"
+  ],
+  "summary": "Electric two-wheeler maker Ultraviolette Automotive broke ground on a ₹779 crore manufacturing facility in Hosur, Tamil Nadu. The company is scaling up production capabilities and retail locations to support its upcoming vehicle launches and global expansion.",
+  "keyNumbers": [
+   {
+    "label": "Plant Investment",
+    "value": "₹779 crore"
+   },
+   {
+    "label": "Initial Capacity",
+    "value": "250,000 vehicles"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Plant Expansion and Production Capacity",
+    "paragraphs": [
+     "Electric two-wheeler maker Ultraviolette Automotive recently broke ground on a ₹779 crore manufacturing facility in Hosur, Tamil Nadu. Named BIGGA, which stands for Big Global Ambition, the new facility is located at the SIPCOT Industrial Park in Shoolagiri. The project will operate alongside the company's existing manufacturing facility in Bengaluru and is expected to create 2,000 jobs.",
+     "The facility will have an initial annual production capacity of 250,000 vehicles, which is scalable to 500,000 units. It will manufacture the company's upcoming electric scooters and motorcycles, including the Tesseract electric scooter and the Shockwave motorcycle. Ultraviolette currently sells electric motorcycles like the F77 and manufactures them at a much smaller factory in Bengaluru.",
+     "The company plans to equip the new factory with advanced manufacturing technologies. These include automated production processes, collaborative robotics, and vision-based inspection systems. The established supplier ecosystem in Hosur will allow engineering and manufacturing teams to work closely from product development through production."
+    ]
+   },
+   {
+    "heading": "Funding and Strategic Partnerships",
+    "paragraphs": [
+     "Ultraviolette has attracted significant investments from prominent institutional backers and industry giants. The company secured funding rounds involving participants such as Zoho Corporation, Lingotto, TDK Ventures, and Yali Capital. These strategic partnerships bring both capital and technical expertise to support the firm's growth roadmap.",
+     "Investors like TDK Ventures and Lingotto are expected to support the company's international expansion and electronics supply-chain ecosystem. The backing of strategic investors helps the electric vehicle maker accelerate research and development. Co-founders Narayan Subramaniam and Niraj Rajmohan have guided the company's expansion since its founding in 2016.",
+     "The continuous influx of capital reflects strong investor confidence in the brand's global roadmap and manufacturing plans. The company's backers also include TVS Motor and Qualcomm Ventures. These alliances help strengthen its positioning in the competitive electric mobility sector."
+    ]
+   },
+   {
+    "heading": "Retail Footprint and Global Ambitions",
+    "paragraphs": [
+     "Ultraviolette is aggressively expanding its physical presence across domestic and international markets. The company plans to scale its retail network in India from around 50 locations to 100 by the first quarter of 2027. This retail expansion aims to improve customer accessibility as new vehicle models are introduced.",
+     "Globally, the company has already entered 20 European markets and aims to launch operations in Latin America and the United States. Overseas markets currently account for a notable portion of sales volumes, and leadership aims to increase this share further over the coming years. International expansion remains a core pillar of the company's long-term growth strategy.",
+     "The brand is preparing to roll out accessible vehicle models to drive higher sales volumes. By pairing domestic retail growth with international exports, the business hopes to reach broader consumer segments. Leadership expects these combined efforts to accelerate commercial momentum."
+    ]
+   },
+   {
+    "heading": "Financial Targets and Market Outlook",
+    "paragraphs": [
+     "Ultraviolette is working toward improving its financial profitability while scaling operations. Leadership aims to become Ebitda-positive over the next two years, supported by higher production volumes and the new manufacturing facility. The firm has reported significant revenue growth during recent fiscal periods as production scales up.",
+     "The company faces competition from various electric two-wheeler brands while targeting buyers of performance petrol motorcycles. To sustain its trajectory, the business must effectively convert its growing manufacturing capacity into consistent sales. Scaling operations efficiently will be critical for managing financial overheads and reducing net losses.",
+     "Achieving projected sales targets will depend heavily on production ramp-up and customer demand. The combination of new vehicle platforms, expanded retail networks, and modern manufacturing facilities forms the core of the company's roadmap. Management remains focused on executing these disciplined scaling plans in a competitive market."
+    ]
+   }
+  ],
+  "lessons": [
+   "Investing in advanced manufacturing infrastructure helps hardware startups scale production capacity efficiently.",
+   "Securing strategic investors with domain expertise can provide valuable technical support alongside capital.",
+   "Expanding a retail footprint in tandem with product launches helps drive broader market adoption."
+  ],
+  "tryThis": [
+   "Map out your supply chain and supplier proximity before committing to heavy manufacturing investments.",
+   "Seek out strategic industry partners who can add technical value in addition to financial capital."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You need to scale up your electric vehicle manufacturing capacity to support upcoming global product launches.",
+   "choices": [
+    "Rely solely on your existing small factory and delay new model deliveries",
+    "Invest heavily in building a large new manufacturing plant and expand retail reach",
+    "Outsource all manufacturing entirely to third-party contract assemblers"
+   ],
+   "actual": 1,
+   "what": "You broke ground on a large new manufacturing facility in Hosur named BIGGA with an initial capacity of 250,000 vehicles.",
+   "lesson": "Building dedicated, large-scale production infrastructure is essential when preparing for high-volume product rollouts and international expansion."
+  },
+  "sources": [
+   {
+    "title": "📚 Tutorial: Ultraviolette breaks ground on ₹779 crore electric vehicle plant in Hosur | Company News - Business Standard | Tech Viral News",
+    "url": "https://home.turangga.workers.dev/read-https-www.business-standard.com/companies/news/ultraviolette-breaks-ground-on-779-crore-electric-vehicle-plant-in-hosur-126112601000_1.html"
+   },
+   {
+    "title": "India: Ultraviolette Automotive breaks ground on new e-2W plant - electrive.com",
+    "url": "https://www.electrive.com/2026/11/27/india-ultraviolette-automotive-breaks-ground-on-new-e-2w-plant"
+   },
+   {
+    "title": "Ultraviolette Automotive raises $85 million led by Yali Capital, TDK Ventures | Company Business News",
+    "url": "https://www.livemint.com/companies/start-ups/ultraviolette-automotive-raises-85-million-funding-yali-capital-tdk-ventures/amp-11790129549151.html"
+   },
+   {
+    "title": "Ultraviolette plans 100 retail locations by early 2027, targets 10,000 monthly sales by 2027",
+    "url": "https://propnewstime.com/latestnewsstories/Mzg4MzM=/ultraviolette-plans-100-retail-locations-by-early-2027-targets-10-000-monthly-sales-by-2027"
+   }
+  ],
+  "id": "ultravioletteautomotive-20261228",
+  "brief": true,
+  "kind": "case",
+  "company": "Ultraviolette Automotive",
+  "auto": true,
+  "researched": "2026-12-28"
+ },
+ {
   "id": "unitech",
   "kind": "failure",
   "status": "Crisis",
