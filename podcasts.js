@@ -688,7 +688,7 @@ window.EPISODES = {
 "dur": 3884
 },
 {
-"title": "Giving Every Kid a Stake in Capitalism | Brad Gerstner & Geoffrey Canada",
+"title": "The Investor Behind Trump Accounts Explains How They Work",
 "id": "u6pCmQd0Wrg",
 "date": "2026-11-17",
 "dur": 5063
