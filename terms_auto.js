@@ -130,5 +130,16 @@ window.AUTO_TERMS = [
   "A QIP is a mechanism that allows listed Indian companies to raise capital by issuing shares or convertible securities exclusively to qualified institutional buyers without needing a public prospectus or prior approval from SEBI.",
   "A listed manufacturing firm in Mumbai raises ₹50 crores quickly from institutional buyers through a QIP to expand its plant without going through a public IPO process.",
   "https://www.jmfinancialservices.in/blogs-and-articles/what-is-qip-and-how-to-invest-in-it"
+ ],
+ [
+  "Net Operating Revenue",
+  "NOR",
+  [
+   "Profit & Margins",
+   "Accounting"
+  ],
+  "Net operating revenue is the actual money your business retains from its core sales after subtracting deductions like returns, allowances, discounts, and refunds. It shows the real income you generate and control from your primary business activities before paying general overhead.",
+  "If your garment shop makes ₹50,000 in gross sales, but you have ₹2,000 in customer returns, ₹500 in allowances, and ₹1,000 in discounts, your net operating revenue is ₹46,500.",
+  "https://legalclarity.org/what-is-operating-revenue-meaning-formula-tax-rules"
  ]
 ];

@@ -179,3 +179,8 @@
 - 2026-12-28 07:11 UTC: Chose a new company from the news: Ultraviolette Automotive
 - 2026-12-28 07:11 UTC: Ultraviolette Automotive: published (568 words, 4 sources, model gemini-flash-lite-latest)
 - 2026-12-28 07:27 UTC: Brief: today's brief already exists, skipped
+- 2026-12-28 07:34 UTC: Tavily search failed for 'Haldiram's revenue profit loss crore FY': HTTP Error 432: 
+- 2026-12-28 07:34 UTC: Tavily search failed for 'Haldiram's strategy growth decisions': HTTP Error 432: 
+- 2026-12-28 07:34 UTC: Tavily search failed for 'Haldiram's key decision analysis': HTTP Error 432: 
+- 2026-12-28 07:34 UTC: Gemini gemini-flash-lite-latest failed: Expecting property name enclosed in double quotes: line 4 column 3 (char 103)
+- 2026-12-28 07:35 UTC: Haldiram's: published (1716 words, 5 sources, model gemini-flash-lite-latest)
