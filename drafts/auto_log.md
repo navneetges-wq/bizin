@@ -184,3 +184,4 @@
 - 2026-12-28 07:34 UTC: Tavily search failed for 'Haldiram's key decision analysis': HTTP Error 432: 
 - 2026-12-28 07:34 UTC: Gemini gemini-flash-lite-latest failed: Expecting property name enclosed in double quotes: line 4 column 3 (char 103)
 - 2026-12-28 07:35 UTC: Haldiram's: published (1716 words, 5 sources, model gemini-flash-lite-latest)
+- 2026-12-28 17:15 UTC: Brief: today's brief already exists, skipped
