@@ -1,0 +1,67 @@
+{
+ "id": "fp-upi",
+ "kind": "principle",
+ "company": "First principles",
+ "title": "How UPI can be free, and who pays for it",
+ "industry": "First principles",
+ "topics": [
+  "Strategy",
+  "Pricing"
+ ],
+ "summary": "UPI grew to about 115 times as many payments as debit cards (2024-25), partly because it charged no fee on payments. Free to the user does not mean free to run, so the question is always who carries the cost.",
+ "keyNumbers": [
+  {
+   "label": "UPI payments, 2025-26",
+   "value": "24,162 crore"
+  },
+  {
+   "label": "UPI payments, 2016-17",
+   "value": "1.78 crore"
+  },
+  {
+   "label": "Share handled by Google Pay and PhonePe",
+   "value": "More than 80%"
+  },
+  {
+   "label": "Planned merchant fee above ₹2,000",
+   "value": "Up to 0.4%, capped at ₹300"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The question",
+   "paragraphs": [
+    "You pay a shop with UPI and nobody charges you. Running the system still costs money: banks, apps and servers. So how does it stay free?"
+   ]
+  },
+  {
+   "heading": "Break it down",
+   "paragraphs": [
+    "UPI was built as an open layer that any bank or app could plug into, with no fee on payments. Removing the fee removed the reason not to use it, so payments grew from 1.78 crore in 2016-17 to 24,162 crore in 2025-26.",
+    "When the user pays nothing, the cost lands somewhere else: on banks and apps that run the service, or on whoever pays later. The planned merchant fee of up to 0.4% on payments above ₹2,000, capped at ₹300, is one answer to that question."
+   ]
+  },
+  {
+   "heading": "The pattern",
+   "paragraphs": [
+    "Free products grow fast because they remove friction. But someone always pays: the company, a partner, an advertiser, or the customer later. Before you offer something free, decide who that someone is."
+   ]
+  }
+ ],
+ "lessons": [
+  "Removing a fee can unlock massive adoption.",
+  "Free to the user is never free to run.",
+  "Decide early who will pay, and when."
+ ],
+ "tryThis": [
+  "List what your free offer costs you each month.",
+  "Write down who will pay for it in a year: you, a partner, or the customer."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: UPI",
+   "url": "https://navneetges-wq.github.io/bizin/story/upi.html"
+  }
+ ],
+ "checked": "2026-12-29"
+}

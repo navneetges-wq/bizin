@@ -1,0 +1,72 @@
+{
+ "id": "fp-airlines",
+ "kind": "principle",
+ "company": "First principles",
+ "title": "Why airlines find it so hard to make money",
+ "industry": "First principles",
+ "topics": [
+  "Operations",
+  "Strategy"
+ ],
+ "summary": "Airlines carry huge fixed costs and sell a product customers compare only on price. IndiGo made it work with one aircraft type and strict discipline; Kingfisher spent on luxury and never posted a profitable quarter.",
+ "keyNumbers": [
+  {
+   "label": "IndiGo net profit, FY2025",
+   "value": "₹7,258 crore"
+  },
+  {
+   "label": "IndiGo domestic share, Aug 2025",
+   "value": "64.2%"
+  },
+  {
+   "label": "IndiGo's first order (2005)",
+   "value": "100 Airbus A320s"
+  },
+  {
+   "label": "Kingfisher profitable quarters",
+   "value": "None"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The question",
+   "paragraphs": [
+    "Both IndiGo and Kingfisher Airlines launched in 2005. One became India's biggest airline; the other stopped flying in October 2012. Why is this business so unforgiving?"
+   ]
+  },
+  {
+   "heading": "Break it down",
+   "paragraphs": [
+    "An aircraft costs money whether it flies or not, so an airline earns only when its planes are in the air and full. Most passengers pick the cheapest fare, so an airline cannot easily charge more than its rivals.",
+    "That leaves one lever you control: cost. IndiGo ordered one aircraft type, which keeps training, spare parts and maintenance simpler, and ran quick turnarounds with no frills. Kingfisher promised five-star flying, bought Air Deccan for ₹550 crore and never posted a profitable quarter."
+   ]
+  },
+  {
+   "heading": "The numbers",
+   "paragraphs": [
+    "IndiGo carried 118 million passengers and made ₹7,258 crore profit in FY2025, with about two-thirds of the domestic market.",
+    "Lean has limits too: in December 2025 IndiGo cancelled 2,507 flights over three days, stranding over 3 lakh passengers. Cutting slack saves money until something goes wrong."
+   ]
+  }
+ ],
+ "lessons": [
+  "When customers buy on price, the lowest-cost player wins.",
+  "Fixed costs only pay off when assets are busy.",
+  "Run lean, but keep enough slack for a bad week."
+ ],
+ "tryThis": [
+  "Write down your biggest fixed cost and how busy it is each day.",
+  "Find one way to simplify what you offer, the way IndiGo used one plane type."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: IndiGo",
+   "url": "https://navneetges-wq.github.io/bizin/story/indigo.html"
+  },
+  {
+   "title": "BizIn story: Kingfisher Airlines",
+   "url": "https://navneetges-wq.github.io/bizin/story/kingfisher.html"
+  }
+ ],
+ "checked": "2026-12-29"
+}

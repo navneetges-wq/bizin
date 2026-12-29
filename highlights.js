@@ -24,8 +24,8 @@
     const pg = page();
     const rb = el.closest("#readerBody");
     if (rb) {
-      const kind = rb.dataset.kind, failure = kind === "failure", lesson = kind === "lesson";
-      return { page: "learn.html", read: rb.dataset.article || "", label: (rb.querySelector("h2") || {}).textContent || "Story", group: failure ? "Failure" : lesson ? "Lesson" : "Story", tab: failure ? "failures" : lesson ? "basics" : "reading" };
+      const kind = rb.dataset.kind, failure = kind === "failure", lesson = kind === "lesson", principle = kind === "principle";
+      return { page: "learn.html", read: rb.dataset.article || "", label: (rb.querySelector("h2") || {}).textContent || "Story", group: failure ? "Failure" : lesson ? "Lesson" : principle ? "First principles" : "Story", tab: failure ? "failures" : lesson ? "basics" : principle ? "principles" : "reading" };
     }
     if (pg === "jargon.html") {
       const t = el.closest(".term"), name = t ? t.querySelector("h3").firstChild.textContent.trim() : "";
@@ -33,7 +33,7 @@
     }
     if (pg === "learn.html") {
       const sec = el.closest("main > section"), tab = sec ? sec.id : "reading";
-      const groups = { reading: "Story", basics: "Lesson", failures: "Failure", game: "Decision", latest: "News", psychology: "Psychology", podcasts: "Podcast", saved: "Saved" };
+      const groups = { reading: "Story", basics: "Lesson", principles: "First principles", failures: "Failure", game: "Decision", latest: "News", psychology: "Psychology", podcasts: "Podcast", saved: "Saved" };
       let label = groups[tab] || "Learn";
       const g = el.closest(".game");
       if (g) label = "Decision · " + [...g.querySelectorAll(".meta .tag")].map(t => t.textContent).join(" · ");

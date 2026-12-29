@@ -164,6 +164,7 @@ function forYou() {
   const cards = shuffle([
     ...pick(CAT.filter(a => a.kind === "case"), 3).map(a => ({ k: `Story · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#reading` })),
     ...pick(CAT.filter(a => a.kind === "failure"), 3).map(a => ({ k: `Failure · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#failures` })),
+    ...pick(CAT.filter(a => a.kind === "principle"), 1).map(a => ({ k: `First principles · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#principles` })),
     ...pick(CAT.filter(a => a.kind === "lesson"), 1).map(a => ({ k: `Founder basics · ${a.mins} min`, t: a.title, p: a.summary, href: `learn.html?read=${a.id}#basics` })),
     ...pick(WORDS, 3).map(w => ({ k: "Word", t: w[0], p: w[3], href: `jargon.html?q=${encodeURIComponent(w[0])}` })),
     ...pick(FX, 2).map(e => ({ k: "Psychology", t: e[0], p: e[2], href: "learn.html#psychology" })),
@@ -213,7 +214,7 @@ all();
 addEventListener("DOMContentLoaded", () => { if (window.BizRecap) BizRecap.mount($("#recap"), { dismissible: true }); });
 try { const q = JSON.parse(localStorage.getItem("bizin.quiz") || "{}"), t = new Date(), k = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0"); if (q.date === k && q.done) $("#quizSub").textContent = "Done today: " + q.score + "/5. A new quiz tomorrow."; } catch (e) {}
 </script>
-<script src="highlights.js?v=2" defer></script>
+<script src="highlights.js?v=3" defer></script>
 <script>
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
   window.addEventListener("load", () => navigator.serviceWorker.register("OneSignalSDKWorker.js", { scope: "/bizin/" }).catch(() => {}));

@@ -1,0 +1,75 @@
+{
+ "id": "fp-free",
+ "kind": "principle",
+ "company": "First principles",
+ "title": "When giving it away free works, and when it doesn't",
+ "industry": "First principles",
+ "topics": [
+  "Strategy",
+  "Growth"
+ ],
+ "summary": "Jio and Zerodha used 'free' to win huge markets because something else paid for it and they could charge later. Dunzo's discounts had no such engine behind them.",
+ "keyNumbers": [
+  {
+   "label": "Jio's time to 100 million users",
+   "value": "170 days"
+  },
+  {
+   "label": "Cost of 1 GB of data, 2014 → 2018",
+   "value": "₹269 → ₹11.78"
+  },
+  {
+   "label": "Zerodha brokerage on equity delivery",
+   "value": "₹0 since 2015"
+  },
+  {
+   "label": "Dunzo, FY23",
+   "value": "About ₹9 spent per ₹1 earned"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The question",
+   "paragraphs": [
+    "Free is the fastest way to get users. Why did it make Jio and Zerodha giants, but sink others?"
+   ]
+  },
+  {
+   "heading": "Break it down",
+   "paragraphs": [
+    "Free works when one of three things is true: another product pays for it, the free period ends and customers stay, or your costs are so low you can afford it for long.",
+    "Jio gave 4G away free for months, then charged a fraction of rivals' prices, and won 100 million users in 170 days; it later led prices back up. Zerodha made share investing free, paid for by fees from active traders, until SEBI rule changes cut that income. Dunzo spent about ₹9 for every ₹1 it earned, with no engine to pay for it."
+   ]
+  },
+  {
+   "heading": "The test",
+   "paragraphs": [
+    "Before you go free, answer three questions. What pays for it? When does it end? Will customers still stay when they have to pay?"
+   ]
+  }
+ ],
+ "lessons": [
+  "Free needs a payer: another product, a later price, or very low costs.",
+  "Plan the end of free before you start.",
+  "If nothing pays for free, it is just a loss."
+ ],
+ "tryThis": [
+  "Write down what pays for anything you give away.",
+  "Decide the date or trigger when your free offer becomes paid."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Reliance Jio 2016",
+   "url": "https://navneetges-wq.github.io/bizin/story/jio.html"
+  },
+  {
+   "title": "BizIn story: Zerodha",
+   "url": "https://navneetges-wq.github.io/bizin/story/zerodha.html"
+  },
+  {
+   "title": "BizIn story: Dunzo",
+   "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+  }
+ ],
+ "checked": "2026-12-29"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "fp-quick-commerce",
+ "kind": "principle",
+ "company": "First principles",
+ "title": "Why 10-minute delivery burns so much cash",
+ "industry": "First principles",
+ "topics": [
+  "Operations",
+  "Growth"
+ ],
+ "summary": "Ten-minute delivery needs a warehouse close to every customer and a rider for every small order. Those costs only fall when each dark store handles a lot of orders. Zepto is growing fast and still losing heavily; Dunzo ran out of money.",
+ "keyNumbers": [
+  {
+   "label": "Zepto revenue, FY26",
+   "value": "₹22,623.58 crore"
+  },
+  {
+   "label": "Zepto net loss, FY26",
+   "value": "₹5,905.19 crore"
+  },
+  {
+   "label": "Zepto dark stores",
+   "value": "1,139"
+  },
+  {
+   "label": "Dunzo, FY23",
+   "value": "About ₹9 spent per ₹1 earned"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "The question",
+   "paragraphs": [
+    "Zepto delivers groceries in about ten minutes and grew revenue past ₹22,600 crore in FY26. So why did it still lose about ₹5,900 crore?"
+   ]
+  },
+  {
+   "heading": "Break it down",
+   "paragraphs": [
+    "To deliver in ten minutes, the goods must already be a few minutes away. That means many small warehouses, called dark stores, each with rent, staff and stock, plus a rider for each order.",
+    "These costs are mostly fixed per store and per trip. A dark store that handles few orders a day loses money; one that handles many can spread its costs. Order density, not just growth, decides whether the model works."
+   ]
+  },
+  {
+   "heading": "The numbers",
+   "paragraphs": [
+    "Zepto's FY26 loss works out to about ₹26 for every ₹100 of revenue, across 1,139 dark stores.",
+    "Dunzo bet on 15-minute grocery delivery with Reliance's backing. In FY23 it lost ₹1,801 crore on ₹226 crore of revenue, about ₹9 spent for every ₹1 earned, and its app went offline in January 2025."
+   ]
+  }
+ ],
+ "lessons": [
+  "Speed is a cost before it is a feature.",
+  "Fixed costs per store need enough orders per store.",
+  "Growth without density makes losses bigger, not smaller."
+ ],
+ "tryThis": [
+  "If you deliver, count orders per trip and per location each week.",
+  "Ask whether customers would pay for speed, or only enjoy it when it is free."
+ ],
+ "sources": [
+  {
+   "title": "BizIn story: Zepto",
+   "url": "https://navneetges-wq.github.io/bizin/story/zepto.html"
+  },
+  {
+   "title": "BizIn story: Dunzo",
+   "url": "https://navneetges-wq.github.io/bizin/story/dunzo.html"
+  }
+ ],
+ "checked": "2026-12-29"
+}
