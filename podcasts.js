@@ -197,7 +197,7 @@ window.EPISODES = {
 ],
 "The Neon Show": [
 {
-"title": "Druva CEO on Raising $350M+ From Top VCs While Keeping Acquirers Off the Cap Table | Jaspreet Singh",
+"title": "How Druva Hit $2B Valuation, $300M ARR & Profit From India While Rivals Burned $1B+ | Jaspreet Singh",
 "id": "zETkby3ybJo",
 "date": "2026-12-24",
 "dur": 4035
@@ -1038,7 +1038,7 @@ window.EPISODES = {
 "dur": 2689
 },
 {
-"title": "How a 10-Seat Sushi Counter Makes $2 Million a Year",
+"title": "How Sushi Broke the Restaurant Business",
 "id": "JAmLnjhHEgQ",
 "date": "2026-07-26",
 "dur": 2758
@@ -1080,7 +1080,7 @@ window.EPISODES = {
 "dur": 2116
 },
 {
-"title": "Why Your Favorite Snacks Keep Getting Worse",
+"title": "How Big Food Makes More Money Selling You Less",
 "id": "evArab8oOoo",
 "date": "2026-03-01",
 "dur": 1480
@@ -2260,12 +2260,6 @@ window.EPISODES = {
 "id": "3v7_npnnLWI",
 "date": "2026-12-08",
 "dur": 841
-},
-{
-"title": "इन 2 Sharks ने 'HoneyVeda' को दिया एक Bumper Offer! | Shark Tank India S2 | Iconic Pitches'",
-"id": "hExLQMPgqqw",
-"date": "2026-12-08",
-"dur": 931
 }
 ],
 "Vinh Giang": [],

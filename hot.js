@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-29",
  "label": "Today",
- "updated": "2026-12-29 13:03 IST",
+ "updated": "2026-12-29 20:57 IST",
  "items": [
   {
    "title": "SpiceJet will not shut down: CMD Ajay Singh",
    "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
    "source": "The Hindu Business",
-   "outlets": 7,
-   "why": "Your company's survival and continuity can be directly confirmed by leadership."
+   "outlets": 4,
+   "why": "Knowing whether an airline will survive helps you plan travel and logistics reliably."
   },
   {
-   "title": "Coca-Cola India's FY26 profit falls 14.73% to ₹524 cr, revenue slips 3.28%",
-   "url": "https://www.business-standard.com/companies/news/coca-cola-india-s-fy26-profit-falls-14-73-to-524-cr-revenue-slips-3-28-126122900249_1.html",
-   "source": "Business Standard",
+   "title": "India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment",
+   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-data-centre-capacity-to-double-to-3-9-gw-by-2029-attract-rs-1-7-lakh-crore-investment/articleshow/137137227.cms",
+   "source": "ET Industry",
    "outlets": 2,
-   "why": "Your business financial earnings and revenue can decline over a fiscal year."
+   "why": "Growth in local data storage and investment shows expanding digital infrastructure opportunities."
   },
   {
-   "title": "Adani Group firms eye $800 million debt raise through local bond sales",
-   "url": "https://www.business-standard.com/companies/news/adani-group-firms-eye-800-million-debt-raise-through-local-bond-sales-126122900268_1.html",
-   "source": "Business Standard",
+   "title": "Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas",
+   "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html",
+   "source": "Mint",
    "outlets": 2,
-   "why": "Your enterprise can raise substantial debt through domestic bond sales."
+   "why": "Sudden departures of financial leaders signal potential internal instability in related businesses."
   },
   {
-   "title": "₹2,276 crore Kandla project: Essar Ports signs 30-year deal to build terminal for large ships",
-   "url": "https://www.businesstoday.in/latest/corporate/story/rs2276-crore-kandla-project-essar-ports-signs-30-year-deal-to-build-terminal-for-large-ships-576042-2026-12-28?utm_source=rssfeed",
-   "source": "Business Today",
+   "title": "Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore",
+   "url": "https://www.thehindubusinessline.com/companies/coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-crore/article71869060.ece",
+   "source": "BusinessLine",
    "outlets": 2,
-   "why": "Your firm can secure long-term contracts to develop large maritime infrastructure terminals."
+   "why": "A drop in profits for a major beverage brand reflects changing market performance."
   },
   {
-   "title": "Govt blocks 674 fraud digital lending apps",
-   "url": "https://yourstory.com/2026/12/govt-blocks-674-fraud-digital-lending-apps",
-   "source": "YourStory",
+   "title": "Adani Group firms plan to raise ₹7,500 crore via bond sales in Q4",
+   "url": "https://www.thehindubusinessline.com/companies/adani-group-firms-plan-to-raise-7500-crore-via-bond-sales-in-q4/article71867612.ece",
+   "source": "BusinessLine",
    "outlets": 2,
-   "why": "Authorities can restrict fraudulent digital lending applications to protect the market."
+   "why": "Upcoming bond sales indicate planned financing activities for large corporate groups."
   }
  ]
 };
