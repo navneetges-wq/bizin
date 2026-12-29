@@ -186,3 +186,7 @@
 - 2026-12-28 07:35 UTC: Haldiram's: published (1716 words, 5 sources, model gemini-flash-lite-latest)
 - 2026-12-28 17:15 UTC: Brief: today's brief already exists, skipped
 - 2026-12-28 19:59 UTC: Brief: today's brief already exists, skipped
+- 2026-12-29 07:33 UTC: Chose a new company from the news: Bandhan Bank
+- 2026-12-29 07:33 UTC: Tavily search failed for 'Bandhan Bank India latest news business': HTTP Error 432: 
+- 2026-12-29 07:33 UTC: Tavily search failed for 'Bandhan Bank why it failed shut down': HTTP Error 432: 
+- 2026-12-29 07:33 UTC: Bandhan Bank: only 0 usable sources found, not published
