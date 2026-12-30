@@ -214,3 +214,7 @@
 - 2026-12-30 14:45 UTC: Tavily search failed for 'Solar Industries India latest news business': HTTP Error 432: 
 - 2026-12-30 14:45 UTC: Tavily search failed for 'Solar Industries strategy growth decisions': HTTP Error 432: 
 - 2026-12-30 14:45 UTC: Solar Industries: only 0 usable sources found, not published
+- 2026-12-30 16:58 UTC: Chose a new company from the news: Pocket FM
+- 2026-12-30 16:58 UTC: Tavily search failed for 'Pocket FM India latest news business': HTTP Error 432: 
+- 2026-12-30 16:58 UTC: Tavily search failed for 'Pocket FM strategy growth decisions': HTTP Error 432: 
+- 2026-12-30 16:58 UTC: Pocket FM: only 0 usable sources found, not published
