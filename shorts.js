@@ -2397,20 +2397,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "If you don't know what skill to learn...",
-"id": "cS9g8Z7Z5oY",
-"show": "Dan Koe",
-"date": "2026-08-31",
-"dur": 56,
-"cats": [
-"Founders",
-"Leadership"
-],
-"people": [
-"Dan Koe"
-]
-},
-{
 "title": "Luck Gets You Started… THIS Keeps You Going",
 "id": "SzIv0WMkF6c",
 "show": "How I Built This",
@@ -4513,17 +4499,6 @@ window.SHORTS = [
 "cats": [
 "Sales & marketing",
 "Startups & AI"
-]
-},
-{
-"title": "She Broke the #1 Rule of Sales… and WON",
-"id": "FjX7pUvrhWk",
-"show": "How I Built This",
-"date": "2026-08-31",
-"dur": 83,
-"cats": [
-"Founders",
-"Sales & marketing"
 ]
 },
 {

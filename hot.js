@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "label": "Today",
- "updated": "2026-12-29 20:57 IST",
+ "updated": "2026-12-30 12:29 IST",
  "items": [
   {
-   "title": "SpiceJet will not shut down: CMD Ajay Singh",
-   "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
-   "source": "The Hindu Business",
-   "outlets": 4,
-   "why": "Knowing whether an airline will survive helps you plan travel and logistics reliably."
+   "title": "Jio Financial, Allianz get IRDAI nod to launch general insurance business in India",
+   "url": "https://www.businesstoday.in/latest/corporate/story/jio-financial-allianz-get-irdai-nod-to-launch-general-insurance-business-in-india-576278-2026-12-29?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 3,
+   "why": "New insurance ventures entering the market can increase industry competition."
   },
   {
-   "title": "India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment",
-   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-data-centre-capacity-to-double-to-3-9-gw-by-2029-attract-rs-1-7-lakh-crore-investment/articleshow/137137227.cms",
-   "source": "ET Industry",
-   "outlets": 2,
-   "why": "Growth in local data storage and investment shows expanding digital infrastructure opportunities."
+   "title": "SpiceJet extends flight suspension for third time till January 21",
+   "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-extends-flight-suspension-for-third-time-till-january-21-576294-2026-12-30?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 3,
+   "why": "Extended flight suspensions highlight ongoing operational challenges for businesses in that sector."
   },
   {
-   "title": "Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas",
-   "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html",
+   "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+   "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "Sudden departures of financial leaders signal potential internal instability in related businesses."
+   "why": "Corporate mergers simplify organizational structures and consolidate business operations."
   },
   {
-   "title": "Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore",
-   "url": "https://www.thehindubusinessline.com/companies/coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-crore/article71869060.ece",
-   "source": "BusinessLine",
+   "title": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html",
+   "source": "Mint Technology",
    "outlets": 2,
-   "why": "A drop in profits for a major beverage brand reflects changing market performance."
+   "why": "Rapidly advancing technology may soon exceed human capabilities, requiring operational adaptation."
   },
   {
-   "title": "Adani Group firms plan to raise ₹7,500 crore via bond sales in Q4",
-   "url": "https://www.thehindubusinessline.com/companies/adani-group-firms-plan-to-raise-7500-crore-via-bond-sales-in-q4/article71867612.ece",
-   "source": "BusinessLine",
+   "title": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control",
+   "url": "https://entrackr.com/snippets/honasa-to-acquire-additional-26-stake-in-fang-oral-parent-take-majority-control-12962929",
+   "source": "Entrackr",
    "outlets": 2,
-   "why": "Upcoming bond sales indicate planned financing activities for large corporate groups."
+   "why": "Increasing ownership stakes allows companies to gain majority control over subsidiaries."
   }
  ]
 };
