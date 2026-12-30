@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2026-12-30",
  "label": "Today",
- "updated": "2026-12-30 12:29 IST",
+ "updated": "2026-12-30 20:15 IST",
  "items": [
+  {
+   "title": "Minus Zero to shut down after five years: Co-founder explains what went wrong with India's self-driving car startup",
+   "url": "https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html",
+   "source": "Mint",
+   "outlets": 3,
+   "why": "Learning why a startup failed helps you avoid the same mistakes in your business."
+  },
   {
    "title": "Jio Financial, Allianz get IRDAI nod to launch general insurance business in India",
    "url": "https://www.businesstoday.in/latest/corporate/story/jio-financial-allianz-get-irdai-nod-to-launch-general-insurance-business-in-india-576278-2026-12-29?utm_source=rssfeed",
    "source": "Business Today",
    "outlets": 3,
-   "why": "New insurance ventures entering the market can increase industry competition."
+   "why": "Regulatory approval lets companies enter new insurance markets and expand their services."
   },
   {
-   "title": "SpiceJet extends flight suspension for third time till January 21",
-   "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-extends-flight-suspension-for-third-time-till-january-21-576294-2026-12-30?utm_source=rssfeed",
-   "source": "Business Today",
+   "title": "Govt extends textile PLI application deadline to 28 February",
+   "url": "https://www.livemint.com/industry/govt-extends-textile-pli-application-deadline-11798623839618.html",
+   "source": "Mint",
    "outlets": 3,
-   "why": "Extended flight suspensions highlight ongoing operational challenges for businesses in that sector."
+   "why": "Extended deadlines give businesses more time to apply for government production incentives."
   },
   {
-   "title": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
-   "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+   "title": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
+   "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr",
+   "source": "YourStory",
+   "outlets": 2,
+   "why": "Major acquisitions show how large foreign companies take control of local banks."
+  },
+  {
+   "title": "Solar Industries wins ₹3,400 crore defence export orders: What investors need to know",
+   "url": "https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "Corporate mergers simplify organizational structures and consolidate business operations."
-  },
-  {
-   "title": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
-   "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html",
-   "source": "Mint Technology",
-   "outlets": 2,
-   "why": "Rapidly advancing technology may soon exceed human capabilities, requiring operational adaptation."
-  },
-  {
-   "title": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control",
-   "url": "https://entrackr.com/snippets/honasa-to-acquire-additional-26-stake-in-fang-oral-parent-take-majority-control-12962929",
-   "source": "Entrackr",
-   "outlets": 2,
-   "why": "Increasing ownership stakes allows companies to gain majority control over subsidiaries."
+   "why": "Securing large export orders indicates strong market demand and growth potential for investors."
   }
  ]
 };
