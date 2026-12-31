@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "label": "Today",
- "updated": "2026-12-30 20:15 IST",
+ "updated": "2026-12-31 12:32 IST",
  "items": [
   {
-   "title": "Minus Zero to shut down after five years: Co-founder explains what went wrong with India's self-driving car startup",
-   "url": "https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html",
-   "source": "Mint",
-   "outlets": 3,
-   "why": "Learning why a startup failed helps you avoid the same mistakes in your business."
-  },
-  {
-   "title": "Jio Financial, Allianz get IRDAI nod to launch general insurance business in India",
-   "url": "https://www.businesstoday.in/latest/corporate/story/jio-financial-allianz-get-irdai-nod-to-launch-general-insurance-business-in-india-576278-2026-12-29?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 3,
-   "why": "Regulatory approval lets companies enter new insurance markets and expand their services."
-  },
-  {
-   "title": "Govt extends textile PLI application deadline to 28 February",
-   "url": "https://www.livemint.com/industry/govt-extends-textile-pli-application-deadline-11798623839618.html",
-   "source": "Mint",
-   "outlets": 3,
-   "why": "Extended deadlines give businesses more time to apply for government production incentives."
-  },
-  {
-   "title": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
-   "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr",
-   "source": "YourStory",
+   "title": "India proposes local battery storage equipment rules, would allow imported cells",
+   "url": "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms",
+   "source": "ET Industry",
    "outlets": 2,
-   "why": "Major acquisitions show how large foreign companies take control of local banks."
+   "why": "New equipment regulations could change how you source and store battery technology locally."
   },
   {
-   "title": "Solar Industries wins ₹3,400 crore defence export orders: What investors need to know",
-   "url": "https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html",
+   "title": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed",
+   "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
    "source": "Mint",
    "outlets": 2,
-   "why": "Securing large export orders indicates strong market demand and growth potential for investors."
+   "why": "A security failure might leak sensitive customer contact details and subscription data."
+  },
+  {
+   "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+   "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+   "source": "Inc42",
+   "outlets": 1,
+   "why": "Overall investment remains steady despite a drop in total deal activity."
+  },
+  {
+   "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+   "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+   "source": "Inc42",
+   "outlets": 1,
+   "why": "Your city continues to attract the most venture capital while another dominates public offerings."
+  },
+  {
+   "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+   "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
+   "source": "Inc42",
+   "outlets": 1,
+   "why": "Certain regional markets manage to avoid broader funding declines."
   }
  ]
 };
