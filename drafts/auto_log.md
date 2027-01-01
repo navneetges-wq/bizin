@@ -236,3 +236,4 @@
 - 2026-12-31 17:09 UTC: Life Insurance Corporation of India: only 0 usable sources found, not published
 - 2027-01-01 07:27 UTC: Chose a new company from the news: Adani Green
 - 2027-01-01 07:27 UTC: Adani Green: published (430 words, 3 sources, model gemini-flash-lite-latest)
+- 2027-01-01 07:41 UTC: Brief: today's brief already exists, skipped
