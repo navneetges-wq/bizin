@@ -2,42 +2,42 @@
 window.HOT = {
  "date": "2027-01-01",
  "label": "Today",
- "updated": "2027-01-01 12:57 IST",
+ "updated": "2027-01-01 20:52 IST",
  "items": [
   {
    "title": "Jio Payments Bank Reports Cyber Incident, Jio Financial Says No Material Impact",
    "url": "https://www.businesstoday.in/bt-tv/market-today/video/jio-payments-bank-reports-cyber-incident-jio-financial-says-no-material-impact-576453-2026-12-31?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 4,
-   "why": "Knowing about security incidents helps you assess risks to your own digital financial operations."
+   "outlets": 5,
+   "why": "Knowing about security incidents helps you assess risks and reassure customers about data safety."
   },
   {
    "title": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
    "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
    "source": "YourStory",
    "outlets": 3,
-   "why": "Record payment volumes show high customer adoption of digital payment methods."
+   "why": "Record payment volumes show consumers increasingly prefer digital transactions over cash."
   },
   {
-   "title": "SpiceJet to announce Q1 results by January 30",
-   "url": "https://www.thehindubusinessline.com/companies/spicejet-to-announce-q1-results-by-january-30/article71878934.ece",
-   "source": "BusinessLine",
-   "outlets": 3,
-   "why": "Timely financial reporting keeps stakeholders informed about business performance."
-  },
-  {
-   "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz: Shipping Minister Sonowal",
-   "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
-   "source": "ET Industry",
+   "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "source": "YourStory",
    "outlets": 2,
-   "why": "Global shipping attacks highlight supply chain risks for international trade."
+   "why": "Heavy industry investments create new infrastructure opportunities for suppliers and partners."
   },
   {
-   "title": "ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption",
-   "url": "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html",
-   "source": "Mint Technology",
+   "title": "Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?",
+   "url": "https://www.businesstoday.in/bt-tv/market-today/video/microsoft-ai-ceo-predicts-ai-could-surpass-human-intelligence-by-2027-what-lies-ahead-576459-2026-12-31?utm_source=rssfeed",
+   "source": "Business Today",
    "outlets": 2,
-   "why": "System outages remind you of the importance of reliable digital banking for operations."
+   "why": "Upcoming advances in artificial intelligence will change future business capabilities and planning."
+  },
+  {
+   "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+   "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+   "source": "YourStory",
+   "outlets": 2,
+   "why": "Shifting digital security threats require constant updates to protect your business systems."
   }
  ]
 };
