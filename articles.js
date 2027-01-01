@@ -2155,6 +2155,97 @@ window.ARTICLES = [
   "company": "Jet Airways"
  },
  {
+  "title": "Adani Green's H1 FY27 Growth and Expansion",
+  "industry": "Renewable Energy",
+  "topics": [
+   "Growth",
+   "Operations",
+   "Strategy"
+  ],
+  "summary": "Adani Green Energy reported strong financial growth in the first half of FY27, driven by higher renewable power sales and capacity expansion. The company is rapidly scaling up its operations, including major battery storage and renewable park developments in Gujarat.",
+  "keyNumbers": [
+   {
+    "label": "H1 FY27 EBITDA from power supply",
+    "value": "Rs 7,957 crore"
+   },
+   {
+    "label": "Operational renewable energy portfolio",
+    "value": "20.8 GW"
+   },
+   {
+    "label": "H1 FY27 Capital expenditure",
+    "value": "Rs 17,160 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Strong Financial Performance in H1 FY27",
+    "paragraphs": [
+     "Adani Green Energy reported a significant increase in its earnings for the first half of fiscal year 2027. The company saw a 41 percent year-on-year rise in EBITDA from power supply, reaching Rs 7,957 crore. This financial growth was primarily supported by higher renewable energy generation and rapid capacity expansion across its project sites.",
+     "Revenue from power supply also experienced a strong upward trend during the same period. Total revenue rose by 36 percent year-on-year to touch Rs 8,299 crore. Additionally, the company's cash profit grew by 35 percent to reach Rs 4,176 crore for the half year ended September 30, 2026.",
+     "Energy sales during the April-September period increased by 32 percent year-on-year to hit 25,747 million units. Looking specifically at the July-September quarter, EBITDA from power supply jumped 51 percent to Rs 3,835 crore. These figures demonstrate consistent operational momentum across the firm's solar, wind, and hybrid assets."
+    ]
+   },
+   {
+    "heading": "Portfolio and Infrastructure Expansion",
+    "paragraphs": [
+     "The company's operational renewable energy portfolio expanded rapidly during the first half of FY27. Total operational capacity grew by 24 percent year-on-year to reach 20.8 GW. This growth followed the successful addition of 4,083 MW of new capacity to the existing network.",
+     "To support this massive asset base, capital expenditure increased by 38 percent to stand at Rs 17,160 crore during the reporting period. The firm's CEO, Ashish Khanna, noted that the strong execution highlights their capability as India's largest renewable energy company. Assets are continuously deployed to support growing solar, wind, and hybrid energy demands.",
+     "A major pillar of the long-term expansion strategy involves large-scale regional hubs. The company is actively developing a massive 30 GW renewable energy plant at Khavda in Gujarat. Management remains fully on track to achieve its overarching target of 50 GW of renewable energy capacity by the year 2030."
+    ]
+   },
+   {
+    "heading": "Scaling Battery Storage and Storage Systems",
+    "paragraphs": [
+     "Energy storage is becoming a critical component of modern renewable energy grids. Adani Green Energy expanded its battery energy storage system capacity by adding 3,081 MWh in the second quarter alone. This addition brought its cumulative operational storage capacity to 6,632 MWh.",
+     "With these recent deployments, the company now accounts for more than half of India's total operational battery storage capacity. Leadership has emphasized a continued focus on scaling up storage deployment while closely monitoring transmission infrastructure availability. These storage assets help mitigate power intermittency issues.",
+     "Because of these rapid additions, the company stated it could comfortably surpass its 10 GWh battery energy storage system capacity guidance for FY27. Integrating storage allows the business to better manage supply and capture higher margins in round-the-clock electricity markets. Storage integration remains vital for stabilizing grid delivery across regions."
+    ]
+   }
+  ],
+  "lessons": [
+   "Rapid capacity expansion in infrastructure can directly drive substantial top-line and earnings growth.",
+   "Investing heavily in energy storage systems helps mitigate renewable energy intermittency and secures market positioning.",
+   "Maintaining clear long-term capacity targets keeps large utility-scale projects focused and disciplined during rapid scaling."
+  ],
+  "tryThis": [
+   "Identify bottlenecks in your supply chain or operational capacity and invest in targeted expansions that remove those limits.",
+   "Diversify your service offerings or product delivery methods to smooth out fluctuations in customer demand."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You need to decide how to allocate capital between expanding raw power generation capacity versus investing in heavy battery storage infrastructure.",
+   "choices": [
+    "Focus solely on building more solar and wind generation assets to maximize top-line capacity metrics.",
+    "Invest aggressively in battery storage systems alongside generation to capture round-the-clock power demand and manage grid intermittency.",
+    "Pause major capital expenditures and wait for transmission infrastructure to catch up before scaling further."
+   ],
+   "actual": 1,
+   "what": "The company aggressively scaled both renewable generation and battery storage capacity, adding thousands of megawatt-hours of storage while expanding its generation footprint.",
+   "lesson": "Balancing generation growth with storage solutions is essential for modern utility providers aiming to deliver reliable, round-the-clock green power."
+  },
+  "sources": [
+   {
+    "title": "Business News | Adani Green Energy H1 EBITDA Rises 41% to Rs 7,957 Crore on Higher Renewable Power Sales | LatestLY",
+    "url": "https://www.latestly.com/agency-news/business-news-adani-green-energy-h1-ebitda-rises-41-to-rs-7957-crore-on-higher-renewable-power-sales-7651985.html"
+   },
+   {
+    "title": "Adani Green Energy Limited: 2015-2024, 4 Growth Shifts – Value Chain Analysis",
+    "url": "https://valuechainanalysis.com/blogs/company-industry-history/adanigreenenergy"
+   },
+   {
+    "title": "What is Growth Strategy and Future Prospects of Adani Green Energy Company? – MatrixBCG.com",
+    "url": "https://matrixbcg.com/blogs/growth-strategy/adanigreenenergy"
+   }
+  ],
+  "id": "adanigreen-20270101",
+  "brief": true,
+  "kind": "case",
+  "company": "Adani Green",
+  "auto": true,
+  "researched": "2027-01-01"
+ },
+ {
   "title": "Adani Ports: Growth, Strategies, and Recent Challenges",
   "industry": "Ports and Logistics",
   "topics": [
