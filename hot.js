@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "label": "Today",
- "updated": "2026-12-31 20:27 IST",
+ "updated": "2027-01-01 12:57 IST",
  "items": [
   {
-   "title": "Flipkart retains Sriram Venkataraman as group CFO",
-   "url": "https://yourstory.com/2026/12/flipkart-retains-sriram-venkataraman-group-cfo",
+   "title": "Jio Payments Bank Reports Cyber Incident, Jio Financial Says No Material Impact",
+   "url": "https://www.businesstoday.in/bt-tv/market-today/video/jio-payments-bank-reports-cyber-incident-jio-financial-says-no-material-impact-576453-2026-12-31?utm_source=rssfeed",
+   "source": "Business Today",
+   "outlets": 4,
+   "why": "Knowing about security incidents helps you assess risks to your own digital financial operations."
+  },
+  {
+   "title": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
+   "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
    "source": "YourStory",
    "outlets": 3,
-   "why": "Keeping your chief financial officer ensures leadership continuity for your group."
+   "why": "Record payment volumes show high customer adoption of digital payment methods."
   },
   {
-   "title": "Adani Wind's 5-MW turbine gets MNRE nod, bags 1,000 MW orders",
-   "url": "https://economictimes.indiatimes.com/industry/renewables/adani-winds-5-mw-turbine-gets-mnre-nod-bags-1000-mw-orders/articleshow/137191846.cms",
+   "title": "SpiceJet to announce Q1 results by January 30",
+   "url": "https://www.thehindubusinessline.com/companies/spicejet-to-announce-q1-results-by-january-30/article71878934.ece",
+   "source": "BusinessLine",
+   "outlets": 3,
+   "why": "Timely financial reporting keeps stakeholders informed about business performance."
+  },
+  {
+   "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz: Shipping Minister Sonowal",
+   "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
    "source": "ET Industry",
    "outlets": 2,
-   "why": "Getting government approval for new equipment helps secure major customer orders."
+   "why": "Global shipping attacks highlight supply chain risks for international trade."
   },
   {
-   "title": "‘Shut down within 32 minutes’: Jio Payments Bank flags cyber incident, says no ‘material impact’; RBI issues advisory",
-   "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html",
-   "source": "Mint",
+   "title": "ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption",
+   "url": "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html",
+   "source": "Mint Technology",
    "outlets": 2,
-   "why": "Reporting cyber incidents quickly helps manage security risks and regulatory requirements."
-  },
-  {
-   "title": "HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14%",
-   "url": "https://www.businesstoday.in/markets/stocks/story/hdfc-bank-shares-log-first-annual-loss-since-2013-stock-ends-2026-down-over-14-576664-2026-12-31?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Tracking stock performance shows how annual share values impact investor returns."
-  },
-  {
-   "title": "2026 In 10 Charts: The Year AI Took Over Everything",
-   "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
-   "source": "Inc42",
-   "outlets": 2,
-   "why": "Reviewing annual charts helps understand how artificial intelligence changes markets."
+   "why": "System outages remind you of the importance of reliable digital banking for operations."
   }
  ]
 };
