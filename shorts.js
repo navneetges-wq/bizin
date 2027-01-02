@@ -4162,16 +4162,6 @@ window.SHORTS = [
 ]
 },
 {
-"title": "Late July Never Even Contemplated Failure",
-"id": "5-E5Vg2PfgU",
-"show": "How I Built This",
-"date": "2026-09-03",
-"dur": 38,
-"cats": [
-"Founders"
-]
-},
-{
 "title": "Unbeatable get shit done combo:",
 "id": "GQoH7GojINk",
 "show": "Alex Hormozi",

@@ -1,43 +1,43 @@
 /* Hot news: the day's most-covered business stories. Built by drafts/build_hot.py */
 window.HOT = {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "label": "Today",
- "updated": "2027-01-01 20:52 IST",
+ "updated": "2027-01-02 12:25 IST",
  "items": [
   {
-   "title": "Jio Payments Bank Reports Cyber Incident, Jio Financial Says No Material Impact",
-   "url": "https://www.businesstoday.in/bt-tv/market-today/video/jio-payments-bank-reports-cyber-incident-jio-financial-says-no-material-impact-576453-2026-12-31?utm_source=rssfeed",
+   "title": "Adani bets ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here",
+   "url": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html",
+   "source": "Mint",
+   "outlets": 4,
+   "why": "Large investments in energy and data centres show where massive industry expansion is heading."
+  },
+  {
+   "title": "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV",
+   "url": "https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms",
+   "source": "ET Industry",
+   "outlets": 2,
+   "why": "New joint venture investments signal ongoing financial backing for green energy projects."
+  },
+  {
+   "title": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+   "url": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Corporate mergers officially combine operations and set new share exchange details."
+  },
+  {
+   "title": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
+   "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html",
+   "source": "Mint",
+   "outlets": 2,
+   "why": "Financial difficulties cause significant delays in reporting quarterly business results."
+  },
+  {
+   "title": "Maruti Suzuki logs highest sales in 2026, domestic sales cross 20 lakh mark for first time",
+   "url": "https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-logs-highest-sales-in-2026-domestic-sales-cross-20-lakh-mark-for-first-time-576748-2027-01-01?utm_source=rssfeed",
    "source": "Business Today",
-   "outlets": 5,
-   "why": "Knowing about security incidents helps you assess risks and reassure customers about data safety."
-  },
-  {
-   "title": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
-   "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
-   "source": "YourStory",
-   "outlets": 3,
-   "why": "Record payment volumes show consumers increasingly prefer digital transactions over cash."
-  },
-  {
-   "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
-   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-   "source": "YourStory",
    "outlets": 2,
-   "why": "Heavy industry investments create new infrastructure opportunities for suppliers and partners."
-  },
-  {
-   "title": "Microsoft AI CEO Predicts AI Could Surpass Human Intelligence By 2027: What Lies Ahead?",
-   "url": "https://www.businesstoday.in/bt-tv/market-today/video/microsoft-ai-ceo-predicts-ai-could-surpass-human-intelligence-by-2027-what-lies-ahead-576459-2026-12-31?utm_source=rssfeed",
-   "source": "Business Today",
-   "outlets": 2,
-   "why": "Upcoming advances in artificial intelligence will change future business capabilities and planning."
-  },
-  {
-   "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
-   "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
-   "source": "YourStory",
-   "outlets": 2,
-   "why": "Shifting digital security threats require constant updates to protect your business systems."
+   "why": "Reaching record domestic sales levels indicates peak performance for vehicle manufacturers."
   }
  ]
 };
