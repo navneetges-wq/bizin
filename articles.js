@@ -5081,6 +5081,101 @@ window.ARTICLES = [
   "company": "ITC e-Choupal"
  },
  {
+  "title": "Eicher Motors Reports Record Revenue and Growth Strategy",
+  "industry": "Automobile Two & Three Wheelers",
+  "topics": [
+   "Growth",
+   "Strategy",
+   "Operations"
+  ],
+  "summary": "Eicher Motors reported strong financial results with a significant rise in quarterly revenue and net profit driven by solid motorcycle sales. The company has outlined a multi-year growth strategy focusing on new product launches, global expansion, and operational flexibility.",
+  "keyNumbers": [
+   {
+    "label": "Consolidated Q2 Revenue",
+    "value": "₹7,422 crore"
+   },
+   {
+    "label": "Consolidated Net Profit",
+    "value": "₹1,573 crore"
+   }
+  ],
+  "sections": [
+   {
+    "heading": "Financial Performance and Sales Growth",
+    "paragraphs": [
+     "Eicher Motors achieved a strong financial performance during the second quarter, reporting consolidated revenue of ₹7,422 crore. This figure represented a 20% increase compared to the same period in the previous year, marking a record milestone for the company. Alongside the top-line growth, consolidated net profit climbed by 15% to reach ₹1,573 crore.",
+     "The robust financial outcome was heavily supported by high demand for the company's motorcycle offerings. Royal Enfield recorded its highest-ever quarterly sales with 376,722 motorcycles sold, representing a 15% increase year-on-year. Furthermore, VE Commercial Vehicles, the company's unlisted joint venture, contributed positively with vehicle sales reaching 28,071 units, up 28.2% from the prior year.",
+     "Analysts and market observers responded positively to these earnings updates. Several brokerage firms revised their target prices upwards following the announcement of the quarterly results. The sustained volume expansion across both core motorcycle segments and commercial vehicle operations bolstered overall investor confidence."
+    ]
+   },
+   {
+    "heading": "Strategic Direction and Leadership Updates",
+    "paragraphs": [
+     "Management at Eicher Motors emphasized a strategic shift toward expanding absolute profit pools and scale rather than targeting narrow percentage margin corridors. This operational flexibility allows the company to pursue long-term volume growth without being constrained by rigid percentage targets. The leadership team intends to focus on absolute bottom-line performance while maintaining tactical pricing freedom.",
+     "To support its future roadmap, the company announced key leadership changes following a board of directors meeting. Vinod Kumar Aggarwal was appointed as Executive Vice Chairman for a three-year term, bringing extensive experience from his long tenure within the Eicher Group. Additionally, Pradeep Mathew was named Chief of Product Development to oversee Royal Enfield technology centers in India and the United Kingdom.",
+     "The overarching growth strategy involves expanding global footprints in international markets such as Latin America and the Association of Southeast Asian Nations. Eicher Motors is also scaling up its electric vehicle initiatives and preparing for the introduction of new 450cc and electric motorcycle models. These initiatives are designed to secure long-term market leadership and cater to shifting consumer demands."
+    ]
+   },
+   {
+    "heading": "Recent Corporate Activities and Market Context",
+    "paragraphs": [
+     "In tandem with its operational updates, Eicher Motors engaged in several internal corporate activities aimed at employee retention and motivation. The company granted Restricted Stock Units to eligible employees under its existing incentive plans and approved the allotment of equity shares for individuals exercising stock options. These measures align internal workforce incentives with the broader corporate objectives.",
+     "The automotive sector has faced various challenges, including inflationary pressures and fluctuations in raw material costs. While some industry players considered price adjustments to counteract these pressures, Eicher Motors maintained its current pricing strategy in certain segments while carefully monitoring market conditions. The company's ability to balance cost structures has helped defend its EBITDA expansion.",
+     "With promoter holdings remaining stable around 49%, the company maintains a consistent governance structure as it executes its multi-year expansion plan. The combination of steady domestic demand, international market penetration, and ongoing product innovation positions the firm favourably within the competitive two-wheeler and commercial vehicle landscapes."
+    ]
+   }
+  ],
+  "lessons": [
+   "Prioritizing absolute profit growth and operational scale can provide greater tactical flexibility than adhering to rigid percentage margin targets.",
+   "Diversifying product portfolios with new engine capacities and electric vehicle variants helps capture evolving consumer demand.",
+   "Strengthening international distribution channels in regions like Latin America and ASEAN can unlock new avenues for sustained revenue expansion."
+  ],
+  "tryThis": [
+   "Evaluate your pricing strategies to ensure they protect overall profit pools rather than strictly chasing fixed percentage margins.",
+   "Implement employee stock incentive programs or stock options to align team performance with long-term business milestones."
+  ],
+  "decision": {
+   "year": "2026",
+   "situation": "You face rising inflationary pressures and shifting consumer preferences in the automotive sector while planning your upcoming product launches.",
+   "choices": [
+    "Instantly raise prices across all product lines to protect short-term profit margins.",
+    "Maintain current pricing levels to preserve market share while focusing on absolute profit growth and scale.",
+    "Halt all research and development spending on new electric vehicle platforms to cut immediate costs."
+   ],
+   "actual": 1,
+   "what": "Eicher Motors decided to maintain its current pricing levels while outlining a multi-year growth strategy centred on volume expansion and new product launches.",
+   "lesson": "Holding steady on pricing while focusing on volume and scale can help defend market position during inflationary periods."
+  },
+  "sources": [
+   {
+    "title": "Eicher Motors News - Eicher Motors Announcement, Latest News on Eicher Motors - The Economic Times",
+    "url": "https://m.economictimes.com/eicher-motors-ltd/stocksupdate/companyid-13787.cms"
+   },
+   {
+    "title": "Eicher Motors Share Price Today (NSE: EICHERMOT) | Rupeezy",
+    "url": "https://rupeezy.in/stocks/eicher-motors-ltd"
+   },
+   {
+    "title": "Eicher Motors Outlines Multi-Year Growth Strategy While Maintaining Current Pricing",
+    "url": "https://scanx.trade/stock-market-news/stocks/eicher-motors-holds-steady-on-current-pricing-strategy/24587431"
+   },
+   {
+    "title": "Eicher Motors Leadership Changes 2026: New Strategy & Growth Plans",
+    "url": "https://www.carbike360.com/news/eicher-motors-announces-leadership-changes-sharpens-strategic-focus-for-future-growth"
+   },
+   {
+    "title": "Eicher Motors Focuses On Absolute Profit Growth Over Percentage-Based Guidance",
+    "url": "https://www.sahi.com/news/eicher-motors-focuses-on-absolute-profit-growth-over-percentage-based-guidance"
+   }
+  ],
+  "id": "eichermotors-20270102",
+  "brief": true,
+  "kind": "case",
+  "company": "Eicher Motors",
+  "auto": true,
+  "researched": "2027-01-02"
+ },
+ {
   "title": "Flipkart's Leadership Shift, Financials, and Strategy",
   "industry": "E-Commerce",
   "topics": [
